@@ -131,7 +131,19 @@ const config: Config = {
 
   i18n: {
     defaultLocale: 'en',
-    locales: ['en'],
+    locales: ['en', 'zh-Hans', 'hi', 'es', 'ar', 'fr', 'pt-BR', 'ru', 'ja', 'ur'],
+    localeConfigs: {
+      en: {label: 'English'},
+      'zh-Hans': {label: '简体中文'},
+      hi: {label: 'हिन्दी'},
+      es: {label: 'Español'},
+      ar: {label: 'العربية', direction: 'rtl'},
+      fr: {label: 'Français'},
+      'pt-BR': {label: 'Português (Brasil)'},
+      ru: {label: 'Русский'},
+      ja: {label: '日本語'},
+      ur: {label: 'اردو', direction: 'rtl'},
+    },
   },
 
   markdown: {
@@ -328,6 +340,7 @@ const config: Config = {
           ],
         },
         {href: DOCS_REPO, label: 'GitHub', position: 'right'},
+        {type: 'localeDropdown', position: 'right'},
       ],
     },
     footer: {
