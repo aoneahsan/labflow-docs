@@ -309,9 +309,20 @@ export function withLastmod<Item extends { readonly url: string; readonly lastmo
   items: readonly Item[],
   blogPath: string
 ): Item[] {
-  const pathOf = (url: string): string => {
+  const rawPathOf = (url: string): string => {
     const pathname = new URL(url).pathname;
     return pathname.length > 1 ? pathname.replace(/\/+$/, '') : pathname;
+  };
+  // Docusaurus prefixes every route in a non-default locale. Derive that prefix from
+  // the blog index so list pages and the posts they list are compared in one space.
+  const blogIndex = items.find((item) => rawPathOf(item.url).endsWith(blogPath));
+  if (blogIndex === undefined) throw new Error(`site-pages: no blog index ending in ${blogPath}.`);
+  const localePrefix = rawPathOf(blogIndex.url).slice(0, -blogPath.length);
+  const pathOf = (url: string): string => {
+    const pathname = rawPathOf(url);
+    if (localePrefix === '') return pathname;
+    if (pathname === localePrefix) return '/';
+    return pathname.startsWith(`${localePrefix}/`) ? pathname.slice(localePrefix.length) : pathname;
   };
   const dated = items.flatMap((item) => (item.lastmod ? [{ path: pathOf(item.url), lastmod: item.lastmod }] : []));
   const newest = (inside: (pathname: string) => boolean): string | undefined =>
