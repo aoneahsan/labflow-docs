@@ -14,6 +14,24 @@ image: /img/labflow-social-card.png
 
 **The rebuilt LabFlow has been the live application at [labflow.aoneahsan.com](https://labflow.aoneahsan.com) since 24 August 2026.** Each entry below is one release of the web application, newest first. The Android app follows the same releases; its own status is on [The Android app](./getting-started/android-app.md).
 
+## 2 December 2026 — result review and public claims
+
+- The person who entered a result cannot release it; a human amendment returns to review before release.
+- A released amendment queues a notice for linked clinicians. The public demonstration now shows the six quality-control rules, seven custody event kinds, one frozen report share and the Free plan's ten-person limit.
+
+## 20 November 2026 — connections and two-factor sign-in
+
+- Access keys, a scoped API with an OpenAPI document, an MCP connection and webhooks are available to other systems. See the [developer guide](./developers/index.md).
+- Two-factor sign-in adds ten single-use recovery codes and an optional seven-day remembered browser. Admin pages and report signatures still require a fresh code. See [Two-factor](./developers/two-factor.md).
+
+## 14 October 2026 — staff AI help
+
+- Staff can ask about using LabFlow and draft standard operating procedures from typed notes or speech captured with Speak. This does not process patient records.
+
+## 10 October 2026 — card payments
+
+- Laboratory owners can buy Single laboratory or Multi-site plans from Settings → Plan & billing on the web. Checkout is on the payment provider's page. See [Settings](./user-guide/settings.md).
+
 ## 27 September 2026 — email, speed and administration
 
 - Every email moved onto one branded layout with a plain-text part, sent through one outbox. See [Email notifications](./user-guide/email-notifications.md).

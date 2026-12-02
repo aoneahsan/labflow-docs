@@ -22,6 +22,7 @@ image: /img/labflow-social-card.png
 |---|---|
 | **The Android app** | On [Google Play](https://play.google.com/store/apps/details?id=com.aoneahsan.labflow). The next version, 2.8.0, is built and waits for its release. See [The Android app](./getting-started/android-app.md) |
 | **Card payments** | On. A laboratory's owner pays for Single laboratory or Multi-site by card on the website, under Settings → Plan & billing; see [settings](./user-guide/settings.md) |
+| **API, MCP and webhooks** | Shipped with access keys, an OpenAPI document and scoped reads. See the [developer guide](./developers/index.md) for what each connection can reach |
 
 ## Things frequently assumed to exist
 
@@ -31,10 +32,9 @@ Some of these are named because an earlier version of this site claimed them. No
 |---|---|
 | A live HL7, ASTM or FHIR interface to analysers, an EMR or a hospital system | **Not built.** HL7 v2 and FHIR R4 are [exported and imported as files](./user-guide/interoperability.md); nothing is sent or received automatically |
 | Validated EMR vendor mappings (Epic, Cerner, and others) | **Not built, and never validated** against any EMR vendor |
-| A public or REST API, webhooks, an OpenAPI document | **Not built.** LabFlow exposes no third-party API |
 | An iOS application | **Not built, and not planned** |
 | A browser extension or an EMR add-on | **Not built** |
-| Paying an invoice or buying a plan inside the application | **Not offered.** A patient can tell the laboratory they intend to pay; payment is arranged outside the application. Plans are arranged with the LabFlow team and applied by an administrator |
+| Paying an invoice inside the patient portal | **Not offered.** A patient can tell the laboratory they intend to pay; the invoice payment is arranged outside LabFlow. Laboratory owners can buy a plan from Settings → Plan & billing on the web |
 | Notifiable-disease reporting to a public-health authority | **Not built.** Population pages count; they submit nothing |
 | A symptom checker or any diagnostic advice | **Refused by design.** See [telemedicine](./user-guide/research-population-telemedicine.md#telemedicine) |
 | Whole-slide imaging | **Not built.** The slide viewer holds one uploaded image per specimen |
