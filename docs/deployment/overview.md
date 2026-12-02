@@ -29,7 +29,7 @@ Firebase's role begins and ends at serving files. There is no Firebase data tier
 
 ## How this documentation is published
 
-This site is a **separate, public repository**, built with Docusaurus and deployed to **GitHub Pages** by a workflow that runs on every push to the default branch. The application's own source is private; keeping the docs separate is what lets them be public, indexed and correctable.
+This site is a **separate, public repository**, built with Docusaurus and published manually to **GitHub Pages** after its local build is checked. A push to the source branch alone does not publish a new build. The application's own source is private; keeping the docs separate is what lets them be public, indexed and correctable.
 
 Because the repository is public, **no credential of any kind belongs in it**. Every configuration value here is a placeholder, and the build never requires a secret to succeed.
 

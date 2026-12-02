@@ -14,7 +14,7 @@ image: /img/labflow-social-card.png
 
 # Interoperability — instruments, EMR systems and HL7/FHIR files
 
-:::warning No live interface exists
+:::warning[No live interface exists]
 LabFlow has **no live connection** to any analyser, EMR or hospital system. It sends no messages and receives none. HL7 v2 and FHIR move **as files**, which a person downloads or imports. Every page in this area says so where it matters.
 :::
 

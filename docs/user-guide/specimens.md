@@ -49,7 +49,7 @@ An excursion recorded late is recorded, **not overwritten**. LabFlow records tha
 
 `expected` is the state of a specimen with no events yet. The other five each arrive from the event of the same name.
 
-:::info The status is not a field you can edit
+:::info[The status is not a field you can edit]
 **A specimen's status is a cache of the last custody row, and no role holds permission to write it directly.** It is recomputed from the whole trail whenever an event is appended. That is what makes the status and the trail unable to disagree — including for a refused specimen, which cannot be quietly un-rejected by scanning it onto a bench.
 :::
 

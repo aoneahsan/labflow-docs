@@ -14,7 +14,7 @@ image: /img/labflow-social-card.png
 
 # Create an account
 
-LabFlow is a hosted product. There is nothing to install and nothing to download — open **[labflow.aoneahsan.com](https://labflow.aoneahsan.com)** and sign in. An [Android app](./android-app.md) is built and not yet released.
+LabFlow runs in a browser at **[labflow.aoneahsan.com](https://labflow.aoneahsan.com)**; there is nothing to install for that route. The same application is also [available on Google Play for Android](./android-app.md).
 
 ## There is no password
 
@@ -51,7 +51,7 @@ This is not an authentication failure. It means the account you signed in with i
 
 ## Accepting an invitation
 
-There is no second screen for it. An invitation is accepted by **signing in and choosing that laboratory** — you proved you hold the address by signing in, so there is nothing further to confirm.
+For a patient or clinician invitation link, sign in with the Google address the invitation was sent to. LabFlow accepts the invitation after sign-in and opens the appropriate portal; there is no laboratory to choose on that route. Staff choosing a laboratory follow the two steps above.
 
 ## When a laboratory has withdrawn your access
 

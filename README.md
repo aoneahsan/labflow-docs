@@ -6,9 +6,7 @@ The public documentation site for **LabFlow** — a multi-tenant Laboratory Info
 
 This repository, **`labflow-docs`**, is the source of truth for the documentation site. It is separate from the private LabFlow application repository and contains no application source, secrets, or tenant data.
 
-The GitHub Actions workflow at [`.github/workflows/deploy-pages.yml`](./.github/workflows/deploy-pages.yml) builds the site and deploys it to GitHub Pages on every push to `main`. The custom domain is recorded in [`static/CNAME`](./static/CNAME).
-
-**Maintenance checkpoint (2026-10-14):** The pinned Yarn install, typecheck and production build pass locally. The rebuilt docs were checked in a controlled browser at desktop and mobile widths before this documentation update. The next routine run of the fleet maintenance prompt for LabFlow is eligible on 2026-11-13; see the workspace fleet tracker for evidence and remaining package work.
+The verified local build is published manually to the `gh-pages` branch. A push to `main` updates the source but does not deploy the site. The custom domain is recorded in [`static/CNAME`](./static/CNAME).
 
 ## Local development
 
@@ -25,4 +23,4 @@ In-site search is **Pagefind** — a fully-local, build-time full-text index (no
 
 ## Contributing
 
-See [`CONTRIBUTING.md`](./CONTRIBUTING.md). `main` is protected — changes land through a pull request with review and passing CI; only the owner pushes to `main` directly.
+See [`CONTRIBUTING.md`](./CONTRIBUTING.md). The owner updates the primary branch directly and publishes a verified build to GitHub Pages.

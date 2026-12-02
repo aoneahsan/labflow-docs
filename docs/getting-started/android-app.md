@@ -1,7 +1,7 @@
 ---
 slug: /getting-started/android-app
 title: The Android app
-description: LabFlow's Android app — the same application as the website in a native shell, with Google sign-in through the system browser, signed over-the-air updates, Play in-app updates and a review prompt. Built, not yet released on Google Play or verified on a device.
+description: LabFlow's Android app on Google Play — the same application as the website in a native shell, with Google sign-in through the system browser, signed over-the-air updates and Play in-app updates.
 keywords:
   - LabFlow Android
   - LIMS Android app
@@ -12,8 +12,8 @@ image: /img/labflow-social-card.png
 
 # The Android app
 
-:::info On Google Play
-The Android app is on [Google Play](https://play.google.com/store/apps/details?id=com.aoneahsan.labflow). The next version, 2.8.0, is built and waits for its release. LabFlow in a browser at [labflow.aoneahsan.com](https://labflow.aoneahsan.com) is the same application.
+:::info[On Google Play]
+The Android app is on [Google Play](https://play.google.com/store/apps/details?id=com.aoneahsan.labflow). LabFlow in a browser at [labflow.aoneahsan.com](https://labflow.aoneahsan.com) is the same application.
 :::
 
 The Android app is **the same application as the website**, packaged in a native shell (Capacitor). The screens, roles and data are identical; there is no reduced mobile edition. The package name is `com.aoneahsan.labflow`.
@@ -33,7 +33,7 @@ None of these load on the website.
 
 ## Permissions
 
-The app asks for network access and nothing sensitive: no camera, location, contacts or storage permission. It declares the Advertising ID for analytics only and **contains no ads**.
+The [app permissions page](https://labflow.aoneahsan.com/app-permissions) explains each Android permission and what happens when you refuse it. The [Google Play listing](https://play.google.com/store/apps/details?id=com.aoneahsan.labflow) marks LabFlow as **containing ads** and gives its current Data safety disclosure. Permissions depend on the feature you use and the version installed; the app does not ask for every permission when it opens.
 
 ## Links
 

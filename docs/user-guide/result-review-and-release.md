@@ -43,7 +43,7 @@ A critical value is a communication obligation, not a flag colour.
 
 The channels are telephone, in person, secure message, or other.
 
-:::note LabFlow records the call; it does not place it
+:::note[LabFlow records the call; it does not place it]
 There is no automated outbound telephony and no auto-fax.
 :::
 

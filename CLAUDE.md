@@ -2,7 +2,7 @@
 
 <!-- fleet:node-26-13-1 v1 --> Node 26.13.1 LTS (.nvmrc), packages latest — 2026-11-16
 
-**Last Updated:** 2026-10-21 — Pass 2 packages, build and controlled browser verified; next same-prompt eligibility 2026-11-13
+**Last Updated:** 2026-12-02 — manual Pages publishing guidance and live Android listing corrected
 
 | Context Budget Last Verified | 2026-10-14 — guides mirrored; no PENDING-TASKS.md; routine re-check due 2026-11-13 |
 |---|---|
@@ -11,9 +11,9 @@
 This is the companion documentation site boundary. This file and its sibling are mirrors. Read **one native
 guide only**: Claude Code reads `CLAUDE.md`; other agents read `AGENTS.md`.
 
-This public repository is the documentation site's source of truth. `.github/workflows/deploy-pages.yml`
-builds and deploys `main` to GitHub Pages at `labflow-docs.aoneahsan.com`; there is no private-to-public
-copy or `rsync` publication step. The private application repository remains a fact source only.
+This public repository is the documentation site's source of truth. A verified local build is published
+manually from `main` to GitHub Pages at `labflow-docs.aoneahsan.com`; pushing source alone does not deploy.
+The private application repository remains a fact source only.
 
 Read `README.md` and package scripts first, then only the target document, its sidebar/navigation entry, and
 one neighboring page whose structure you are matching. Do not preload the whole docs tree, generated site,

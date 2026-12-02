@@ -35,7 +35,7 @@ This is the difference between a system that prints an interval beside a number 
 
 Ranges are held as **bands**. A band carries its own low and high, and optionally its own critical low and high — **leave both critical fields empty and that band can never raise a critical flag.**
 
-:::info The intervals are yours
+:::info[The intervals are yours]
 LabFlow resolves against the ranges your laboratory has verified for its own methods and population. **It does not supply clinical reference intervals.**
 :::
 

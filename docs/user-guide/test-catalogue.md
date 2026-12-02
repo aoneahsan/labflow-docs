@@ -18,7 +18,7 @@ image: /img/labflow-social-card.png
 
 Orders reference the catalogue rather than free text. That is what lets a haemoglobin ordered here be recognised elsewhere, and it is what makes a panel more than a list of words.
 
-:::info The catalogue is yours
+:::info[The catalogue is yours]
 LabFlow ships **no pre-loaded national test menu**. Shipping one would mean shipping somebody else's clinical decisions as your default.
 :::
 
@@ -40,7 +40,7 @@ LabFlow ships **no pre-loaded national test menu**. Shipping one would mean ship
 | **Turnaround** | Derived from the median transport time measured on this site |
 | **Notes** | Rich text, shown on the catalogue row and on the ordering screen |
 
-:::danger Changing a unit is not a conversion
+:::danger[Changing a unit is not a conversion]
 **Changing a unit later does not convert released results — it changes what the next one means.** A unit change is normally a new test definition, not an edit.
 :::
 

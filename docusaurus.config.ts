@@ -65,12 +65,10 @@ const softwareApplicationJsonLd = {
   name: 'LabFlow',
   applicationCategory: 'BusinessApplication',
   applicationSubCategory: 'Laboratory Information Management System (LIMS)',
-  // 🔴 Web only, because that is what a person can use today. The Android app is
-  // built but not released on Google Play; add 'Android' here only once it is.
-  // There is no iOS application in any form.
-  operatingSystem: 'Web',
+  // Both released surfaces are independently reachable; there is no iOS app.
+  operatingSystem: 'Web, Android',
   url: APP_URL,
-  installUrl: APP_URL,
+  installUrl: [APP_URL, platformHref('android')],
   image: `${SITE_URL}/img/labflow-social-card.png`,
   description:
     'LabFlow is a multi-tenant Laboratory Information Management System (LIMS) for clinical laboratories, fronted by a public marketplace, with patient and clinician portals. It runs on hosted Supabase Postgres with row-level security, and covers patients, a LOINC-coded test catalogue, orders, specimens with chain of custody, accessioning, result entry, review and release, billing, quality control, compliance, analytics and platform administration.',

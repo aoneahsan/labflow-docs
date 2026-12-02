@@ -39,7 +39,7 @@ Settings are **one model and one form**, parameterised per section, rather than 
 
 **Forced password rotation is off, deliberately.** Rotation makes people pick a weaker password with a number on the end and write it down; length and a second factor do more than a calendar does.
 
-:::note Where the security surface is honest about itself
+:::note[Where the security surface is honest about itself]
 LabFlow's own sign-in is Google only, so a mistyped password is refused by Google before this product sees anything — there is no failed sign-in here for it to report. Several controls in this area say plainly that they are not finished: **recovery codes are not issued yet**, **security keys are not registrable yet**, and a **per-device list is not available**. A session is not a device, and the page says so rather than implying otherwise.
 :::
 

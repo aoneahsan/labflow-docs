@@ -21,7 +21,7 @@ image: /img/labflow-social-card.png
 
 It is live at **[labflow.aoneahsan.com](https://labflow.aoneahsan.com)**, and it is built by the LabFlow team.
 
-:::info This documentation describes what is built
+:::info[This documentation describes what is built]
 Every page here describes behaviour the application ships today. What is **not** built, and what is built but not yet released, is on [Status and limits](./roadmap.md).
 :::
 

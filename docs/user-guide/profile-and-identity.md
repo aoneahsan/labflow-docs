@@ -36,7 +36,7 @@ Exactly three things, and they are mechanical:
 2. It is **within the size limit** (5 MB).
 3. **The file opened**, and an image is at least 1000 × 640.
 
-:::info There is no OCR and no name matching
+:::info[There is no OCR and no name matching]
 LabFlow does not read the document, does not extract a name or a date, and does not compare either against your profile. Claiming otherwise would describe a check that is not performed.
 :::
 
