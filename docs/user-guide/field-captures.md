@@ -63,3 +63,5 @@ a name against it, which is what the laboratory's stability windows and delta ch
 
 Changing your mind replaces the decision rather than adding a second one. Two contradictory rows
 would leave nobody able to say what was decided.
+
+Most of these records begin as a [home visit](./home-collection.md), and the side they are compared with is the [specimen record](./specimens.md). Questions you want answered every time are better asked with [a form](./forms.md).

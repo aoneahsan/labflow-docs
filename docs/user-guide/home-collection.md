@@ -78,3 +78,5 @@ records one event, and a sync that is interrupted and retried writes nothing ext
 
 The queue is visible, deliberately. That is the difference between trusting the device and re-doing
 work at the end of a shift because nobody could tell whether the last three stops saved.
+
+What the phlebotomist records on the phone is described in [field captures](./field-captures.md), and the app itself on [the Android page](../getting-started/android-app.md). The tube then joins the others at [accessioning](./accessioning.md).

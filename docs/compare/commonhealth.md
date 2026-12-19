@@ -8,7 +8,7 @@ keywords:
   - LabFlow compared with CommonHealth
 image: /img/labflow-social-card.png
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from CommonHealth to LabFlow
@@ -30,6 +30,12 @@ There is no way to bring a record across. LabFlow imports nothing from CommonHea
 2. **Find a laboratory that runs LabFlow.** The [directory](https://labflow.aoneahsan.com/laboratories/) lists those that have published a listing. LabFlow's portal only holds results from laboratories on LabFlow.
 3. **[Open the patient portal](../user-guide/patient-portal.md)** once a laboratory has linked your account to your record and released something.
 4. **[Share a report, and stop sharing it](../user-guide/patient-portal.md#sharing-and-stopping-it)** when you choose. A share opens one whole report. There is no LabFlow ID to give a laboratory, no access request to accept and no sharing section by section.
+
+## Your data stays on that phone
+
+CommonHealth keeps what it has collected on your device. Deleting the app may delete the only copy, so do not remove it to make room for LabFlow. There is nothing to replace: LabFlow cannot read what is on your phone, and it offers no connection for CommonHealth to collect from.
+
+What changes is where the new results live. A laboratory that uses LabFlow keeps them in a hosted account, which you open by [signing in](../getting-started/quick-start.md) from a phone or a computer. If you chose CommonHealth because you did not want your health data on a company's servers, read [how LabFlow separates laboratories and patients](../architecture/tenancy-and-rls.md) before you agree, and say no if it does not satisfy you. The laboratory can give you paper.
 
 ## CommonHealth's prices
 

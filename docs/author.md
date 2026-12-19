@@ -57,3 +57,5 @@ Application: https://labflow.aoneahsan.com
 - **D3** — every chart in the product.
 - **LOINC** — without a coded catalogue, a test name is just a word.
 - **Docusaurus** — what you are reading.
+
+Every page here is listed in the [sitemap](/sitemap), posts by date are in the [blog archive](/blog/archive), and [the feed](/feed) has the newest. A laboratory that wants its own branded copy should read [what a white-label licence delivers](./white-label/what-is-delivered.md) and [how one is set up](./white-label/setup.md).

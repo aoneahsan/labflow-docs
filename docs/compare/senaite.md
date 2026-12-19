@@ -8,7 +8,7 @@ keywords:
   - LabFlow compared with SENAITE LIMS
 image: /img/labflow-social-card.png
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from SENAITE LIMS to LabFlow
@@ -36,6 +36,12 @@ What you would give up, going by SENAITE LIMS's own pages:
 6. **[Add patients](../user-guide/patients.md)** as they arrive. There is no bulk import of patients or of past results, so your old system stays your archive for what came before.
 7. **[Take orders](../user-guide/orders.md).** A system that sends HL7 v2 order messages can hand them over one at a time as files, each becoming a draft order, as [interoperability](../user-guide/interoperability.md) explains. There is no live feed.
 8. **[Enter](../user-guide/result-entry.md) and [release](../user-guide/result-review-and-release.md) a result** on a real sample before you switch the bench over, and run both systems side by side until you trust it.
+
+## You are handing over the server
+
+With SENAITE you own the database, so getting data out is in your hands: make a full backup, and keep a running copy of the old instance on a spare machine for looking up past results. LabFlow reads none of it. After the move there is no server for you to patch, and none for you to open up either. There is no database login, and exports are the [files the screens offer](../user-guide/interoperability.md) plus a [read-only API](../developers/index.md).
+
+SENAITE's words also differ. Its clients are organisations that send samples; in LabFlow the centre is a patient, and the ordering doctor gets a [clinician account](../user-guide/clinician-portal.md). If your customers are companies sending water or food samples, stop here, because LabFlow has no such customer.
 
 ## SENAITE LIMS's prices
 

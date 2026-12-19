@@ -8,7 +8,7 @@ keywords:
   - LabFlow compared with LabVantage LIMS
 image: /img/labflow-social-card.png
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from LabVantage LIMS to LabFlow
@@ -32,6 +32,12 @@ The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site]
 6. **[Add patients](../user-guide/patients.md)** as they arrive. There is no bulk import of patients or of past results, so your old system stays your archive for what came before.
 7. **[Take orders](../user-guide/orders.md).** A system that sends HL7 v2 order messages can hand them over one at a time as files, each becoming a draft order, as [interoperability](../user-guide/interoperability.md) explains. There is no live feed.
 8. **[Enter](../user-guide/result-entry.md) and [release](../user-guide/result-review-and-release.md) a result** on a real sample before you switch the bench over, and run both systems side by side until you trust it.
+
+## Sort the samples that have a patient from those that don't
+
+LabVantage covers notebooks, execution and scientific data as well as samples. LabFlow takes over only the clinical part, so begin by dividing last month's work in two. Samples that came with a person's request can move. Stability studies, product batches and research notebooks cannot, and there is nothing here to put them in.
+
+For the first pile, the new part is the person. LabFlow wants a [patient record](../user-guide/patients.md) before an order, and it resolves a reference range from that patient's age and sex, so bands you may have kept as product specifications have to be [entered as ranges](../user-guide/panels-and-reference-ranges.md). Staff who used LabVantage in a browser will find the same here. Keep read access to the old system for as long as your studies need it.
 
 ## LabVantage LIMS's prices
 

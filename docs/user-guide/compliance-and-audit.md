@@ -57,3 +57,5 @@ the document changes afterwards, the old signature does not carry forward: the s
 is struck through and kept, and the new version needs signing again.
 
 > A green tick over content nobody approved is worse than no tick at all.
+
+The audit trail here is a reading of the rules set out in [records and trails](../architecture/records-and-trails.md). Who holds which role today is on [users and access](./users-and-access.md).

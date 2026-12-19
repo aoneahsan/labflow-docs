@@ -8,7 +8,7 @@ keywords:
   - LabFlow compared with MY IDC APP
 image: /img/labflow-social-card.png
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from MY IDC APP to LabFlow
@@ -30,6 +30,12 @@ There is no way to bring a record across. LabFlow imports nothing from MY IDC AP
 2. **Find a laboratory that runs LabFlow.** The [directory](https://labflow.aoneahsan.com/laboratories/) lists those that have published a listing. LabFlow's portal only holds results from laboratories on LabFlow.
 3. **[Open the patient portal](../user-guide/patient-portal.md)** once a laboratory has linked your account to your record and released something.
 4. **[Share a report, and stop sharing it](../user-guide/patient-portal.md#sharing-and-stopping-it)** when you choose. A share opens one whole report. There is no LabFlow ID to give a laboratory, no access request to accept and no sharing section by section.
+
+## Scans and blood tests part ways
+
+Islamabad Diagnostic Centre does imaging and laboratory work, and its app serves both. LabFlow is for the laboratory half. There is no scan viewer, so an ultrasound or CT report has to stay in MY IDC APP, or in a folder of your own, whatever you decide about blood tests.
+
+Save your past reports first, since nothing is copied across. After that, what you will notice is how a result arrives. In LabFlow each number has [the usual range beside it](../user-guide/panels-and-reference-ranges.md) and a few plain words saying whether it is inside, and a corrected report is shown as a new version with the old one still readable. Ask at the counter how to get your account linked, because a [Google sign-in](../getting-started/quick-start.md) by itself shows nothing until the laboratory connects it to your record.
 
 ## MY IDC APP's prices
 

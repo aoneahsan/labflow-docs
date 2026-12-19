@@ -1,6 +1,6 @@
 ---
 slug: /user-guide/interoperability
-title: Interoperability — instruments, EMR systems and HL7/FHIR files
+title: "Interoperability: HL7 and FHIR as files"
 description: What LabFlow's interoperability area actually does — HL7 v2 and FHIR R4 as files you download or import, a register of partner EMR systems, instrument pages built from typed-in results, and a slide viewer. There is no live interface.
 keywords:
   - HL7 v2 export
@@ -47,5 +47,7 @@ Systems are added and edited in a **Register a system** dialog. A laboratory can
 ## Settings → Integrations
 
 `/settings/integrations` lists the registered partner systems and the analysers results are entered from. Nothing in it says "Connected".
+
+If you are choosing between the two file formats, [HL7 v2 and FHIR R4 side by side](/blog/hl7-v2-vs-fhir-r4) explains when each one is asked for.
 
 **Related:** [Orders](./orders.md) · [Stock and equipment](./inventory-and-equipment.md)

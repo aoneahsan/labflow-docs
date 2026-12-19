@@ -57,3 +57,5 @@ Every version above the first requires a reason, and the database enforces it. A
 ## Nothing is deleted
 
 A withdrawn membership, a rejected specimen, a retired test, a merged patient record and a superseded result all still exist. Each is referenced by something a laboratory may one day have to explain — and a record that vanishes is a laboratory that cannot explain it.
+
+You can watch these rules at work on a [specimen's custody trail](../user-guide/specimens.md) and in an [amended result](../user-guide/result-review-and-release.md).

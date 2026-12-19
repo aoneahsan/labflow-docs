@@ -2,7 +2,7 @@
 slug: westgard-rules-explained
 title: Westgard rules for clinical QC, explained
 authors: [labflow-team]
-tags: [quality-control, lims, healthcare]
+topics: [quality-control, lims, healthcare]
 description: A working reference to the six base Westgard rules (1-2s, 1-3s, 2-2s, R-4s, 4-1s, 10-x) — what each rule detects, how to combine them into multi-rule sets, why 1-2s is a warning and not a rejection, and how to read a Levey-Jennings chart.
 keywords:
   - Westgard rules
@@ -275,3 +275,5 @@ Yes — the same rules apply to any quantitative QC, including haematology, immu
 ---
 
 **About LabFlow**: written by the LabFlow team. Contact the team at `aoneahsan@gmail.com` — see [About LabFlow](/docs/author).
+
+The rules are one part of running a laboratory. [What a LIMS is](/blog/what-is-a-lims) shows where they fit.

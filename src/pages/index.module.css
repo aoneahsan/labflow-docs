@@ -13,14 +13,6 @@
   }
 }
 
-.heroDescription {
-  max-width: 720px;
-  margin: 1rem auto 1.75rem;
-  font-size: 1.05rem;
-  line-height: 1.55;
-  color: rgba(255, 255, 255, 0.9);
-}
-
 .buttons {
   display: flex;
   flex-wrap: wrap;
@@ -29,24 +21,31 @@
   gap: 0.85rem;
 }
 
-.heroAuthor {
-  margin-top: 1.75rem;
-  font-size: 0.95rem;
-  color: rgba(255, 255, 255, 0.85);
-}
+/* The first button is the one to press: a solid white face on the teal, in both themes. */
+.buttons :global(.button--secondary) { background: #fff; border-color: #fff; color: #134e4a; }
+.buttons :global(.button--secondary:hover) { background: #f0fdfa; border-color: #f0fdfa; }
 
-.heroAuthor a {
-  color: #fff;
-  text-decoration: underline;
-}
+/* "Documentation" has to fit a 320 px phone in one piece. */
+.heroBanner :global(.hero__title) { font-size: clamp(2rem, 8.4vw, 3rem); overflow-wrap: normal; }
 
 /* Hero "also on" row: every other released surface, small, above the fold (2026-11-20). */
 .also { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .4rem 1rem; margin: 1.25rem 0 0; position: relative; }
 .also a { color: inherit; text-decoration: underline; min-height: 2.75rem; display: inline-flex; align-items: center; }
 .also span { opacity: .85; }
 
-/* Phones: the description repeats the tagline; it steps out so the buttons and the also-on row stay above the fold. */
+/* Phones: smaller buttons keep the also-on row above the fold. */
 @media screen and (max-width: 600px) {
-  .heroDescription { display: none; }
   .buttons :global(.button--lg) { padding: .55rem 1.1rem; font-size: 1rem; }
 }
+
+/* The page under the hero: one reading column, then a two-column list of guides. */
+.page { max-width: 60rem; padding-block: 2.5rem 3.5rem; }
+.page section { margin-bottom: 2.5rem; }
+.steps li { margin-bottom: 0.6rem; }
+.guides { display: grid; gap: 0 2rem; margin: 0 0 1.25rem; padding: 0; list-style: none; }
+.guides li { display: flex; flex-direction: column; padding-block: 0.6rem; border-top: 1px solid var(--ifm-toc-border-color); }
+.guides a { font-weight: 600; }
+.guides span { color: var(--ifm-color-content-secondary); }
+.question h3 { margin-bottom: 0.25rem; font-size: 1.1rem; }
+.updated { color: var(--ifm-color-content-secondary); }
+@media (min-width: 700px) { .guides { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

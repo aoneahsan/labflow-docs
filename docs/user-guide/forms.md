@@ -55,3 +55,5 @@ The browser **reads** forms and never writes them. Both write paths are server-s
 **`/forms`** lists every form with its version, how many questions it asks, whether any answer identifies a person, how many submissions it has received, and whether it is live or a draft. A draft prints no version. **Build a form** opens the builder.
 
 **`/forms/:formId/submissions`** shows the responses to one version. *A submission belongs to the version that was on screen when it was answered*, so editing a live form never rewrites an answer already given.
+
+A form is usually filled in beside a [patient record](./patients.md) at the front desk. What a collector's device records at the doorstep is different: it is compared with the laboratory's record under [field captures](./field-captures.md).

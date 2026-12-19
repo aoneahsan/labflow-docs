@@ -39,3 +39,5 @@ The tour on the home page, for example, follows a specimen *from specimen to sig
 6. **Choose a plan** — start on the free plan, and pay by card when your laboratory needs more.
 
 `?step=4` opens it at step 4. The arrow keys and, on a phone, a swipe move between steps.
+
+The menu a tour points at is explained in [finding your way around](./finding-your-way-around.md), and the first account in [quick start](./quick-start.md).

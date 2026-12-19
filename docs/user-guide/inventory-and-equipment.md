@@ -56,3 +56,5 @@ is stored — but only ever by the fold, never by a caller.
 
 The same rule as the expired lot, for the same reason, and it is enforced in the same place: results
 produced on an instrument that is out of service are not releasable.
+
+An analyser on this register is the one a [control run](./quality-control.md) is recorded against and the one a test names in the [catalogue](./test-catalogue.md).

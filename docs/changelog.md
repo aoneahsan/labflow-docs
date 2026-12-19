@@ -52,3 +52,5 @@ image: /img/labflow-social-card.png
 ## 24 August 2026 — the rebuild goes live
 
 - The rebuilt application replaced the earlier one at the same address, with the same public URLs.
+
+What is still missing is kept on [status and limits](./roadmap.md). Changes to the API and webhooks have [their own changelog](./developers/changelog.md). New posts also reach [the site feed](/feed), and older ones are on [the blog](/blog).

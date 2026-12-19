@@ -8,7 +8,7 @@ keywords:
   - LabFlow compared with OneRecord
 image: /img/labflow-social-card.png
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from OneRecord to LabFlow
@@ -34,6 +34,12 @@ There is no way to bring a record across. LabFlow imports nothing from OneRecord
 2. **Find a laboratory that runs LabFlow.** The [directory](https://labflow.aoneahsan.com/laboratories/) lists those that have published a listing. LabFlow's portal only holds results from laboratories on LabFlow.
 3. **[Open the patient portal](../user-guide/patient-portal.md)** once a laboratory has linked your account to your record and released something.
 4. **[Share a report, and stop sharing it](../user-guide/patient-portal.md#sharing-and-stopping-it)** when you choose. A share opens one whole report. There is no LabFlow ID to give a laboratory, no access request to accept and no sharing section by section.
+
+## The connections you made stay where they are
+
+OneRecord works by signing in to portals you already have. Those hospital logins are yours and are not disturbed by anything here. LabFlow offers it no connection, so a LabFlow laboratory will be missing from the app, and you would open the [patient portal](../user-guide/patient-portal.md) as well.
+
+Check what you would be giving up before you delete anything. Immunisations and medicines gathered by OneRecord have no counterpart in LabFlow, which holds orders, results and the invoices a laboratory released to you. For a person with three hospital portals, OneRecord should stay. For a person whose tests are all done at one small laboratory with no portal, there may be nothing in OneRecord at all, and the laboratory's own account is the simpler answer.
 
 ## OneRecord's prices
 

@@ -74,3 +74,5 @@ A specimen can be ordered, collected, accessioned, labelled, benched, entered, r
 **One writer per value.** Anything cached in this system is written by exactly one path, and no client role can write it directly. A specimen's status is a fold of its custody trail; a result's status changes only through one transition function. Two paths writing one field is how a laboratory system starts disagreeing with itself.
 
 **Nothing is deleted.** A withdrawn membership, a rejected specimen, a retired test, a superseded result and a merged patient record all still exist. A record that vanishes is a laboratory that cannot explain what happened.
+
+New to the subject? Start with [what a LIMS is](/blog/what-is-a-lims). All pages are also on the [sitemap](/sitemap), where you can search them.

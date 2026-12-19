@@ -8,7 +8,7 @@ keywords:
   - LabFlow compared with CrelioHealth
 image: /img/labflow-social-card.png
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from CrelioHealth to LabFlow
@@ -36,6 +36,12 @@ What you would give up, going by CrelioHealth's own pages:
 6. **[Add patients](../user-guide/patients.md)** as they arrive. There is no bulk import of patients or of past results, so your old system stays your archive for what came before.
 7. **[Take orders](../user-guide/orders.md).** A system that sends HL7 v2 order messages can hand them over one at a time as files, each becoming a draft order, as [interoperability](../user-guide/interoperability.md) explains. There is no live feed.
 8. **[Enter](../user-guide/result-entry.md) and [release](../user-guide/result-review-and-release.md) a result** on a real sample before you switch the bench over, and run both systems side by side until you trust it.
+
+## Timing it around a yearly contract
+
+CrelioHealth's tiers are quoted by the year, with monthly billing 15% dearer, and the US tiers above Smart add an onboarding fee. So the first date to find is your renewal. A laboratory that starts LabFlow on the [free plan](https://labflow.aoneahsan.com/pricing/) two or three months earlier can type in its catalogue and run a few real samples while the old subscription still covers the bench.
+
+The habit that will need replacing is dispatch. CrelioHealth's pages describe reports going out by SMS or WhatsApp. In LabFlow a released report waits in the [patient portal](../user-guide/patient-portal.md), so write down which patients have no email address today and decide what the front desk does for them. LabFlow does send [email notices](../user-guide/email-notifications.md), and they never contain the result.
 
 ## CrelioHealth's prices
 

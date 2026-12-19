@@ -44,3 +44,5 @@ For the same reason there is **no revenue tile** — a currency total is the num
 ## Unacknowledged criticals
 
 New ones appear the moment they are flagged, and **they escalate whether or not this page is open**. The dashboard reports the queue; it is not the mechanism.
+
+For figures over a longer stretch than today, open [reports and analytics](./analytics.md). A count that looks wrong is usually a queue, so start with [the release queue](./result-review-and-release.md) or [specimens in transit](./specimens.md).

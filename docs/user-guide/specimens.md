@@ -59,4 +59,6 @@ An excursion recorded late is recorded, **not overwritten**. LabFlow records tha
 
 This is the collection **board**. Route planning and the optimiser are on [home collection](./home-collection.md); reconciling what was captured in the field is on [field captures](./field-captures.md).
 
+The trail on this page is also what [chain-of-custody records](../architecture/records-and-trails.md) describes from the database's side.
+
 **Next:** [Accessioning and the bench →](./accessioning.md)

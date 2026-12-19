@@ -18,6 +18,8 @@ import { setTimeout as delay } from 'node:timers/promises';
 import type { BlogContent } from '@docusaurus/plugin-content-blog';
 import type { LoadedContent as DocsContent } from '@docusaurus/plugin-content-docs';
 import type { AllContent, LoadContext, Plugin, PluginModule } from '@docusaurus/types';
+import { topicsOf } from './blog-topics';
+import { ECOSYSTEM_LASTMOD } from '../src/data/products';
 import { APPS_LASTMOD } from '../src/data/platforms';
 
 /**
@@ -199,7 +201,7 @@ function collect(allContent: AllContent, blogPermalink: string): SitePagesData {
       permalink: metadata.permalink,
       title: metadata.title,
       description: metadata.description,
-      tags: metadata.tags.map((tag) => tag.label),
+      tags: topicsOf(metadata.frontMatter),
       date: metadata.date.toISOString().slice(0, 10),
     }))
     .sort((a, b) => b.date.localeCompare(a.date));
@@ -338,6 +340,7 @@ export function withLastmod<Item extends { readonly url: string; readonly lastmo
     if (pathname === '/sitemap') lastmod = newest(() => true);
     // `/apps` lists the released surfaces; it changes when their proof date does.
     else if (pathname === '/apps') lastmod = APPS_LASTMOD;
+    else if (pathname === '/ecosystem') lastmod = ECOSYSTEM_LASTMOD;
     else if (pathname === '/feed' || pathname === blogPath || isPost(pathname)) lastmod = newest(isPost);
     else lastmod = newest((other) => other.startsWith(`${pathname}/`));
     if (lastmod === undefined) {

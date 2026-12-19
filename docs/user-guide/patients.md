@@ -61,3 +61,5 @@ An alert is one line, read at a glance, with a tone — a warning or an error. I
 Two records for one person happen. Merging asks for the record that **survives**; the other becomes its duplicate.
 
 The merge note is **kept on both records permanently**, and the guidance in the form is to write *what you checked*, not *that you checked*. Neither record is deleted — a merged record stays queryable, because a result entered against it must keep pointing at a row that exists.
+
+With the record in place, the next page is [ordering a test for that patient](./orders.md). Intake questions are set up under [forms your laboratory designs](./forms.md), and the patient's own view is [the patient portal](./patient-portal.md).

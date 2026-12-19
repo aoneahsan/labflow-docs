@@ -8,7 +8,7 @@ keywords:
   - LabFlow compared with Andaman7
 image: /img/labflow-social-card.png
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from Andaman7 to LabFlow
@@ -34,6 +34,12 @@ There is no way to bring a record across. LabFlow imports nothing from Andaman7 
 2. **Find a laboratory that runs LabFlow.** The [directory](https://labflow.aoneahsan.com/laboratories/) lists those that have published a listing. LabFlow's portal only holds results from laboratories on LabFlow.
 3. **[Open the patient portal](../user-guide/patient-portal.md)** once a laboratory has linked your account to your record and released something.
 4. **[Share a report, and stop sharing it](../user-guide/patient-portal.md#sharing-and-stopping-it)** when you choose. A share opens one whole report. There is no LabFlow ID to give a laboratory, no access request to accept and no sharing section by section.
+
+## Your circle does not come with you
+
+In Andaman7 you may have given relatives or doctors standing access and fine-tuned what each of them sees. LabFlow has no such circle. Its [sharing page](../user-guide/patient-portal.md#sharing-and-stopping-it) lists the clinicians who can read your results, whom you can stop, and anyone else gets a link to one result that ends after seven days. Someone who looks after a parent's results will find that harder work.
+
+Nor will LabFlow go and collect. Andaman7 gathers from US hospitals and laboratories; LabFlow holds only what a LabFlow laboratory has released. Most people should therefore leave Andaman7 in charge of the whole history and treat LabFlow as the source for one laboratory. If a report there matters to the larger picture, ask the laboratory for a copy you can add to Andaman7 by hand, where that app allows it.
 
 ## Andaman7's prices
 

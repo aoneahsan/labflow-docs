@@ -8,7 +8,7 @@ keywords:
   - LabFlow compared with My Health Record
 image: /img/labflow-social-card.png
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from My Health Record to LabFlow
@@ -34,6 +34,12 @@ There is no way to bring a record across. LabFlow imports nothing from My Health
 2. **Find a laboratory that runs LabFlow.** The [directory](https://labflow.aoneahsan.com/laboratories/) lists those that have published a listing. LabFlow's portal only holds results from laboratories on LabFlow.
 3. **[Open the patient portal](../user-guide/patient-portal.md)** once a laboratory has linked your account to your record and released something.
 4. **[Share a report, and stop sharing it](../user-guide/patient-portal.md#sharing-and-stopping-it)** when you choose. A share opens one whole report. There is no LabFlow ID to give a laboratory, no access request to accept and no sharing section by section.
+
+## Uploads stop at the laboratory door
+
+My Health Record is filled by the pathology and imaging providers that upload to it. LabFlow has no connection to it, so an Australian laboratory that changed over would have to arrange uploading some other way, and you should ask about that before you are surprised by a gap. Your existing record is not affected, and you still reach it through myGov.
+
+For you the practical difference is the number of places to look. New results from that laboratory would be in a [LabFlow account](../user-guide/patient-portal.md), older ones in the national record. The controls differ too. My Health Record lets you limit a document or an organisation; LabFlow shows you [who can read your results](../user-guide/patient-portal.md#sharing-and-stopping-it) and lets you stop any of them. Ask the laboratory which one your specialist will be looking at.
 
 ## My Health Record's prices
 

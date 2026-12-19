@@ -8,7 +8,7 @@ keywords:
   - LabFlow compared with OpenELIS Global
 image: /img/labflow-social-card.png
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from OpenELIS Global to LabFlow
@@ -36,6 +36,12 @@ What you would give up, going by OpenELIS Global's own pages:
 6. **[Add patients](../user-guide/patients.md)** as they arrive. There is no bulk import of patients or of past results, so your old system stays your archive for what came before.
 7. **[Take orders](../user-guide/orders.md).** A system that sends HL7 v2 order messages can hand them over one at a time as files, each becoming a draft order, as [interoperability](../user-guide/interoperability.md) explains. There is no live feed.
 8. **[Enter](../user-guide/result-entry.md) and [release](../user-guide/result-review-and-release.md) a result** on a real sample before you switch the bench over, and run both systems side by side until you trust it.
+
+## Ask who else depends on your data
+
+An OpenELIS Global site is often one of many. A ministry, a programme or a reference laboratory may be reading from it over FHIR, and LabFlow will break that, because it only [writes FHIR as a file](../user-guide/interoperability.md) when somebody asks for one. Find out who is downstream before you plan a date. If a national report is built from your instance, the move is not yours alone to make.
+
+A private laboratory running it by itself has an easier time. Take a backup, keep the old instance readable, and start LabFlow with new patients from a chosen Monday. LabFlow does not file anything with a public-health authority; its [population pages](../user-guide/research-population-telemedicine.md) count and stop there, so statutory notification stays a manual job.
 
 ## OpenELIS Global's prices
 

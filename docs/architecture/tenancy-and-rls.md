@@ -48,3 +48,5 @@ No list read fetches a table to filter it in the browser. **Twenty rows by defau
 ## What is checked, and how
 
 Policies, grants and row-level-security status are verified **against the database's own catalogues**, not against the migration files. A migration whose privilege block never applied leaves a table on Postgres's defaults while every file in the repository says otherwise — that has happened once here, and it is why the check reads the database.
+
+For the people side of the same rules, see [roles, release rights and removing access](../user-guide/users-and-access.md). The wider picture is the [architecture overview](./overview.md).

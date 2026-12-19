@@ -63,4 +63,6 @@ It creates the laboratory, its people and its draft listing. It does **not** loa
 
 Start with [the test catalogue](../user-guide/test-catalogue.md).
 
+New colleagues can [take a tour of each page](./tours-and-walkthrough.md) the first time they sign in. A laboratory coming from another system should read [what can and cannot be moved to LabFlow](../compare/index.md) first.
+
 **Next:** [Finding your way around →](./finding-your-way-around.md)

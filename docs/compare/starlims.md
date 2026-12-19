@@ -8,7 +8,7 @@ keywords:
   - LabFlow compared with STARLIMS
 image: /img/labflow-social-card.png
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from STARLIMS to LabFlow
@@ -32,6 +32,12 @@ The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site]
 6. **[Add patients](../user-guide/patients.md)** as they arrive. There is no bulk import of patients or of past results, so your old system stays your archive for what came before.
 7. **[Take orders](../user-guide/orders.md).** A system that sends HL7 v2 order messages can hand them over one at a time as files, each becoming a draft order, as [interoperability](../user-guide/interoperability.md) explains. There is no live feed.
 8. **[Enter](../user-guide/result-entry.md) and [release](../user-guide/result-review-and-release.md) a result** on a real sample before you switch the bench over, and run both systems side by side until you trust it.
+
+## Move one department, not the platform
+
+STARLIMS is sold as several products on one platform, and a laboratory may be using a data archive and a notebook along with the LIMS. LabFlow replaces none of those two. Ask which of them your clinical bench really opens, because an archive that quality staff rely on will have to stay.
+
+A sensible trial is one department for one month. Register it as a laboratory with a [single department](../getting-started/create-or-join-a-laboratory.md), enter the twenty tests it reports most, and set up its [control materials](../user-guide/quality-control.md) with the mean and standard deviation you already have on file. LabFlow wants those figures from at least twenty runs. When the month ends you will know whether the fixed workflow suits you, and nothing in STARLIMS has been touched.
 
 ## STARLIMS's prices
 

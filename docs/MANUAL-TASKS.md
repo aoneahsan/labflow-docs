@@ -45,7 +45,7 @@ These are recorded so you do not re-do them, and so a later session does not re-
 - **102 hardcoded references to the old host replaced** across 14 files.
 - **`docs/deployment/firebase-hosting.md` deleted** — it documented deploying *this docs site* to Firebase
   Hosting, which the GitHub-Pages-only decision forbids. `github-publish.md` already covers the real host.
-  (The LabFlow *application* stays on Firebase Hosting; that is unchanged and still documented.)
+  (The LabFlow *application* stays on Cloudflare Pages; that is unchanged and still documented.)
 - `.github/DEPLOY-WORKFLOW-TODO.md` deleted — obsolete now the workflow exists.
 - The deployment section's Firebase-era claims corrected in `overview.md`, `github-publish.md`,
   `search-engines.md` and `launch-checklist.md`, including two honest new limitations: **Pages has no

@@ -8,7 +8,7 @@ keywords:
   - LabFlow compared with MyChart
 image: /img/labflow-social-card.png
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from MyChart to LabFlow
@@ -34,6 +34,12 @@ There is no way to bring a record across. LabFlow imports nothing from MyChart o
 2. **Find a laboratory that runs LabFlow.** The [directory](https://labflow.aoneahsan.com/laboratories/) lists those that have published a listing. LabFlow's portal only holds results from laboratories on LabFlow.
 3. **[Open the patient portal](../user-guide/patient-portal.md)** once a laboratory has linked your account to your record and released something.
 4. **[Share a report, and stop sharing it](../user-guide/patient-portal.md#sharing-and-stopping-it)** when you choose. A share opens one whole report. There is no LabFlow ID to give a laboratory, no access request to accept and no sharing section by section.
+
+## You will probably end up with both
+
+MyChart belongs to the hospital or clinic that gave it to you, and it goes on filling up as long as you are seen there. Nothing you do in LabFlow closes it. So this is less a move than a second place, for results from an independent laboratory that has no link to Epic.
+
+The useful thing to carry across is knowledge. If MyChart shows five years of one blood test, download it and take a copy to the new laboratory, because LabFlow will begin with an empty list and the person reading your next result will not see the old ones. Then sign in to the [patient portal](../user-guide/patient-portal.md) with the Google account your laboratory has on file. A result appears after somebody there has [released it](../user-guide/result-review-and-release.md), and not while it is still being checked.
 
 ## MyChart's prices
 

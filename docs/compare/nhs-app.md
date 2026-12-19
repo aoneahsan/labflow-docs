@@ -8,7 +8,7 @@ keywords:
   - LabFlow compared with NHS App
 image: /img/labflow-social-card.png
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from NHS App to LabFlow
@@ -30,6 +30,12 @@ There is no way to bring a record across. LabFlow imports nothing from NHS App o
 2. **Find a laboratory that runs LabFlow.** The [directory](https://labflow.aoneahsan.com/laboratories/) lists those that have published a listing. LabFlow's portal only holds results from laboratories on LabFlow.
 3. **[Open the patient portal](../user-guide/patient-portal.md)** once a laboratory has linked your account to your record and released something.
 4. **[Share a report, and stop sharing it](../user-guide/patient-portal.md#sharing-and-stopping-it)** when you choose. A share opens one whole report. There is no LabFlow ID to give a laboratory, no access request to accept and no sharing section by section.
+
+## Nothing to move for NHS care
+
+Results your GP surgery holds are in the NHS App already, and they stay there. LabFlow cannot receive them, and no setting on either side changes that. If every test you have is ordered by the NHS, you can close this page.
+
+It is worth reading on if you had a private test. The laboratory may offer you a LabFlow account, and the result will sit there and nowhere else. Two habits make that work. Tell your surgery about any result it ought to know, because it will not find out by itself, and [make a link to the report](../user-guide/patient-portal.md#sharing-and-stopping-it) if the doctor wants to read it. That link stops after seven days, so send it close to the appointment, and download the report if you want a copy that lasts.
 
 ## NHS App's prices
 

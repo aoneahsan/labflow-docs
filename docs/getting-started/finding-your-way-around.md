@@ -50,3 +50,5 @@ Records link to each other rather than making you navigate. A result names its p
 **No name, email or employee number ever appears in a LabFlow address.** A person is addressed by a printable reference (`u-1001`), not by anything identifying.
 
 Patient search is the deliberate exception: the search box writes what you typed into `?q=`, so a search can be shared, bookmarked and reopened. That is a decision made with its cost understood — see [architecture](../architecture/overview.md) for what follows from it.
+
+If you would rather be shown than told, [take a page tour](./tours-and-walkthrough.md). When you know your way, the [user guide](../user-guide/overview.md) has a page for every area, and laboratory-wide choices are in [settings](../user-guide/settings.md).

@@ -52,3 +52,5 @@ besides.
 Satisfaction is the one that needed a source built for it: a laboratory sends a link, the recipient
 answers on a page that signs nobody in and reveals nothing about any episode, and the tool publishes
 counts and a mean. **Comments are read, never scored.**
+
+A failed run is felt on two other pages: [result review and release](./result-review-and-release.md), where results wait, and the [equipment register](./inventory-and-equipment.md), where a faulty analyser is taken out of service. For the rules themselves, read [the Westgard rules explained](/blog/westgard-rules-explained).

@@ -1,0 +1,38 @@
+/* The band has its own ground, so it names its own ink and link colours for both appearances. */
+.band {
+  --band-ground: #e3f1ee;
+  --band-ink: #10302c;
+  --band-quiet: #35524e;
+  --band-link: #0a5a51;
+  --band-rule: #b5d3cd;
+  padding-block: 3rem;
+  background: var(--band-ground);
+  color: var(--band-ink);
+}
+[data-theme='dark'] .band {
+  --band-ground: #10262a;
+  --band-ink: #e6f4f1;
+  --band-quiet: #b3cbc7;
+  --band-link: #5eead4;
+  --band-rule: #2a474b;
+}
+.band a { color: var(--band-link); text-decoration: underline; text-underline-offset: 0.2em; }
+.heading { margin-bottom: 0.5rem; font-size: 1.6rem; color: inherit; }
+.lead { max-width: 44rem; margin-bottom: 1.5rem; color: var(--band-quiet, var(--ifm-color-content-secondary)); }
+.rows { margin: 0; padding: 0; list-style: none; }
+.row {
+  display: grid;
+  gap: 0.15rem 1.5rem;
+  padding-block: 0.85rem;
+  border-top: 1px solid var(--band-rule, var(--ifm-toc-border-color));
+}
+.name { margin: 0; font-size: 1rem; line-height: 1.5; color: inherit; overflow-wrap: anywhere; }
+.line { margin: 0; color: var(--band-quiet, var(--ifm-color-content)); }
+.links { display: flex; flex-wrap: wrap; gap: 0 1.25rem; margin: 0; font-size: 0.95rem; }
+.links a, .all a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.all { margin: 0.75rem 0 0; }
+@media (min-width: 900px) {
+  .row { grid-template-columns: 13rem minmax(0, 1fr) 15rem; align-items: baseline; }
+  .links a { min-height: 1.75rem; }
+}
+@media print { .band { display: none; } }

@@ -75,3 +75,5 @@ It is written by a database trigger, so **every** writer is recorded — not onl
 Identity events are not copied here; they are read from the [identity verification](./profile-and-identity.md) record, which owns that fact.
 
 The **Activity** tab also lists the results the person entered, checked, released or amended, with the specimen's accession number and never the value — open the result to read it.
+
+Each person keeps their own name, photo and identity document on [their profile](./profile-and-identity.md), and the laboratory-wide switches are in [settings](./settings.md).

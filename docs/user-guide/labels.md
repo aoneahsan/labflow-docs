@@ -46,3 +46,5 @@ It also states what makes a printed barcode fail, because these are the failures
 | **No human-readable line** | Scanners fail and labels smudge. A specimen whose barcode will not read and whose value is not printed underneath has to be traced by hand |
 | **Printed too small** | Below the scanner's resolution the bars merge |
 | **Stretched out of ratio** | The bar-to-space ratio is the encoding; distorting it destroys it |
+
+Labels are printed for a tube that has been through [accessioning](./accessioning.md) and carry the number its [specimen record](./specimens.md) keeps for good.

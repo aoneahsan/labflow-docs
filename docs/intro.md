@@ -44,13 +44,13 @@ Every page here describes behaviour the application ships today. What is **not**
 
 LabFlow is a web application at [labflow.aoneahsan.com](https://labflow.aoneahsan.com), responsive from phone to desktop. An [Android app](./getting-started/android-app.md) of the same application is on [Google Play](https://play.google.com/store/apps/details?id=com.aoneahsan.labflow). There is **no iOS app**, no browser extension and no EMR add-on.
 
-**There is no public or REST API.** LabFlow has no keyed API, no OpenAPI document and no webhook surface. It talks to its own database and a small set of server functions.
+**Other systems can read LabFlow, and only read it.** There is an API with access keys and an OpenAPI document, an MCP connection for assistants, webhooks and calendar feeds. No staff connection can see who a patient is. The [developer guide](./developers/index.md) lists what each one reaches.
 
 **There is no live interface to an analyser, EMR or hospital system.** HL7 v2 and FHIR R4 are [exported and imported as files](./user-guide/interoperability.md).
 
 ## The stack, in one paragraph
 
-LabFlow is a React 19 + TypeScript single-page application built with Vite, routed by TanStack Router, with server state in TanStack Query, forms in `react-hook-form` + Zod, accessible primitives from React Aria Components, styling in Tailwind CSS v4, charts in D3, and every user-visible string routed through i18next. Its backend is **Supabase — one hosted Postgres project, serving development and production both** — where security is **row-level security, deny-by-default on every table**. Server-side work that needs more than a query runs in Supabase Edge Functions. File uploads go to FilesHub as private objects, never to the database. Errors go to Sentry, with the query string stripped. **Firebase Hosting serves the built static files, and that is all Firebase does** — there is no Firebase data tier, no Firestore, and no Firebase Authentication.
+LabFlow is a React 19 + TypeScript single-page application built with Vite, routed by TanStack Router, with server state in TanStack Query, forms in `react-hook-form` + Zod, accessible primitives from React Aria Components, styling in Tailwind CSS v4, charts in D3, and every user-visible string routed through i18next. Its backend is **Supabase — one hosted Postgres project, serving development and production both** — where security is **row-level security, deny-by-default on every table**. Server-side work that needs more than a query runs in Supabase Edge Functions. File uploads go to FilesHub as private objects, never to the database. Errors go to Sentry, with the query string stripped. **Cloudflare Pages serves the built static files.** No patient data is held there.
 
 See [Architecture](./architecture/overview.md) for how those pieces fit.
 

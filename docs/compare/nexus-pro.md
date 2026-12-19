@@ -8,7 +8,7 @@ keywords:
   - LabFlow compared with Nexus Pro LIMS
 image: /img/labflow-social-card.png
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from Nexus Pro LIMS to LabFlow
@@ -36,6 +36,12 @@ What you would give up, going by Nexus Pro LIMS's own pages:
 6. **[Add patients](../user-guide/patients.md)** as they arrive. There is no bulk import of patients or of past results, so your old system stays your archive for what came before.
 7. **[Take orders](../user-guide/orders.md).** A system that sends HL7 v2 order messages can hand them over one at a time as files, each becoming a draft order, as [interoperability](../user-guide/interoperability.md) explains. There is no live feed.
 8. **[Enter](../user-guide/result-entry.md) and [release](../user-guide/result-review-and-release.md) a result** on a real sample before you switch the bench over, and run both systems side by side until you trust it.
+
+## From a visiting team to doing it yourselves
+
+Nexus Pro sends people to implement its system and connect your analysers. LabFlow sends nobody. Someone in your laboratory has to own the [catalogue](../user-guide/test-catalogue.md), and that person needs a few quiet days, so choose them before you choose a date. Analyser connections end with the old system; results are entered by your staff.
+
+Home collection carries over better. A phlebotomist works from the [Android app](../getting-started/android-app.md), records the visit without a signal, and only the person assigned to a visit can read its address. [How a home visit runs](../user-guide/home-collection.md) describes the nine states it can be in. If you bought a Nexus Pro licence outright, ask whether you may keep it for reading old records.
 
 ## Nexus Pro LIMS's prices
 

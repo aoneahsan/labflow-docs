@@ -49,3 +49,5 @@ Some of these are named because an earlier version of this site claimed them. No
 The `result_status` vocabulary carries eight values. Six are reachable from the application. **`preliminary` and `validated` are present and not written by any screen** — they are in the vocabulary and in the filter because the workflow they belong to is real. A status no screen can produce is documented here rather than quietly removed.
 
 See [result review and release](./user-guide/result-review-and-release.md) for the statuses that are in use.
+
+What has been finished is dated in the [changelog](./changelog.md). If you are weighing LabFlow against a system you already have, [the moving guides](./compare/index.md) name what would be left behind.

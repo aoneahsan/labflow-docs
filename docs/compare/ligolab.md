@@ -8,7 +8,7 @@ keywords:
   - LabFlow compared with LigoLab
 image: /img/labflow-social-card.png
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from LigoLab to LabFlow
@@ -32,6 +32,12 @@ The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site]
 6. **[Add patients](../user-guide/patients.md)** as they arrive. There is no bulk import of patients or of past results, so your old system stays your archive for what came before.
 7. **[Take orders](../user-guide/orders.md).** A system that sends HL7 v2 order messages can hand them over one at a time as files, each becoming a draft order, as [interoperability](../user-guide/interoperability.md) explains. There is no live feed.
 8. **[Enter](../user-guide/result-entry.md) and [release](../user-guide/result-review-and-release.md) a result** on a real sample before you switch the bench over, and run both systems side by side until you trust it.
+
+## Split the billing from the bench first
+
+LigoLab keeps the laboratory and the revenue cycle together, so a move means deciding where the second half goes. LabFlow records [invoices, payments and claims](../user-guide/billing.md), including a denial and its appeal, and a person types each of them. It submits nothing to a payer. If claims leave your laboratory electronically today, line up the billing service before you touch the bench.
+
+Then look at what you run. Pathology cases built from blocks and slides have no home in LabFlow; its [slide viewer](../user-guide/interoperability.md#slide-viewer) holds one uploaded image per specimen and no more. A group with both kinds of work could move routine chemistry and haematology first, keep tissue where it is, and judge the [release gate](../user-guide/result-review-and-release.md) on the part LabFlow was made for.
 
 ## LigoLab's prices
 

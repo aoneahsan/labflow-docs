@@ -46,4 +46,6 @@ Search by **accession** rather than by test name. One specimen carries several t
 
 You will not find it in the filter. An amendment is a **new version** of the result pointing at the one it supersedes — see [result review and release](./result-review-and-release.md).
 
+Before typing a value, check the [test's unit and precision](./test-catalogue.md) and the [range it will be read against](./panels-and-reference-ranges.md).
+
 **Next:** [Result review and release →](./result-review-and-release.md)

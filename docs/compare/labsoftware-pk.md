@@ -8,7 +8,7 @@ keywords:
   - LabFlow compared with Labsoftware.pk
 image: /img/labflow-social-card.png
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from Labsoftware.pk to LabFlow
@@ -37,6 +37,12 @@ What you would give up, going by Labsoftware.pk's own pages:
 6. **[Add patients](../user-guide/patients.md)** as they arrive. There is no bulk import of patients or of past results, so your old system stays your archive for what came before.
 7. **[Take orders](../user-guide/orders.md).** A system that sends HL7 v2 order messages can hand them over one at a time as files, each becoming a draft order, as [interoperability](../user-guide/interoperability.md) explains. There is no live feed.
 8. **[Enter](../user-guide/result-entry.md) and [release](../user-guide/result-review-and-release.md) a result** on a real sample before you switch the bench over, and run both systems side by side until you trust it.
+
+## Patients who know their report by a number
+
+On Labsoftware.pk a patient types an ID to see a report. LabFlow has no such page. The patient signs in with Google, after your laboratory has linked that account to their record, so plan for a few weeks in which people ring to ask where their number went. Printing the portal address on the receipt helps.
+
+Before closing the old account, save every report you may be asked for. LabFlow has no import for past results, and Labsoftware.pk's pages name database backups only on the two larger plans. Prices change currency too: you paid in rupees with a one-time server charge, and LabFlow charges in US dollars by the month or the year with no set-up fee. The free plan allows 2,000 tests a month, against 500 patient entries on Starter.
 
 ## Labsoftware.pk's prices
 

@@ -8,7 +8,7 @@ keywords:
   - LabFlow compared with LabWare LIMS
 image: /img/labflow-social-card.png
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from LabWare LIMS to LabFlow
@@ -32,6 +32,12 @@ The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site]
 6. **[Add patients](../user-guide/patients.md)** as they arrive. There is no bulk import of patients or of past results, so your old system stays your archive for what came before.
 7. **[Take orders](../user-guide/orders.md).** A system that sends HL7 v2 order messages can hand them over one at a time as files, each becoming a draft order, as [interoperability](../user-guide/interoperability.md) explains. There is no live feed.
 8. **[Enter](../user-guide/result-entry.md) and [release](../user-guide/result-review-and-release.md) a result** on a real sample before you switch the bench over, and run both systems side by side until you trust it.
+
+## Write down the configuration you actually use
+
+A LabWare installation has usually been shaped over years, and nobody in the building remembers all of it. Before anything else, list the workflows, calculated fields and approvals your staff touched last month. Most of that list will not be rebuilt, because LabFlow's order of work is fixed: order, collect, accession, result, review, release.
+
+What you do set up is content. Departments come from a list of nine, tests and their methods go into the [catalogue](../user-guide/test-catalogue.md), and who may release what is a [scope on each person](../user-guide/users-and-access.md). Anything on your list that fits none of those is a reason to stay. Also check your data policy: LabFlow is hosted by us and cannot be installed on your own servers, whichever way LabWare runs for you now.
 
 ## LabWare LIMS's prices
 

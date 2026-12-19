@@ -50,3 +50,5 @@ Orders reach the laboratory from clinicians' order forms, the front desk, accept
 ## Filters
 
 The order list filters by status, priority and free text, and every filter is held in the address — so a filtered view is shareable and survives a refresh.
+
+After an order is placed, the tube gets its own record: [how a specimen is collected, moved and rejected](./specimens.md). If somebody goes to the patient instead, start from [booking a home visit](./home-collection.md). What the order costs is under [invoices and payments](./billing.md).

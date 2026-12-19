@@ -34,7 +34,7 @@ name resolves to one.
 
 ## Checking a request
 
-LabFlow follows [Standard Webhooks](https://www.standardwebhooks.com/): `webhook-id` (the same on every retry),
+LabFlow follows <a href="https://www.standardwebhooks.com/" target="_blank" rel="noopener noreferrer nofollow">Standard Webhooks</a>: `webhook-id` (the same on every retry),
 `webhook-timestamp` and `webhook-signature` (`v1,` and a base64 HMAC-SHA256). The secret starts `whsec_`.
 
 ```js

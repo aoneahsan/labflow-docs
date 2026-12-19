@@ -70,3 +70,5 @@ Every version above the first **requires a reason**, enforced by the database ra
 `pending` · `in_progress` · `entered` · `released` · `rejected` · `cancelled`
 
 Two further values, `preliminary` and `validated`, exist in the vocabulary and are **never written today** — see [Status and limits](../roadmap.md#two-result-statuses-that-exist-but-are-never-written).
+
+Two pages sit behind this one: [entering a result at the bench](./result-entry.md), which comes before it, and [quality control](./quality-control.md), which can stop it. Who may release which department is decided in [users and access](./users-and-access.md).

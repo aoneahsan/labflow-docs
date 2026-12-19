@@ -2,7 +2,7 @@
 sidebar_position: 1
 slug: /architecture/overview
 title: Architecture overview
-description: How LabFlow is built — a React single-page application over one hosted Supabase Postgres project with row-level security, Edge Functions for server-side work, private object storage for uploads, and Firebase Hosting serving the static files.
+description: How LabFlow is built — a React single-page application over one hosted Supabase Postgres project with row-level security, Edge Functions for server-side work, private object storage for uploads, and Cloudflare Pages serving the static files.
 keywords:
   - LabFlow architecture
   - Supabase Postgres
@@ -26,7 +26,7 @@ LabFlow is a single-page web application over a hosted Postgres database. That i
 | **Authorisation** | **Row-level security, deny-by-default on every table** |
 | **Server-side work** | Supabase Edge Functions, and SQL functions where the work is a query |
 | **File uploads** | FilesHub, always as **private** objects. Files never go into the database |
-| **Static hosting** | **Firebase Hosting serves the built files. That is all Firebase does** — there is no Firebase data tier, no Firestore, no Firebase Authentication and no Cloud Functions |
+| **Static hosting** | **Cloudflare Pages serves the built files**, and nothing else runs there |
 | **Errors** | Sentry |
 | **Analytics** | Google Analytics 4, Amplitude and Microsoft Clarity |
 | **Local storage** | `strata-storage`, the single wrapper over browser storage |
@@ -72,3 +72,5 @@ Sentry, Amplitude, Clarity, Google Analytics and push are each **gated on their 
 
 - [Tenancy and row-level security](./tenancy-and-rls.md) — how two laboratories share one database.
 - [Records and trails](./records-and-trails.md) — one writer per value, append-only history, and versioned results.
+
+How one laboratory is kept from reading another's rows is the subject of [tenancy and row-level security](./tenancy-and-rls.md). Where each part is served from is on [hosting and publishing](../deployment/overview.md), and what changed is in the [changelog](../changelog.md).

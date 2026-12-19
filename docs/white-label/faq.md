@@ -42,3 +42,5 @@ Yes, as [custom work](https://labflow.aoneahsan.com/white-label/custom-work/). E
 ## How is a licence checked?
 
 On the [verify page](https://labflow.aoneahsan.com/verify-license/), by key or by domain. See [Verifying a licence](./verify-a-licence.md).
+
+Still undecided? Read [what is delivered](./what-is-delivered.md) with [the setup steps](./setup.md) beside it.

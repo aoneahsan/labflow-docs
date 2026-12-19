@@ -2,10 +2,10 @@
 sidebar_position: 1
 slug: /deployment/overview
 title: Hosting and publishing
-description: Where LabFlow runs and how this documentation is published — Firebase Hosting for the application's static files, hosted Supabase for its data, and GitHub Pages for these docs with a local Pagefind search index.
+description: Where LabFlow runs and how this documentation is published — Cloudflare Pages for the application's static files, hosted Supabase for its data, and GitHub Pages for these docs with a local Pagefind search index.
 keywords:
   - LabFlow hosting
-  - Firebase Hosting
+  - Cloudflare Pages
   - GitHub Pages docs
   - Pagefind search
   - documentation deployment
@@ -20,12 +20,12 @@ LabFlow is a **hosted product**. There is no self-hosted distribution, no instal
 
 | | |
 |---|---|
-| **The application** | Built to static files and served by **Firebase Hosting** at [labflow.aoneahsan.com](https://labflow.aoneahsan.com) |
+| **The application** | Built to static files and served by **Cloudflare Pages** at [labflow.aoneahsan.com](https://labflow.aoneahsan.com) |
 | **The data** | One hosted **Supabase Postgres** project |
 | **Server-side work** | Supabase Edge Functions |
 | **The Android app** | The same web build in a native shell, on [Google Play](https://play.google.com/store/apps/details?id=com.aoneahsan.labflow) — see [the Android app](../getting-started/android-app.md) |
 
-Firebase's role begins and ends at serving files. There is no Firebase data tier, no Firebase Authentication and no Cloud Functions — see [architecture](../architecture/overview.md).
+Cloudflare's role begins and ends at serving files; the data and the sign-in are Supabase's — see [architecture](../architecture/overview.md).
 
 ## How this documentation is published
 

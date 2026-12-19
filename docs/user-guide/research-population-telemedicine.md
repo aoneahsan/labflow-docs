@@ -44,4 +44,6 @@ These three areas are deliberately small, and each is a module a platform admini
 - **Medications** — self-reported by the patient and labelled that way, with an optional note of which tests a medication may interfere with.
 - **Symptom checker** — the page states why it refuses to be one and points to a consultation instead.
 
+A sample kept for a study starts out as an ordinary [specimen](./specimens.md) taken from a [registered patient](./patients.md).
+
 **Related:** [Reports and analytics](./analytics.md) · [Compliance and audit](./compliance-and-audit.md)

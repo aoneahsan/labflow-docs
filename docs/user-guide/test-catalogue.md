@@ -57,3 +57,5 @@ Blank means **this test never escalates**. That is a decision, not a default, an
 | **Retired** | No | **Not deleted** — historical results reference it |
 
 A retired test is not editable. Its definition has to keep meaning what it meant when a result was produced against it.
+
+Tests sold together are grouped under [panels and reference ranges](./panels-and-reference-ranges.md). The price a test is invoiced at is a [billing](./billing.md) matter, and the analyser it runs on is kept in the [equipment register](./inventory-and-equipment.md).

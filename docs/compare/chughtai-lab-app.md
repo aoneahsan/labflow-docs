@@ -8,7 +8,7 @@ keywords:
   - LabFlow compared with Chughtai Lab App
 image: /img/labflow-social-card.png
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from Chughtai Lab App to LabFlow
@@ -30,6 +30,12 @@ There is no way to bring a record across. LabFlow imports nothing from Chughtai 
 2. **Find a laboratory that runs LabFlow.** The [directory](https://labflow.aoneahsan.com/laboratories/) lists those that have published a listing. LabFlow's portal only holds results from laboratories on LabFlow.
 3. **[Open the patient portal](../user-guide/patient-portal.md)** once a laboratory has linked your account to your record and released something.
 4. **[Share a report, and stop sharing it](../user-guide/patient-portal.md#sharing-and-stopping-it)** when you choose. A share opens one whole report. There is no LabFlow ID to give a laboratory, no access request to accept and no sharing section by section.
+
+## Your old reports stay with Chughtai
+
+The app's history belongs to Chughtai Lab, and another laboratory cannot pull it. Open the reports you care about, save them as files and name them by date, for instance an HbA1c from each year. A new laboratory's doctor will ask for exactly those, and LabFlow has no screen where you could load them yourself.
+
+Booking changes as well. The Chughtai app arranges sampling with its own centres. In LabFlow a [home visit](../user-guide/home-collection.md) is booked by the laboratory you have chosen, and the [directory](https://labflow.aoneahsan.com/laboratories/) shows which ones offer it. It listed none on 20 December 2026, so ask your laboratory directly whether it uses LabFlow before you plan around it.
 
 ## Chughtai Lab App's prices
 

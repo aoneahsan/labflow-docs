@@ -8,7 +8,7 @@ keywords:
   - LabFlow compared with Sehat Kahani
 image: /img/labflow-social-card.png
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from Sehat Kahani to LabFlow
@@ -30,6 +30,12 @@ There is no way to bring a record across. LabFlow imports nothing from Sehat Kah
 2. **Find a laboratory that runs LabFlow.** The [directory](https://labflow.aoneahsan.com/laboratories/) lists those that have published a listing. LabFlow's portal only holds results from laboratories on LabFlow.
 3. **[Open the patient portal](../user-guide/patient-portal.md)** once a laboratory has linked your account to your record and released something.
 4. **[Share a report, and stop sharing it](../user-guide/patient-portal.md#sharing-and-stopping-it)** when you choose. A share opens one whole report. There is no LabFlow ID to give a laboratory, no access request to accept and no sharing section by section.
+
+## Keep your doctor's app
+
+Sehat Kahani gives you a doctor, and LabFlow does not. There is no consultation to book here for a patient looking for advice, no prescription, and nobody who will tell you what a number means. Please do not leave one for the other.
+
+What can move is the laboratory side of the story. If your laboratory uses LabFlow, its report is in your account, and before a video call you can [create a link](../user-guide/patient-portal.md#sharing-and-stopping-it) and send it to the doctor. You can stop it afterwards. Doctors who order tests often can ask the laboratory for a [clinician account](../user-guide/clinician-portal.md), which shows them the orders they placed and the results as they are released. Notes from the consultation stay in Sehat Kahani.
 
 ## Sehat Kahani's prices
 

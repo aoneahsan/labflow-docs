@@ -8,7 +8,7 @@ keywords:
   - LabFlow compared with Patients Know Best
 image: /img/labflow-social-card.png
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from Patients Know Best to LabFlow
@@ -30,6 +30,12 @@ There is no way to bring a record across. LabFlow imports nothing from Patients 
 2. **Find a laboratory that runs LabFlow.** The [directory](https://labflow.aoneahsan.com/laboratories/) lists those that have published a listing. LabFlow's portal only holds results from laboratories on LabFlow.
 3. **[Open the patient portal](../user-guide/patient-portal.md)** once a laboratory has linked your account to your record and released something.
 4. **[Share a report, and stop sharing it](../user-guide/patient-portal.md#sharing-and-stopping-it)** when you choose. A share opens one whole report. There is no LabFlow ID to give a laboratory, no access request to accept and no sharing section by section.
+
+## Who is sending results today?
+
+A Patients Know Best record is filled by the hospitals and surgeries that joined it. Leaving it would cut you off from them and gain you nothing, since none of those organisations sends to LabFlow. Keep it, above all if you open it through the NHS App.
+
+LabFlow enters the picture when you pay a private laboratory yourself. Ask that laboratory two things: whether it can add results to Patients Know Best, and whether it runs LabFlow. If the second answer is yes, you get an account that holds its results, and [a link to one report](../user-guide/patient-portal.md#sharing-and-stopping-it) is how you show them to a doctor. The link stops after seven days. There is no way to connect the two records, so nothing will appear in both unless you put it there.
 
 ## Patients Know Best's prices
 

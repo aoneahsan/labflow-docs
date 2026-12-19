@@ -2,7 +2,10 @@ import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import sitePages, {withLastmod} from './plugins/site-pages';
+import {REDIRECTS} from './plugins/blog-topics';
+import seoRedirects from './plugins/seo-redirects';
 import {OTHER_PLATFORMS, platformHref} from './src/data/platforms';
+import {PROJECT_PAGE, publisherGraph} from './src/data/publisher';
 
 // This runs in Node.js — don't use client-side code (browser APIs, JSX) here.
 
@@ -19,82 +22,12 @@ const APP_URL = platformHref('web');
 // lets "edit this page" work. 🔴 Because it is public, no secret may ever enter
 // it — placeholders only, real values in Actions secrets.
 const DOCS_REPO = 'https://github.com/aoneahsan/labflow-docs';
-// 🔴 The product speaks as the LabFlow team, never as one person (owner rule,
-// storytelling-content.md, 2026-09-25): no founder byline, no personal
-// profile links, no Person in the structured data.
+// 🔴 The visible text speaks as the LabFlow team, never as one person: no founder byline and no personal profile
+// links on the page. The structured data does name its maker, as every page's publisher (2026-12-18; `publisher.ts`).
 const TEAM_NAME = 'The LabFlow team';
 const CONTACT_EMAIL = 'aoneahsan@gmail.com';
 const SUPPORT_URL =
   'https://aoneahsan.com/payment?project-id=labflow&project-identifier=com.aoneahsan.labflow';
-
-const organisationJsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'Organization',
-  name: 'LabFlow',
-  url: APP_URL,
-  logo: `${SITE_URL}/img/logo.svg`,
-  email: CONTACT_EMAIL,
-};
-
-const websiteJsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'WebSite',
-  name: 'LabFlow Documentation',
-  url: SITE_URL,
-  description:
-    'Documentation for LabFlow — a multi-tenant Laboratory Information Management System (LIMS) for clinical laboratories, covering the clinical spine from patient to released result, laboratory operations, the patient and clinician portals, analytics, HL7 v2 and FHIR as files, and platform administration.',
-  inLanguage: 'en',
-  publisher: {
-    '@type': 'Organization',
-    name: 'LabFlow',
-    url: APP_URL,
-  },
-  potentialAction: {
-    '@type': 'SearchAction',
-    target: {
-      '@type': 'EntryPoint',
-      urlTemplate: `${SITE_URL}/search?q={search_term_string}`,
-    },
-    'query-input': 'required name=search_term_string',
-  },
-};
-
-const softwareApplicationJsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'SoftwareApplication',
-  name: 'LabFlow',
-  applicationCategory: 'BusinessApplication',
-  applicationSubCategory: 'Laboratory Information Management System (LIMS)',
-  // Both released surfaces are independently reachable; there is no iOS app.
-  operatingSystem: 'Web, Android',
-  url: APP_URL,
-  installUrl: [APP_URL, platformHref('android')],
-  image: `${SITE_URL}/img/labflow-social-card.png`,
-  description:
-    'LabFlow is a multi-tenant Laboratory Information Management System (LIMS) for clinical laboratories, fronted by a public marketplace, with patient and clinician portals. It runs on hosted Supabase Postgres with row-level security, and covers patients, a LOINC-coded test catalogue, orders, specimens with chain of custody, accessioning, result entry, review and release, billing, quality control, compliance, analytics and platform administration.',
-  // 🔴 Only capabilities that are BUILT and reachable today. Unreleased or
-  // unbuilt items belong on the Status and limits page (docs/roadmap.md).
-  featureList: [
-    'Multi-tenant data isolation enforced by row-level security',
-    'LOINC-coded test catalogue, panels and resolved reference ranges',
-    'Specimen chain of custody with an append-only trail',
-    'Accessioning with database-minted accession numbers and a check digit',
-    'Label templates and a print queue',
-    'Result entry with an idempotent write path that works offline',
-    'Result review and release with critical-value escalation',
-    'Versioned results — an amendment is a new version, never an edit',
-    'Invoices, payment allocation and insurance claims',
-    'Quality control with Westgard rules',
-    'Patient portal with sharing and a one-result link',
-    'Clinician portal for ordering and acknowledging critical results',
-    'HL7 v2 and FHIR R4 export and import as files',
-  ],
-  author: {
-    '@type': 'Organization',
-    name: 'LabFlow',
-    url: APP_URL,
-  },
-};
 
 const config: Config = {
   title: 'LabFlow Documentation',
@@ -162,14 +95,7 @@ const config: Config = {
         href: `${SITE_URL}/feed.xml`,
       },
     },
-    {
-      tagName: 'meta',
-      attributes: {
-        name: 'description',
-        content:
-          'LabFlow Documentation — a multi-tenant Laboratory Information Management System (LIMS) for clinical laboratories, on hosted Supabase Postgres with row-level security. Getting started, the user guide for every shipped area, the architecture, and an honest page on what is not built.',
-      },
-    },
+    // No site-wide description here: every page states its own, and a second one competes with it.
     {
       tagName: 'meta',
       attributes: {name: 'author', content: TEAM_NAME},
@@ -204,17 +130,7 @@ const config: Config = {
     {
       tagName: 'script',
       attributes: {type: 'application/ld+json'},
-      innerHTML: JSON.stringify(organisationJsonLd),
-    },
-    {
-      tagName: 'script',
-      attributes: {type: 'application/ld+json'},
-      innerHTML: JSON.stringify(websiteJsonLd),
-    },
-    {
-      tagName: 'script',
-      attributes: {type: 'application/ld+json'},
-      innerHTML: JSON.stringify(softwareApplicationJsonLd),
+      innerHTML: JSON.stringify(publisherGraph(SITE_URL)),
     },
   ],
 
@@ -241,6 +157,9 @@ const config: Config = {
             'MANUAL-TASKS.md',
             // docs/PACKAGES.md is the fleet's fixed-path dependency record, never a published page.
             'PACKAGES.md',
+            // The search-engine record and the work trackers are for maintainers.
+            'search-consoles/**',
+            'features/**',
           ],
         },
         blog: {
@@ -267,10 +186,11 @@ const config: Config = {
           changefreq: null,
           priority: null,
           lastmod: 'date',
-          ignorePatterns: ['/tags/**'],
           filename: 'sitemap.xml',
           createSitemapItems: async ({defaultCreateSitemapItems, ...params}) =>
-            withLastmod(await defaultCreateSitemapItems(params), '/blog'),
+            withLastmod(await defaultCreateSitemapItems(params), '/blog').filter(
+              ({url}) => !REDIRECTS.some(({from}) => url.endsWith(`${from}/`)),
+            ),
         },
         theme: {
           customCss: './src/css/custom.css',
@@ -289,6 +209,8 @@ const config: Config = {
     ['docusaurus-plugin-pagefind', {}],
     // `/sitemap` and `/feed` for people, `/feed.xml` for feed readers (kit TASK-032).
     sitePages({blogPath: '/blog'}),
+    // The old tag pages' addresses (`plugins/blog-topics.ts`).
+    seoRedirects,
   ],
 
   themeConfig: {
@@ -355,6 +277,7 @@ const config: Config = {
           items: [
             ...OTHER_PLATFORMS.map((platform) => ({label: platform.name, href: platform.href})),
             {label: 'All apps', to: '/apps'},
+            {label: 'Plans and prices', href: `${APP_URL}/pricing/`},
           ],
         },
         {
@@ -373,6 +296,8 @@ const config: Config = {
             {label: 'Documentation source', href: DOCS_REPO},
             {label: 'Blog', to: '/blog'},
             {label: 'RSS Feed', href: `${SITE_URL}/blog/rss.xml`},
+            {label: 'The LabFlow project page', href: PROJECT_PAGE},
+            {label: 'More from Zaions', to: '/ecosystem'},
             {label: 'Sitemap', to: '/sitemap'},
             {label: 'Feed', to: '/feed'},
           ],

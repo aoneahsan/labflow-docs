@@ -50,3 +50,5 @@ Ranges change. Editing a band changes what the **next** result means; it does no
 Some patients need their own interval: the population band would flag every result they ever produce, or flag none of the ones that matter. A personalised range overrides the band for that patient and that test.
 
 **Changing an override never rewrites a result that already exists.** The then-and-now comparison arrives with released results, so a reader can see both what was used and what would be used now.
+
+The range chosen here is what a technician sees during [result entry](./result-entry.md), and it is stored with the result when a reviewer [releases it](./result-review-and-release.md).

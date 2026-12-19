@@ -1,6 +1,6 @@
 ---
 slug: /compare/clinisys-orchard
-title: Moving from Clinisys Orchard Pathology to LabFlow
+title: "Moving from Clinisys Orchard to LabFlow"
 description: "How to move from Clinisys Orchard Pathology to LabFlow, what comes across and what does not, with Clinisys Orchard Pathology's prices and features as its own pages stated them on 7 November 2026."
 keywords:
   - Clinisys Orchard Pathology alternative
@@ -8,7 +8,7 @@ keywords:
   - LabFlow compared with Clinisys Orchard Pathology
 image: /img/labflow-social-card.png
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving from Clinisys Orchard Pathology to LabFlow
@@ -32,6 +32,12 @@ The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site]
 6. **[Add patients](../user-guide/patients.md)** as they arrive. There is no bulk import of patients or of past results, so your old system stays your archive for what came before.
 7. **[Take orders](../user-guide/orders.md).** A system that sends HL7 v2 order messages can hand them over one at a time as files, each becoming a draft order, as [interoperability](../user-guide/interoperability.md) explains. There is no live feed.
 8. **[Enter](../user-guide/result-entry.md) and [release](../user-guide/result-review-and-release.md) a result** on a real sample before you switch the bench over, and run both systems side by side until you trust it.
+
+## Keep tissue where it is
+
+Orchard Pathology handles cases. LabFlow handles specimens and the tests on them, with no grossing, no staining steps and no synoptic report, so a pathology department should not move. The page is here for the laboratory next door to it: the one doing blood counts and chemistry that was put on a hospital system because the hospital had one.
+
+That laboratory loses its device connections. LabFlow has [no live interface](../roadmap.md), so somebody enters each instrument's results, and you should time that on your busiest morning before deciding. It gains [chain of custody](../user-guide/specimens.md) for each tube and a portal its own patients can sign in to. Ask your hospital's IT team how they want results returned, since they will receive files.
 
 ## Clinisys Orchard Pathology's prices
 
