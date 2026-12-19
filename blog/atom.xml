@@ -100,21 +100,18 @@ This is a domain primer, not a product page. <strong>LabFlow has no live HL7 or 
 <h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="where-to-read-more">Where to read more<a href="https://labflow-docs.aoneahsan.com/blog/hl7-v2-vs-fhir-r4/#where-to-read-more" class="hash-link" aria-label="Direct link to Where to read more" title="Direct link to Where to read more" translate="no">​</a></h2>
 <ul>
 <li class=""><a class="" href="https://labflow-docs.aoneahsan.com/docs/roadmap/">What LabFlow has not built</a> — including any live HL7 or FHIR interface; LabFlow <a class="" href="https://labflow-docs.aoneahsan.com/docs/user-guide/interoperability/">exports and imports HL7 v2 and FHIR R4 as files</a>.</li>
-<li class=""><a href="https://www.hl7.org/implement/standards/product_brief.cfm?product_id=185" target="_blank" rel="noopener noreferrer" class="">HL7 v2 official site</a> — the standards-body reference.</li>
-<li class=""><a href="https://hl7.org/fhir/R4/" target="_blank" rel="noopener noreferrer" class="">HL7 FHIR R4 specification</a> — the canonical FHIR reference.</li>
-<li class=""><a href="https://inferno.healthit.gov/" target="_blank" rel="noopener noreferrer" class="">Inferno test suite</a> — the official FHIR conformance test suite, useful for validating a FHIR endpoint.</li>
-<li class=""><a href="https://www.mirthcorp.com/" target="_blank" rel="noopener noreferrer" class="">Mirth Connect (NextGen Connect)</a> — the canonical open-source v2 integration engine.</li>
+<li class=""><a href="https://www.hl7.org/implement/standards/product_brief.cfm?product_id=185" target="_blank" rel="noopener noreferrer nofollow">HL7 v2 official site</a> — the standards-body reference.</li>
+<li class=""><a href="https://hl7.org/fhir/R4/" target="_blank" rel="noopener noreferrer nofollow">HL7 FHIR R4 specification</a> — the canonical FHIR reference.</li>
+<li class=""><a href="https://inferno.healthit.gov/" target="_blank" rel="noopener noreferrer nofollow">Inferno test suite</a> — the official FHIR conformance test suite, useful for validating a FHIR endpoint.</li>
+<li class=""><a href="https://www.mirthcorp.com/" target="_blank" rel="noopener noreferrer nofollow">Mirth Connect (NextGen Connect)</a> — the canonical open-source v2 integration engine.</li>
 </ul>
 <hr>
-<p><strong>About LabFlow</strong>: written by the LabFlow team. Contact the team at <code>aoneahsan@gmail.com</code> — see <a class="" href="https://labflow-docs.aoneahsan.com/docs/author/">About LabFlow</a>.</p>]]></content>
+<p><strong>About LabFlow</strong>: written by the LabFlow team. Contact the team at <code>aoneahsan@gmail.com</code> — see <a class="" href="https://labflow-docs.aoneahsan.com/docs/author/">About LabFlow</a>.</p>
+<p>New to laboratory systems? <a class="" href="https://labflow-docs.aoneahsan.com/blog/what-is-a-lims/">What a LIMS is</a> covers the words used here, and <a class="" href="https://labflow-docs.aoneahsan.com/blog/archive/">the archive</a> has the other posts.</p>]]></content>
         <author>
             <name>The LabFlow team</name>
             <uri>https://labflow.aoneahsan.com</uri>
         </author>
-        <category label="Integration" term="Integration"/>
-        <category label="Comparison" term="Comparison"/>
-        <category label="Healthcare" term="Healthcare"/>
-        <category label="LIMS" term="LIMS"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[Westgard rules for clinical QC, explained]]></title>
@@ -231,14 +228,12 @@ This post explains the Westgard rules in general. How LabFlow applies them — a
 <li class="">WestgardQC.com — the family's reference site, which has detailed worked examples and additional rule combinations.</li>
 </ul>
 <hr>
-<p><strong>About LabFlow</strong>: written by the LabFlow team. Contact the team at <code>aoneahsan@gmail.com</code> — see <a class="" href="https://labflow-docs.aoneahsan.com/docs/author/">About LabFlow</a>.</p>]]></content>
+<p><strong>About LabFlow</strong>: written by the LabFlow team. Contact the team at <code>aoneahsan@gmail.com</code> — see <a class="" href="https://labflow-docs.aoneahsan.com/docs/author/">About LabFlow</a>.</p>
+<p>The rules are one part of running a laboratory. <a class="" href="https://labflow-docs.aoneahsan.com/blog/what-is-a-lims/">What a LIMS is</a> shows where they fit.</p>]]></content>
         <author>
             <name>The LabFlow team</name>
             <uri>https://labflow.aoneahsan.com</uri>
         </author>
-        <category label="Quality Control" term="Quality Control"/>
-        <category label="LIMS" term="LIMS"/>
-        <category label="Healthcare" term="Healthcare"/>
     </entry>
     <entry>
         <title type="html"><![CDATA[What is a LIMS? A 2026 primer]]></title>
@@ -319,13 +314,11 @@ This post explains the Westgard rules in general. How LabFlow applies them — a
 </ul>
 <p>LabFlow is one example of a multi-tenant cloud LIMS, and it is partly built: its documentation states which areas exist and which do not. Other vendors will document their offerings differently; the buyer's checklist above is vendor-neutral.</p>
 <hr>
-<p><strong>About LabFlow</strong>: written by the LabFlow team. Contact the team at <code>aoneahsan@gmail.com</code> — see <a class="" href="https://labflow-docs.aoneahsan.com/docs/author/">About LabFlow</a>.</p>]]></content>
+<p><strong>About LabFlow</strong>: written by the LabFlow team. Contact the team at <code>aoneahsan@gmail.com</code> — see <a class="" href="https://labflow-docs.aoneahsan.com/docs/author/">About LabFlow</a>.</p>
+<p>Read next: <a class="" href="https://labflow-docs.aoneahsan.com/blog/hl7-v2-vs-fhir-r4/">HL7 v2 and FHIR R4 compared</a> for getting results in and out, or <a class="" href="https://labflow-docs.aoneahsan.com/blog/westgard-rules-explained/">the Westgard rules</a> for deciding whether a run can be trusted. Earlier posts are in the <a class="" href="https://labflow-docs.aoneahsan.com/blog/archive/">archive</a>.</p>]]></content>
         <author>
             <name>The LabFlow team</name>
             <uri>https://labflow.aoneahsan.com</uri>
         </author>
-        <category label="LIMS" term="LIMS"/>
-        <category label="Primer" term="Primer"/>
-        <category label="Healthcare" term="Healthcare"/>
     </entry>
 </feed>

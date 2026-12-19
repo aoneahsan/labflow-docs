@@ -10,8 +10,8 @@ changed it and why.
 
 The backend is hosted Postgres on Supabase. Every row belongs to a laboratory and row-level security
 refuses a read or a write that crosses that boundary, so isolation is a property of the database
-rather than of application code that has to remember. Firebase serves the static web build and holds
-no user data: there is no Firestore, no Firebase Authentication and no Cloud Functions.
+rather than of application code that has to remember. Cloudflare Pages serves the static web build and
+holds no user data.
 
 Honest framing, because this is the part most documentation gets wrong: **LabFlow is
 HIPAA-conscious, not "HIPAA-compliant"** — compliance is a property of an organisation and its
@@ -26,39 +26,51 @@ registers, the patient portal, the clinician portal, laboratory listing and My l
 programme, and platform administration (plans and limits, maintenance mode, the review queue).
 
 **What is NOT built, and is not claimed anywhere:** a live interface to any analyser, EMR or hospital
-system — HL7 v2 and FHIR R4 are exported and imported as files only. There is no public API, no
-browser extension and no EMR add-on. There is **no iOS application in any form**. The Android app is
-built but not released on Google Play. Email delivery is being moved onto one branded layout.
+system — reports are saved as HL7 v2 or FHIR R4 files and an HL7 v2 order is read from one. There is no
+browser extension and no EMR add-on, and **no iOS application**. The API, MCP connection and webhooks are
+read-only. The Android app is on Google Play.
 
 
 ## Get LabFlow
 
-- [All apps](https://labflow-docs.aoneahsan.com/apps): every released surface of LabFlow.
+- [All apps](https://labflow-docs.aoneahsan.com/apps/): every released surface of LabFlow.
 - [LabFlow web app](https://labflow.aoneahsan.com)
+- [Pricing](https://labflow.aoneahsan.com/pricing/): Free, Single laboratory at $9.99 a month, Multi-site at $29.99 a month.
 - [Google Play](https://play.google.com/store/apps/details?id=com.aoneahsan.labflow)
 
 ## Documentation
 
-- [Introduction](https://labflow-docs.aoneahsan.com/docs/intro): what LabFlow is, what it runs on, and what it does not do.
-- [Quick start](https://labflow-docs.aoneahsan.com/docs/getting-started/quick-start): from an account to a released result.
-- [Create or join a laboratory](https://labflow-docs.aoneahsan.com/docs/getting-started/create-or-join-a-laboratory): the two ways in, and what each needs.
-- [Finding your way around](https://labflow-docs.aoneahsan.com/docs/getting-started/finding-your-way-around): the shape of the application.
-- [Architecture overview](https://labflow-docs.aoneahsan.com/docs/architecture/overview): the stack, and where each thing lives.
-- [Tenancy and row-level security](https://labflow-docs.aoneahsan.com/docs/architecture/tenancy-and-rls): how one laboratory is kept out of another's records.
-- [Records and trails](https://labflow-docs.aoneahsan.com/docs/architecture/records-and-trails): custody, audit, result versions, and the one-writer rule.
-- [User guide](https://labflow-docs.aoneahsan.com/docs/user-guide/overview): one page per shipped area, indexed by task.
-- [Patient portal](https://labflow-docs.aoneahsan.com/docs/user-guide/patient-portal): results in plain words, reports, invoices, sharing.
-- [Clinician portal](https://labflow-docs.aoneahsan.com/docs/user-guide/clinician-portal): ordering and acknowledging critical results.
-- [Interoperability](https://labflow-docs.aoneahsan.com/docs/user-guide/interoperability): HL7 v2 and FHIR R4 as files; no live interface.
-- [Platform administration](https://labflow-docs.aoneahsan.com/docs/user-guide/platform-administration): plans and limits, maintenance, the review queue.
-- [Android app](https://labflow-docs.aoneahsan.com/docs/getting-started/android-app): built, not yet released.
-- [Status and limits](https://labflow-docs.aoneahsan.com/docs/roadmap): what is not built, stated plainly.
-- [Hosting and publishing](https://labflow-docs.aoneahsan.com/docs/deployment/overview): how the application and this site are served.
+- [Introduction](https://labflow-docs.aoneahsan.com/docs/intro/): what LabFlow is, what it runs on, and what it does not do.
+- [Quick start](https://labflow-docs.aoneahsan.com/docs/getting-started/quick-start/): from an account to a released result.
+- [Create or join a laboratory](https://labflow-docs.aoneahsan.com/docs/getting-started/create-or-join-a-laboratory/): the two ways in, and what each needs.
+- [Finding your way around](https://labflow-docs.aoneahsan.com/docs/getting-started/finding-your-way-around/): the shape of the application.
+- [Architecture overview](https://labflow-docs.aoneahsan.com/docs/architecture/overview/): the stack, and where each thing lives.
+- [Tenancy and row-level security](https://labflow-docs.aoneahsan.com/docs/architecture/tenancy-and-rls/): how one laboratory is kept out of another's records.
+- [Records and trails](https://labflow-docs.aoneahsan.com/docs/architecture/records-and-trails/): custody, audit, result versions, and the one-writer rule.
+- [User guide](https://labflow-docs.aoneahsan.com/docs/user-guide/overview/): one page per shipped area, indexed by task.
+- [Patient portal](https://labflow-docs.aoneahsan.com/docs/user-guide/patient-portal/): results in plain words, reports, invoices, sharing.
+- [Clinician portal](https://labflow-docs.aoneahsan.com/docs/user-guide/clinician-portal/): ordering and acknowledging critical results.
+- [Interoperability](https://labflow-docs.aoneahsan.com/docs/user-guide/interoperability/): HL7 v2 and FHIR R4 as files; no live interface.
+- [Platform administration](https://labflow-docs.aoneahsan.com/docs/user-guide/platform-administration/): plans and limits, maintenance, the review queue.
+- [Android app](https://labflow-docs.aoneahsan.com/docs/getting-started/android-app/): what it does, and what it does offline.
+- [Status and limits](https://labflow-docs.aoneahsan.com/docs/roadmap/): what is not built, stated plainly.
+- [Hosting and publishing](https://labflow-docs.aoneahsan.com/docs/deployment/overview/): how the application and this site are served.
+
+## For developers
+
+- [Developer guide](https://labflow-docs.aoneahsan.com/docs/developers/): access keys, the read-only API, MCP, webhooks and calendar feeds.
+
+## Moving to LabFlow
+
+- [Moving guides](https://labflow-docs.aoneahsan.com/docs/compare/): 22 products, what would be left behind, facts dated 7 November 2026.
 
 ## About and licensing
 
-- [About LabFlow](https://labflow-docs.aoneahsan.com/docs/author): the LabFlow team — contact, corrections, citation.
+- [About LabFlow](https://labflow-docs.aoneahsan.com/docs/author/): the LabFlow team — contact, corrections, citation.
 - The LabFlow application source is a single private repository. There is no public source repository; this documentation site is published openly.
+
+- [More from Zaions](https://labflow-docs.aoneahsan.com/ecosystem/): the other products by the same maker.
+- [The LabFlow project page](https://aoneahsan.com/projects/com.aoneahsan.labflow)
 
 ## Contact
 
