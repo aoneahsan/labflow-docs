@@ -1,0 +1,111 @@
+{
+  "id": "labflow",
+  "name": "LabFlow",
+  "alternateNames": [
+    "LabFlow: Lab Management"
+  ],
+  "kind": "product",
+  "tagline": "Watch a specimen become a signed result.",
+  "definition": "LabFlow is laboratory software that follows a patient's sample from the order to the released result, with a second person approving each result on the way.",
+  "description": "Laboratory software for small and mid-size clinical labs: orders, sample tracking, result review, quality control and reports. Free to start, from $9.99.",
+  "primaryKeyword": "laboratory information system",
+  "secondaryKeywords": [
+    "lims software",
+    "lab management software",
+    "clinical laboratory software",
+    "sample tracking software",
+    "free lims"
+  ],
+  "audience": "Managers and senior technicians of small and mid-size clinical laboratories, and the patients who book with them.",
+  "category": "HealthApplication",
+  "platforms": [
+    "Web browser",
+    "Android"
+  ],
+  "pages": {
+    "pricing": "/pricing/",
+    "features": "/features/",
+    "download": "/apps/",
+    "about": "/about/",
+    "aboutDeveloper": "/about-developer/",
+    "ecosystem": "/ecosystem/",
+    "changelog": "/feed/",
+    "compare": "/compare/",
+    "faq": "/faq/"
+  },
+  "pricing": [
+    {
+      "name": "Free",
+      "price": 0,
+      "currency": "USD",
+      "unit": "month",
+      "includes": "one laboratory at a limited volume"
+    },
+    {
+      "name": "Single laboratory",
+      "price": 9.99,
+      "currency": "USD",
+      "unit": "month",
+      "includes": "one laboratory"
+    },
+    {
+      "name": "Multi-site",
+      "price": 29.99,
+      "currency": "USD",
+      "unit": "month",
+      "includes": "several sites under one account"
+    }
+  ],
+  "releaseDate": "2026-08-24",
+  "version": "2.12.0",
+  "themeColor": "#6e2bf6",
+  "author": {
+    "name": "Ahsan Mahmood",
+    "url": "https://aoneahsan.com",
+    "sameAs": [
+      "https://github.com/aoneahsan",
+      "https://www.linkedin.com/in/aoneahsan",
+      "https://zaions.com"
+    ]
+  },
+  "publisher": {
+    "name": "Zaions",
+    "url": "https://zaions.com",
+    "logo": "https://zaions.com/assets/logos/zaions-mark.png"
+  },
+  "images": {
+    "logo": "/icon-512x512.png",
+    "og": "/labflow-og.png",
+    "screenshots": [
+      "/walkthrough/05-dashboard-1440.webp",
+      "/walkthrough/04-results-1440.webp"
+    ]
+  },
+  "alternatives": [],
+  "facts": [],
+  "related": [
+    "clearhire",
+    "lifewell",
+    "pregnancypal"
+  ],
+  "retired": [],
+  "privatePaths": [],
+  "locales": [
+    "en"
+  ],
+  "socials": [],
+  "sites": {
+    "product": {
+      "origin": "https://labflow.aoneahsan.com",
+      "indexNowKey": "11043b89df77e3b8ee64b2578202f906",
+      "touchIcon": "/apple-touch-icon.png"
+    },
+    "docs": {
+      "origin": "https://labflow-docs.aoneahsan.com",
+      "indexNowKey": "11043b89df77e3b8ee64b2578202f906",
+      "touchIcon": "/img/apple-touch-icon.png",
+      "ecosystem": "/ecosystem/"
+    }
+  },
+  "lastReviewed": "2026-12-20"
+}
