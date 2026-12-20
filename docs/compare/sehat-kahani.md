@@ -1,7 +1,7 @@
 ---
 slug: /compare/sehat-kahani
 title: Moving from Sehat Kahani to LabFlow
-description: "How to move from Sehat Kahani to LabFlow, what comes across and what does not, with Sehat Kahani's prices and features as its own pages stated them on 7 November 2026."
+description: "How to move from Sehat Kahani to LabFlow, what comes across and what does not, with Sehat Kahani's prices and features as its own pages stated them on 20 December 2026."
 keywords:
   - Sehat Kahani alternative
   - moving from Sehat Kahani
@@ -13,7 +13,7 @@ last_update:
 
 # Moving from Sehat Kahani to LabFlow
 
-A Pakistani telehealth app for doctor consultations from a desktop or phone that keeps the person's medical history, previous consultations, prescriptions and doctors' notes in one place. **Last checked 7 November 2026.** <a href="https://sehatkahani.com" target="_blank" rel="noopener noreferrer nofollow">Check Sehat Kahani yourself</a>, because a page that says something newer than this one is right.
+A Pakistani telehealth app for doctor consultations from a desktop or phone that keeps the person's medical history, previous consultations, prescriptions and doctors' notes in one place. **Last checked 20 December 2026.** <a href="https://sehatkahani.com" target="_blank" rel="noopener noreferrer nofollow">Check Sehat Kahani yourself</a>, because a page that says something newer than this one is right.
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/sehat-kahani/). This page is about making the move.
 
@@ -39,7 +39,7 @@ What can move is the laboratory side of the story. If your laboratory uses LabFl
 
 ## Sehat Kahani's prices
 
-As its own pages stated them on 7 November 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
+As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
 | Plan | Price | What the page says | Source |
 |---|---|---|---|

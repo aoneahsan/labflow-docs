@@ -1,7 +1,7 @@
 ---
 slug: /compare/clinisys-orchard
 title: "Moving from Clinisys Orchard to LabFlow"
-description: "How to move from Clinisys Orchard Pathology to LabFlow, what comes across and what does not, with Clinisys Orchard Pathology's prices and features as its own pages stated them on 7 November 2026."
+description: "How to move from Clinisys Orchard Pathology to LabFlow, what comes across and what does not, with Clinisys Orchard Pathology's prices and features as its own pages stated them on 20 December 2026."
 keywords:
   - Clinisys Orchard Pathology alternative
   - moving from Clinisys Orchard Pathology
@@ -13,7 +13,7 @@ last_update:
 
 # Moving from Clinisys Orchard Pathology to LabFlow
 
-A web-based pathology module in the Clinisys range, for laboratories that want enterprise workflows and device interoperability in one system. **Last checked 7 November 2026.** <a href="https://www.clinisys.com" target="_blank" rel="noopener noreferrer nofollow">Check Clinisys Orchard Pathology yourself</a>, because a page that says something newer than this one is right.
+A web-based pathology module in the Clinisys range, for laboratories that want enterprise workflows and device interoperability in one system. **Last checked 20 December 2026.** <a href="https://www.clinisys.com" target="_blank" rel="noopener noreferrer nofollow">Check Clinisys Orchard Pathology yourself</a>, because a page that says something newer than this one is right.
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/clinisys-orchard/). This page is about making the move.
 
@@ -41,7 +41,7 @@ That laboratory loses its device connections. LabFlow has [no live interface](..
 
 ## Clinisys Orchard Pathology's prices
 
-As its own pages stated them on 7 November 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
+As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
 | Plan | Price | What the page says | Source |
 |---|---|---|---|

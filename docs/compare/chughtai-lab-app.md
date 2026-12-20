@@ -1,7 +1,7 @@
 ---
 slug: /compare/chughtai-lab-app
 title: Moving from Chughtai Lab App to LabFlow
-description: "How to move from Chughtai Lab App to LabFlow, what comes across and what does not, with Chughtai Lab App's prices and features as its own pages stated them on 7 November 2026."
+description: "How to move from Chughtai Lab App to LabFlow, what comes across and what does not, with Chughtai Lab App's prices and features as its own pages stated them on 20 December 2026."
 keywords:
   - Chughtai Lab App alternative
   - moving from Chughtai Lab App
@@ -13,7 +13,7 @@ last_update:
 
 # Moving from Chughtai Lab App to LabFlow
 
-The patient app of a large Pakistani pathology chain: a profile with the complete history of that chain's lab reports, nearby centres and home sampling, on iOS and Android. **Last checked 7 November 2026.** <a href="https://chughtailab.com" target="_blank" rel="noopener noreferrer nofollow">Check Chughtai Lab App yourself</a>, because a page that says something newer than this one is right.
+The patient app of a large Pakistani pathology chain: a profile with the complete history of that chain's lab reports, nearby centres and home sampling, on iOS and Android. **Last checked 20 December 2026.** <a href="https://chughtailab.com" target="_blank" rel="noopener noreferrer nofollow">Check Chughtai Lab App yourself</a>, because a page that says something newer than this one is right.
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/chughtai-lab-app/). This page is about making the move.
 
@@ -39,7 +39,7 @@ Booking changes as well. The Chughtai app arranges sampling with its own centres
 
 ## Chughtai Lab App's prices
 
-As its own pages stated them on 7 November 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
+As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
 | Plan | Price | What the page says | Source |
 |---|---|---|---|

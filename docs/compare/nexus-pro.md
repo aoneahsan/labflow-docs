@@ -1,7 +1,7 @@
 ---
 slug: /compare/nexus-pro
 title: Moving from Nexus Pro LIMS to LabFlow
-description: "How to move from Nexus Pro LIMS to LabFlow, what comes across and what does not, with Nexus Pro LIMS's prices and features as its own pages stated them on 7 November 2026."
+description: "How to move from Nexus Pro LIMS to LabFlow, what comes across and what does not, with Nexus Pro LIMS's prices and features as its own pages stated them on 20 December 2026."
 keywords:
   - Nexus Pro LIMS alternative
   - moving from Nexus Pro LIMS
@@ -13,14 +13,14 @@ last_update:
 
 # Moving from Nexus Pro LIMS to LabFlow
 
-A modular LIMS from Pakistan for pathology laboratories and diagnostic centres, sold by licence purchase or monthly subscription, with separate patient and laboratory mobile apps. **Last checked 7 November 2026.** <a href="https://www.nexuspro.pk" target="_blank" rel="noopener noreferrer nofollow">Check Nexus Pro LIMS yourself</a>, because a page that says something newer than this one is right.
+A LIMS from BITLOGIX for diagnostic laboratories, priced in rupees: Nexus Pro Cloud has a free plan and a monthly plan, and the on-premise edition is quoted, with mobile apps for patients, clinicians and riders. **Last checked 20 December 2026.** <a href="https://www.nexusprolims.com" target="_blank" rel="noopener noreferrer nofollow">Check Nexus Pro LIMS yourself</a>, because a page that says something newer than this one is right.
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/nexus-pro/). This page is about making the move.
 
 ## Before you move
 
-- Choose Nexus Pro if you want an on-premise option as well as cloud, analyser integration arranged by the vendor, and a Pakistani team that implements it on site.
-- Choose LabFlow if you want to start on your own today, see the price before you talk to anyone, and give patients a record they control rather than a report channel.
+- Choose Nexus Pro if you want an on-premise option as well as cloud, a radiology module beside the laboratory, and reports delivered by SMS, WhatsApp and email from the system.
+- Choose LabFlow if you want a failed control run to hold back the results measured on it, a free plan that keeps twelve months of records where its Freemium keeps ninety days, and a record the patient controls rather than a report channel.
 
 What you would give up, going by Nexus Pro LIMS's own pages:
 
@@ -37,19 +37,24 @@ What you would give up, going by Nexus Pro LIMS's own pages:
 7. **[Take orders](../user-guide/orders.md).** A system that sends HL7 v2 order messages can hand them over one at a time as files, each becoming a draft order, as [interoperability](../user-guide/interoperability.md) explains. There is no live feed.
 8. **[Enter](../user-guide/result-entry.md) and [release](../user-guide/result-review-and-release.md) a result** on a real sample before you switch the bench over, and run both systems side by side until you trust it.
 
-## From a visiting team to doing it yourselves
+## Two free plans, counted differently
 
-Nexus Pro sends people to implement its system and connect your analysers. LabFlow sends nobody. Someone in your laboratory has to own the [catalogue](../user-guide/test-catalogue.md), and that person needs a few quiet days, so choose them before you choose a date. Analyser connections end with the old system; results are entered by your staff.
+Nexus Pro now puts its prices on the page, and each product has a free plan, so start by comparing what the two free plans hold. Nexus Pro's Freemium allows three centers and ten cases a day, and keeps data for 90 days. LabFlow's Free plan allows one site and 2,000 tests a month, and keeps records for 12 months before they turn read-only. A case and a test are different units, so count an ordinary week of your own work both ways before you choose. Above the free plans, Nexus Pro's Standard is PKR 7,999 a month plus PKR 2 for each case, and LabFlow's [paid plans](https://labflow.aoneahsan.com/pricing/) are a flat monthly price in dollars with nothing added per test.
 
-Home collection carries over better. A phlebotomist works from the [Android app](../getting-started/android-app.md), records the visit without a signal, and only the person assigned to a visit can read its address. [How a home visit runs](../user-guide/home-collection.md) describes the nine states it can be in. If you bought a Nexus Pro licence outright, ask whether you may keep it for reading old records.
+Some things do not come with you. Nexus Pro connects analysers, and in LabFlow your staff enter the results. Nexus Pro can run on your own servers, and LabFlow is hosted only. Someone in your laboratory also has to own the [catalogue](../user-guide/test-catalogue.md), and that person needs a few quiet days, so choose them before you choose a date.
+
+Home collection carries over better. A phlebotomist works from the [Android app](../getting-started/android-app.md), records the visit without a signal, and only the person assigned to a visit can read its address. [How a home visit runs](../user-guide/home-collection.md) describes the nine states it can be in. Before you close a Nexus Pro account, ask how long its records stay readable afterwards. For Freemium the page says data is kept for 90 days.
 
 ## Nexus Pro LIMS's prices
 
-As its own pages stated them on 7 November 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
+As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
 | Plan | Price | What the page says | Source |
 |---|---|---|---|
-| Limited and Unlimited tiers | Quote only | Quote only (Contact Us); licence purchase or monthly subscription; one-time implementation charges | <a href="https://www.nexuspro.pk/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Freemium (Nexus Pro Cloud) | Free | Free with no time limit; 3 centers, 10 cases a day, 90 days data retention, email support | <a href="https://www.nexusprolims.com/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Standard (Nexus Pro Cloud) | PKR 7,999 a month | Plus PKR 2 per case; 15-day free trial, no card needed; unlimited centers and cases | <a href="https://www.nexusprolims.com/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Premium | Quote only | Quote only (Custom, quoted for your organisation); cloud or on-prem; pricing based on case volume | <a href="https://www.nexusprolims.com/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Nexus Pro On-Prem | Quote only | Quote only (Custom Pricing); on your own servers | <a href="https://www.nexusprolims.com/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 
 ## What each one says it does
@@ -58,9 +63,9 @@ As its own pages stated them on 7 November 2026, not converted between currencie
 
 | What we looked for | Nexus Pro LIMS | LabFlow |
 |---|---|---|
-| A price on the public page | No (<a href="https://www.nexuspro.pk/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
-| A free plan, or free for the person | Not stated on the pages we checked | Yes |
-| Patients read their own results online | Yes (<a href="https://www.nexuspro.pk/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes. For results from laboratories that run LabFlow. |
+| A price on the public page | Yes (<a href="https://www.nexusprolims.com/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
+| A free plan, or free for the person | Yes (<a href="https://www.nexusprolims.com/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
+| Patients read their own results online | Yes (<a href="https://www.nexusprolims.com/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes. For results from laboratories that run LabFlow. |
 | The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report at a time, by a link the person can withdraw. |
 | Share one section only (one test, one report) | Not stated on the pages we checked | No. A share opens one whole report. There is no grant for the ECG only or the X-ray only. |
 | A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | No. Not in the product today. There is no ID to give and no request to accept. |
@@ -68,15 +73,15 @@ As its own pages stated them on 7 November 2026, not converted between currencie
 | Records kept for years, stated on the page | Not stated on the pages we checked | In part. Free keeps 12 months, then read-only. The paid plans set no cap. No number of years is promised. |
 | Quality control (QC) built in | Not stated on the pages we checked | Yes |
 | HL7 or FHIR interfaces | Not stated on the pages we checked | In part. As files, in and out. No live feed. |
-| Several sites or branches under one account | In part (<a href="https://www.nexuspro.pk/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
-| An Android app | In part (<a href="https://www.nexuspro.pk/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
-| Works in a browser | In part (<a href="https://www.nexuspro.pk/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
+| Several sites or branches under one account | In part (<a href="https://www.nexusprolims.com/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
+| An Android app | In part (<a href="https://www.nexusprolims.com/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
+| Works in a browser | In part (<a href="https://www.nexusprolims.com/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
 | A desktop application | Not stated on the pages we checked | No. Not in the product today. Browser and Android only. |
 | A backup commitment stated on the page | Not stated on the pages we checked | No. No backup or recovery commitment is made today. |
-| Analytics for the laboratory | Not stated on the pages we checked | Yes |
-| Collection work continues offline | Yes (<a href="https://www.nexuspro.pk/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
-| Reports sent by SMS or WhatsApp from the system | Yes (<a href="https://www.nexuspro.pk/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | No. An SMS link opens on the handset. Nothing is sent from the system. |
-| Hosted by the vendor (cloud) | Yes (<a href="https://www.nexuspro.pk/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes. Hosted only. On-premise is not offered. |
+| Analytics for the laboratory | In part (<a href="https://www.nexusprolims.com/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
+| Collection work continues offline | Not stated on the pages we checked | Yes |
+| Reports sent by SMS or WhatsApp from the system | Yes (<a href="https://www.nexusprolims.com/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | No. An SMS link opens on the handset. Nothing is sent from the system. |
+| Hosted by the vendor (cloud) | Yes (<a href="https://www.nexusprolims.com/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes. Hosted only. On-premise is not offered. |
 | Open source | Not stated on the pages we checked | No |
 
 

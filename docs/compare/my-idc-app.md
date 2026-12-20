@@ -1,7 +1,7 @@
 ---
 slug: /compare/my-idc-app
 title: Moving from MY IDC APP to LabFlow
-description: "How to move from MY IDC APP to LabFlow, what comes across and what does not, with MY IDC APP's prices and features as its own pages stated them on 7 November 2026."
+description: "How to move from MY IDC APP to LabFlow, what comes across and what does not, with MY IDC APP's prices and features as its own pages stated them on 20 December 2026."
 keywords:
   - MY IDC APP alternative
   - moving from MY IDC APP
@@ -13,7 +13,7 @@ last_update:
 
 # Moving from MY IDC APP to LabFlow
 
-The patient app and online reporting system of Islamabad Diagnostic Centre, a Pakistani diagnostic chain with home sample collection. **Last checked 7 November 2026.** <a href="https://idc.net.pk" target="_blank" rel="noopener noreferrer nofollow">Check MY IDC APP yourself</a>, because a page that says something newer than this one is right.
+The patient app and online reporting system of Islamabad Diagnostic Centre, a Pakistani diagnostic chain with home sample collection. **Last checked 20 December 2026.** <a href="https://idc.net.pk" target="_blank" rel="noopener noreferrer nofollow">Check MY IDC APP yourself</a>, because a page that says something newer than this one is right.
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/my-idc-app/). This page is about making the move.
 
@@ -39,7 +39,7 @@ Save your past reports first, since nothing is copied across. After that, what y
 
 ## MY IDC APP's prices
 
-As its own pages stated them on 7 November 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
+As its own pages stated them on 20 December 2026, not converted between currencies. IDC's site turned away a direct request on that date. Its home page was read through a tool that fetches a page and returns its words, so check anything that matters to you on the site itself. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
 | Plan | Price | What the page says | Source |
 |---|---|---|---|

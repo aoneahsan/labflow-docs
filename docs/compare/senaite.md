@@ -1,7 +1,7 @@
 ---
 slug: /compare/senaite
 title: Moving from SENAITE LIMS to LabFlow
-description: "How to move from SENAITE LIMS to LabFlow, what comes across and what does not, with SENAITE LIMS's prices and features as its own pages stated them on 7 November 2026."
+description: "How to move from SENAITE LIMS to LabFlow, what comes across and what does not, with SENAITE LIMS's prices and features as its own pages stated them on 20 December 2026."
 keywords:
   - SENAITE LIMS alternative
   - moving from SENAITE LIMS
@@ -13,7 +13,7 @@ last_update:
 
 # Moving from SENAITE LIMS to LabFlow
 
-An open-source LIMS under GPLv2 that you install yourself with Docker or from PyPI, or run with a service provider, with no licence fee. **Last checked 7 November 2026.** <a href="https://www.senaite.com" target="_blank" rel="noopener noreferrer nofollow">Check SENAITE LIMS yourself</a>, because a page that says something newer than this one is right.
+An open-source LIMS under GPLv2 that you install yourself with Docker or from PyPI, or run with a service provider, with no licence fee. **Last checked 20 December 2026.** <a href="https://www.senaite.com" target="_blank" rel="noopener noreferrer nofollow">Check SENAITE LIMS yourself</a>, because a page that says something newer than this one is right.
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/senaite/). This page is about making the move.
 
@@ -45,7 +45,7 @@ SENAITE's words also differ. Its clients are organisations that send samples; in
 
 ## SENAITE LIMS's prices
 
-As its own pages stated them on 7 November 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
+As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
 | Plan | Price | What the page says | Source |
 |---|---|---|---|

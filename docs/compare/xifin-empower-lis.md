@@ -1,7 +1,7 @@
 ---
 slug: /compare/xifin-empower-lis
 title: Moving from XiFin Empower LIS to LabFlow
-description: "How to move from XiFin Empower LIS to LabFlow, what comes across and what does not, with XiFin Empower LIS's prices and features as its own pages stated them on 7 November 2026."
+description: "How to move from XiFin Empower LIS to LabFlow, what comes across and what does not, with XiFin Empower LIS's prices and features as its own pages stated them on 20 December 2026."
 keywords:
   - XiFin Empower LIS alternative
   - moving from XiFin Empower LIS
@@ -13,7 +13,7 @@ last_update:
 
 # Moving from XiFin Empower LIS to LabFlow
 
-A SaaS LIS for high-volume, high-complexity, multi-specialty laboratories, sold beside XiFin's revenue-cycle product. **Last checked 7 November 2026.** <a href="https://www.xifin.com" target="_blank" rel="noopener noreferrer nofollow">Check XiFin Empower LIS yourself</a>, because a page that says something newer than this one is right.
+A SaaS LIS for high-volume, high-complexity, multi-specialty laboratories, sold beside XiFin's revenue-cycle product. **Last checked 20 December 2026.** <a href="https://www.xifin.com" target="_blank" rel="noopener noreferrer nofollow">Check XiFin Empower LIS yourself</a>, because a page that says something newer than this one is right.
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/xifin-empower-lis/). This page is about making the move.
 
@@ -41,7 +41,7 @@ A smaller outreach site or a new branch is a different question. It can be set u
 
 ## XiFin Empower LIS's prices
 
-As its own pages stated them on 7 November 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
+As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
 | Plan | Price | What the page says | Source |
 |---|---|---|---|

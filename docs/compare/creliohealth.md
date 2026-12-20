@@ -1,7 +1,7 @@
 ---
 slug: /compare/creliohealth
 title: Moving from CrelioHealth to LabFlow
-description: "How to move from CrelioHealth to LabFlow, what comes across and what does not, with CrelioHealth's prices and features as its own pages stated them on 7 November 2026."
+description: "How to move from CrelioHealth to LabFlow, what comes across and what does not, with CrelioHealth's prices and features as its own pages stated them on 20 December 2026."
 keywords:
   - CrelioHealth alternative
   - moving from CrelioHealth
@@ -13,7 +13,7 @@ last_update:
 
 # Moving from CrelioHealth to LabFlow
 
-A cloud LIS for diagnostic laboratories, priced in tiers for the US and Canada and separately for India, with onboarding charged on the assisted tiers. **Last checked 7 November 2026.** <a href="https://creliohealth.com" target="_blank" rel="noopener noreferrer nofollow">Check CrelioHealth yourself</a>, because a page that says something newer than this one is right.
+A cloud LIS for diagnostic laboratories, priced in tiers for the US and Canada and separately for India, with onboarding charged on the assisted tiers. **Last checked 20 December 2026.** <a href="https://creliohealth.com" target="_blank" rel="noopener noreferrer nofollow">Check CrelioHealth yourself</a>, because a page that says something newer than this one is right.
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/creliohealth/). This page is about making the move.
 
@@ -45,19 +45,21 @@ The habit that will need replacing is dispatch. CrelioHealth's pages describe re
 
 ## CrelioHealth's prices
 
-As its own pages stated them on 7 November 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
+As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
 | Plan | Price | What the page says | Source |
 |---|---|---|---|
-| Smart | $600 a month | Billed annually at $7,200/yr; self-service onboarding; USA and Canada only | <a href="https://creliohealth.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Optimized | $1,400 a month | Billed annually at $16,800/yr; onboarding $7,500; USA and Canada only | <a href="https://creliohealth.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Pro | $2,750 a month | Billed annually at $33,000/yr; onboarding $12,000; USA and Canada only | <a href="https://creliohealth.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Power | $4,900 a month | Billed annually at $58,800/yr; onboarding $18,000; USA and Canada only | <a href="https://creliohealth.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Enterprise | Quote only | Quote only (Custom Pricing) | <a href="https://creliohealth.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Monthly billing | No price stated | Monthly billing available at +15% | <a href="https://creliohealth.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Standard (India) | ₹8,000 a month | Plus 18% GST; annual contract; onboarding ₹10,000; India only | <a href="https://creliohealth.com/in/lab-software/lims-pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Advanced (India) | ₹15,000 a month | Plus 18% GST; annual contract; onboarding ₹20,000; India only | <a href="https://creliohealth.com/in/lab-software/lims-pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
-| Premium (India) | ₹25,000 a month | Plus 18% GST; annual contract; onboarding ₹50,000; India only | <a href="https://creliohealth.com/in/lab-software/lims-pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Smart | $600 a month | Billed annually at $7,200/yr; self-service onboarding; USA and Canada only | <a href="https://creliohealth.com/lab-software/lis-pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Optimized | $1,400 a month | Billed annually at $16,800/yr; onboarding $7,500; USA and Canada only | <a href="https://creliohealth.com/lab-software/lis-pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Pro | $2,750 a month | Billed annually at $33,000/yr; onboarding $12,000; USA and Canada only | <a href="https://creliohealth.com/lab-software/lis-pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Power | $4,900 a month | Billed annually at $58,800/yr; onboarding $18,000; USA and Canada only | <a href="https://creliohealth.com/lab-software/lis-pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Enterprise | Quote only | Quote only (Custom Pricing) | <a href="https://creliohealth.com/lab-software/lis-pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Monthly billing | No price stated | Monthly billing available at +15% | <a href="https://creliohealth.com/lab-software/lis-pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Standard (India) | ₹8,000 a month | Plus 18% GST; annual contract; onboarding ₹10,000; India only | <a href="https://creliohealth.com/in/lab-software/lis-pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Advanced (India) | ₹15,000 a month | Plus 18% GST; annual contract; onboarding ₹20,000; India only | <a href="https://creliohealth.com/in/lab-software/lis-pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Premium (India) | ₹25,000 a month | Plus 18% GST; annual contract; onboarding ₹50,000; India only | <a href="https://creliohealth.com/in/lab-software/lis-pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Pure POL (specialty licence) | $300 a month | Onboarding $2,500; 1 lab, 1 provider; for low-volume physician office labs | <a href="https://creliohealth.com/lab-software/lis-pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| Lab Collector's Friend (specialty licence) | $100 a month | Onboarding $500; 1 user, additional users at $15/mo | <a href="https://creliohealth.com/lab-software/lis-pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 
 ## What each one says it does
@@ -66,25 +68,25 @@ As its own pages stated them on 7 November 2026, not converted between currencie
 
 | What we looked for | CrelioHealth | LabFlow |
 |---|---|---|
-| A price on the public page | Yes (<a href="https://creliohealth.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
+| A price on the public page | Yes (<a href="https://creliohealth.com/lab-software/lis-pricing/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
 | A free plan, or free for the person | Not stated on the pages we checked | Yes |
-| Patients read their own results online | In part (<a href="https://creliohealth.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes. For results from laboratories that run LabFlow. |
+| Patients read their own results online | In part (<a href="https://creliohealth.com/lab-software/lis-pricing/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes. For results from laboratories that run LabFlow. |
 | The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report at a time, by a link the person can withdraw. |
 | Share one section only (one test, one report) | Not stated on the pages we checked | No. A share opens one whole report. There is no grant for the ECG only or the X-ray only. |
 | A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | No. Not in the product today. There is no ID to give and no request to accept. |
 | Access can be withdrawn later | Not stated on the pages we checked | Yes |
 | Records kept for years, stated on the page | Not stated on the pages we checked | In part. Free keeps 12 months, then read-only. The paid plans set no cap. No number of years is promised. |
-| Quality control (QC) built in | In part (<a href="https://creliohealth.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
-| HL7 or FHIR interfaces | Yes (<a href="https://creliohealth.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | In part. As files, in and out. No live feed. |
-| Several sites or branches under one account | In part (<a href="https://creliohealth.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
+| Quality control (QC) built in | In part (<a href="https://creliohealth.com/lab-software/lis-pricing/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
+| HL7 or FHIR interfaces | Yes (<a href="https://creliohealth.com/lab-software/lis-pricing/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | In part. As files, in and out. No live feed. |
+| Several sites or branches under one account | In part (<a href="https://creliohealth.com/lab-software/lis-pricing/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
 | An Android app | Not stated on the pages we checked | Yes |
-| Works in a browser | Yes (<a href="https://creliohealth.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
+| Works in a browser | Yes (<a href="https://creliohealth.com/lab-software/lis-pricing/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
 | A desktop application | Not stated on the pages we checked | No. Not in the product today. Browser and Android only. |
 | A backup commitment stated on the page | Not stated on the pages we checked | No. No backup or recovery commitment is made today. |
-| Analytics for the laboratory | Not stated on the pages we checked | Yes |
+| Analytics for the laboratory | In part (<a href="https://creliohealth.com/lab-software/lis-pricing/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
 | Collection work continues offline | Not stated on the pages we checked | Yes |
-| Reports sent by SMS or WhatsApp from the system | Yes (<a href="https://creliohealth.com/in/lab-software/lims-pricing" target="_blank" rel="noopener noreferrer nofollow">source</a>) | No. An SMS link opens on the handset. Nothing is sent from the system. |
-| Hosted by the vendor (cloud) | Yes (<a href="https://creliohealth.com/pricing/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes. Hosted only. On-premise is not offered. |
+| Reports sent by SMS or WhatsApp from the system | Yes (<a href="https://creliohealth.com/in/lab-software/lis-pricing/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | No. An SMS link opens on the handset. Nothing is sent from the system. |
+| Hosted by the vendor (cloud) | Yes (<a href="https://creliohealth.com/lab-software/lis-pricing/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes. Hosted only. On-premise is not offered. |
 | Open source | Not stated on the pages we checked | No |
 
 

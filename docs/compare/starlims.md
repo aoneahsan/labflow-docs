@@ -1,7 +1,7 @@
 ---
 slug: /compare/starlims
 title: Moving from STARLIMS to LabFlow
-description: "How to move from STARLIMS to LabFlow, what comes across and what does not, with STARLIMS's prices and features as its own pages stated them on 7 November 2026."
+description: "How to move from STARLIMS to LabFlow, what comes across and what does not, with STARLIMS's prices and features as its own pages stated them on 20 December 2026."
 keywords:
   - STARLIMS alternative
   - moving from STARLIMS
@@ -13,7 +13,7 @@ last_update:
 
 # Moving from STARLIMS to LabFlow
 
-A LIMS and lab informatics platform (LIMS, SDMS, LES, ELN, analytics) for research and development, quality control, public health and clinical diagnostics laboratories. **Last checked 7 November 2026.** <a href="https://www.starlims.com" target="_blank" rel="noopener noreferrer nofollow">Check STARLIMS yourself</a>, because a page that says something newer than this one is right.
+A LIMS and lab informatics platform (LIMS, SDMS, LES, ELN, analytics) for research and development, quality control, public health and clinical diagnostics laboratories. **Last checked 20 December 2026.** <a href="https://www.starlims.com" target="_blank" rel="noopener noreferrer nofollow">Check STARLIMS yourself</a>, because a page that says something newer than this one is right.
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/starlims/). This page is about making the move.
 
@@ -41,7 +41,7 @@ A sensible trial is one department for one month. Register it as a laboratory wi
 
 ## STARLIMS's prices
 
-As its own pages stated them on 7 November 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
+As its own pages stated them on 20 December 2026, not converted between currencies. STARLIMS's site turned away a direct request on that date. Its home and pricing pages were read through a tool that fetches a page and returns its words, so check anything that matters to you on the site itself. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
 | Plan | Price | What the page says | Source |
 |---|---|---|---|

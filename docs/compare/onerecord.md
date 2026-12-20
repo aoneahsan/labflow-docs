@@ -1,7 +1,7 @@
 ---
 slug: /compare/onerecord
 title: Moving from OneRecord to LabFlow
-description: "How to move from OneRecord to LabFlow, what comes across and what does not, with OneRecord's prices and features as its own pages stated them on 7 November 2026."
+description: "How to move from OneRecord to LabFlow, what comes across and what does not, with OneRecord's prices and features as its own pages stated them on 20 December 2026."
 keywords:
   - OneRecord alternative
   - moving from OneRecord
@@ -13,7 +13,7 @@ last_update:
 
 # Moving from OneRecord to LabFlow
 
-An iOS and Android app that gathers lab results, immunisations and medications from different US health institutions into one record the person controls the sharing of. **Last checked 7 November 2026.** <a href="https://onerecord.com" target="_blank" rel="noopener noreferrer nofollow">Check OneRecord yourself</a>, because a page that says something newer than this one is right.
+An iOS and Android app that gathers lab results, immunisations and medications from different US health institutions into one record the person controls the sharing of. **Last checked 20 December 2026.** <a href="https://onerecord.com" target="_blank" rel="noopener noreferrer nofollow">Check OneRecord yourself</a>, because a page that says something newer than this one is right.
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/onerecord/). This page is about making the move.
 
@@ -43,11 +43,11 @@ Check what you would be giving up before you delete anything. Immunisations and 
 
 ## OneRecord's prices
 
-As its own pages stated them on 7 November 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
+As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
 | Plan | Price | What the page says | Source |
 |---|---|---|---|
-| OneRecord | No price stated | No price stated on the page | <a href="https://onerecord.com/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
+| OneRecord | Free | The page says Start for FREE; no paid price is stated | <a href="https://onerecord.com/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 
 ## What each one says it does
@@ -56,8 +56,8 @@ As its own pages stated them on 7 November 2026, not converted between currencie
 
 | What we looked for | OneRecord | LabFlow |
 |---|---|---|
-| A price on the public page | No (<a href="https://onerecord.com/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
-| A free plan, or free for the person | Not stated on the pages we checked | Yes |
+| A price on the public page | In part (<a href="https://onerecord.com/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
+| A free plan, or free for the person | Yes (<a href="https://onerecord.com/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
 | The person decides who sees a record | Yes (<a href="https://onerecord.com/patients" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes. One frozen report at a time, by a link the person can withdraw. |
 | Share one section only (one test, one report) | In part (<a href="https://onerecord.com/patients" target="_blank" rel="noopener noreferrer nofollow">source</a>) | No. A share opens one whole report. There is no grant for the ECG only or the X-ray only. |
 | A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | No. Not in the product today. There is no ID to give and no request to accept. |

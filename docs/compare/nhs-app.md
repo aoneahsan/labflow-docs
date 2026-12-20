@@ -1,7 +1,7 @@
 ---
 slug: /compare/nhs-app
 title: Moving from NHS App to LabFlow
-description: "How to move from NHS App to LabFlow, what comes across and what does not, with NHS App's prices and features as its own pages stated them on 7 November 2026."
+description: "How to move from NHS App to LabFlow, what comes across and what does not, with NHS App's prices and features as its own pages stated them on 20 December 2026."
 keywords:
   - NHS App alternative
   - moving from NHS App
@@ -13,7 +13,7 @@ last_update:
 
 # Moving from NHS App to LabFlow
 
-The NHS's own app in England: test results, GP letters and family or carer access, also usable through the NHS website without downloading anything. **Last checked 7 November 2026.** <a href="https://www.nhs.uk/nhs-app/" target="_blank" rel="noopener noreferrer nofollow">Check NHS App yourself</a>, because a page that says something newer than this one is right.
+The NHS's own app in England: test results, GP letters and family or carer access, also usable through the NHS website without downloading anything. **Last checked 20 December 2026.** <a href="https://www.nhs.uk/nhs-app/" target="_blank" rel="noopener noreferrer nofollow">Check NHS App yourself</a>, because a page that says something newer than this one is right.
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/nhs-app/). This page is about making the move.
 
@@ -39,7 +39,7 @@ It is worth reading on if you had a private test. The laboratory may offer you a
 
 ## NHS App's prices
 
-As its own pages stated them on 7 November 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
+As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
 | Plan | Price | What the page says | Source |
 |---|---|---|---|
@@ -54,7 +54,7 @@ As its own pages stated them on 7 November 2026, not converted between currencie
 |---|---|---|
 | A price on the public page | No (<a href="https://www.nhs.uk/nhs-app/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
 | A free plan, or free for the person | Not stated on the pages we checked | Yes |
-| The person decides who sees a record | In part (<a href="https://www.nhs.uk/nhs-app/nhs-app-help-and-support/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes. One frozen report at a time, by a link the person can withdraw. |
+| The person decides who sees a record | In part (<a href="https://www.nhs.uk/nhs-app/help/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes. One frozen report at a time, by a link the person can withdraw. |
 | Share one section only (one test, one report) | Not stated on the pages we checked | No. A share opens one whole report. There is no grant for the ECG only or the X-ray only. |
 | A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | No. Not in the product today. There is no ID to give and no request to accept. |
 | Access can be withdrawn later | Not stated on the pages we checked | Yes |

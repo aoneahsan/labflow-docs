@@ -1,7 +1,7 @@
 ---
 slug: /compare/labsoftware-pk
 title: Moving from Labsoftware.pk to LabFlow
-description: "How to move from Labsoftware.pk to LabFlow, what comes across and what does not, with Labsoftware.pk's prices and features as its own pages stated them on 7 November 2026."
+description: "How to move from Labsoftware.pk to LabFlow, what comes across and what does not, with Labsoftware.pk's prices and features as its own pages stated them on 20 December 2026."
 keywords:
   - Labsoftware.pk alternative
   - moving from Labsoftware.pk
@@ -13,7 +13,7 @@ last_update:
 
 # Moving from Labsoftware.pk to LabFlow
 
-A cloud laboratory management system from Lahore with published rupee prices, report dispatch by SMS, email and WhatsApp, and a patient online report page opened by patient ID. **Last checked 7 November 2026.** <a href="https://www.labsoftware.pk" target="_blank" rel="noopener noreferrer nofollow">Check Labsoftware.pk yourself</a>, because a page that says something newer than this one is right.
+A cloud laboratory management system from Lahore with published rupee prices, report dispatch by SMS, email and WhatsApp, and a patient online report page opened by patient ID. **Last checked 20 December 2026.** <a href="https://www.labsoftware.pk" target="_blank" rel="noopener noreferrer nofollow">Check Labsoftware.pk yourself</a>, because a page that says something newer than this one is right.
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/labsoftware-pk/). This page is about making the move.
 
@@ -46,7 +46,7 @@ Before closing the old account, save every report you may be asked for. LabFlow 
 
 ## Labsoftware.pk's prices
 
-As its own pages stated them on 7 November 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
+As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
 | Plan | Price | What the page says | Source |
 |---|---|---|---|

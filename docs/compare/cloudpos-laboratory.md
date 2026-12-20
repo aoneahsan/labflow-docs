@@ -1,7 +1,7 @@
 ---
 slug: /compare/cloudpos-laboratory
 title: "Moving from CloudPOS to LabFlow"
-description: "How to move from CloudPOS Medical Laboratory Software to LabFlow, what comes across and what does not, with CloudPOS Medical Laboratory Software's prices and features as its own pages stated them on 7 November 2026."
+description: "How to move from CloudPOS Medical Laboratory Software to LabFlow, what comes across and what does not, with CloudPOS Medical Laboratory Software's prices and features as its own pages stated them on 20 December 2026."
 keywords:
   - CloudPOS Medical Laboratory Software alternative
   - moving from CloudPOS Medical Laboratory Software
@@ -13,7 +13,7 @@ last_update:
 
 # Moving from CloudPOS Medical Laboratory Software to LabFlow
 
-A Pakistani laboratory POS and management system for diagnostic and pathology labs, with billing, multi-branch control, WhatsApp and SMS report dispatch and FBR tax integration. **Last checked 7 November 2026.** <a href="https://cloudpos.pk" target="_blank" rel="noopener noreferrer nofollow">Check CloudPOS Medical Laboratory Software yourself</a>, because a page that says something newer than this one is right.
+A Pakistani laboratory POS and management system for diagnostic and pathology labs, with billing, multi-branch control, WhatsApp and SMS report dispatch and FBR tax integration. **Last checked 20 December 2026.** <a href="https://cloudpos.pk" target="_blank" rel="noopener noreferrer nofollow">Check CloudPOS Medical Laboratory Software yourself</a>, because a page that says something newer than this one is right.
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/cloudpos-laboratory/). This page is about making the move.
 
@@ -46,7 +46,7 @@ What the bench gets in exchange is control over release. Each test can carry a [
 
 ## CloudPOS Medical Laboratory Software's prices
 
-As its own pages stated them on 7 November 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
+As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
 | Plan | Price | What the page says | Source |
 |---|---|---|---|
@@ -75,7 +75,7 @@ As its own pages stated them on 7 November 2026, not converted between currencie
 | A desktop application | Not stated on the pages we checked | No. Not in the product today. Browser and Android only. |
 | A backup commitment stated on the page | Yes (<a href="https://cloudpos.pk/medical-laboratory-software" target="_blank" rel="noopener noreferrer nofollow">source</a>) | No. No backup or recovery commitment is made today. |
 | Analytics for the laboratory | In part (<a href="https://cloudpos.pk/medical-laboratory-software" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
-| Collection work continues offline | Not stated on the pages we checked | Yes |
+| Collection work continues offline | In part (<a href="https://cloudpos.pk/medical-laboratory-software" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
 | Reports sent by SMS or WhatsApp from the system | Yes (<a href="https://cloudpos.pk/medical-laboratory-software" target="_blank" rel="noopener noreferrer nofollow">source</a>) | No. An SMS link opens on the handset. Nothing is sent from the system. |
 | Hosted by the vendor (cloud) | Yes (<a href="https://cloudpos.pk/medical-laboratory-software" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes. Hosted only. On-premise is not offered. |
 | Open source | Not stated on the pages we checked | No |

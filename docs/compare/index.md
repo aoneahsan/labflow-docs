@@ -8,12 +8,12 @@ keywords:
   - LabFlow alternatives
 image: /img/labflow-social-card.png
 last_update:
-  date: 2026-11-07
+  date: 2026-12-20
 ---
 
 # Moving to LabFlow
 
-One page per product a laboratory or a patient might be coming from: what moves, what does not, and that product's prices as its own site stated them. Last checked 7 November 2026.
+One page per product a laboratory or a patient might be coming from: what moves, what does not, and that product's prices as its own site stated them. Last checked 20 December 2026.
 
 Read this first: LabFlow has no bulk import, of patients, results or anything else. A laboratory starts its catalogue and its patients fresh and keeps its old system as the archive for what came before. A patient cannot bring a record across at all.
 
@@ -32,7 +32,7 @@ To weigh the products against each other rather than move between them, use the 
 - [OpenELIS Global](./openelis-global.md): An open-source, FHIR-native laboratory information system under the Mozilla Public License, deployed by ministries and implementers from single facilities to national networks.
 - [CloudPOS Medical Laboratory Software](./cloudpos-laboratory.md): A Pakistani laboratory POS and management system for diagnostic and pathology labs, with billing, multi-branch control, WhatsApp and SMS report dispatch and FBR tax integration.
 - [Labsoftware.pk](./labsoftware-pk.md): A cloud laboratory management system from Lahore with published rupee prices, report dispatch by SMS, email and WhatsApp, and a patient online report page opened by patient ID.
-- [Nexus Pro LIMS](./nexus-pro.md): A modular LIMS from Pakistan for pathology laboratories and diagnostic centres, sold by licence purchase or monthly subscription, with separate patient and laboratory mobile apps.
+- [Nexus Pro LIMS](./nexus-pro.md): A LIMS from BITLOGIX for diagnostic laboratories, priced in rupees: Nexus Pro Cloud has a free plan and a monthly plan, and the on-premise edition is quoted, with mobile apps for patients, clinicians and riders.
 
 ## Coming from a patient records app
 

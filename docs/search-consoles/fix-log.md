@@ -3,6 +3,28 @@
 What was wrong in search, what changed, and how each change is checked. Newest first. This file is for maintainers and
 is not published on the site.
 
+## labflow-docs#2: compare guides brought up to the refreshed facts · 2026-12-20
+
+Status: done in source. Live proof: pending deploy. `yarn typecheck` passes. `yarn seo:contract` reads built pages and
+was not run, because no build was made, so `checkOwnWords` is unproven for `nexus-pro`.
+
+All 22 products' own pages were read again on 2026-12-20. Every guide's opening line, price table and feature table now
+match `labflow/docs/comparison-hub/competitors.json`, and each says 20 December 2026.
+
+| Box | What was wrong | Root fix | Contract check (`plugins/seo-contract.ts`) | Live proof |
+|---|---|---|---|---|
+| Nexus Pro | "Quote only", no price on the page, and a section about a visiting team. Its site moved to nexusprolims.com and prints prices | `docs/compare/nexus-pro.md`: four price rows (Freemium free, Standard PKR 7,999 a month plus PKR 2 a case, two quoted), feature rows, and the section at `:40` rewritten to compare the two free plans | `checkOwnWords`, not run | pending deploy |
+| CrelioHealth | old pricing addresses, two specialty licences missing, analytics "not stated" | `docs/compare/creliohealth.md`: new addresses, Pure POL at $300 a month and Lab Collector's Friend at $100 a month, analytics in part | Third-party links `nofollow` | pending deploy |
+| MyChart | links to mychart.com, Android "in part" | `docs/compare/mychart.md`: mychart.org, Android yes, and a sentence saying its pages were read through a reader service | Same | pending deploy |
+| OneRecord | "No price stated" | `docs/compare/onerecord.md:50`: free to start, no paid price stated. Price in part, free plan yes | Same | pending deploy |
+| Andaman7, CloudPOS, NHS App | Android "in part"; offline collection "not stated"; old help address | `andaman7.md`, `cloudpos-laboratory.md`, `nhs-app.md` | Same | pending deploy |
+| Pages read indirectly | not said | `starlims.md` and `my-idc-app.md` say, above the price table, that the site was read through a tool that fetches the page | None | pending deploy |
+| Dates | "7 November 2026" in 22 guides and the index | 20 December 2026 in all 23 files. `index.md` also takes the new one-line descriptions and `last_update` | None | pending deploy |
+
+There are no translated copies of these guides: `i18n/` has nine locale folders and none holds a compare page. Each of
+the 22 guides has a price table, a checked date, a "Choose X if" and "Choose LabFlow if" pair, and `nofollow` links to
+the product's own pages.
+
 ## labflow-docs#2: URL-level indexing and structured data, audit of 2026-11-27 · 2026-12-20 · commit `13d107c`
 
 Status: done in source, live 2026-12-20. No box is live-verified yet.
@@ -32,7 +54,6 @@ replaced and the white-label pages were given words of their own.
 | Box | Why not done | Who | Next action |
 |---|---|---|---|
 | Other languages | The nine other languages already serve the guides in English; the new front page and band do the same | Agent | Translate with the language release |
-| Comparison facts | Last checked 7 November 2026, used as they stand | Owner decides | Refresh the prices and features, then the dates |
 
 ### Retest
 

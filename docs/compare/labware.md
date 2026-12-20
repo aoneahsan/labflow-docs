@@ -1,7 +1,7 @@
 ---
 slug: /compare/labware
 title: Moving from LabWare LIMS to LabFlow
-description: "How to move from LabWare LIMS to LabFlow, what comes across and what does not, with LabWare LIMS's prices and features as its own pages stated them on 7 November 2026."
+description: "How to move from LabWare LIMS to LabFlow, what comes across and what does not, with LabWare LIMS's prices and features as its own pages stated them on 20 December 2026."
 keywords:
   - LabWare LIMS alternative
   - moving from LabWare LIMS
@@ -13,7 +13,7 @@ last_update:
 
 # Moving from LabWare LIMS to LabFlow
 
-An enterprise LIMS for laboratories of every industry, offered as LabWare SaaS, LabWare Hosted or on your own cloud, with a mobile app on the app stores. **Last checked 7 November 2026.** <a href="https://www.labware.com" target="_blank" rel="noopener noreferrer nofollow">Check LabWare LIMS yourself</a>, because a page that says something newer than this one is right.
+An enterprise LIMS for laboratories of every industry, offered as LabWare SaaS, LabWare Hosted or on your own cloud, with a mobile app on the app stores. **Last checked 20 December 2026.** <a href="https://www.labware.com" target="_blank" rel="noopener noreferrer nofollow">Check LabWare LIMS yourself</a>, because a page that says something newer than this one is right.
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/labware/). This page is about making the move.
 
@@ -41,7 +41,7 @@ What you do set up is content. Departments come from a list of nine, tests and t
 
 ## LabWare LIMS's prices
 
-As its own pages stated them on 7 November 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
+As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
 | Plan | Price | What the page says | Source |
 |---|---|---|---|

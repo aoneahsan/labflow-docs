@@ -37,7 +37,9 @@
   --docusaurus-highlighted-code-line-bg: rgba(13, 148, 136, 0.1);
 }
 
-[data-theme='dark'] {
+/* `html` is needed: the minifier can move this block above `:root`, and at equal weight the light values then win
+   (white table stripes under near-white text). */
+html[data-theme='dark'] {
   --ifm-color-primary: #2dd4bf;
   --ifm-color-primary-dark: #14b8a6;
   --ifm-color-primary-darker: #0d9488;
@@ -142,3 +144,12 @@
 
 /* Footer-duplicated nav links step out between the phone menu and 1200 px, so the bar never overlaps (2026-11-20). */
 @media (min-width: 997px) and (max-width: 1199px) { .navbar > .navbar__inner .nav-step-out { display: none; } }
+
+/* The footer is slate in both themes. The brand cyan gives its links 3.2:1 there; this lighter step gives 9:1. */
+.footer {
+  --ifm-footer-link-color: #67e8f9;
+  --ifm-footer-link-hover-color: #cffafe;
+}
+.footer__copyright a {
+  color: #67e8f9;
+}

@@ -1,7 +1,7 @@
 ---
 slug: /compare/andaman7
 title: Moving from Andaman7 to LabFlow
-description: "How to move from Andaman7 to LabFlow, what comes across and what does not, with Andaman7's prices and features as its own pages stated them on 7 November 2026."
+description: "How to move from Andaman7 to LabFlow, what comes across and what does not, with Andaman7's prices and features as its own pages stated them on 20 December 2026."
 keywords:
   - Andaman7 alternative
   - moving from Andaman7
@@ -13,7 +13,7 @@ last_update:
 
 # Moving from Andaman7 to LabFlow
 
-A mobile app that collects a person's health data from US hospitals and laboratories for free and lets them share it with a circle of trust, choosing what, with whom, and changing their mind later. **Last checked 7 November 2026.** <a href="https://www.andaman7.com" target="_blank" rel="noopener noreferrer nofollow">Check Andaman7 yourself</a>, because a page that says something newer than this one is right.
+A mobile app that collects a person's health data from US hospitals and laboratories for free and lets them share it with a circle of trust, choosing what, with whom, and changing their mind later. **Last checked 20 December 2026.** <a href="https://www.andaman7.com" target="_blank" rel="noopener noreferrer nofollow">Check Andaman7 yourself</a>, because a page that says something newer than this one is right.
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/andaman7/). This page is about making the move.
 
@@ -43,7 +43,7 @@ Nor will LabFlow go and collect. Andaman7 gathers from US hospitals and laborato
 
 ## Andaman7's prices
 
-As its own pages stated them on 7 November 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
+As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
 | Plan | Price | What the page says | Source |
 |---|---|---|---|
@@ -64,7 +64,7 @@ As its own pages stated them on 7 November 2026, not converted between currencie
 | Access can be withdrawn later | Yes (<a href="https://www.andaman7.com/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
 | Records from more than one laboratory or clinic in one place | Yes (<a href="https://www.andaman7.com/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | In part. Every LabFlow laboratory the person used. Nothing is imported from outside LabFlow. |
 | Records kept for years, stated on the page | Not stated on the pages we checked | In part. Free keeps 12 months, then read-only. The paid plans set no cap. No number of years is promised. |
-| An Android app | In part (<a href="https://www.andaman7.com/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
+| An Android app | Yes (<a href="https://www.andaman7.com/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
 | Works in a browser | Not stated on the pages we checked | Yes |
 
 

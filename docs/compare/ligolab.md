@@ -1,7 +1,7 @@
 ---
 slug: /compare/ligolab
 title: Moving from LigoLab to LabFlow
-description: "How to move from LigoLab to LabFlow, what comes across and what does not, with LigoLab's prices and features as its own pages stated them on 7 November 2026."
+description: "How to move from LigoLab to LabFlow, what comes across and what does not, with LigoLab's prices and features as its own pages stated them on 20 December 2026."
 keywords:
   - LigoLab alternative
   - moving from LigoLab
@@ -13,7 +13,7 @@ last_update:
 
 # Moving from LigoLab to LabFlow
 
-An LIS and revenue-cycle platform sold in four tiers to pathology, molecular and reference laboratories, with no price on the page. **Last checked 7 November 2026.** <a href="https://www.ligolab.com" target="_blank" rel="noopener noreferrer nofollow">Check LigoLab yourself</a>, because a page that says something newer than this one is right.
+An LIS and revenue-cycle platform sold in four tiers to pathology, molecular and reference laboratories, with no price on the page. **Last checked 20 December 2026.** <a href="https://www.ligolab.com" target="_blank" rel="noopener noreferrer nofollow">Check LigoLab yourself</a>, because a page that says something newer than this one is right.
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/ligolab/). This page is about making the move.
 
@@ -41,7 +41,7 @@ Then look at what you run. Pathology cases built from blocks and slides have no 
 
 ## LigoLab's prices
 
-As its own pages stated them on 7 November 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
+As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
 | Plan | Price | What the page says | Source |
 |---|---|---|---|

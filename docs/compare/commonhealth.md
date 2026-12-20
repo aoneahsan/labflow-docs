@@ -1,7 +1,7 @@
 ---
 slug: /compare/commonhealth
 title: Moving from CommonHealth to LabFlow
-description: "How to move from CommonHealth to LabFlow, what comes across and what does not, with CommonHealth's prices and features as its own pages stated them on 7 November 2026."
+description: "How to move from CommonHealth to LabFlow, what comes across and what does not, with CommonHealth's prices and features as its own pages stated them on 20 December 2026."
 keywords:
   - CommonHealth alternative
   - moving from CommonHealth
@@ -13,7 +13,7 @@ last_update:
 
 # Moving from CommonHealth to LabFlow
 
-A public-service app from The Commons Project that collects a person's health data from several providers, stores it only on the device and shares it with the services the person trusts. **Last checked 7 November 2026.** <a href="https://www.commonhealth.org" target="_blank" rel="noopener noreferrer nofollow">Check CommonHealth yourself</a>, because a page that says something newer than this one is right.
+A public-service app from The Commons Project that collects a person's health data from several providers, stores it only on the device and shares it with the services the person trusts. **Last checked 20 December 2026.** <a href="https://www.commonhealth.org" target="_blank" rel="noopener noreferrer nofollow">Check CommonHealth yourself</a>, because a page that says something newer than this one is right.
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/commonhealth/). This page is about making the move.
 
@@ -39,7 +39,7 @@ What changes is where the new results live. A laboratory that uses LabFlow keeps
 
 ## CommonHealth's prices
 
-As its own pages stated them on 7 November 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
+As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
 | Plan | Price | What the page says | Source |
 |---|---|---|---|

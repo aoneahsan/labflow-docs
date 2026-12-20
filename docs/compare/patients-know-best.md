@@ -1,7 +1,7 @@
 ---
 slug: /compare/patients-know-best
 title: Moving from Patients Know Best to LabFlow
-description: "How to move from Patients Know Best to LabFlow, what comes across and what does not, with Patients Know Best's prices and features as its own pages stated them on 7 November 2026."
+description: "How to move from Patients Know Best to LabFlow, what comes across and what does not, with Patients Know Best's prices and features as its own pages stated them on 20 December 2026."
 keywords:
   - Patients Know Best alternative
   - moving from Patients Know Best
@@ -13,7 +13,7 @@ last_update:
 
 # Moving from Patients Know Best to LabFlow
 
-A UK patient-held record, free to the person and paid for by organisations, available on the web, on mobile and inside the NHS App, where the person chooses who to share with. **Last checked 7 November 2026.** <a href="https://patientsknowbest.com" target="_blank" rel="noopener noreferrer nofollow">Check Patients Know Best yourself</a>, because a page that says something newer than this one is right.
+A UK patient-held record, free to the person and paid for by organisations, available on the web, on mobile and inside the NHS App, where the person chooses who to share with. **Last checked 20 December 2026.** <a href="https://patientsknowbest.com" target="_blank" rel="noopener noreferrer nofollow">Check Patients Know Best yourself</a>, because a page that says something newer than this one is right.
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/patients-know-best/). This page is about making the move.
 
@@ -39,7 +39,7 @@ LabFlow enters the picture when you pay a private laboratory yourself. Ask that 
 
 ## Patients Know Best's prices
 
-As its own pages stated them on 7 November 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
+As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
 | Plan | Price | What the page says | Source |
 |---|---|---|---|

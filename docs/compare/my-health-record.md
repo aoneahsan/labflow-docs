@@ -1,7 +1,7 @@
 ---
 slug: /compare/my-health-record
 title: Moving from My Health Record to LabFlow
-description: "How to move from My Health Record to LabFlow, what comes across and what does not, with My Health Record's prices and features as its own pages stated them on 7 November 2026."
+description: "How to move from My Health Record to LabFlow, what comes across and what does not, with My Health Record's prices and features as its own pages stated them on 20 December 2026."
 keywords:
   - My Health Record alternative
   - moving from My Health Record
@@ -13,7 +13,7 @@ last_update:
 
 # Moving from My Health Record to LabFlow
 
-Australia's national record, signed into through myGov, holding pathology and imaging reports with the person deciding what is stored and who may access it. **Last checked 7 November 2026.** <a href="https://www.digitalhealth.gov.au/initiatives-and-programs/my-health-record" target="_blank" rel="noopener noreferrer nofollow">Check My Health Record yourself</a>, because a page that says something newer than this one is right.
+Australia's national record, signed into through myGov, holding pathology and imaging reports with the person deciding what is stored and who may access it. **Last checked 20 December 2026.** <a href="https://www.digitalhealth.gov.au/initiatives-and-programs/my-health-record" target="_blank" rel="noopener noreferrer nofollow">Check My Health Record yourself</a>, because a page that says something newer than this one is right.
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/my-health-record/). This page is about making the move.
 
@@ -43,7 +43,7 @@ For you the practical difference is the number of places to look. New results fr
 
 ## My Health Record's prices
 
-As its own pages stated them on 7 November 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
+As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
 | Plan | Price | What the page says | Source |
 |---|---|---|---|

@@ -1,7 +1,7 @@
 ---
 slug: /compare/openelis-global
 title: Moving from OpenELIS Global to LabFlow
-description: "How to move from OpenELIS Global to LabFlow, what comes across and what does not, with OpenELIS Global's prices and features as its own pages stated them on 7 November 2026."
+description: "How to move from OpenELIS Global to LabFlow, what comes across and what does not, with OpenELIS Global's prices and features as its own pages stated them on 20 December 2026."
 keywords:
   - OpenELIS Global alternative
   - moving from OpenELIS Global
@@ -13,7 +13,7 @@ last_update:
 
 # Moving from OpenELIS Global to LabFlow
 
-An open-source, FHIR-native laboratory information system under the Mozilla Public License, deployed by ministries and implementers from single facilities to national networks. **Last checked 7 November 2026.** <a href="https://openelis-global.org" target="_blank" rel="noopener noreferrer nofollow">Check OpenELIS Global yourself</a>, because a page that says something newer than this one is right.
+An open-source, FHIR-native laboratory information system under the Mozilla Public License, deployed by ministries and implementers from single facilities to national networks. **Last checked 20 December 2026.** <a href="https://openelis-global.org" target="_blank" rel="noopener noreferrer nofollow">Check OpenELIS Global yourself</a>, because a page that says something newer than this one is right.
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/openelis-global/). This page is about making the move.
 
@@ -45,7 +45,7 @@ A private laboratory running it by itself has an easier time. Take a backup, kee
 
 ## OpenELIS Global's prices
 
-As its own pages stated them on 7 November 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
+As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
 | Plan | Price | What the page says | Source |
 |---|---|---|---|
