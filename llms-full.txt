@@ -851,7 +851,7 @@ Sentry, Amplitude, Clarity, Google Analytics and push are each gated on their ow
 How one laboratory is kept from reading another's rows is the subject of tenancy and row-level security . Where each part is served from is on hosting and publishing , and what changed is in the changelog .
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -904,7 +904,7 @@ A withdrawn membership, a rejected specimen, a retired test, a merged patient re
 You can watch these rules at work on a specimen's custody trail and in an amended result .
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -949,7 +949,7 @@ Policies, grants and row-level-security status are verified against the database
 For the people side of the same rules, see roles, release rights and removing access . The wider picture is the architecture overview .
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -1009,7 +1009,7 @@ Application: https://labflow.aoneahsan.com
 Every page here is listed in the sitemap , every post is listed on the blog , and the feed has the newest. A laboratory that wants its own branded copy should read what a white-label licence delivers and how one is set up .
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -1068,7 +1068,7 @@ The rebuilt LabFlow has been the live application at labflow.aoneahsan.com since
 What is still missing is kept on status and limits . Changes to the API and webhooks have their own changelog . New posts also reach the site feed , and older ones are on the blog .
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -2827,7 +2827,7 @@ Search is Pagefind , indexing the emitted static HTML in a post-build step. It r
 The site is configured to fail the build on a broken internal link , which is why a link here either resolves or the site does not ship. A page whose target was deleted is a build error, not a 404 discovered by a reader.
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -2868,7 +2868,7 @@ Calendar feeds | 2 | 10 | 20 | 20 |
 A patient account always uses the Free row. A member of staff uses the highest plan among their laboratories.
 
 Edit this page
-Last updated on Nov 20, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -2909,7 +2909,7 @@ Lists return 20 rows a page , 50 at most . When more follow, meta.next_cursor is
 cursor . Limits and errors are on Access keys .
 
 Edit this page
-Last updated on Nov 20, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -2965,7 +2965,7 @@ headers say where you stand; past a limit the API answers 429 with Retry-After .
 Program against code . Quote correlation_id if you write to us about a request.
 
 Edit this page
-Last updated on Nov 20, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -2984,7 +2984,7 @@ The address carries its own lf_cal_ token, which reads only that feed: treat it 
 once.
 
 Edit this page
-Last updated on Nov 20, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3002,7 +3002,7 @@ catalogue, never anything that identifies a patient.
 - Recovery codes and remembered browsers for two-factor.
 
 Edit this page
-Last updated on Nov 20, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3057,7 +3057,7 @@ as an access key . With two-factor on you enter a code first.
 Remove under Connected apps cuts the assistant off at once, even mid-conversation.
 
 Edit this page
-Last updated on Nov 20, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3092,7 +3092,7 @@ Contact your laboratory's support or LabFlow support. After two independent chec
 quotes a support reference, and LabFlow emails you.
 
 Edit this page
-Last updated on Nov 20, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3142,7 +3142,7 @@ hours, 10 hours and 10 hours. An address is turned off only by 410 Gone or after
 email when that happens. Send again , the delivery log and Pause are on the address's row.
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3178,7 +3178,7 @@ Links to labflow.aoneahsan.com open in the app on a build from Google Play once 
 Related: Quick start · Finding your way around
 
 Edit this page
-Last updated on Dec 2, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3238,7 +3238,7 @@ New colleagues can take a tour of each page the first time they sign in. A labor
 Next: Finding your way around →
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3287,7 +3287,7 @@ Patient search is the deliberate exception: the search box writes what you typed
 If you would rather be shown than told, take a page tour . When you know your way, the user guide has a page for every area, and laboratory-wide choices are in settings .
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3352,7 +3352,7 @@ While maintenance mode is on, everybody except platform administrators sees the 
 Next: Create or join a laboratory →
 
 Edit this page
-Last updated on Dec 2, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3399,7 +3399,7 @@ How LabFlow works is a public page, reachable signed out, in six steps, each wit
 The menu a tour points at is explained in finding your way around , and the first account in quick start .
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3473,7 +3473,7 @@ Independent clinical laboratories and reference laboratories that want patients,
 Next: Quick start →
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3518,7 +3518,7 @@ See result review and release for the statuses that are in use.
 What has been finished is dated in the changelog . If you are weighing LabFlow against a system you already have, the moving guides name what would be left behind.
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3557,7 +3557,7 @@ A specimen that was rejected cannot be scanned back onto a bench as though nothi
 Next: Labels and barcodes →
 
 Edit this page
-Last updated on Oct 26, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3610,7 +3610,7 @@ Research registers, population counts and telemedicine bookings have their own p
 Related: Dashboard · Laboratory analytics in My lab
 
 Edit this page
-Last updated on Oct 26, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3671,7 +3671,7 @@ transaction, so exactly one of them gets it and the other is told immediately an
 one. Validating in the browser is courtesy; it is never the thing that prevents a double booking.
 
 Edit this page
-Last updated on Sep 5, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3744,7 +3744,7 @@ take for a perfect month rather than an empty one.
 An invoice starts from an order , and a patient sees theirs in the portal . Takings over time are in reports and analytics .
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3791,7 +3791,7 @@ Only records they are clinically involved in: orders placed by them or their pra
 Related: Result review and release · Patient portal
 
 Edit this page
-Last updated on Oct 26, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3845,7 +3845,7 @@ A green tick over content nobody approved is worse than no tick at all.
 The audit trail here is a reading of the rules set out in records and trails . Who holds which role today is on users and access .
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3886,7 +3886,7 @@ New ones appear the moment they are flagged, and they escalate whether or not th
 For figures over a longer stretch than today, open reports and analytics . A count that looks wrong is usually a queue, so start with the release queue or specimens in transit .
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -3958,7 +3958,7 @@ Modelling it as an ordinary rule would put a patient-safety control behind a pau
 builder screen.
 
 Edit this page
-Last updated on Oct 9, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -4063,7 +4063,7 @@ would leave nobody able to say what was decided.
 Most of these records begin as a home visit , and the side they are compared with is the specimen record . Questions you want answered every time are better asked with a form .
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -4120,7 +4120,7 @@ The browser reads forms and never writes them. Both write paths are server-side 
 A form is usually filled in beside a patient record at the front desk. What a collector's device records at the doorstep is different: it is compared with the laboratory's record under field captures .
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -4196,7 +4196,7 @@ work at the end of a shift because nobody could tell whether the last three stop
 What the phlebotomist records on the phone is described in field captures , and the app itself on the Android page . The tube then joins the others at accessioning .
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -4242,7 +4242,7 @@ If you are choosing between the two file formats, HL7 v2 and FHIR R4 side by sid
 Related: Orders · Stock and equipment
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -4297,7 +4297,7 @@ produced on an instrument that is out of service are not releasable.
 An analyser on this register is the one a control run is recorded against and the one a test names in the catalogue .
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -4340,7 +4340,7 @@ Stretched out of ratio | The bar-to-space ratio is the encoding; distorting it d
 Labels are printed for a tube that has been through accessioning and carry the number its specimen record keeps for good.
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -4406,7 +4406,7 @@ A request asks a laboratory "whether it can take this work" — it is not a book
 Related: Users and access · Referral programme
 
 Edit this page
-Last updated on Oct 26, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -4453,7 +4453,7 @@ The order list filters by status, priority and free text, and every filter is he
 After an order is placed, the tube gets its own record: how a specimen is collected, moved and rejected . If somebody goes to the patient instead, start from booking a home visit . What the order costs is under invoices and payments .
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -4522,7 +4522,7 @@ Nothing is deleted. A withdrawn membership, a rejected specimen, a retired test,
 New to the subject? Start with what a LIMS is . All pages are also on the sitemap , where you can search them.
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -4568,7 +4568,7 @@ Changing an override never rewrites a result that already exists. The then-and-n
 The range chosen here is what a technician sees during result entry , and it is stored with the result when a reviewer releases it .
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -4633,7 +4633,7 @@ A laboratory may ask for feedback through a link to /feedback/:token . That page
 Related: Email notifications · Clinician portal
 
 Edit this page
-Last updated on Oct 26, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -4692,7 +4692,7 @@ The merge note is kept on both records permanently , and the guidance in the for
 With the record in place, the next page is ordering a test for that patient . Intake questions are set up under forms your laboratory designs , and the patient's own view is the patient portal .
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -4768,7 +4768,7 @@ Three tabs — Activity, Laboratory billing and Telemetry — filtered by a peri
 Related: Listing a laboratory · Compliance and audit
 
 Edit this page
-Last updated on Oct 26, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -4812,7 +4812,7 @@ A reviewer on the LabFlow team opens the document server-side, and the opening i
 Your role is not set here. A manager gives it to you in users and access , and which messages you receive depends on it.
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -4861,7 +4861,7 @@ counts and a mean. Comments are read, never scored.
 A failed run is felt on two other pages: result review and release , where results wait, and the equipment register , where a faulty analyser is taken out of service. For the rules themselves, read the Westgard rules explained .
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -4912,7 +4912,7 @@ Cap on plan months per rolling year | Blank means no cap, the default. Over the 
 A change applies to the next confirmed referral. Nothing already awarded is rewritten.
 
 Edit this page
-Last updated on Oct 26, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -4967,7 +4967,7 @@ A sample kept for a study starts out as an ordinary specimen taken from a regist
 Related: Reports and analytics · Compliance and audit
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -5012,7 +5012,7 @@ Before typing a value, check the test's unit and precision and the range it will
 Next: Result review and release →
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -5080,7 +5080,7 @@ Two further values, preliminary and validated , exist in the vocabulary and are 
 Two pages sit behind this one: entering a result at the bench , which comes before it, and quality control , which can stop it. Who may release which department is decided in users and access .
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -5124,7 +5124,7 @@ Integrations lists the partner systems this workspace exchanges files with and t
 Changes made here affect what people see elsewhere: the public listing , the email notices that go out, and the departments a person can be given in users and access .
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -5179,7 +5179,7 @@ The trail on this page is also what chain-of-custody records describes from the 
 Next: Accessioning and the bench →
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -5230,7 +5230,7 @@ A retired test is not editable. Its definition has to keep meaning what it meant
 Tests sold together are grouped under panels and reference ranges . The price a test is invoiced at is a billing matter, and the analyser it runs on is kept in the equipment register .
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -5273,7 +5273,7 @@ A scan is attached to a patient (by medical record number) or an order (by the a
 The page itself stores nothing. The scan is attached through the record that owns it, which is where the retention rule and the audit entry live. A scanner that filed documents on its own would create records nobody could later account for.
 
 Edit this page
-Last updated on Sep 1, 2026
+Last updated on Dec 21, 2026
 
 ---
 
@@ -5346,7 +5346,7 @@ The Activity tab also lists the results the person entered, checked, released or
 Each person keeps their own name, photo and identity document on their profile , and the laboratory-wide switches are in settings .
 
 Edit this page
-Last updated on Dec 19, 2026
+Last updated on Dec 21, 2026
 
 ---
 
