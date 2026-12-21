@@ -46,6 +46,7 @@ A specimen can be ordered, collected, accessioned, labelled, benched, entered, r
 | [Quality control](./quality-control.md) | `/quality-control`, `/quality-control/materials`, the four `/quality/*` tools |
 | [Compliance, audit trail and signatures](./compliance-and-audit.md) | `/compliance/*`, `/audit-trail`, `/signatures` |
 | [Documents, the SOP library and workflow](./documents-and-workflow.md) | `/files`, `/knowledgebase`, `/workflow` |
+| [AI help for staff](./ai-help.md) | the Help menu, `/knowledgebase` |
 | [Appointments and the calendar](./appointments-and-calendar.md) | `/appointments`, `/calendar` |
 | [Home collection](./home-collection.md) | `/home-collection` and its routes and mobile capture |
 | [Field captures](./field-captures.md) | `/samples/field-captures` |

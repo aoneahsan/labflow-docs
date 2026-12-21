@@ -8,8 +8,6 @@ import type {SidebarsConfig} from '@docusaurus/plugin-content-docs';
  * exactly one place — `roadmap` (Status and limits) — and never as a feature
  * page. Adding a page for an unbuilt module is the failure this comment exists
  * to prevent.
- *
- * There is no API sidebar: LabFlow exposes no public or REST API.
  */
 const sidebars: SidebarsConfig = {
   tutorialSidebar: [
@@ -52,6 +50,7 @@ const sidebars: SidebarsConfig = {
         'user-guide/quality-control',
         'user-guide/compliance-and-audit',
         'user-guide/documents-and-workflow',
+        'user-guide/ai-help',
         'user-guide/appointments-and-calendar',
         'user-guide/home-collection',
         'user-guide/field-captures',

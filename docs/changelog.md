@@ -26,7 +26,7 @@ image: /img/labflow-social-card.png
 
 ## 14 October 2026 — staff AI help
 
-- Staff can ask about using LabFlow and draft standard operating procedures from typed notes or speech captured with Speak. This does not process patient records.
+- Staff can ask about using LabFlow and draft standard operating procedures from typed notes or speech captured with Speak. This does not process patient records. See [AI help for staff](./user-guide/ai-help.md).
 
 ## 10 October 2026 — card payments
 

@@ -17,7 +17,7 @@ LabFlow carries two guides of its own. A **page tour** explains the page you are
 
 ## Page tours
 
-Eight pages have a tour: the home page, the dashboard, Patients, Orders, Specimens, Results, Settings and Pricing.
+Ten pages have a tour: the home page, the dashboard, Patients, Orders, Specimens, Results, Result review, Settings, Pricing and [Get LabFlow](https://labflow.aoneahsan.com/apps/).
 
 - **The button.** *Take a tour of this page* sits directly before the theme control in the top bar, in the same place on every one of those pages.
 - **The hint.** The first time you open a toured page, a quiet hint says *New here? Take a quick tour of this page.* with **Show me** and **Dismiss**. It appears once for each page — once on this device, and once for your account, so a second device does not ask again.

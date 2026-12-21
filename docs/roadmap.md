@@ -20,7 +20,7 @@ image: /img/labflow-social-card.png
 
 | Area | Where it stands |
 |---|---|
-| **The Android app** | On [Google Play](https://play.google.com/store/apps/details?id=com.aoneahsan.labflow). The next version, 2.8.0, is built and waits for its release. See [The Android app](./getting-started/android-app.md) |
+| **The Android app** | On [Google Play](https://play.google.com/store/apps/details?id=com.aoneahsan.labflow). Each new version is released there after the website has it. See [The Android app](./getting-started/android-app.md) |
 | **Card payments** | On. A laboratory's owner pays for Single laboratory or Multi-site by card on the website, under Settings → Plan & billing; see [settings](./user-guide/settings.md) |
 | **API, MCP and webhooks** | Shipped with access keys, an OpenAPI document and scoped reads. See the [developer guide](./developers/index.md) for what each connection can reach |
 
@@ -30,6 +30,7 @@ Some of these are named because an earlier version of this site claimed them. No
 
 | Claim | Status |
 |---|---|
+| AI that reads patient records | **Not built.** The [AI help](./user-guide/ai-help.md) works on procedures and on questions about LabFlow, and is never given a patient, order, specimen or result |
 | A live HL7, ASTM or FHIR interface to analysers, an EMR or a hospital system | **Not built.** HL7 v2 and FHIR R4 are [exported and imported as files](./user-guide/interoperability.md); nothing is sent or received automatically |
 | Validated EMR vendor mappings (Epic, Cerner, and others) | **Not built, and never validated** against any EMR vendor |
 | An iOS application | **Not built, and not planned** |
