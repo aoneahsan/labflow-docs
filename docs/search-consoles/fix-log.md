@@ -20,6 +20,8 @@ need the live site.
 | AEO-08 | `og:site_name` "LabFlow Documentation" | "LabFlow Docs", also in the WebSite node | the gate |
 | SEO-19 | Navbar logo without width and height | `width: 32, height: 32` | the gate |
 | — | The finish step was not in the build | `yarn build` runs `node seo/finish.mjs build docs` before the contract | the build |
+| SEO-33 | Live home as a phone: accessibility 93. In-text links #0d9488 on white (3.7:1) and not underlined; the notice bar's Okay button 3.7:1 | Links in text take #0f766e (5.5:1) and the home's in-sentence links are underlined; the notice's links are underlined and its button is #0f766e | Lighthouse, below |
+| SEO-34 | Live home as a phone: blocking time 290-330 ms. The theme's start-up module imported Prism on every page, and the closed language menu, the More from Zaions band and the footer columns were laid out on load | `plugins/lazy-highlighter.ts` swaps the start-up module for an empty one; `src/theme/MDXComponents/Code` loads the code block, Prism and bash with a page's first code block. Closed menus skip their contents; the band and the footer columns are laid out when a reader nears them (`content-visibility`) | Local Lighthouse on the home as a phone: performance, accessibility, best practices and SEO 1, blocking time 40 ms, twice |
 
 ## labflow-docs#2: compare guides brought up to the refreshed facts · 2026-12-20
 

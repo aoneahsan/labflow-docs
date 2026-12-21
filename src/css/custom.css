@@ -35,6 +35,11 @@
   --ifm-table-stripe-background: #f8fafc;
 
   --docusaurus-highlighted-code-line-bg: rgba(13, 148, 136, 0.1);
+
+  /* Links in text a shade darker than the brand teal: #0d9488 on white is 3.7:1, under the 4.5:1 body text needs.
+     #0f766e is 5.5:1. Buttons and the navbar keep the brand teal (SEO-33, 2026-12-21). */
+  --ifm-link-color: #0f766e;
+  --ifm-link-hover-color: #115e59;
 }
 
 /* `html` is needed: the minifier can move this block above `:root`, and at equal weight the light values then win
@@ -152,4 +157,29 @@ html[data-theme='dark'] {
 }
 .footer__copyright a {
   color: #67e8f9;
+}
+
+/* What the first screen does not show waits (SEO-34, 2026-12-21). A closed menu keeps its contents (ten language
+   names, the Get LabFlow list) out of layout until it opens and still fades shut; the footer's link columns are laid
+   out when a reader nears them. */
+.dropdown__menu {
+  content-visibility: hidden;
+  transition-property: opacity, transform, visibility, content-visibility;
+  transition-behavior: allow-discrete;
+}
+
+.dropdown--hoverable:hover .dropdown__menu,
+.dropdown--show .dropdown__menu {
+  content-visibility: visible;
+}
+
+.footer__links {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 1500px;
+}
+
+@media (min-width: 997px) {
+  .footer__links {
+    contain-intrinsic-size: auto 380px;
+  }
 }

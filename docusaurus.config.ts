@@ -3,6 +3,7 @@ import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import sitePages, {withLastmod} from './plugins/site-pages';
 import {withLocaleAlternates} from './plugins/sitemap-locales';
+import lazyHighlighter from './plugins/lazy-highlighter';
 
 /** The docs' ten languages, English (the default) first; the sitemap lists every page in each. */
 const LOCALES = ['en', 'zh-Hans', 'hi', 'es', 'ar', 'fr', 'pt-BR', 'ru', 'ja', 'ur'] as const;
@@ -218,6 +219,7 @@ const config: Config = {
     // React 19).
     ['docusaurus-plugin-pagefind', {}],
     // `/sitemap` and `/feed` for people, `/feed.xml` for feed readers (kit TASK-032).
+    lazyHighlighter,
     sitePages({blogPath: '/blog'}),
     // The old tag pages' addresses (`plugins/blog-topics.ts`).
     seoRedirects,
@@ -329,7 +331,7 @@ const config: Config = {
     prism: {
       theme: prismThemes.github,
       darkTheme: prismThemes.dracula,
-      additionalLanguages: ['bash', 'json', 'yaml', 'typescript', 'jsx', 'tsx'],
+      // Bash is added where the code block loads (src/theme/MDXComponents/Code); Prism carries the rest.
     },
     docs: {
       sidebar: {

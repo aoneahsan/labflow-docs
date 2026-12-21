@@ -8,6 +8,9 @@
   padding-block: 3rem;
   background: var(--band-ground);
   color: var(--band-ink);
+  /* Below the first screen on every page: laid out when a reader nears it, not on load (SEO-34, 2026-12-21). */
+  content-visibility: auto;
+  contain-intrinsic-size: auto 900px;
 }
 [data-theme='dark'] .band {
   --band-ground: #10262a;
