@@ -1033,7 +1033,7 @@ The rebuilt LabFlow has been the live application at labflow.aoneahsan.com since
 
 ## 14 October 2026 — staff AI help
 
-- Staff can ask about using LabFlow and draft standard operating procedures from typed notes or speech captured with Speak. This does not process patient records.
+- Staff can ask about using LabFlow and draft standard operating procedures from typed notes or speech captured with Speak. This does not process patient records. See AI help for staff .
 
 ## 10 October 2026 — card payments
 
@@ -3364,7 +3364,7 @@ LabFlow carries two guides of its own. A page tour explains the page you are on.
 
 ## Page tours
 
-Eight pages have a tour: the home page, the dashboard, Patients, Orders, Specimens, Results, Settings and Pricing.
+Ten pages have a tour: the home page, the dashboard, Patients, Orders, Specimens, Results, Result review, Settings, Pricing and Get LabFlow .
 
 - The button. Take a tour of this page sits directly before the theme control in the top bar, in the same place on every one of those pages.
 
@@ -3486,7 +3486,7 @@ Every product area planned for LabFlow is built, and the web application is live
 ## Built, not yet finished
 
 Area | Where it stands |
-The Android app | On Google Play . The next version, 2.8.0, is built and waits for its release. See The Android app |
+The Android app | On Google Play . Each new version is released there after the website has it. See The Android app |
 Card payments | On. A laboratory's owner pays for Single laboratory or Multi-site by card on the website, under Settings → Plan & billing; see settings |
 API, MCP and webhooks | Shipped with access keys, an OpenAPI document and scoped reads. See the developer guide for what each connection can reach |
 
@@ -3495,6 +3495,7 @@ API, MCP and webhooks | Shipped with access keys, an OpenAPI document and scoped
 Some of these are named because an earlier version of this site claimed them. None is true today.
 
 Claim | Status |
+AI that reads patient records | Not built. The AI help works on procedures and on questions about LabFlow, and is never given a patient, order, specimen or result |
 A live HL7, ASTM or FHIR interface to analysers, an EMR or a hospital system | Not built. HL7 v2 and FHIR R4 are exported and imported as files ; nothing is sent or received automatically |
 Validated EMR vendor mappings (Epic, Cerner, and others) | Not built, and never validated against any EMR vendor |
 An iOS application | Not built, and not planned |
@@ -3555,6 +3556,63 @@ The run starts empty and the log is newest first , because a technician looks at
 A specimen that was rejected cannot be scanned back onto a bench as though nothing had happened. The refusal lives in the database, not only in the screen that asks.
 
 Next: Labels and barcodes →
+
+Edit this page
+Last updated on Dec 21, 2026
+
+---
+
+# AI help for staff
+
+Source: https://labflow-docs.aoneahsan.com/docs/user-guide/ai-help/
+
+LabFlow uses AI in two places: answering questions about LabFlow itself, and drafting your laboratory's procedures. It is never given a patient, an order, a specimen or a result. What you type or say is sent as written, so leave patient names and identifiers out of it.
+
+## Ask about LabFlow
+
+Open Help in the top bar and choose Ask about LabFlow . Type a question such as how is a corrected result reported? The answer comes from LabFlow's public help pages and names the ones it used, so you can read them yourself.
+
+When those pages do not cover the question, LabFlow says so instead of guessing, and the question is not counted.
+
+## Draft a procedure
+
+In the procedure editor, under Draft with AI , describe the procedure in a sentence or two. Rejecting haemolysed specimens on receipt is enough to start from. The draft is written into the editor and is not saved until you save it .
+
+Revise this section rewrites only the block your cursor is in.
+
+A draft is a starting point. Somebody who does the work still has to read it, correct it and take it through approval like any other version: see documents and workflow .
+
+## Speak a procedure
+
+Speak , on the knowledgebase pages, records up to two minutes. Say the steps in the order they are done. You then see what was heard and a proposed draft, and choose Open in the editor as a draft or Discard .
+
+In a browser you see two versions of your words: the browser's own and the transcription service's. The Android app shows only the second, because it does not transcribe on the phone.
+
+The recording, its transcripts and the proposed draft are deleted after 24 hours.
+
+## What each plan includes
+
+The allowance belongs to the laboratory, not to each person, and starts again each calendar month in the laboratory's time zone.
+
+Plan | Procedure drafts, revisions and Speak drafts | Answers about LabFlow |
+Free | 30 a month | 100 a month |
+Single laboratory | 150 a month | 400 a month |
+Multi-site | 600 a month | 1,500 a month |
+Platform | 2,000 a month | 5,000 a month |
+
+A request that produces nothing is not counted. At times AI is paused and the panel says when to try again; nothing you wrote is lost.
+
+## Who receives what
+
+Company | What it receives |
+Anthropic | Your request, the passage you asked to revise and the procedure's title, or your question with up to three public help pages |
+OpenAI | The same, only for laboratories on a paid plan and only when Anthropic is unavailable to LabFlow |
+Groq | The audio of a Speak recording |
+Your browser's maker | What you say while recording in a browser, under its own terms |
+
+The privacy policy carries the full list.
+
+Next: Documents and workflow →
 
 Edit this page
 Last updated on Dec 21, 2026
@@ -4492,6 +4550,7 @@ Stock and equipment | /inventory , /equipment |
 Quality control | /quality-control , /quality-control/materials , the four /quality/* tools |
 Compliance, audit trail and signatures | /compliance/* , /audit-trail , /signatures |
 Documents, the SOP library and workflow | /files , /knowledgebase , /workflow |
+AI help for staff | the Help menu, /knowledgebase |
 Appointments and the calendar | /appointments , /calendar |
 Home collection | /home-collection and its routes and mobile capture |
 Field captures | /samples/field-captures |

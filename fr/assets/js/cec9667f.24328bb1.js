@@ -1,1 +1,0 @@
-"use strict";(globalThis.webpackChunkdocs_site=globalThis.webpackChunkdocs_site||[]).push([[7932],{4815(e){e.exports=JSON.parse('{"metadata":{"permalink":"/fr/blog","page":1,"postsPerPage":10,"totalPages":1,"totalCount":3,"blogDescription":"Actualit\xe9s, notes de version et articles techniques d\xe9taill\xe9s.","blogTitle":"Blog LabFlow"}}')}}]);
