@@ -14,7 +14,7 @@
             <link>https://labflow-docs.aoneahsan.com/ja/blog/hl7-v2-vs-fhir-r4/</link>
             <guid>https://labflow-docs.aoneahsan.com/ja/blog/hl7-v2-vs-fhir-r4/</guid>
             <pubDate>Mon, 11 May 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[A side-by-side comparison of HL7 v2 (the workhorse, still dominant) and FHIR R4 (the modern standard, growing) for lab-EMR integration in 2026 — wire format, message types, transport, tooling, real-world coverage, and the migration trade-offs.]]></description>
+            <description><![CDATA[HL7 v2 and FHIR R4 side by side for lab-to-EMR integration in 2026: wire format, message types, transport, tooling, real coverage and the cost of migrating.]]></description>
             <content:encoded><![CDATA[<p><strong>Most lab-to-EMR integrations in 2026 still use HL7 v2.</strong> That sentence is mildly controversial — every industry conference, every vendor demo, every standards-body roadmap names FHIR R4 as "the modern standard". The roadmap is real; the production reality is that the majority of clinical-lab traffic still moves over HL7 v2 messages because Epic, Cerner, Meditech, Allscripts, athenahealth, and eClinicalWorks all support v2 as their primary integration mode, and the lab on the other end already speaks v2. FHIR R4 adoption is climbing meaningfully — most major EMRs now expose FHIR endpoints — but the bulk of orders and results still cross the wire as <code>ORM^O01</code> and <code>ORU^R01</code> messages. This post is the side-by-side comparison: wire format, message types, transport, tooling, real-world coverage, and the migration trade-offs every lab eventually faces.</p>
 <!-- -->
 <hr>
@@ -108,14 +108,14 @@ This is a domain primer, not a product page. <strong>LabFlow has no live HL7 or 
 </ul>
 <hr>
 <p><strong>About LabFlow</strong>: written by the LabFlow team. Contact the team at <code>aoneahsan@gmail.com</code> — see <a class="" href="https://labflow-docs.aoneahsan.com/ja/docs/author/">About LabFlow</a>.</p>
-<p>New to laboratory systems? <a class="" href="https://labflow-docs.aoneahsan.com/ja/blog/what-is-a-lims/">What a LIMS is</a> covers the words used here, and <a class="" href="https://labflow-docs.aoneahsan.com/ja/blog/archive/">the archive</a> has the other posts.</p>]]></content:encoded>
+<p>New to laboratory systems? <a class="" href="https://labflow-docs.aoneahsan.com/ja/blog/what-is-a-lims/">What a LIMS is</a> covers the words used here, and <a class="" href="https://labflow-docs.aoneahsan.com/ja/blog/">the blog</a> lists the other posts.</p>]]></content:encoded>
         </item>
         <item>
             <title><![CDATA[Westgard rules for clinical QC, explained]]></title>
             <link>https://labflow-docs.aoneahsan.com/ja/blog/westgard-rules-explained/</link>
             <guid>https://labflow-docs.aoneahsan.com/ja/blog/westgard-rules-explained/</guid>
             <pubDate>Mon, 11 May 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[A working reference to the six base Westgard rules (1-2s, 1-3s, 2-2s, R-4s, 4-1s, 10-x) — what each rule detects, how to combine them into multi-rule sets, why 1-2s is a warning and not a rejection, and how to read a Levey-Jennings chart.]]></description>
+            <description><![CDATA[The six base Westgard rules, 1-2s to 10-x: what each detects, how to combine them, why 1-2s warns rather than rejects, and reading a Levey-Jennings chart.]]></description>
             <content:encoded><![CDATA[<p><strong>Westgard rules are the statistical patterns a clinical laboratory uses to decide whether a quality-control (QC) run is in-control or out-of-control.</strong> First published by James Westgard in <em>Clinical Chemistry</em> in 1981, the six base rules — <code>1-2s</code>, <code>1-3s</code>, <code>2-2s</code>, <code>R-4s</code>, <code>4-1s</code>, <code>10-x</code> — combine into multi-rule sets that catch both random and systematic analytical errors with a low false-rejection rate. This post is a working reference: the precise trigger condition for each rule, the clinical interpretation, why <code>1-2s</code> is a warning rather than a rejection, the canonical multi-rule set, and how to read a Levey-Jennings chart that visualises everything together. This post is a standalone primer for anyone who needs the rules, independent of any product.</p>
 <p>:::note This is a primer
 This post explains the Westgard rules in general. How LabFlow applies them — a violation blocks release of the run's patient results — is on <a class="" href="https://labflow-docs.aoneahsan.com/ja/docs/user-guide/quality-control/">quality control</a>.
@@ -233,7 +233,7 @@ This post explains the Westgard rules in general. How LabFlow applies them — a
             <link>https://labflow-docs.aoneahsan.com/ja/blog/what-is-a-lims/</link>
             <guid>https://labflow-docs.aoneahsan.com/ja/blog/what-is-a-lims/</guid>
             <pubDate>Mon, 11 May 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[A clear, definitional primer on Laboratory Information Management Systems (LIMS) — what they do, what they don't, how they differ from LIS and EMR, and what the modern multi-tenant cloud-LIMS landscape looks like in 2026.]]></description>
+            <description><![CDATA[What a laboratory information management system does and does not do, how a LIMS differs from an LIS and an EMR, and what cloud LIMS looks like in 2026.]]></description>
             <content:encoded><![CDATA[<p><strong>A Laboratory Information Management System (LIMS) is the operational software a laboratory uses to manage samples, run tests, validate results, generate patient reports, bill for the work, and prove to regulators that every step happened correctly.</strong> It is the system of record for a lab's day-to-day operations — from the moment a patient walks in (or a sample arrives by courier) to the moment the result is released and the invoice is paid. A LIMS is not a clinical decision-support tool, not a generic ERP, and not the same thing as an Electronic Medical Record (EMR) — though it integrates with all three. This post is the definitional primer: what a LIMS actually does, the terms-of-art that distinguish it from adjacent systems, and the modern cloud-multi-tenant patterns that have become the 2026 default.</p>
 <!-- -->
 <hr>
@@ -308,7 +308,7 @@ This post explains the Westgard rules in general. How LabFlow applies them — a
 <p>LabFlow is one example of a multi-tenant cloud LIMS, and it is partly built: its documentation states which areas exist and which do not. Other vendors will document their offerings differently; the buyer's checklist above is vendor-neutral.</p>
 <hr>
 <p><strong>About LabFlow</strong>: written by the LabFlow team. Contact the team at <code>aoneahsan@gmail.com</code> — see <a class="" href="https://labflow-docs.aoneahsan.com/ja/docs/author/">About LabFlow</a>.</p>
-<p>Read next: <a class="" href="https://labflow-docs.aoneahsan.com/ja/blog/hl7-v2-vs-fhir-r4/">HL7 v2 and FHIR R4 compared</a> for getting results in and out, or <a class="" href="https://labflow-docs.aoneahsan.com/ja/blog/westgard-rules-explained/">the Westgard rules</a> for deciding whether a run can be trusted. Earlier posts are in the <a class="" href="https://labflow-docs.aoneahsan.com/ja/blog/archive/">archive</a>.</p>]]></content:encoded>
+<p>Read next: <a class="" href="https://labflow-docs.aoneahsan.com/ja/blog/hl7-v2-vs-fhir-r4/">HL7 v2 and FHIR R4 compared</a> for getting results in and out, or <a class="" href="https://labflow-docs.aoneahsan.com/ja/blog/westgard-rules-explained/">the Westgard rules</a> for deciding whether a run can be trusted. Every post is listed on <a class="" href="https://labflow-docs.aoneahsan.com/ja/blog/">the blog</a>.</p>]]></content:encoded>
         </item>
     </channel>
 </rss>
