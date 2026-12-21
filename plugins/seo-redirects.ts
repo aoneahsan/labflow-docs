@@ -5,7 +5,7 @@
 import {mkdir, writeFile} from 'node:fs/promises';
 import path from 'node:path';
 import type {LoadContext, Plugin} from '@docusaurus/types';
-import {REDIRECTS} from './blog-topics';
+import {REDIRECTS} from './blog-topics.ts';
 
 export default function seoRedirects(context: LoadContext): Plugin {
   return {

@@ -1,4 +1,4 @@
-import {platformHref} from './platforms';
+import {platformHref} from './platforms.ts';
 
 /** The words of the documentation's front page, kept apart from its markup so the FAQ's JSON-LD and text are one source. */
 const APP = platformHref('web');

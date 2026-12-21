@@ -1,4 +1,4 @@
-import {platformHref} from './platforms';
+import {platformHref} from './platforms.ts';
 
 /**
  * Who makes LabFlow and what LabFlow is, as one JSON-LD graph on every page. The ids are the ones the product's own

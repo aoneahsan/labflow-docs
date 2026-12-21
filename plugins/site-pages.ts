@@ -18,9 +18,9 @@ import { setTimeout as delay } from 'node:timers/promises';
 import type { BlogContent } from '@docusaurus/plugin-content-blog';
 import type { LoadedContent as DocsContent } from '@docusaurus/plugin-content-docs';
 import type { AllContent, LoadContext, Plugin, PluginModule } from '@docusaurus/types';
-import { topicsOf } from './blog-topics';
-import { ECOSYSTEM_LASTMOD } from '../src/data/products';
-import { APPS_LASTMOD } from '../src/data/platforms';
+import { topicsOf } from './blog-topics.ts';
+import { ECOSYSTEM_LASTMOD } from '../src/data/products.ts';
+import { APPS_LASTMOD } from '../src/data/platforms.ts';
 
 /**
  * Docusaurus writes every route module's path into the client bundle, so the absolute path createData returns

@@ -1,16 +1,16 @@
 import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
-import sitePages, {withLastmod} from './plugins/site-pages';
-import {withLocaleAlternates} from './plugins/sitemap-locales';
-import lazyHighlighter from './plugins/lazy-highlighter';
+import sitePages, {withLastmod} from './plugins/site-pages.ts';
+import {withLocaleAlternates} from './plugins/sitemap-locales.ts';
+import lazyHighlighter from './plugins/lazy-highlighter.ts';
 
 /** The docs' ten languages, English (the default) first; the sitemap lists every page in each. */
 const LOCALES = ['en', 'zh-Hans', 'hi', 'es', 'ar', 'fr', 'pt-BR', 'ru', 'ja', 'ur'] as const;
-import {REDIRECTS} from './plugins/blog-topics';
-import seoRedirects from './plugins/seo-redirects';
-import {OTHER_PLATFORMS, platformHref} from './src/data/platforms';
-import {PROJECT_PAGE, publisherGraph} from './src/data/publisher';
+import {REDIRECTS} from './plugins/blog-topics.ts';
+import seoRedirects from './plugins/seo-redirects.ts';
+import {OTHER_PLATFORMS, platformHref} from './src/data/platforms.ts';
+import {PROJECT_PAGE, publisherGraph} from './src/data/publisher.ts';
 
 // This runs in Node.js — don't use client-side code (browser APIs, JSX) here.
 
