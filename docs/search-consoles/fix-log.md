@@ -5,7 +5,7 @@ is not published on the site.
 
 ## projects-finalization-record#4: both search gates on the docs · 2026-12-21
 
-Status: built and checked locally; deploy and live proof below.
+Status: live since 2026-12-21, commits `ef12983` and `4d02a7a`, gh-pages `e0650f33`. Live audit (500 of 920 pages, Lighthouse as a phone): GATE SEO PASS, GATE AEO PASS; 10 and 3 checks wait on the consoles. Rendered at 1440 and 390 with no shift, overflow or errors. IndexNow 920 addresses, 200.
 
 Build audit before (20 December): SEO 14 open, AEO 5 open. After (build, 500 of 920 pages): SEO 0 open, AEO 0 open; six checks
 need the live site.
@@ -84,3 +84,10 @@ curl -sI https://labflow-docs.aoneahsan.com/docs/user-guide/specimens | grep -iE
 curl -s https://labflow-docs.aoneahsan.com/docs/compare/labware/ | grep -oE 'https://(aoneahsan.com/#person|zaions.com/#organization)' | sort -u
 curl -s https://labflow-docs.aoneahsan.com/ecosystem/ | grep -o 'Visit [A-Z]' | wc -l
 ```
+
+### 2026-12-21 · seo-submit · docs
+
+- IndexNow: 920 addresses, 200
+- Google sitemap: sc-domain:aoneahsan.com, 204
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
