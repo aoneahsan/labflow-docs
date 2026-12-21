@@ -1,8 +1,9 @@
 ---
 sidebar_position: 2
 slug: /developers/authentication/
-title: "Access keys"
-description: "Make a read-only LabFlow access key, see it again within ten minutes of signing in, and stay inside the rate limits; staff keys only reach the areas their role opens."
+sidebar_label: "Access keys"
+title: "Access keys for the LabFlow API"
+description: "Make a read-only LabFlow access key, see it again within ten minutes of signing in, and stay in the rate limits. Staff keys reach only what their role opens."
 keywords:
   - labflow api
   - laboratory api

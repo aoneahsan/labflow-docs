@@ -1,9 +1,9 @@
 ---
 sidebar_position: 99
 slug: /author
-sidebar_label: About LabFlow
-title: About LabFlow
-description: Who makes LabFlow and how to reach the LabFlow team — contact, corrections to this documentation, supporting the project, how to cite LabFlow, and the open-source work it is built on.
+sidebar_label: "About LabFlow"
+title: "About LabFlow and how to reach the team"
+description: "Who makes LabFlow and how to reach the team: contact, corrections to these docs, supporting the project, citing LabFlow and the open-source work it stands on."
 keywords:
   - LabFlow
   - LabFlow team
@@ -58,4 +58,4 @@ Application: https://labflow.aoneahsan.com
 - **LOINC** — without a coded catalogue, a test name is just a word.
 - **Docusaurus** — what you are reading.
 
-Every page here is listed in the [sitemap](/sitemap), posts by date are in the [blog archive](/blog/archive), and [the feed](/feed) has the newest. A laboratory that wants its own branded copy should read [what a white-label licence delivers](./white-label/what-is-delivered.md) and [how one is set up](./white-label/setup.md).
+Every page here is listed in the [sitemap](/sitemap), every post is listed on [the blog](/blog), and [the feed](/feed) has the newest. A laboratory that wants its own branded copy should read [what a white-label licence delivers](./white-label/what-is-delivered.md) and [how one is set up](./white-label/setup.md).

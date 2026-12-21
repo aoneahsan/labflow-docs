@@ -2,7 +2,7 @@
 sidebar_position: 18
 slug: /user-guide/quality-control
 title: Quality control
-description: LabFlow's QC surfaces — Levey-Jennings charts drawn against the material's own established mean and SD, Westgard rules that block a release rather than notifying about it, and the four local quality tools that compute in SQL with no AI branding.
+description: "Quality control in LabFlow: Levey-Jennings charts against each material's own mean and SD, Westgard rules that block a release, and four quality tools in SQL."
 keywords:
   - quality control
   - Levey-Jennings

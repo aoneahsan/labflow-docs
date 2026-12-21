@@ -1,7 +1,7 @@
 ---
 slug: /user-guide/patient-portal
 title: The patient portal
-description: What a patient sees in LabFlow's portal — results in plain words, the history, reports and their versions, invoices without a checkout, sharing and stopping access, and the one-result link.
+description: "What a patient sees in LabFlow: results in plain words, their history, reports and versions, invoices, sharing access and stopping it, and one-result links."
 keywords:
   - patient portal
   - lab results portal

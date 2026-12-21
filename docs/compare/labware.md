@@ -1,7 +1,7 @@
 ---
 slug: /compare/labware
 title: Moving from LabWare LIMS to LabFlow
-description: "How to move from LabWare LIMS to LabFlow, what comes across and what does not, with LabWare LIMS's prices and features as its own pages stated them on 20 December 2026."
+description: "Moving from LabWare LIMS to LabFlow: what comes across, what does not, and LabWare LIMS's prices and features as its own pages gave them on 20 December 2026."
 keywords:
   - LabWare LIMS alternative
   - moving from LabWare LIMS

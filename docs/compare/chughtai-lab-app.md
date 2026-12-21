@@ -1,7 +1,7 @@
 ---
 slug: /compare/chughtai-lab-app
 title: Moving from Chughtai Lab App to LabFlow
-description: "How to move from Chughtai Lab App to LabFlow, what comes across and what does not, with Chughtai Lab App's prices and features as its own pages stated them on 20 December 2026."
+description: "Moving from Chughtai Lab App to LabFlow: what comes across and what does not, with its prices and features as its own pages gave them on 20 December 2026."
 keywords:
   - Chughtai Lab App alternative
   - moving from Chughtai Lab App

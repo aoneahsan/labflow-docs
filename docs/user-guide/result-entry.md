@@ -1,8 +1,9 @@
 ---
 sidebar_position: 9
 slug: /user-guide/result-entry
-title: Result entry
-description: Entering results in LabFlow — the bench worklist, judging a value with its reference range already resolved on screen, the single idempotent write path that works online or offline, and finding a result by accession.
+sidebar_label: "Result entry"
+title: "Result entry from the bench worklist"
+description: "Entering results in LabFlow: the bench worklist, each value judged with its reference range on screen, one write path online or offline, lookup by accession."
 keywords:
   - result entry
   - laboratory worklist

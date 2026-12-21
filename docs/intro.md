@@ -2,7 +2,7 @@
 sidebar_position: 1
 slug: /intro
 title: Introduction to LabFlow
-description: LabFlow is a multi-tenant Laboratory Information Management System for clinical laboratories, fronted by a public marketplace, with patient and clinician portals. It runs on Supabase Postgres with row-level security; this page states what it is and what it is not.
+description: "LabFlow is laboratory software for clinical labs, with a public directory and portals for patients and clinicians. This page says what it is and what it is not."
 keywords:
   - LabFlow
   - LIMS

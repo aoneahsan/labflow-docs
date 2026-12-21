@@ -1,7 +1,7 @@
 ---
 slug: /compare/commonhealth
 title: Moving from CommonHealth to LabFlow
-description: "How to move from CommonHealth to LabFlow, what comes across and what does not, with CommonHealth's prices and features as its own pages stated them on 20 December 2026."
+description: "Moving from CommonHealth to LabFlow: what comes across, what does not, and CommonHealth's prices and features as its own pages gave them on 20 December 2026."
 keywords:
   - CommonHealth alternative
   - moving from CommonHealth

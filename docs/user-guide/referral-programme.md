@@ -1,7 +1,7 @@
 ---
 slug: /user-guide/referral-programme
 title: Referral programme
-description: How LabFlow referrals work — your referral link, when a referral counts as confirmed, points and badges, plan months banked on your account and applied to one laboratory you own, and the numbers an administrator controls.
+description: "How LabFlow referrals work: your link, when a referral counts as confirmed, points and badges, and plan months banked on your account for a laboratory you own."
 keywords:
   - referral programme
   - referral link

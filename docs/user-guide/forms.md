@@ -1,8 +1,9 @@
 ---
 sidebar_position: 15
 slug: /user-guide/forms
-title: Forms
-description: The LabFlow form builder — the requisition form created on first open, immutable published versions numbered from 1.0, unsaved edits kept on the device, and what the product refuses to publish.
+sidebar_label: "Forms"
+title: "Requisition forms and published versions"
+description: "LabFlow's form builder: the requisition form made on first open, published versions that never change, numbered from 1.0, and unsaved edits kept on the device."
 keywords:
   - form builder
   - requisition form

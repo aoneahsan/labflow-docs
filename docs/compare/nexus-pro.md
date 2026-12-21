@@ -1,7 +1,7 @@
 ---
 slug: /compare/nexus-pro
 title: Moving from Nexus Pro LIMS to LabFlow
-description: "How to move from Nexus Pro LIMS to LabFlow, what comes across and what does not, with Nexus Pro LIMS's prices and features as its own pages stated them on 20 December 2026."
+description: "Moving from Nexus Pro LIMS to LabFlow: what comes across and what does not, with its prices and features as its own pages gave them on 20 December 2026."
 keywords:
   - Nexus Pro LIMS alternative
   - moving from Nexus Pro LIMS

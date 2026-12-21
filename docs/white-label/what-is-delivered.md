@@ -1,6 +1,6 @@
 ---
 title: What is delivered
-description: The two platforms LabFlow is licensed on, what each one covers in a white-label deployment, and the things a licence does not include.
+description: "The two platforms a LabFlow white-label licence covers, what each includes in your own branded deployment, and the things a licence does not include at all."
 keywords:
   - LabFlow white-label web app
   - LabFlow white-label Android

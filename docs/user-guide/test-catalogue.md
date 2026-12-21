@@ -1,8 +1,9 @@
 ---
 sidebar_position: 3
 slug: /user-guide/test-catalogue
-title: Test catalogue
-description: The LabFlow test catalogue — LOINC codes, specimen and container requirements, units and reported precision, department and instrument, critical values, and why a retired test is never deleted.
+sidebar_label: "Test catalogue"
+title: "Test catalogue: LOINC codes and specimens"
+description: "LabFlow's test catalogue: LOINC codes, specimen and container needs, units and precision, department and instrument, critical values, and retiring a test."
 keywords:
   - test catalogue
   - LOINC code

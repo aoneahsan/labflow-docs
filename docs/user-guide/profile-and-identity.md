@@ -2,7 +2,7 @@
 sidebar_position: 13
 slug: /user-guide/profile-and-identity
 title: Your profile and identity verification
-description: The LabFlow profile and identity verification — what belongs to you rather than to a laboratory, what each laboratory verifies independently, the file checks that are actually performed, and why nobody can view an uploaded document here.
+description: "Your LabFlow profile and identity checks: what is yours rather than a laboratory's, what each lab verifies itself, and why no one can open an uploaded document."
 keywords:
   - identity verification
   - profile

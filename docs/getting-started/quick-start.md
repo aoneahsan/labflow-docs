@@ -2,7 +2,7 @@
 sidebar_position: 1
 slug: /getting-started/quick-start
 title: Create an account
-description: How to get into LabFlow — Google sign-in through Supabase with no password, choosing which laboratory you are working in, and what happens when an account has no membership yet.
+description: "Getting into LabFlow: Google sign-in with no password, choosing the laboratory you're working in, and what you see when your account has no laboratory yet."
 keywords:
   - LabFlow sign in
   - LabFlow account

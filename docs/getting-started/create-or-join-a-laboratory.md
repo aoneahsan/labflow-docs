@@ -2,7 +2,7 @@
 sidebar_position: 2
 slug: /getting-started/create-or-join-a-laboratory
 title: Create or join a laboratory
-description: The LabFlow setup wizard — the five steps that create a laboratory in one transaction, the departments vocabulary, accreditation, inviting colleagues, and how the taken-name rule works.
+description: "LabFlow's setup wizard: five steps that create a laboratory, its departments and accreditation, inviting colleagues, and the rule for a name already taken."
 keywords:
   - LabFlow onboarding
   - create a laboratory

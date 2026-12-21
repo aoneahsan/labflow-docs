@@ -91,7 +91,16 @@
   "retired": [],
   "privatePaths": [],
   "locales": [
-    "en"
+    "en",
+    "zh-Hans",
+    "hi",
+    "es",
+    "ar",
+    "fr",
+    "pt-BR",
+    "ru",
+    "ja",
+    "ur"
   ],
   "socials": [],
   "sites": {
@@ -107,5 +116,5 @@
       "ecosystem": "/ecosystem/"
     }
   },
-  "lastReviewed": "2026-12-20"
+  "lastReviewed": "2026-12-21"
 }

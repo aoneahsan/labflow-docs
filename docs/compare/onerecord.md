@@ -1,7 +1,7 @@
 ---
 slug: /compare/onerecord
 title: Moving from OneRecord to LabFlow
-description: "How to move from OneRecord to LabFlow, what comes across and what does not, with OneRecord's prices and features as its own pages stated them on 20 December 2026."
+description: "Moving from OneRecord to LabFlow: what comes across, what does not, and OneRecord's prices and features as its own pages gave them on 20 December 2026."
 keywords:
   - OneRecord alternative
   - moving from OneRecord

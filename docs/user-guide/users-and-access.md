@@ -2,7 +2,7 @@
 sidebar_position: 12
 slug: /user-guide/users-and-access
 title: Users and access
-description: Managing a laboratory's people in LabFlow — the ten roles, release scope per discipline, who may grant what, withdrawing and restoring access without deleting a membership, and the append-only membership trail.
+description: "Managing a laboratory's people in LabFlow: ten roles, release rights per discipline, who may grant what, removing and restoring access, the membership trail."
 keywords:
   - user management
   - laboratory roles

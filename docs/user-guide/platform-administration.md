@@ -1,7 +1,7 @@
 ---
 slug: /user-guide/platform-administration
 title: Platform administration
-description: LabFlow's platform administrator area — laboratories and suspension, people and platform roles, read-only view-as, plans and limits with enforcement off by default, platform settings and maintenance mode, the review queue and platform analytics.
+description: "LabFlow's platform admin area: laboratories and suspension, people and roles, read-only view-as, plans and limits, maintenance mode and the review queue."
 keywords:
   - LIMS administration
   - multi-tenant admin

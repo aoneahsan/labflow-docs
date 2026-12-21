@@ -2,7 +2,7 @@
 sidebar_position: 17
 slug: /user-guide/inventory-and-equipment
 title: Stock and equipment
-description: LabFlow's inventory and analyser registers — why there is no expired column and no stored on-hand quantity, why an analyser's status is a fold over its service trail rather than a field somebody sets, and what an expired lot or an out-of-service instrument means for releasing results.
+description: "LabFlow's stock and analyser registers: no stored on-hand count, an analyser's status read from its service trail, and what an expired lot means for a release."
 keywords:
   - laboratory inventory
   - reagent lot

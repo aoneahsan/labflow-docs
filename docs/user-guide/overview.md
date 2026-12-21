@@ -2,7 +2,7 @@
 sidebar_position: 1
 slug: /user-guide/overview
 title: User guide overview
-description: Every shipped LabFlow area, by page — the clinical spine from patient to released result, running the laboratory, the patient and clinician portals, analytics, interoperability as files, and platform administration.
+description: "Every LabFlow area by page: patient to released result, running the laboratory, the patient and clinician portals, analytics, data exchange and administration."
 keywords:
   - LabFlow user guide
   - LIMS workflow

@@ -2,7 +2,7 @@
 sidebar_position: 8
 slug: /user-guide/labels
 title: Labels and barcodes
-description: The LabFlow label designer and print queue — templates saved per laboratory and stock size, why a printed job is kept rather than removed, why a reprint is a new job, and the standalone Code 128 barcode generator.
+description: "LabFlow's label designer and print queue: templates per lab and label stock, why printed jobs are kept and a reprint is a new job, and the Code 128 maker."
 keywords:
   - specimen label
   - label template

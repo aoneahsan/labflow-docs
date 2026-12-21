@@ -1,7 +1,7 @@
 ---
 slug: /compare/patients-know-best
 title: Moving from Patients Know Best to LabFlow
-description: "How to move from Patients Know Best to LabFlow, what comes across and what does not, with Patients Know Best's prices and features as its own pages stated them on 20 December 2026."
+description: "Moving from Patients Know Best to LabFlow: what comes across and what does not, with its prices and features as its own pages gave them on 20 December 2026."
 keywords:
   - Patients Know Best alternative
   - moving from Patients Know Best

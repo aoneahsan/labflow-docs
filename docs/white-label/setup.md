@@ -1,6 +1,6 @@
 ---
 title: Setting up a licensed deployment
-description: What happens between paying for a LabFlow white-label licence and your deployment answering at your domain, step by step.
+description: "What happens between paying for a LabFlow white-label licence and your deployment answering at your own domain, one step at a time, and what each step needs."
 keywords:
   - LabFlow white-label setup
   - white-label deployment

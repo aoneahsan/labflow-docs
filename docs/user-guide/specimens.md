@@ -2,7 +2,7 @@
 sidebar_position: 6
 slug: /user-guide/specimens
 title: Specimens and chain of custody
-description: How LabFlow tracks a physical tube — the six specimen statuses, the seven custody event kinds, why the status is a fold of the custody trail rather than an editable field, registering a collection, and collection runs.
+description: "How LabFlow tracks a tube: six specimen statuses, seven custody events, a status read from the custody trail rather than typed in, and collection runs."
 keywords:
   - chain of custody
   - specimen tracking

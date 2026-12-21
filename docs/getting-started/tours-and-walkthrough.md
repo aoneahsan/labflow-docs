@@ -2,7 +2,7 @@
 sidebar_position: 4
 slug: /getting-started/tours-and-walkthrough
 title: Page tours and How LabFlow works
-description: The two built-in guides in LabFlow — a short tour of each important page behind one button, and the six-step "How LabFlow works" page from a registered patient to a released, signed result.
+description: "LabFlow's two built-in guides: a short tour of each main page behind one button, and the six-step walkthrough from a registered patient to a signed result."
 keywords:
   - LabFlow tour
   - LabFlow page tour

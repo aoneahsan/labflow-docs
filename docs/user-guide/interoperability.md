@@ -1,7 +1,7 @@
 ---
 slug: /user-guide/interoperability
 title: "Interoperability: HL7 and FHIR as files"
-description: What LabFlow's interoperability area actually does — HL7 v2 and FHIR R4 as files you download or import, a register of partner EMR systems, instrument pages built from typed-in results, and a slide viewer. There is no live interface.
+description: "What LabFlow's interoperability area does: HL7 v2 and FHIR R4 as files to download or import, a register of partner EMRs and instrument pages. No live link."
 keywords:
   - HL7 v2 export
   - FHIR R4 DiagnosticReport

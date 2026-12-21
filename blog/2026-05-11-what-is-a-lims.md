@@ -3,7 +3,7 @@ slug: what-is-a-lims
 title: What is a LIMS? A 2026 primer
 authors: [labflow-team]
 topics: [lims, primer, healthcare]
-description: A clear, definitional primer on Laboratory Information Management Systems (LIMS) — what they do, what they don't, how they differ from LIS and EMR, and what the modern multi-tenant cloud-LIMS landscape looks like in 2026.
+description: "What a laboratory information management system does and does not do, how a LIMS differs from an LIS and an EMR, and what cloud LIMS looks like in 2026."
 keywords:
   - what is a LIMS
   - LIMS definition
@@ -162,4 +162,4 @@ LabFlow is one example of a multi-tenant cloud LIMS, and it is partly built: its
 
 **About LabFlow**: written by the LabFlow team. Contact the team at `aoneahsan@gmail.com` — see [About LabFlow](/docs/author).
 
-Read next: [HL7 v2 and FHIR R4 compared](/blog/hl7-v2-vs-fhir-r4) for getting results in and out, or [the Westgard rules](/blog/westgard-rules-explained) for deciding whether a run can be trusted. Earlier posts are in the [archive](/blog/archive).
+Read next: [HL7 v2 and FHIR R4 compared](/blog/hl7-v2-vs-fhir-r4) for getting results in and out, or [the Westgard rules](/blog/westgard-rules-explained) for deciding whether a run can be trusted. Every post is listed on [the blog](/blog).

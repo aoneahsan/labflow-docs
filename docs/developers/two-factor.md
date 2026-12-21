@@ -1,7 +1,8 @@
 ---
 sidebar_position: 7
 slug: /developers/two-factor/
-title: "Two-factor"
+sidebar_label: "Two-factor"
+title: "Two-factor sign-in and recovery codes"
 description: "Two-factor in LabFlow: an authenticator code after sign-in, ten recovery codes, remembering a browser for seven days, and who must always enter a code."
 keywords:
   - labflow api

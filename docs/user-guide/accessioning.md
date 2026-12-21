@@ -2,7 +2,7 @@
 sidebar_position: 7
 slug: /user-guide/accessioning
 title: Accessioning and the bench
-description: Receiving a delivery in LabFlow — one accession per tube, the accession number format and its check digit, and scanning tubes onto a bench.
+description: "Receiving a delivery in LabFlow: one accession per tube, the accession number format and its check digit, and scanning a batch of tubes onto a bench at once."
 keywords:
   - accessioning
   - accession number

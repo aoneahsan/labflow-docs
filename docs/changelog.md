@@ -3,7 +3,7 @@ sidebar_position: 89
 slug: /changelog
 sidebar_label: Changelog
 title: Changelog — what changed in LabFlow, and when
-description: The LabFlow web application's releases since the rebuild went live, newest first — what each one added, in plain words.
+description: "Every LabFlow web release since the rebuild went live, newest first, with what each one added in plain words, for staff, patients and clinicians who use it."
 keywords:
   - LabFlow changelog
   - LabFlow release notes

@@ -1,7 +1,7 @@
 ---
 slug: /user-guide/clinician-portal
 title: The clinician portal
-description: LabFlow's clinician sub-app — ordering from laboratories that accepted your practice, reading released results, acknowledging critical results, and the laboratories that take your orders.
+description: "LabFlow's clinician portal: ordering from labs that accepted your practice, reading released results, acknowledging critical results, and who takes your orders."
 keywords:
   - clinician portal
   - lab ordering

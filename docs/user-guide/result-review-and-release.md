@@ -2,7 +2,7 @@
 sidebar_position: 10
 slug: /user-guide/result-review-and-release
 title: Result review and release
-description: The LabFlow release gate — the review queue, who may release and within which disciplines, critical-value escalation and acknowledgement, validation rules that advise but never release, and amendment as a new version.
+description: "Releasing results in LabFlow: the review queue, who may release in which disciplines, critical-value escalation, advisory rules, and amendments as new versions."
 keywords:
   - result release
   - result validation

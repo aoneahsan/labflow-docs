@@ -2,7 +2,7 @@
 sidebar_position: 4
 slug: /developers/mcp/
 title: "Connect an AI assistant (MCP)"
-description: "Connect Claude, ChatGPT, Claude Code or Cursor to LabFlow through MCP: read-only, approved on LabFlow's own page, patients' assistants see only their own records."
+description: "Connect Claude, ChatGPT, Claude Code or Cursor to LabFlow over MCP: read only, approved on LabFlow's own page, and a patient's assistant sees only their own."
 keywords:
   - labflow api
   - laboratory api

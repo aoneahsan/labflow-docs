@@ -28,6 +28,9 @@
 /* "Documentation" has to fit a 320 px phone in one piece. */
 .heroBanner :global(.hero__title) { font-size: clamp(2rem, 8.4vw, 3rem); overflow-wrap: normal; }
 
+/* The definition under the title: one sentence, kept to a readable line length. */
+.heroBanner :global(.hero__subtitle) { max-width: 44rem; margin-inline: auto; }
+
 /* Hero "also on" row: every other released surface, small, above the fold (2026-11-20). */
 .also { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .4rem 1rem; margin: 1.25rem 0 0; position: relative; }
 .also a { color: inherit; text-decoration: underline; min-height: 2.75rem; display: inline-flex; align-items: center; }

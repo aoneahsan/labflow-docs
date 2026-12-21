@@ -1,7 +1,7 @@
 ---
 slug: /compare/sehat-kahani
 title: Moving from Sehat Kahani to LabFlow
-description: "How to move from Sehat Kahani to LabFlow, what comes across and what does not, with Sehat Kahani's prices and features as its own pages stated them on 20 December 2026."
+description: "Moving from Sehat Kahani to LabFlow: what comes across, what does not, and Sehat Kahani's prices and features as its own pages gave them on 20 December 2026."
 keywords:
   - Sehat Kahani alternative
   - moving from Sehat Kahani

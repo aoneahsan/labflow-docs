@@ -2,7 +2,7 @@
 sidebar_position: 20
 slug: /user-guide/documents-and-workflow
 title: Documents, the SOP library and workflow rules
-description: LabFlow's document library, its controlled-document register with versions and sign-off, and the workflow builder — including why nothing in its palette can release a result and why the QC block is a gate rather than a rule.
+description: "LabFlow's document library, controlled documents with versions and sign-off, and the workflow builder, where nothing can release a result and QC is a hard gate."
 keywords:
   - document library
   - SOP library

@@ -7,6 +7,7 @@ import Heading from '@theme/Heading';
 
 import {HOME_UPDATED, POPULAR_GUIDES, PRODUCT_LINKS, QUESTIONS, START_HERE} from '@site/src/data/home';
 import {OTHER_PLATFORMS, PRIMARY_PLATFORM} from '@site/src/data/platforms';
+import facts from '@site/seo/project.seo.json';
 import styles from './index.module.css';
 
 const faq = {
@@ -26,7 +27,7 @@ function HomepageHeader(): ReactNode {
     <header className={clsx('hero hero--primary', styles.heroBanner)}>
       <div className="container">
         <Heading as="h1" className="hero__title">LabFlow Documentation</Heading>
-        <p className="hero__subtitle">How to run a clinical laboratory on LabFlow, from the first order to the released result.</p>
+        <p className="hero__subtitle">{facts.definition}</p>
         <div className={styles.buttons}>
           <Link className="button button--secondary button--lg" to="/docs/getting-started/quick-start">Quick start</Link>
           <Link className="button button--outline button--lg" to="/docs/user-guide/overview">Open the user guide</Link>

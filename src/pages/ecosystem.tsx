@@ -27,7 +27,7 @@ export default function Ecosystem(): ReactNode {
   return (
     <Layout
       title="Other products from the makers of LabFlow"
-      description="The other products Zaions makes, with the first thing you do in each one, a link to its site and its documentation where it has some.">
+      description="The other products Zaions makes, with the first thing you do in each, a link to its site and its documentation where it has some, beside LabFlow's own guides.">
       <Head><script type="application/ld+json">{JSON.stringify(list)}</script></Head>
       <main className="container margin-vert--xl" lang="en" dir="ltr">
         <Heading as="h1">More from Zaions</Heading>

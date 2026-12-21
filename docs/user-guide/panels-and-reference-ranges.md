@@ -2,7 +2,7 @@
 sidebar_position: 4
 slug: /user-guide/panels-and-reference-ranges
 title: Panels and reference ranges
-description: LabFlow panels and reference ranges — ordering a group of tests together, why a reference range is a function rather than a column, per-patient personalised ranges, and why a released result keeps the range it was read against.
+description: "LabFlow panels and reference ranges: ordering tests together, ranges worked out per patient, and a released result keeping the range it was read against."
 keywords:
   - test panel
   - reference range

@@ -10,7 +10,7 @@ import { translate } from '@docusaurus/Translate';
  */
 export function sitemapWords() {
   return {
-    title: translate({ id: 'docs.sitemap.title', message: 'Sitemap' }),
+    title: translate({ id: 'docs.sitemap.title', message: 'Sitemap of every LabFlow docs page' }),
     metaDescription: translate({
       id: 'docs.sitemap.meta.description',
       message:

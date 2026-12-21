@@ -1,7 +1,7 @@
 ---
 slug: /compare/senaite
 title: Moving from SENAITE LIMS to LabFlow
-description: "How to move from SENAITE LIMS to LabFlow, what comes across and what does not, with SENAITE LIMS's prices and features as its own pages stated them on 20 December 2026."
+description: "Moving from SENAITE LIMS to LabFlow: what comes across, what does not, and SENAITE LIMS's prices and features as its own pages gave them on 20 December 2026."
 keywords:
   - SENAITE LIMS alternative
   - moving from SENAITE LIMS

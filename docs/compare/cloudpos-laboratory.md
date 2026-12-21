@@ -1,7 +1,7 @@
 ---
 slug: /compare/cloudpos-laboratory
 title: "Moving from CloudPOS to LabFlow"
-description: "How to move from CloudPOS Medical Laboratory Software to LabFlow, what comes across and what does not, with CloudPOS Medical Laboratory Software's prices and features as its own pages stated them on 20 December 2026."
+description: "Moving from CloudPOS Medical Laboratory Software to LabFlow: what comes across, what does not, and its prices and features as of 20 December 2026."
 keywords:
   - CloudPOS Medical Laboratory Software alternative
   - moving from CloudPOS Medical Laboratory Software

@@ -1,8 +1,9 @@
 ---
 sidebar_position: 11
 slug: /user-guide/dashboard
-title: Dashboard
-description: The LabFlow operational dashboard — what is waiting and what is late, every figure computed in the database, and a tile that refuses a number it cannot compute rather than inventing one.
+sidebar_label: "Dashboard"
+title: "Dashboard: what is waiting and what is late"
+description: "LabFlow's dashboard: what is waiting and what is late, every figure worked out in the database, and a tile that shows no number rather than a guessed one."
 keywords:
   - laboratory dashboard
   - turnaround time

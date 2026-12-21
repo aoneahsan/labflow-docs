@@ -1,8 +1,9 @@
 ---
 sidebar_position: 5
 slug: /developers/webhooks/
-title: "Webhooks"
-description: "LabFlow webhooks: report releases, order and invoice changes for patients; QC, equipment and stock alerts for staff; signed with Standard Webhooks, retried, never carrying a result value."
+sidebar_label: "Webhooks"
+title: "Webhooks: signed alerts from LabFlow"
+description: "LabFlow webhooks for report releases, orders and invoices, and QC, equipment and stock alerts: signed with Standard Webhooks, retried, never carrying a result."
 keywords:
   - labflow api
   - laboratory api

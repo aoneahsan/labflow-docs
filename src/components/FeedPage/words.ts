@@ -10,10 +10,11 @@ import { translate } from '@docusaurus/Translate';
  */
 export function feedWords() {
   return {
-    title: translate({ id: 'docs.feed.title', message: 'Feed' }),
+    title: translate({ id: 'docs.feed.title', message: 'LabFlow blog feed, newest post first' }),
     metaDescription: translate({
       id: 'docs.feed.meta.description',
-      message: 'The LabFlow blog, newest first, with RSS and Atom links for a feed reader.',
+      message:
+        "Every post on the LabFlow blog, newest first, with the RSS and Atom addresses to paste into a feed reader so new laboratory guides reach you when they appear.",
     }),
     intro: translate({ id: 'docs.feed.intro', message: 'Every post on the LabFlow blog, newest first.' }),
     rssHeading: translate({ id: 'docs.feed.rss.heading', message: 'Follow by RSS' }),

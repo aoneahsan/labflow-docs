@@ -1,8 +1,9 @@
 ---
 sidebar_position: 2
 slug: /user-guide/patients
-title: Patients
-description: The LabFlow patient record — searching, the fields that resolve a reference range, medical record number issuance per laboratory, patient alerts, and merging a duplicate without deleting it.
+sidebar_label: "Patients"
+title: "Patient records, MRNs and duplicate merges"
+description: "The LabFlow patient record: search, the fields that decide a reference range, record numbers issued per laboratory, alerts, and merging a duplicate safely."
 keywords:
   - patient record
   - medical record number

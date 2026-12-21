@@ -1,7 +1,7 @@
 ---
 slug: /user-guide/research-population-telemedicine
 title: Research, population health and telemedicine
-description: Three small LabFlow areas and their limits — research registers held against consent, population counts that never become a list of people, and telemedicine that books and explains but never practises medicine.
+description: "Three small LabFlow areas and their limits: research held against consent, population counts that never become a list, and telemedicine that never practises."
 keywords:
   - biobank consent
   - de-identified export

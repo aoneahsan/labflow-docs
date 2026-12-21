@@ -1,8 +1,9 @@
 ---
 sidebar_position: 5
 slug: /user-guide/orders
-title: Orders
-description: Placing and tracking test orders in LabFlow — the four order statuses, priority as part of the order, why "needs attention" is a question rather than a status, and the ordered test as a first-class record.
+sidebar_label: "Orders"
+title: "Test orders and their four statuses"
+description: "Placing and tracking test orders in LabFlow: the four order statuses, priority as part of the order, and why needs attention is a question rather than a status."
 keywords:
   - test order
   - order status

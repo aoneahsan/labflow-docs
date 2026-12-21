@@ -2,7 +2,7 @@
 sidebar_position: 21
 slug: /user-guide/appointments-and-calendar
 title: Appointments and the calendar
-description: LabFlow's diary and its calendar — why "overdue" is its own bucket rather than a sort order, why a slot is computed on demand instead of stored, and why arriving at a desk and being taken through are two separate facts.
+description: "LabFlow's diary and calendar: why overdue is its own bucket, why slots are worked out on demand, and why arriving at the desk and being seen are separate facts."
 keywords:
   - laboratory appointments
   - phlebotomy booking

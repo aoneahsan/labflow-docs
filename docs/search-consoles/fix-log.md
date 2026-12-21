@@ -3,6 +3,24 @@
 What was wrong in search, what changed, and how each change is checked. Newest first. This file is for maintainers and
 is not published on the site.
 
+## projects-finalization-record#4: both search gates on the docs · 2026-12-21
+
+Status: built and checked locally; deploy and live proof below.
+
+Build audit before (20 December): SEO 14 open, AEO 5 open. After (build, 500 of 920 pages): SEO 0 open, AEO 0 open; six checks
+need the live site.
+
+| Check | What was wrong | Root fix | Contract check |
+|---|---|---|---|
+| SEO-06 | `robots.txt` names only `/sitemap.xml`, which listed the 93 English pages; 837 language pages were listed nowhere a crawler is sent | `plugins/sitemap-locales.ts`: the root sitemap lists every page in all ten languages with `xhtml:link` alternates; a copy takes the English page's date, since its words are the English page's | `plugins/seo-contract.ts` `checkSitemap`: the root sitemap must equal every built page of every language (fails when one entry is dropped, tried) |
+| SEO-15 | 21 titles over 60 characters, 18 under 30 | Site name "LabFlow Docs" (was "LabFlow Documentation"); 13 docs pages get a fuller `title` with the short name kept as `sidebar_label`; `/apps`, `/blog`, `/feed`, `/sitemap` titles | `titles over 70` |
+| SEO-16 | 79 descriptions outside 140-160 | Rewritten by hand from each page's own content, no new claims | the gate |
+| SEO-17, SEO-27, BL-07 | `/blog/archive/` jumped from h1 to h3, had no Article data and no links; it repeated `/blog/` | Archive switched off (`archiveBasePath: null`); `/blog/archive` redirects to `/blog`; three links point at `/blog` | `REDIRECTS` check |
+| SEO-18, AEO-03 | The home opened with "How to run a clinical laboratory…", not the definition | The hero's line under the title is the facts file's definition | the gate |
+| AEO-08 | `og:site_name` "LabFlow Documentation" | "LabFlow Docs", also in the WebSite node | the gate |
+| SEO-19 | Navbar logo without width and height | `width: 32, height: 32` | the gate |
+| — | The finish step was not in the build | `yarn build` runs `node seo/finish.mjs build docs` before the contract | the build |
+
 ## labflow-docs#2: compare guides brought up to the refreshed facts · 2026-12-20
 
 Status: live since 2026-12-20, commit `036dd20`, gh-pages `3f585eda`. Rendered at 1440 and 390; live pages match the build; IndexNow 200.

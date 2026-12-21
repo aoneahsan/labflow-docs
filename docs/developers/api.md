@@ -2,7 +2,7 @@
 sidebar_position: 3
 slug: /developers/api/
 title: "The LabFlow API"
-description: "LabFlow's read-only REST API: base address, the OpenAPI 3.1 file, the resources patients and staff can read, and cursor pagination."
+description: "LabFlow's read-only REST API: the base address, the OpenAPI 3.1 file, which resources patients and staff can read, and how cursor pagination pages through them."
 keywords:
   - labflow api
   - laboratory api

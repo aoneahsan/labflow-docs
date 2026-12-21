@@ -1,7 +1,7 @@
 ---
 slug: /user-guide/analytics
 title: Reports and analytics
-description: LabFlow's reporting surfaces — shared saved reports over released results, key figures with their definitions, the volume outlook and peer benchmark, and rule findings computed from recorded data.
+description: "LabFlow's reports: shared saved reports over released results, key figures with their definitions, the volume outlook, the peer benchmark and rule findings."
 keywords:
   - laboratory reports
   - LIMS analytics

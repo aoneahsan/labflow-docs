@@ -2,7 +2,7 @@
 sidebar_position: 16
 slug: /user-guide/billing
 title: Billing, payments and claims
-description: LabFlow's revenue surfaces — why an invoice balance is never stored, why a part-paid late invoice shows as partial rather than overdue, why a rejected claim and a denied claim cannot be merged, and the two denial rates that use different denominators.
+description: "LabFlow billing: why an invoice balance is never stored, why part-paid and late shows as partial, and why rejected and denied claims stay two separate things."
 keywords:
   - laboratory billing
   - invoice balance

@@ -2,7 +2,7 @@
 sidebar_position: 2
 slug: /architecture/tenancy-and-rls
 title: Tenancy and row-level security
-description: How LabFlow keeps two laboratories in one database apart — membership as the record, the role on the membership rather than the profile, deny-by-default row-level security on every table, and the privilege block that closes four roles.
+description: "How two laboratories share one LabFlow database and never see each other: membership as the record, the role on the membership, deny-by-default row security."
 keywords:
   - multi-tenant database
   - row-level security

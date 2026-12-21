@@ -1,8 +1,9 @@
 ---
 sidebar_position: 14
 slug: /user-guide/settings
-title: Settings
-description: LabFlow settings — one parameterised model covering workspace, personal, security and organisation sections, including MRN issuance, custom fields, validation rules and two-factor authentication.
+sidebar_label: "Settings"
+title: "Settings: workspace, security and MRNs"
+description: "LabFlow settings for the workspace, yourself, security and the organisation: record number issuance, custom fields, validation rules and two-factor sign-in."
 keywords:
   - LabFlow settings
   - laboratory settings

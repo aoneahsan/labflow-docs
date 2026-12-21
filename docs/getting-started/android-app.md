@@ -1,7 +1,7 @@
 ---
 slug: /getting-started/android-app
 title: The Android app
-description: LabFlow's Android app on Google Play — the same application as the website in a native shell, with Google sign-in through the system browser, signed over-the-air updates and Play in-app updates.
+description: "LabFlow's Android app on Google Play: the same app as the website, with Google sign-in through the system browser, signed over-the-air updates and Play updates."
 keywords:
   - LabFlow Android
   - LIMS Android app

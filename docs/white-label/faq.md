@@ -1,6 +1,6 @@
 ---
 title: Questions about licensing
-description: Answers on owning LabFlow, running it on your own servers, the buyout royalty, paying by bank transfer, the phone app, iOS, clinical approvals and how a licence is checked.
+description: "Answers on owning LabFlow: running it on your own servers, the buyout royalty, paying by bank transfer, the phone app, iOS, clinical approval, licence checks."
 keywords:
   - LabFlow licensing FAQ
   - white-label LIMS questions

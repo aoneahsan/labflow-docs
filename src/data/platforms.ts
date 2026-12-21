@@ -25,8 +25,9 @@ export const PLATFORMS: readonly Platform[] = [
 ];
 
 export const APPS_PAGE = {
-  title: 'Get LabFlow',
-  description: 'Every place LabFlow is released: the web app, the Android app on Google Play, and these docs.',
+  title: 'Get LabFlow on the web and Android',
+  description:
+    'Every place LabFlow is released: the web app, the Android app on Google Play and these docs, with what each one is for and where a new laboratory should start.',
   lead: 'The lab on the workstation and in your pocket, with these guides a tab away.',
 } as const;
 

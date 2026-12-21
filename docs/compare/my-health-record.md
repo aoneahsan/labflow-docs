@@ -1,7 +1,7 @@
 ---
 slug: /compare/my-health-record
 title: Moving from My Health Record to LabFlow
-description: "How to move from My Health Record to LabFlow, what comes across and what does not, with My Health Record's prices and features as its own pages stated them on 20 December 2026."
+description: "Moving from My Health Record to LabFlow: what comes across and what does not, with its prices and features as its own pages gave them on 20 December 2026."
 keywords:
   - My Health Record alternative
   - moving from My Health Record

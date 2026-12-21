@@ -1,7 +1,7 @@
 ---
 slug: /compare/labsoftware-pk
 title: Moving from Labsoftware.pk to LabFlow
-description: "How to move from Labsoftware.pk to LabFlow, what comes across and what does not, with Labsoftware.pk's prices and features as its own pages stated them on 20 December 2026."
+description: "Moving from Labsoftware.pk to LabFlow: what comes across and what does not, with its prices and features as its own pages gave them on 20 December 2026."
 keywords:
   - Labsoftware.pk alternative
   - moving from Labsoftware.pk

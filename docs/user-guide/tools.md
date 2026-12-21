@@ -1,8 +1,9 @@
 ---
 sidebar_position: 16
 slug: /user-guide/tools
-title: Utility tools
-description: The LabFlow utility tools — the corrected calcium and anion gap calculators, why there is no save-to-record button, and the document scanner that attaches a requisition to the record that owns it.
+sidebar_label: "Utility tools"
+title: "Corrected calcium, anion gap and scanner"
+description: "LabFlow's small tools: corrected calcium and anion gap calculators, why neither saves to a record, and the scanner that files a requisition where it belongs."
 keywords:
   - laboratory calculator
   - corrected calcium

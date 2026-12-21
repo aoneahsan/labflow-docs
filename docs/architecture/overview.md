@@ -2,7 +2,7 @@
 sidebar_position: 1
 slug: /architecture/overview
 title: Architecture overview
-description: How LabFlow is built — a React single-page application over one hosted Supabase Postgres project with row-level security, Edge Functions for server-side work, private object storage for uploads, and Cloudflare Pages serving the static files.
+description: "How LabFlow is built: a React app over one Supabase Postgres project with row-level security, Edge Functions, private file storage and Cloudflare Pages."
 keywords:
   - LabFlow architecture
   - Supabase Postgres

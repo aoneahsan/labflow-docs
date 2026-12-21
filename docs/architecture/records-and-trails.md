@@ -2,7 +2,7 @@
 sidebar_position: 3
 slug: /architecture/records-and-trails
 title: Records and trails
-description: The LabFlow record-integrity rules — one writer per value, cached values derived from append-only trails, the result status model with a single transition function, and amendment as a new version rather than an edit.
+description: "LabFlow's record rules: one writer per value, values derived from append-only trails, one function for result status changes, and amendments as new versions."
 keywords:
   - append-only audit trail
   - one writer per value

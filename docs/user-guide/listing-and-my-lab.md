@@ -1,7 +1,7 @@
 ---
 slug: /user-guide/listing-and-my-lab
 title: Listing a laboratory and My lab
-description: How a laboratory applies to be listed in LabFlow's directory, how the application is reviewed, and the laboratory owner's My lab area — the public listing, people, collection points, catalogue, requests and performance.
+description: "How a laboratory applies for LabFlow's directory and how it's reviewed, and the owner's My lab area: listing, people, collection points, catalogue and requests."
 keywords:
   - list a laboratory
   - laboratory directory

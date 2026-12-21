@@ -1,7 +1,7 @@
 ---
 slug: /compare/xifin-empower-lis
 title: Moving from XiFin Empower LIS to LabFlow
-description: "How to move from XiFin Empower LIS to LabFlow, what comes across and what does not, with XiFin Empower LIS's prices and features as its own pages stated them on 20 December 2026."
+description: "Moving from XiFin Empower LIS to LabFlow: what comes across and what does not, with its prices and features as its own pages gave them on 20 December 2026."
 keywords:
   - XiFin Empower LIS alternative
   - moving from XiFin Empower LIS

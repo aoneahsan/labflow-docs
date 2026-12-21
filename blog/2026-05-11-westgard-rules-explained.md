@@ -3,7 +3,7 @@ slug: westgard-rules-explained
 title: Westgard rules for clinical QC, explained
 authors: [labflow-team]
 topics: [quality-control, lims, healthcare]
-description: A working reference to the six base Westgard rules (1-2s, 1-3s, 2-2s, R-4s, 4-1s, 10-x) — what each rule detects, how to combine them into multi-rule sets, why 1-2s is a warning and not a rejection, and how to read a Levey-Jennings chart.
+description: "The six base Westgard rules, 1-2s to 10-x: what each detects, how to combine them, why 1-2s warns rather than rejects, and reading a Levey-Jennings chart."
 keywords:
   - Westgard rules
   - 1-3s rule

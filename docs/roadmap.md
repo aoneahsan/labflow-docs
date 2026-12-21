@@ -3,7 +3,7 @@ sidebar_position: 90
 slug: /roadmap
 sidebar_label: Status and limits
 title: Status and limits — what is not built
-description: Where LabFlow stands — every planned product area is built, the web application is live, the Android app is on Google Play and card payments are on. This page lists what is not built, and the claims LabFlow does not make.
+description: "Where LabFlow stands: every planned area is built, the web app is live, Android is on Google Play. What is not built yet, and the claims LabFlow does not make."
 keywords:
   - LabFlow status
   - LabFlow roadmap

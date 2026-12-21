@@ -2,7 +2,7 @@
 sidebar_position: 8
 slug: /developers/changelog/
 title: "Developer changelog"
-description: "Every change to LabFlow's API, MCP connection, webhooks, calendar feed and two-factor, newest first."
+description: "Every change to LabFlow's API, MCP connection, webhooks, calendar feed and two-factor sign-in, newest first, so a script or an integration can keep up with it."
 keywords:
   - labflow api
   - laboratory api

@@ -49,7 +49,7 @@ export function publisherGraph(siteUrl: string): Record<string, unknown> {
       {
         '@type': 'WebSite',
         '@id': `${siteUrl}/#website`,
-        name: 'LabFlow Documentation',
+        name: 'LabFlow Docs',
         url: `${siteUrl}/`,
         about: {'@id': `${APP_URL}/#app`},
         publisher: {'@id': ORGANIZATION_ID},

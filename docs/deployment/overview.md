@@ -2,7 +2,7 @@
 sidebar_position: 1
 slug: /deployment/overview
 title: Hosting and publishing
-description: Where LabFlow runs and how this documentation is published — Cloudflare Pages for the application's static files, hosted Supabase for its data, and GitHub Pages for these docs with a local Pagefind search index.
+description: "Where LabFlow runs: Cloudflare Pages for the app's files, hosted Supabase for its data, and GitHub Pages for these docs with a local Pagefind search index."
 keywords:
   - LabFlow hosting
   - Cloudflare Pages

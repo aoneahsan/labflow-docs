@@ -2,7 +2,7 @@
 sidebar_position: 23
 slug: /user-guide/field-captures
 title: Field captures and reconciliation
-description: LabFlow's reconciliation screen — why a missing field and a contradicting field are different findings, why nothing resolves itself, and why deciding which record is true never edits either record.
+description: "LabFlow's reconciliation screen: a missing field and a contradicting one are different findings, nothing resolves itself, and choosing a record edits neither."
 keywords:
   - specimen reconciliation
   - chain of custody

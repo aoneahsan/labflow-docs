@@ -2,7 +2,7 @@
 sidebar_position: 1
 slug: /developers/
 title: "LabFlow for developers"
-description: "Read your LabFlow data from a script, an AI assistant, another system or your calendar: patients read their own reports, staff read non-identifying lab data, everything read only."
+description: "Read LabFlow data from a script, an AI assistant, another system or a calendar. Patients read their own reports, staff read non-identifying lab data, read only."
 keywords:
   - labflow api
   - laboratory api

@@ -22,6 +22,8 @@ const TOPICS: Readonly<Record<string, {readonly label: string; readonly to: stri
 /** Every address this site used to serve and now redirects. */
 export const REDIRECTS: readonly Redirect[] = [
   {from: '/blog/tags', to: '/blog'},
+  // The archive page was switched off on 21 December 2026; /blog lists every post.
+  {from: '/blog/archive', to: '/blog'},
   // One author, the team, beside the same posts `/blog` lists.
   {from: '/blog/authors', to: '/docs/author'},
   ...Object.entries(TOPICS).map(([topic, {to}]) => ({from: `/blog/tags/${topic}`, to})),

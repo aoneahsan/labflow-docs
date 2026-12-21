@@ -2,7 +2,7 @@
 sidebar_position: 3
 slug: /getting-started/finding-your-way-around
 title: Finding your way around
-description: The LabFlow application shell — the navigation rail built for each role, the mobile drawer, the theme control and its nine axes, the page tours, and how screens are reached by address.
+description: "Finding your way around LabFlow: the navigation rail built for your role, the phone drawer, the theme control's nine settings, page tours and screen addresses."
 keywords:
   - LabFlow navigation
   - LabFlow app shell

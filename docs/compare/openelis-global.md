@@ -1,7 +1,7 @@
 ---
 slug: /compare/openelis-global
 title: Moving from OpenELIS Global to LabFlow
-description: "How to move from OpenELIS Global to LabFlow, what comes across and what does not, with OpenELIS Global's prices and features as its own pages stated them on 20 December 2026."
+description: "Moving from OpenELIS Global to LabFlow: what comes across and what does not, with its prices and features as its own pages gave them on 20 December 2026."
 keywords:
   - OpenELIS Global alternative
   - moving from OpenELIS Global

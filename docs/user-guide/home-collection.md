@@ -2,7 +2,7 @@
 sidebar_position: 22
 slug: /user-guide/home-collection
 title: Home visits, routes and the phone
-description: LabFlow's home collection — why an unsuccessful visit is not a cancelled one, why the address is on one device and nowhere else, why the routes page draws a schematic rather than a map, and why the phlebotomist's screen works with no signal.
+description: "LabFlow home collection: an unsuccessful visit is not a cancelled one, the address stays on one device, and the phlebotomist's screen works with no signal."
 keywords:
   - home phlebotomy
   - mobile collection

@@ -1,7 +1,7 @@
 ---
 slug: /compare/clinisys-orchard
 title: "Moving from Clinisys Orchard to LabFlow"
-description: "How to move from Clinisys Orchard Pathology to LabFlow, what comes across and what does not, with Clinisys Orchard Pathology's prices and features as its own pages stated them on 20 December 2026."
+description: "Moving from Clinisys Orchard Pathology to LabFlow: what comes across, what does not, and its prices and features as stated on its own pages, 20 December 2026."
 keywords:
   - Clinisys Orchard Pathology alternative
   - moving from Clinisys Orchard Pathology

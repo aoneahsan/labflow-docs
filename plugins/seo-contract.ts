@@ -165,6 +165,21 @@ function checkInbound(pages: readonly Page[]): void {
   }
 }
 
+/**
+ * A sitemap lists exactly the pages it covers, each dated. A language's own sitemap covers that language; the root
+ * one covers every language (plugins/sitemap-locales.ts), so it is checked once all of them are read.
+ */
+function checkSitemap(locale: string, actualRoutes: readonly string[]): void {
+  const sitemap = readFileSync(path.join(BUILD, locale, 'sitemap.xml'), 'utf8');
+  const listed = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, loc = '']) => loc.slice(SITE.length)).sort();
+  const actual = new Set(actualRoutes);
+  const listedSet = new Set(listed);
+  for (const route of listed) if (!actual.has(route)) fail(route, 'in the sitemap, and not a page');
+  for (const route of actual) if (!listedSet.has(route)) fail(route, 'a page that is not in the sitemap');
+  if ((sitemap.match(/<lastmod>/g) ?? []).length !== listed.length) fail(`${locale ? `/${locale}` : ''}/sitemap.xml`, 'an address has no date');
+}
+
+const routesByLocale = new Map<string, readonly string[]>();
 let total = 0;
 for (const locale of ['', ...builtLocales]) {
   const prefix = locale === '' ? '' : `/${locale}`;
@@ -180,12 +195,8 @@ for (const locale of ['', ...builtLocales]) {
   pages.forEach(checkPage);
   total += pages.length;
 
-  const sitemap = readFileSync(path.join(BUILD, locale, 'sitemap.xml'), 'utf8');
-  const listed = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, loc = '']) => loc.slice(SITE.length)).sort();
-  const actual = pages.map((page) => page.route).sort();
-  for (const route of listed) if (!actual.includes(route)) fail(route, 'in the sitemap, and not a page');
-  for (const route of actual) if (!listed.includes(route)) fail(route, 'a page that is not in the sitemap');
-  if ((sitemap.match(/<lastmod>/g) ?? []).length !== listed.length) fail(`${prefix}/sitemap.xml`, 'an address has no date');
+  routesByLocale.set(locale, pages.map((page) => page.route));
+  if (locale !== '') checkSitemap(locale, pages.map((page) => page.route));
 
   for (const {from, to} of REDIRECTS) {
     const file = served(prefix + from);
@@ -204,6 +215,9 @@ for (const locale of ['', ...builtLocales]) {
     checkInbound(pages);
   }
 }
+
+/* The root sitemap lists every language; with only some languages built (a one-locale build), it is not checked. */
+if (builtLocales.length === locales.length) checkSitemap('', [...routesByLocale.values()].flat());
 
 const tagFolders = readdirSync(path.join(BUILD, 'blog', 'tags')).filter((name) => name !== 'index.html' && !REDIRECTS.some((rule) => rule.from === `/blog/tags/${name}`));
 if (tagFolders.length > 0) fail('/blog/tags/', `tag pages are back: ${tagFolders.join(', ')}`);

@@ -1,7 +1,8 @@
 ---
 sidebar_position: 6
 slug: /developers/calendar-feed/
-title: "Calendar feed"
+sidebar_label: "Calendar feed"
+title: "Calendar feed for visits and equipment"
 description: "Subscribe your calendar to LabFlow: patients get their visits as 'LabFlow visit', staff get equipment calibration and service due dates, read only."
 keywords:
   - labflow api

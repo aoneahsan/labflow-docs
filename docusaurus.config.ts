@@ -2,6 +2,10 @@ import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import sitePages, {withLastmod} from './plugins/site-pages';
+import {withLocaleAlternates} from './plugins/sitemap-locales';
+
+/** The docs' ten languages, English (the default) first; the sitemap lists every page in each. */
+const LOCALES = ['en', 'zh-Hans', 'hi', 'es', 'ar', 'fr', 'pt-BR', 'ru', 'ja', 'ur'] as const;
 import {REDIRECTS} from './plugins/blog-topics';
 import seoRedirects from './plugins/seo-redirects';
 import {OTHER_PLATFORMS, platformHref} from './src/data/platforms';
@@ -30,7 +34,7 @@ const SUPPORT_URL =
   'https://aoneahsan.com/payment?project-id=labflow&project-identifier=com.aoneahsan.labflow';
 
 const config: Config = {
-  title: 'LabFlow Documentation',
+  title: 'LabFlow Docs',
   tagline:
     'Multi-tenant LIMS for clinical laboratories — from order to released result, with patient and clinician portals. What is built, and what is not.',
   favicon: 'img/favicon.ico',
@@ -62,7 +66,7 @@ const config: Config = {
 
   i18n: {
     defaultLocale: 'en',
-    locales: ['en', 'zh-Hans', 'hi', 'es', 'ar', 'fr', 'pt-BR', 'ru', 'ja', 'ur'],
+    locales: [...LOCALES],
     localeConfigs: {
       en: {label: 'English'},
       'zh-Hans': {label: '简体中文'},
@@ -120,7 +124,7 @@ const config: Config = {
       tagName: 'meta',
       attributes: {
         property: 'og:site_name',
-        content: 'LabFlow Documentation',
+        content: 'LabFlow Docs',
       },
     },
     {
@@ -177,8 +181,11 @@ const config: Config = {
           onInlineTags: 'warn',
           onInlineAuthors: 'ignore',
           onUntruncatedBlogPosts: 'warn',
-          blogTitle: 'LabFlow Blog',
-          blogDescription: 'Updates, release notes, and engineering deep-dives.',
+          // No archive page: with three posts it repeated /blog and nothing else (its address redirects there).
+          archiveBasePath: null,
+          blogTitle: 'LabFlow blog: laboratory systems and QC',
+          blogDescription:
+            'Longer reads on clinical laboratory work from the LabFlow team: what a LIMS is, HL7 v2 against FHIR R4 for results, and the Westgard rules for quality control.',
           postsPerPage: 10,
         },
         sitemap: {
@@ -188,8 +195,11 @@ const config: Config = {
           lastmod: 'date',
           filename: 'sitemap.xml',
           createSitemapItems: async ({defaultCreateSitemapItems, ...params}) =>
-            withLastmod(await defaultCreateSitemapItems(params), '/blog').filter(
-              ({url}) => !REDIRECTS.some(({from}) => url.endsWith(`${from}/`)),
+            withLocaleAlternates(
+              withLastmod(await defaultCreateSitemapItems(params), '/blog').filter(
+                ({url}) => !REDIRECTS.some(({from}) => url.endsWith(`${from}/`)),
+              ),
+              LOCALES,
             ),
         },
         theme: {
@@ -228,6 +238,9 @@ const config: Config = {
       logo: {
         alt: 'LabFlow logo',
         src: 'img/logo.svg',
+        // The navbar draws it 32 px high; a size on the tag keeps the bar from moving while it loads.
+        width: 32,
+        height: 32,
       },
       items: [
         {

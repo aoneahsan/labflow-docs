@@ -2,7 +2,7 @@
 sidebar_position: 19
 slug: /user-guide/compliance-and-audit
 title: Compliance, audit trail and signatures
-description: LabFlow's compliance register and its append-only audit trail — why there is no edit and no delete on the trail, why reading a patient record is itself an event, what the coverage table admits it does not record, and why an electronic signature binds a document version rather than a document.
+description: "LabFlow's compliance register and append-only audit trail: no edit or delete, opening a patient record is itself logged, and a signature binds one version."
 keywords:
   - audit trail
   - append-only
