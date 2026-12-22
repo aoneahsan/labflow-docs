@@ -42,7 +42,14 @@ function texts(node: Json, at = ''): [string, string][] {
   return Object.entries(node).flatMap(([key, value]) => (key === 'description' && 'message' in node ? [] : texts(value as Json, at === '' ? key : `${at}.${key}`)));
 }
 
-const marks = (text: string): string => (text.match(/\{\w+\}|<\/?\w+>/g) ?? []).sort().join(' ');
+/**
+ * The placeholders and tags a text carries. A plural message (`one|other`) has as many forms as its language needs, so
+ * it is held to which ones it carries and not to how often.
+ */
+function marks(text: string): string {
+  const found = (text.match(/\{\w+\}|<\/?\w+>/g) ?? []).sort();
+  return (text.includes('|') ? [...new Set(found)] : found).join(' ');
+}
 const wordsIn = (text: string): number => (text.match(/\p{L}{3,}/gu) ?? []).length;
 /** A line with its names, addresses and code taken out, so what is left must be in the reader's language. */
 const prose = (text: string): string => text.replace(/`[^`]*`|\]\([^)]*\)|<[^>]*>|https?:\S+|\{\/\*.*?\*\/\}/g, ' ');
