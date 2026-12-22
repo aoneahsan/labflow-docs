@@ -36,7 +36,8 @@ Two emails an older version of the product sent are gone for the same reason: **
 | **Review decisions** | Identity check approved, more asked for, or rejected · Laboratory application approved or rejected |
 | **Contact and data requests** | A contact message or data request reaching the LabFlow inbox · Confirmation to the person who made a data request · The answer: acknowledged, carried out or withdrawn |
 | **Patients** | A report is ready · An invoice is waiting · A laboratory asks for feedback · A visit is confirmed, has a new time, or is cancelled |
-| **Staff notices** | A critical result is verified · A control run is rejected · A specimen is rejected at receipt · An order is placed for your patient · An invoice passes 30 days · A report you signed is amended |
+| **Staff notices** | A critical result is verified · A control run is rejected · A specimen is rejected at receipt · An invoice passes 30 days · A report you signed is amended |
+| **Clinicians** | An order is placed for your patient. Off until you turn it on under **Your details → Emails** |
 | **Platform notices** | The terms or the privacy policy change · Plan limits start being enforced |
 
 There is **no welcome email**: every account begins with an invitation or an approved application, and both are already emailed.
