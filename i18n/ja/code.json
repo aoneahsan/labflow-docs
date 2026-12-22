@@ -137,6 +137,9 @@
   "docs.search.clear": {
     "message": "検索語を消去"
   },
+  "docs.table.scroll": {
+    "message": "表、横にスクロールできます"
+  },
   "docs.search.placeholder": {
     "message": "このドキュメントを検索"
   },

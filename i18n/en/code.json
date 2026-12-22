@@ -137,6 +137,9 @@
   "docs.search.clear": {
     "message": "Clear the search"
   },
+  "docs.table.scroll": {
+    "message": "Table, scrolls sideways"
+  },
   "docs.search.placeholder": {
     "message": "Search these docs"
   },

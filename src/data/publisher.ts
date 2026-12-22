@@ -47,7 +47,7 @@ export function publisherGraph(siteUrl: string): Record<string, unknown> {
         ],
         worksFor: {'@id': ORGANIZATION_ID},
       },
-      {'@type': 'Organization', '@id': ORGANIZATION_ID, name: 'Zaions', url: 'https://zaions.com/', founder: {'@id': PERSON_ID}},
+      {'@type': 'Organization', '@id': ORGANIZATION_ID, name: 'Zaions', alternateName: ['Zaions products', 'Zaions projects'], url: 'https://zaions.com/', logo: 'https://zaions.com/assets/logos/zaions-mark.png', sameAs: ['https://github.com/aoneahsan'], founder: {'@id': PERSON_ID}},
       {
         '@type': 'WebSite',
         '@id': `${siteUrl}/#website`,

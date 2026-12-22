@@ -137,6 +137,9 @@
   "docs.search.clear": {
     "message": "Limpar a busca"
   },
+  "docs.table.scroll": {
+    "message": "Tabela, rola para o lado"
+  },
   "docs.search.placeholder": {
     "message": "Buscar nesta documentação"
   },

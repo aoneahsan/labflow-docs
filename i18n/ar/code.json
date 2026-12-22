@@ -137,6 +137,9 @@
   "docs.search.clear": {
     "message": "مسح البحث"
   },
+  "docs.table.scroll": {
+    "message": "جدول قابل للتمرير أفقيًا"
+  },
   "docs.search.placeholder": {
     "message": "البحث في هذا التوثيق"
   },

@@ -38,6 +38,8 @@
   --docusaurus-highlighted-code-line-bg: rgba(110, 43, 246, 0.1);
 
   --ifm-link-color: #6e2bf6;
+  /* Words on a violet button, on the feed and sitemap pages. */
+  --rp-cta-ink: #fff;
   --ifm-link-hover-color: #571cc8;
 }
 
@@ -52,6 +54,7 @@ html[data-theme='dark'] {
   --ifm-color-primary-lighter: #eaeaf4;
   --ifm-color-primary-lightest: #f5f5f8;
   --ifm-link-color: #bbb6ee;
+  --rp-cta-ink: #0b1220;
   --ifm-link-hover-color: #d5d3ef;
 
   --ifm-background-color: #0b1220;
@@ -191,6 +194,30 @@ html[data-theme='dark'] {
   :root:lang(ru) .navbar > .navbar__inner .nav-fold-3,
   :root:lang(ru) .navbar > .navbar__inner .DocSearch-Button-Keys { display: none; }
   :root:lang(ru) .navbar > .navbar__inner .nav-language { display: inline-flex; align-items: center; vertical-align: middle; font-size: 0; }
+}
+
+/* A link inside a sentence, a list item or a table cell carries a line: violet next to near-black text is too close
+   to tell apart by colour alone. Buttons, cards and menus have a class and keep their own look. */
+main :is(p, li, td, dd) a:is(:not([class]), [class='']):not(:is(h2, h3, h4) a) {
+  text-decoration: underline;
+  text-decoration-thickness: from-font;
+  text-underline-offset: 0.18em;
+}
+
+/* The search button: its word reads at the text's own strength, and on a phone, where only the glass shows, the word
+   stays for a screen reader. */
+.DocSearch-Button .DocSearch-Button-Placeholder { color: var(--ifm-font-color-base); }
+@media (max-width: 768px) {
+  .DocSearch-Button .DocSearch-Button-Placeholder {
+    display: block;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
 }
 
 /* The footer is slate in both themes. The brand violet is too dark for links there; this lighter step reads. */

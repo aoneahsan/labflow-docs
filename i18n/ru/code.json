@@ -137,6 +137,9 @@
   "docs.search.clear": {
     "message": "Очистить поиск"
   },
+  "docs.table.scroll": {
+    "message": "Таблица, прокручивается по горизонтали"
+  },
   "docs.search.placeholder": {
     "message": "Поиск по документации"
   },

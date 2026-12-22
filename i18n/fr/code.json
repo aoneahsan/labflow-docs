@@ -137,6 +137,9 @@
   "docs.search.clear": {
     "message": "Effacer la recherche"
   },
+  "docs.table.scroll": {
+    "message": "Tableau à défilement horizontal"
+  },
   "docs.search.placeholder": {
     "message": "Rechercher dans cette documentation"
   },

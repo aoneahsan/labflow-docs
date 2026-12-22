@@ -137,6 +137,9 @@
   "docs.search.clear": {
     "message": "खोज साफ़ करें"
   },
+  "docs.table.scroll": {
+    "message": "दाएँ-बाएँ स्क्रॉल होने वाली तालिका"
+  },
   "docs.search.placeholder": {
     "message": "इन दस्तावेज़ों में खोजें"
   },

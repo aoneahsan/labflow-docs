@@ -137,6 +137,9 @@
   "docs.search.clear": {
     "message": "تلاش صاف کریں"
   },
+  "docs.table.scroll": {
+    "message": "جدول، دائیں بائیں سرکایا جا سکتا ہے"
+  },
   "docs.search.placeholder": {
     "message": "ان دستاویزات میں تلاش کریں"
   },

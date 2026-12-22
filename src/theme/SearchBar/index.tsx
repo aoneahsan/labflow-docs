@@ -105,7 +105,14 @@ export default function SearchBar(): ReactNode {
 
   return (
     <>
-      <DocSearchButton onClick={onOpen} ref={button} translations={words.button} />
+      {/* Named by the words on it. DocSearch's own label spells the keys differently from the ones it shows. */}
+      <DocSearchButton
+        onClick={onOpen}
+        ref={button}
+        translations={words.button}
+        aria-label={undefined}
+        aria-keyshortcuts="Control+K Meta+K"
+      />
       {isOpen &&
         createPortal(
           <div className="pagefindModalShell">

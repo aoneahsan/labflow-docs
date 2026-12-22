@@ -137,6 +137,9 @@
   "docs.search.clear": {
     "message": "清除搜索"
   },
+  "docs.table.scroll": {
+    "message": "表格，可横向滚动"
+  },
   "docs.search.placeholder": {
     "message": "搜索本文档"
   },
