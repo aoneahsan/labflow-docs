@@ -16,7 +16,7 @@ image: /img/labflow-social-card.png
 
 **Every product area planned for LabFlow is built, and the web application is live at [labflow.aoneahsan.com](https://labflow.aoneahsan.com).** The [user guide](./user-guide/overview.md) documents each one. This page lists what is still being finished, what is not built, and the claims LabFlow does not make.
 
-## Built, not yet finished {/* #built-not-yet-finished */}
+## Newest parts, and where each one stands {/* #built-not-yet-finished */}
 
 | Area | Where it stands |
 |---|---|

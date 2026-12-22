@@ -24,7 +24,7 @@ The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site]
 
 What you would give up, going by Andaman7's own pages:
 
-- Share one section only (one test, one report). A share opens one whole report. There is no grant for the ECG only or the X-ray only.
+- Share one section only (one test, one report). In LabFlow: a share opens one whole report. There is no grant for the ECG only or the X-ray only.
 
 ## The move, step by step {/* #the-move-step-by-step */}
 

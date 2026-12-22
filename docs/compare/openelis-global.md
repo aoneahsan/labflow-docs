@@ -24,7 +24,7 @@ The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site]
 
 What you would give up, going by OpenELIS Global's own pages:
 
-- Open source. 
+- Open source.
 
 ## The move, step by step {/* #the-move-step-by-step */}
 

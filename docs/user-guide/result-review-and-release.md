@@ -29,6 +29,8 @@ The delta check — this result against this patient's previous one — **lives 
 
 Releasing is a property of the role. Four roles carry it: **senior technician, pathologist, laboratory manager and quality officer.**
 
+The person who entered a result cannot release it, whatever their role.
+
 On top of the role sits the **release scope** — the disciplines a particular membership may release, granted at [`/users`](./users-and-access.md) beside the role. An empty scope means *enters only*.
 
 Both are enforced **in the database**, not only in the screen. A person without the role, or releasing outside their disciplines, is refused by the database even if the request never went through the page.

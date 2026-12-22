@@ -167,7 +167,7 @@ Each QC measurement is a dot on the chart. Visual patterns to spot:
 - **Single outlier above +3 SD or below -3 SD** — 1-3s rejection.
 - **Two consecutive dots both above +2 SD (or both below -2 SD)** — 2-2s rejection.
 - **One dot above +2 SD and the next below -2 SD** — R-4s rejection.
-- **Four consecutive dots above +1 SD (or below)** — 4-1s rejection.
+- **Four consecutive dots above +1 SD (or all below -1 SD)** — 4-1s rejection.
 - **Ten consecutive dots all above the mean (or all below)** — 10-x rejection.
 - **A consistent slow climb or descent** — drift; 10-x will catch it eventually but a human eye spots it sooner.
 

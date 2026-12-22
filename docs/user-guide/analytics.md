@@ -43,7 +43,7 @@ Where the product's data cannot run a rule, it says so rather than faking a resu
 
 - Equipment rules read **service and calibration due dates**, not run counters.
 - **Staffing** shows *"This laboratory records no roster, so these rules have nothing to read."* — never "found nothing", which would claim the rules ran.
-- A count of people under five is not shown.
+- A count of fewer than five people is not shown.
 
 ## Quality tools {/* #quality-tools */}
 

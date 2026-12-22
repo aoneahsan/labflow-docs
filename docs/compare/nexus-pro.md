@@ -24,7 +24,7 @@ The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site]
 
 What you would give up, going by Nexus Pro LIMS's own pages:
 
-- Reports sent by SMS or WhatsApp from the system. An SMS link opens on the handset. Nothing is sent from the system.
+- Reports sent by SMS or WhatsApp from the system. In LabFlow: an SMS link opens on the handset. Nothing is sent from the system.
 
 ## The move, step by step {/* #the-move-step-by-step */}
 
