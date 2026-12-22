@@ -1,7 +1,7 @@
 ---
 slug: /user-guide/patient-portal
 title: The patient portal
-description: "What a patient sees in LabFlow: results in plain words, their history, reports and versions, invoices, sharing access and stopping it, and one-result links."
+description: "What a patient sees in LabFlow: results in plain words, their history, reports and versions, invoices, sharing access and stopping it, and one-report links."
 keywords:
   - patient portal
   - lab results portal
@@ -28,7 +28,7 @@ Your account is linked to your patient record by the laboratory. Until a laborat
 | `/portal/reports/:reportId` | One report, with its versions and notes |
 | `/portal/invoices/:invoiceId` | One invoice and how it is settled |
 | `/portal/orders/:orderId` · `/portal/home-collections/:collectionId` | An order, or a booked home visit |
-| `/portal/shares` | Who can read your results, and the one-result link |
+| `/portal/shares` | Who can read your results, and the one-report link |
 | `/portal/profile` | *"What we hold about you, and who put it there."* |
 
 ## Results in plain words {/* #results-in-plain-words */}
@@ -55,9 +55,9 @@ An invoice page shows what it covers and who it is from. **Nothing is purchasabl
 
 **A laboratory can never see this list**, so a laboratory cannot tell that you also use another laboratory.
 
-**Giving access back.** A clinician you stopped stays on the page, marked with the day you stopped them, with **Give access back**. It takes effect at once, and the confirmation offers **Undo**. If the clinician no longer works with the laboratory that ran your tests, the page says so instead of offering the button. A one-result link cannot be given back; create a new one.
+**Giving access back.** A clinician you stopped stays on the page, marked with the day you stopped them, with **Give access back**. It takes effect at once, and the confirmation offers **Undo**. If the clinician no longer works with the laboratory that ran your tests, the page says so instead of offering the button. A one-report link cannot be given back; create a new one.
 
-**One-result link.** To show a single result to somebody who is not on the list, create a link for that one result. It opens at `/portal/shared/:token`, needs no sign-in, shows that result and nothing else, and **stops working on its own after seven days**. You can stop it sooner. A link is not a login: anybody holding it can open that one result, so send it the way you would send anything private.
+**One-report link.** To show a report to somebody who is not on the list, create a link for it. It opens at `/portal/shared/:token`, needs no sign-in, shows that report with every test in it and nothing else, and **stops working on its own after seven days**. You can stop it sooner. A link is not a login: anybody holding it can open that one report, so send it the way you would send anything private.
 
 ## Your details {/* #your-details */}
 

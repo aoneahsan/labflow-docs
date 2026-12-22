@@ -37,7 +37,7 @@ There is no way to bring a record across. LabFlow imports nothing from Andaman7 
 
 ## Your circle does not come with you {/* #your-circle-does-not-come-with-you */}
 
-In Andaman7 you may have given relatives or doctors standing access and fine-tuned what each of them sees. LabFlow has no such circle. Its [sharing page](../user-guide/patient-portal.md#sharing-and-stopping-it) lists the clinicians who can read your results, whom you can stop, and anyone else gets a link to one result that ends after seven days. Someone who looks after a parent's results will find that harder work.
+In Andaman7 you may have given relatives or doctors standing access and fine-tuned what each of them sees. LabFlow has no such circle. Its [sharing page](../user-guide/patient-portal.md#sharing-and-stopping-it) lists the clinicians who can read your results, whom you can stop, and anyone else gets a link to one report that ends after seven days. Someone who looks after a parent's results will find that harder work.
 
 Nor will LabFlow go and collect. Andaman7 gathers from US hospitals and laboratories; LabFlow holds only what a LabFlow laboratory has released. Most people should therefore leave Andaman7 in charge of the whole history and treat LabFlow as the source for one laboratory. If a report there matters to the larger picture, ask the laboratory for a copy you can add to Andaman7 by hand, where that app allows it.
 

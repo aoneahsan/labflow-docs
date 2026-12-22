@@ -65,7 +65,7 @@ A specimen can be ordered, collected, accessioned, labelled, benched, entered, r
 
 | Page | Covers |
 |---|---|
-| [Patient portal](./patient-portal.md) | `/portal/*`, the one-result link, feedback |
+| [Patient portal](./patient-portal.md) | `/portal/*`, the one-report link, feedback |
 | [Clinician portal](./clinician-portal.md) | `/clinician/*` |
 | [Referral programme](./referral-programme.md) | `/profile/referrals` |
 | [Platform administration](./platform-administration.md) | `/admin/*`, `/maintenance` |

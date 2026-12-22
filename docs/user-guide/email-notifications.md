@@ -26,7 +26,7 @@ Every email uses one branded layout with a plain-text part. Everything an email 
 - A staff member's *"A critical result is verified"* follows the same rule: no patient, test or value.
 - *"An order is placed for your patient"* does not name the patient.
 
-Two emails an older version of the product sent are gone for the same reason: **no two-factor code is sent by email** (two-factor is an authenticator app), and **LabFlow never mails a report link** to an address somebody typed — a patient shares a result with the [one-result link](./patient-portal.md#sharing-and-stopping-it) instead.
+Two emails an older version of the product sent are gone for the same reason: **no two-factor code is sent by email** (two-factor is an authenticator app), and **LabFlow never mails a report link** to an address somebody typed — a patient shares a report with the [one-report link](./patient-portal.md#sharing-and-stopping-it) instead.
 
 ## What is emailed {/* #what-is-emailed */}
 
