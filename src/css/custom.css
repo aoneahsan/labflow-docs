@@ -1,21 +1,22 @@
 /**
  * LabFlow documentation theme.
  *
- * Brand colour: teal-cyan medical/lab. Honours `prefers-reduced-motion` for
- * accent shimmer. Light + dark palettes derived from the LabFlow product
- * brand (`#0d9488` primary, complementary `#0891b2` accent).
+ * Brand colour: Assay Violet, the accent scale of the LabFlow app (hue 288,
+ * `#6e2bf6`). The teal of the retired application left on 2026-12-22.
+ * Honours `prefers-reduced-motion`.
  */
 
 :root {
-  --ifm-color-primary: #0d9488;
-  --ifm-color-primary-dark: #0c857a;
-  --ifm-color-primary-darker: #0b7d72;
-  --ifm-color-primary-darkest: #09675e;
-  --ifm-color-primary-light: #14b3a6;
-  --ifm-color-primary-lighter: #2bc4b8;
-  --ifm-color-primary-lightest: #5dd4cb;
+  --ifm-color-primary: #6e2bf6;
+  --ifm-color-primary-dark: #571cc8;
+  --ifm-color-primary-darker: #571cc8;
+  --ifm-color-primary-darkest: #431c98;
+  --ifm-color-primary-light: #8366f5;
+  --ifm-color-primary-lighter: #9c8ff2;
+  --ifm-color-primary-lightest: #bbb6ee;
 
-  --ifm-color-secondary: #0891b2;
+  --ifm-color-secondary: #d5d3ef;
+  --ifm-color-secondary-dark: #bbb6ee;
   --ifm-color-success: #16a34a;
   --ifm-color-warning: #f59e0b;
   --ifm-color-danger: #dc2626;
@@ -30,40 +31,40 @@
   --ifm-h2-font-size: 1.85rem;
   --ifm-h3-font-size: 1.45rem;
 
-  --ifm-navbar-shadow: 0 1px 3px rgba(13, 148, 136, 0.06);
+  --ifm-navbar-shadow: 0 1px 3px rgba(110, 43, 246, 0.06);
   --ifm-toc-border-color: #e2e8f0;
   --ifm-table-stripe-background: #f8fafc;
 
-  --docusaurus-highlighted-code-line-bg: rgba(13, 148, 136, 0.1);
+  --docusaurus-highlighted-code-line-bg: rgba(110, 43, 246, 0.1);
 
-  /* Links in text a shade darker than the brand teal: #0d9488 on white is 3.7:1, under the 4.5:1 body text needs.
-     #0f766e is 5.5:1. Buttons and the navbar keep the brand teal (SEO-33, 2026-12-21). */
-  --ifm-link-color: #0f766e;
-  --ifm-link-hover-color: #115e59;
+  --ifm-link-color: #6e2bf6;
+  --ifm-link-hover-color: #571cc8;
 }
 
 /* `html` is needed: the minifier can move this block above `:root`, and at equal weight the light values then win
    (white table stripes under near-white text). */
 html[data-theme='dark'] {
-  --ifm-color-primary: #2dd4bf;
-  --ifm-color-primary-dark: #14b8a6;
-  --ifm-color-primary-darker: #0d9488;
-  --ifm-color-primary-darkest: #0f766e;
-  --ifm-color-primary-light: #5eead4;
-  --ifm-color-primary-lighter: #99f6e4;
-  --ifm-color-primary-lightest: #ccfbf1;
+  --ifm-color-primary: #bbb6ee;
+  --ifm-color-primary-dark: #9c8ff2;
+  --ifm-color-primary-darker: #9c8ff2;
+  --ifm-color-primary-darkest: #8366f5;
+  --ifm-color-primary-light: #d5d3ef;
+  --ifm-color-primary-lighter: #eaeaf4;
+  --ifm-color-primary-lightest: #f5f5f8;
+  --ifm-link-color: #bbb6ee;
+  --ifm-link-hover-color: #d5d3ef;
 
   --ifm-background-color: #0b1220;
   --ifm-background-surface-color: #111827;
   --ifm-toc-border-color: #1f2937;
   --ifm-table-stripe-background: #111827;
 
-  --docusaurus-highlighted-code-line-bg: rgba(45, 212, 191, 0.18);
+  --docusaurus-highlighted-code-line-bg: rgba(187, 182, 238, 0.18);
 }
 
 /* Hero gradient on the homepage */
 .hero--primary {
-  background: linear-gradient(135deg, #0d9488 0%, #0891b2 50%, #0e7490 100%);
+  background: linear-gradient(135deg, #6e2bf6 0%, #431c98 100%);
 }
 
 /* Subtle accent line under H2 anchors so deep pages feel structured */
@@ -82,19 +83,19 @@ html[data-theme='dark'] {
   border-radius: 12px;
   background: linear-gradient(
     135deg,
-    rgba(13, 148, 136, 0.08),
-    rgba(8, 145, 178, 0.08)
+    rgba(110, 43, 246, 0.08),
+    rgba(110, 43, 246, 0.08)
   );
-  border: 1px solid rgba(13, 148, 136, 0.25);
+  border: 1px solid rgba(110, 43, 246, 0.25);
 }
 
 [data-theme='dark'] .labflow-author-callout {
   background: linear-gradient(
     135deg,
-    rgba(45, 212, 191, 0.08),
-    rgba(34, 211, 238, 0.08)
+    rgba(187, 182, 238, 0.08),
+    rgba(187, 182, 238, 0.08)
   );
-  border-color: rgba(45, 212, 191, 0.25);
+  border-color: rgba(187, 182, 238, 0.25);
 }
 
 /* Module catalog grid used on /docs/user-guide/overview */
@@ -120,7 +121,7 @@ html[data-theme='dark'] {
 .labflow-module-card:hover {
   transform: translateY(-2px);
   border-color: var(--ifm-color-primary);
-  box-shadow: 0 6px 18px rgba(13, 148, 136, 0.12);
+  box-shadow: 0 6px 18px rgba(110, 43, 246, 0.12);
   text-decoration: none;
 }
 
@@ -150,13 +151,13 @@ html[data-theme='dark'] {
 /* Footer-duplicated nav links step out between the phone menu and 1200 px, so the bar never overlaps (2026-11-20). */
 @media (min-width: 997px) and (max-width: 1199px) { .navbar > .navbar__inner .nav-step-out { display: none; } }
 
-/* The footer is slate in both themes. The brand cyan gives its links 3.2:1 there; this lighter step gives 9:1. */
+/* The footer is slate in both themes. The brand violet is too dark for links there; this lighter step reads. */
 .footer {
-  --ifm-footer-link-color: #67e8f9;
-  --ifm-footer-link-hover-color: #cffafe;
+  --ifm-footer-link-color: #bbb6ee;
+  --ifm-footer-link-hover-color: #d5d3ef;
 }
 .footer__copyright a {
-  color: #67e8f9;
+  color: #bbb6ee;
 }
 
 /* What the first screen does not show waits (SEO-34, 2026-12-21). A closed menu keeps its contents (ten language

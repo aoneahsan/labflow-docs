@@ -35,7 +35,7 @@ interface Page {
 const problems: string[] = [];
 const fail = (where: string, what: string): void => void problems.push(`${where}: ${what}`);
 const roster = JSON.parse(readFileSync(path.join(ROOT, 'src/data/products.roster.json'), 'utf8')) as {
-  products: {name: string; liveUrl: string; docsUrl?: string; main?: boolean}[];
+  products: {id: string; name: string; liveUrl: string; docsUrl?: string; main?: boolean}[];
 };
 const locales = readdirSync(path.join(ROOT, 'i18n'));
 const builtLocales = locales.filter((locale) => existsSync(path.join(BUILD, locale, 'index.html')));
@@ -60,6 +60,7 @@ function isOurs(href: string): boolean {
   const url = new URL(href);
   if (/(^|\.)(aoneahsan|zaions)\.com$/.test(url.hostname)) return true;
   if (url.hostname === 'github.com') return /^\/aoneahsan(\/|$)/.test(url.pathname);
+  if (url.hostname === 'www.linkedin.com') return url.pathname === '/in/aoneahsan';
   if (url.hostname === 'play.google.com') return /^com\.(aoneahsan|zaions|trizlink)\./.test(url.searchParams.get('id') ?? '');
   if (url.hostname === 'yqsjetrfhjjollsyjyie.supabase.co') return url.pathname.startsWith('/functions/v1/');
   if (url.hostname === 'www.npmjs.com' || url.hostname === 'chromewebstore.google.com') return roster.products.some((product) => product.liveUrl === href);
@@ -101,6 +102,7 @@ function checkPage({route, html, graph}: Page): void {
   const profiles = (node('https://aoneahsan.com/#person')?.['sameAs'] ?? []) as string[];
   if (!PROFILE_HOSTS.every((host) => profiles.some((url) => url.startsWith(`https://${host}/`)))) fail(route, 'the publisher Person lacks one of the five profiles');
   if (node('https://zaions.com/#organization') === undefined) fail(route, 'no Zaions Organization');
+  if (!textOf(html).includes('developed with love by the Zaions team')) fail(route, 'no footer credit');
   const offers = (node(`${APP}/#app`)?.['offers'] ?? []) as Json[];
   if (offers.map((offer) => offer['price']).join() !== '0,9.99,29.99') fail(route, 'the product does not carry its three offers');
 
@@ -120,6 +122,22 @@ function checkPage({route, html, graph}: Page): void {
     if (!/^https?:/.test(href)) continue;
     const nofollow = /nofollow/.test(attr(tag, 'rel') ?? '');
     if (isOurs(href) === nofollow) fail(route, `${href} is ${nofollow ? 'ours and not followed' : "somebody else's and followed"}`);
+  }
+}
+
+/** `/ecosystem/<product>` for every product, and `/about-developer`: there, in the data, and pointing where they say. */
+function checkProducts(pages: readonly Page[]): void {
+  for (const {id, liveUrl} of roster.products) {
+    const page = pages.find(({route}) => route === `/ecosystem/${id}/`);
+    if (page === undefined) fail(`/ecosystem/${id}/`, 'no page');
+    else if (!anchors(page.main).some((tag) => attr(tag, 'href') === liveUrl)) fail(page.route, 'no link to the product');
+    else if (!page.graph.some((node) => node['url'] === liveUrl && node['@type'] !== 'Person')) fail(page.route, 'the product is not in the data');
+  }
+  const maker = pages.find(({route}) => route === '/about-developer/');
+  if (maker === undefined) fail('/about-developer/', 'no page');
+  else {
+    if (!anchors(maker.main).some((tag) => attr(tag, 'href') === 'https://aoneahsan.com')) fail(maker.route, 'no link to the portfolio');
+    if (!maker.graph.some((node) => node['@type'] === 'AboutPage')) fail(maker.route, 'no AboutPage');
   }
 }
 
@@ -161,7 +179,7 @@ function checkInbound(pages: readonly Page[]): void {
     }
   }
   for (const [route, from] of inbound) {
-    if (from.size < MIN_INBOUND && !/^\/(apps|ecosystem)\/$/.test(route) && route !== '/') fail(route, `linked from ${String(from.size)} other pages`);
+    if (from.size < MIN_INBOUND && !/^\/(apps|ecosystem|about-developer)\/$/.test(route) && route !== '/') fail(route, `linked from ${String(from.size)} other pages`);
   }
 }
 
@@ -213,6 +231,7 @@ for (const locale of ['', ...builtLocales]) {
     checkOwnWords(pages, '/docs/compare/', GUIDE_MIN_OWN);
     checkOwnWords(pages, '/docs/white-label/', LICENCE_MIN_OWN);
     checkInbound(pages);
+    checkProducts(pages);
   }
 }
 

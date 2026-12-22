@@ -80,7 +80,7 @@
     "description": "The label of footer link with label=Support the Project linking to https://aoneahsan.com/payment?project-id=labflow&project-identifier=com.aoneahsan.labflow"
   },
   "copyright": {
-    "message": "© 2026 LabFlow.",
+    "message": "LabFlow — developed with love by the Zaions team · © 2026 LabFlow",
     "description": "The footer copyright"
   },
   "logo.alt": {

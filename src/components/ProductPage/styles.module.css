@@ -1,0 +1,12 @@
+.page { max-width: 52rem; }
+.crumb a, .around a, .actions a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.crumb { margin-bottom: 0.5rem; }
+.head { display: flex; align-items: center; gap: 1.1rem; margin-bottom: 1rem; }
+.head img { padding: 7px; border: 1px solid var(--ifm-toc-border-color); border-radius: 12px; }
+.title { margin: 0; font-size: clamp(1.6rem, 5vw, 2.4rem); overflow-wrap: anywhere; text-wrap: balance; }
+.lead { font-size: 1.15rem; }
+.steps li + li { margin-top: 0.6rem; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.25rem; margin-top: 1.75rem; }
+.note { color: var(--ifm-color-content-secondary); }
+.around { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1.5rem; padding-top: 0.75rem; border-top: 1px solid var(--ifm-toc-border-color); }
+@media (max-width: 480px) { .head { align-items: flex-start; flex-direction: column; } }

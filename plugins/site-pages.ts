@@ -19,7 +19,8 @@ import type { BlogContent } from '@docusaurus/plugin-content-blog';
 import type { LoadedContent as DocsContent } from '@docusaurus/plugin-content-docs';
 import type { AllContent, LoadContext, Plugin, PluginModule } from '@docusaurus/types';
 import { topicsOf } from './blog-topics.ts';
-import { ECOSYSTEM_LASTMOD } from '../src/data/products.ts';
+import PRODUCT_PAGES from '../src/data/products.pages.json';
+import { DEVELOPER_LASTMOD, ECOSYSTEM_LASTMOD, PRODUCTS } from '../src/data/products.ts';
 import { APPS_LASTMOD } from '../src/data/platforms.ts';
 
 /**
@@ -340,7 +341,8 @@ export function withLastmod<Item extends { readonly url: string; readonly lastmo
     if (pathname === '/sitemap') lastmod = newest(() => true);
     // `/apps` lists the released surfaces; it changes when their proof date does.
     else if (pathname === '/apps') lastmod = APPS_LASTMOD;
-    else if (pathname === '/ecosystem') lastmod = ECOSYSTEM_LASTMOD;
+    else if (pathname === '/about-developer') lastmod = DEVELOPER_LASTMOD;
+    else if (pathname === '/ecosystem' || pathname.startsWith('/ecosystem/')) lastmod = ECOSYSTEM_LASTMOD;
     else if (pathname === '/feed' || pathname === blogPath || isPost(pathname)) lastmod = newest(isPost);
     else lastmod = newest((other) => other.startsWith(`${pathname}/`));
     if (lastmod === undefined) {
@@ -379,6 +381,18 @@ export default function sitePages({ blogPath }: SitePagesOptions): PluginModule 
           exact: true,
           modules: { site },
         });
+        // One page a product, each with only its own words in its bundle.
+        for (const product of PRODUCTS) {
+          const words = (PRODUCT_PAGES as Readonly<Record<string, object | undefined>>)[product.id];
+          if (words === undefined) throw new Error(`src/data/products.pages.json has no page for ${product.id}`);
+          const page = await actions.createData(`product-${product.id}.json`, JSON.stringify({ id: product.id, ...words }));
+          actions.addRoute({
+            path: `${base}/ecosystem/${product.id}`,
+            component: '@site/src/components/ProductPage',
+            exact: true,
+            modules: { page: generatedModule(context.generatedFilesDir, page) },
+          });
+        }
       },
 
       async postBuild({ outDir, siteConfig }) {

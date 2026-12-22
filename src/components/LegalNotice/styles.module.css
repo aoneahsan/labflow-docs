@@ -27,19 +27,19 @@
   margin: 0;
   min-width: 0;
 }
-/* The links sit inside a sentence, so they are underlined; the button takes the darker teal (#0f766e, 5.5:1 under
+/* The links sit inside a sentence, so they are underlined; the button takes the darker teal (#6e2bf6, 5.5:1 under
    white text) where the brand teal gives 3.7:1. */
 .text a {
   text-decoration: underline;
   text-underline-offset: 0.15em;
 }
 .bar :global(.button--primary) {
-  --ifm-button-background-color: #0f766e;
-  --ifm-button-border-color: #0f766e;
+  --ifm-button-background-color: #6e2bf6;
+  --ifm-button-border-color: #6e2bf6;
 }
 [data-theme='dark'] .bar :global(.button--primary) {
-  --ifm-button-background-color: #2dd4bf;
-  --ifm-button-border-color: #2dd4bf;
+  --ifm-button-background-color: #bbb6ee;
+  --ifm-button-border-color: #bbb6ee;
   color: #04201d;
 }
 @media (max-width: 30rem) {

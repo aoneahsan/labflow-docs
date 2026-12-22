@@ -21,9 +21,9 @@
   gap: 0.85rem;
 }
 
-/* The first button is the one to press: a solid white face on the teal, in both themes. */
-.buttons :global(.button--secondary) { background: #fff; border-color: #fff; color: #134e4a; }
-.buttons :global(.button--secondary:hover) { background: #f0fdfa; border-color: #f0fdfa; }
+/* The first button is the one to press: a solid white face on the violet, in both themes. */
+.buttons :global(.button--secondary) { background: #fff; border-color: #fff; color: #431c98; }
+.buttons :global(.button--secondary:hover) { background: #f5f5f8; border-color: #f5f5f8; }
 
 /* "Documentation" has to fit a 320 px phone in one piece. */
 .heroBanner :global(.hero__title) { font-size: clamp(2rem, 8.4vw, 3rem); overflow-wrap: normal; }

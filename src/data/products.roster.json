@@ -1,5 +1,6 @@
 {
-  "updated": "2026-12-19",
+  "sourceCommit": "0f64899",
+  "vendored": "2026-12-22",
   "products": [
     {
       "id": "rentparty",
@@ -7,6 +8,9 @@
       "kind": "web",
       "liveUrl": "https://rentparty.aoneahsan.com",
       "docsUrl": "https://rentparty-docs.aoneahsan.com",
+      "stores": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.rentparty"
+      },
       "main": true
     },
     {
@@ -15,6 +19,9 @@
       "kind": "web",
       "liveUrl": "https://lifewell.aoneahsan.com",
       "docsUrl": "https://lifewell-docs.aoneahsan.com",
+      "stores": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.lifewell"
+      },
       "main": true
     },
     {
@@ -23,6 +30,10 @@
       "kind": "updates",
       "liveUrl": "https://nativeupdate.aoneahsan.com",
       "docsUrl": "https://nativeupdate-docs.aoneahsan.com",
+      "stores": {
+        "npm": "https://www.npmjs.com/package/native-update",
+        "pubDev": "https://pub.dev/packages/native_update"
+      },
       "main": true
     },
     {
@@ -32,6 +43,9 @@
       "liveUrl": "https://aoneahsan.com",
       "visitName": "aoneahsan.com",
       "docsUrl": "https://docs.aoneahsan.com",
+      "stores": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.app"
+      },
       "main": true
     },
     {
@@ -40,6 +54,9 @@
       "kind": "extension",
       "liveUrl": "https://vcpeai.aoneahsan.com",
       "docsUrl": "https://vcpeai-docs.aoneahsan.com",
+      "stores": {
+        "chromeWebStore": "https://chromewebstore.google.com/detail/ihafdbecgnhendhckoknblmcminoikdb"
+      },
       "main": true
     },
     {
@@ -48,6 +65,10 @@
       "kind": "web",
       "liveUrl": "https://ztools.zaions.com",
       "docsUrl": "https://ztools-docs.zaions.com",
+      "stores": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.zaions.ztools",
+        "chromeWebStore": "https://chromewebstore.google.com/detail/ztools-text-utility-tools/olkionpeobbpgmlfigafppbkniomelle"
+      },
       "main": true
     },
     {
@@ -63,6 +84,9 @@
       "kind": "web",
       "liveUrl": "https://achat.aoneahsan.com",
       "docsUrl": "https://achat-docs.aoneahsan.com",
+      "stores": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.achat"
+      },
       "main": true
     },
     {
@@ -71,6 +95,9 @@
       "kind": "web",
       "liveUrl": "https://clearhire.aoneahsan.com",
       "docsUrl": "https://clearhire-docs.aoneahsan.com",
+      "stores": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.clearhire"
+      },
       "main": true
     },
     {
@@ -87,6 +114,9 @@
       "kind": "web",
       "liveUrl": "https://habitforge.aoneahsan.com",
       "docsUrl": "https://habitforge-docs.aoneahsan.com",
+      "stores": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.habitforge"
+      },
       "main": true
     },
     {
@@ -103,6 +133,9 @@
       "kind": "web",
       "liveUrl": "https://trizlink.com",
       "docsUrl": "https://docs.trizlink.com",
+      "stores": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.trizlink.app"
+      },
       "main": true
     },
     {
@@ -119,6 +152,9 @@
       "kind": "web",
       "liveUrl": "https://pregnancypal.aoneahsan.com",
       "docsUrl": "https://pregnancypal-docs.aoneahsan.com",
+      "stores": {
+        "playStore": "https://play.google.com/store/apps/details?id=com.aoneahsan.pregnancypal"
+      },
       "main": true
     },
     {
@@ -133,6 +169,9 @@
       "name": "macleanup",
       "kind": "cleanup",
       "liveUrl": "https://macleanup.aoneahsan.com",
+      "stores": {
+        "npm": "https://www.npmjs.com/package/macleanup"
+      },
       "main": true
     },
     {
@@ -141,6 +180,9 @@
       "kind": "cleanup",
       "liveUrl": "https://linux-cleanup.aoneahsan.com/",
       "docsUrl": "https://linux-cleanup-docs.aoneahsan.com/",
+      "stores": {
+        "npm": "https://www.npmjs.com/package/linux-cleanup"
+      },
       "main": true
     },
     {
@@ -156,7 +198,10 @@
       "name": "Capacitor Auth Manager",
       "kind": "package",
       "liveUrl": "https://www.npmjs.com/package/capacitor-auth-manager",
-      "docsUrl": "https://capacitor-auth-manager-docs.aoneahsan.com"
+      "docsUrl": "https://capacitor-auth-manager-docs.aoneahsan.com",
+      "stores": {
+        "npm": "https://www.npmjs.com/package/capacitor-auth-manager"
+      }
     },
     {
       "id": "eatthis",
@@ -184,7 +229,10 @@
       "name": "Strata Storage",
       "kind": "package",
       "liveUrl": "https://stratastorage.aoneahsan.com",
-      "docsUrl": "https://stratastorage-docs.aoneahsan.com"
+      "docsUrl": "https://stratastorage-docs.aoneahsan.com",
+      "stores": {
+        "npm": "https://www.npmjs.com/package/strata-storage"
+      }
     }
   ]
 }

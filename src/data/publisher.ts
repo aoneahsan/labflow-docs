@@ -4,8 +4,8 @@ import {platformHref} from './platforms.ts';
  * Who makes LabFlow and what LabFlow is, as one JSON-LD graph on every page. The ids are the ones the product's own
  * site and its maker's sites use, so a search or answer engine can join the pages into one picture.
  *
- * The visible text of this site still speaks as the LabFlow team; the person is named in this data and on the linked
- * project page only.
+ * The visible text of this site still speaks as the LabFlow team; the person is named in this data, on
+ * `/about-developer`, in the product list and on the linked project page.
  */
 const APP_URL = platformHref('web');
 const PERSON_ID = 'https://aoneahsan.com/#person';
@@ -35,6 +35,8 @@ export function publisherGraph(siteUrl: string): Record<string, unknown> {
         '@type': 'Person',
         '@id': PERSON_ID,
         name: 'Ahsan Mahmood',
+        alternateName: ['Ahsan', 'aoneahsan', 'a1ahsan', 'A1 Ahsan', 'AOne Ahsan'],
+        jobTitle: 'Founder and developer, Zaions',
         url: 'https://aoneahsan.com/',
         sameAs: [
           'https://github.com/aoneahsan',

@@ -176,7 +176,7 @@ const config: Config = {
             title: 'LabFlow Blog',
             description:
               'Updates, release notes, and engineering deep-dives from LabFlow.',
-            copyright: `© ${new Date().getFullYear()} LabFlow.`,
+            copyright: `LabFlow — developed with love by the Zaions team · © ${new Date().getFullYear()} LabFlow`,
             language: 'en',
           },
           onInlineTags: 'warn',
@@ -240,6 +240,7 @@ const config: Config = {
       logo: {
         alt: 'LabFlow logo',
         src: 'img/logo.svg',
+        srcDark: 'img/logo-dark.svg',
         // The navbar draws it 32 px high; a size on the tag keeps the bar from moving while it loads.
         width: 32,
         height: 32,
@@ -282,7 +283,7 @@ const config: Config = {
       style: 'dark',
       logo: {
         alt: 'LabFlow logo',
-        src: 'img/logo.svg',
+        src: 'img/logo-dark.svg',
         width: 48,
         height: 48,
       },
@@ -312,6 +313,7 @@ const config: Config = {
             {label: 'Blog', to: '/blog'},
             {label: 'RSS Feed', href: `${SITE_URL}/blog/rss.xml`},
             {label: 'The LabFlow project page', href: PROJECT_PAGE},
+            {label: 'About the developer', to: '/about-developer'},
             {label: 'More from Zaions', to: '/ecosystem'},
             {label: 'Sitemap', to: '/sitemap'},
             {label: 'Feed', to: '/feed'},
@@ -326,7 +328,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `© ${new Date().getFullYear()} LabFlow.`,
+      copyright: `LabFlow — developed with love by the Zaions team · © ${new Date().getFullYear()} LabFlow`,
     },
     prism: {
       theme: prismThemes.github,

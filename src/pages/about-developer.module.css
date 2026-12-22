@@ -1,0 +1,10 @@
+.page { max-width: 52rem; }
+.lead { font-size: 1.15rem; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.25rem; margin-bottom: 2rem; }
+.actions a, .more a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.journey { margin: 0 0 1.5rem; }
+.journey > div { display: grid; gap: 0.1rem 1.5rem; padding-block: 0.8rem; border-top: 1px solid var(--ifm-toc-border-color); }
+.journey dt { font-weight: 600; }
+.journey dd { margin: 0; }
+.more { padding-inline-start: 1.1rem; }
+@media (min-width: 700px) { .journey > div { grid-template-columns: 12rem minmax(0, 1fr); } }
