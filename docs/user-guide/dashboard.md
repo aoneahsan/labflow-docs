@@ -19,7 +19,7 @@ image: /img/labflow-social-card.png
 
 Everything on the page is scoped to **one laboratory and one day**.
 
-## What it shows
+## What it shows {/* #what-it-shows */}
 
 | Tile | Answers |
 |---|---|
@@ -30,11 +30,11 @@ Everything on the page is scoped to **one laboratory and one day**.
 | **Department load** | Where the work is sitting |
 | **Oldest unreleased results** | What has been waiting longest, linking straight to review |
 
-## Every figure is computed in the database
+## Every figure is computed in the database {/* #every-figure-is-computed-in-the-database */}
 
 Not one number on this page is calculated in the browser. Each is a bounded, tenant-filtered query, which is what makes the tiles, the department bars, the table and the chart unable to disagree with each other.
 
-## A figure it cannot compute says so
+## A figure it cannot compute says so {/* #a-figure-it-cannot-compute-says-so */}
 
 **The median turnaround tile refuses a number it cannot produce**, and *"not measured"* is its own separate question — never inferred from an empty chart. *"No releases this week"* and *"not enough history for a median"* are different statements, and showing one when the other is true is how a dashboard misleads quietly.
 
@@ -42,7 +42,7 @@ This rule has a specific origin: the application LabFlow replaces produced that 
 
 For the same reason there is **no revenue tile** — a currency total is the number a dashboard is most often asked to invent, and what is owed lives on [billing](./billing.md), derived every time it is asked — and **nothing here forecasts**. Where arithmetic is used it is described as arithmetic.
 
-## Unacknowledged criticals
+## Unacknowledged criticals {/* #unacknowledged-criticals */}
 
 New ones appear the moment they are flagged, and **they escalate whether or not this page is open**. The dashboard reports the queue; it is not the mechanism.
 

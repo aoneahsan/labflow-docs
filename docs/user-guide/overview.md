@@ -15,7 +15,7 @@ image: /img/labflow-social-card.png
 
 One page per shipped area of LabFlow. Each names the addresses it covers, so nothing here describes a screen that does not exist. What is not built is on [Status and limits](../roadmap.md).
 
-## The clinical spine
+## The clinical spine {/* #the-clinical-spine */}
 
 A specimen can be ordered, collected, accessioned, labelled, benched, entered, reviewed, released and amended. These pages follow that path.
 
@@ -32,7 +32,7 @@ A specimen can be ordered, collected, accessioned, labelled, benched, entered, r
 | [Result review and release](./result-review-and-release.md) | `/results/review`, `/results/validation-rules`, escalations, amendments |
 | [Dashboard](./dashboard.md) | `/dashboard` |
 
-## Running the laboratory
+## Running the laboratory {/* #running-the-laboratory */}
 
 | Page | Covers |
 |---|---|
@@ -52,7 +52,7 @@ A specimen can be ordered, collected, accessioned, labelled, benched, entered, r
 | [Field captures](./field-captures.md) | `/samples/field-captures` |
 | [Listing a laboratory and My lab](./listing-and-my-lab.md) | `/apply-lab-owner`, `/my-lab/*`, requests between clinicians and laboratories |
 
-## Analysis and exchange
+## Analysis and exchange {/* #analysis-and-exchange */}
 
 | Page | Covers |
 |---|---|
@@ -61,7 +61,7 @@ A specimen can be ordered, collected, accessioned, labelled, benched, entered, r
 | [Interoperability](./interoperability.md) | HL7 v2 and FHIR R4 files, `/emr/connections`, `/integration/*` |
 | [Email notifications](./email-notifications.md) | What is emailed, to whom, and what an email never contains |
 
-## Portals and the platform
+## Portals and the platform {/* #portals-and-the-platform */}
 
 | Page | Covers |
 |---|---|
@@ -70,7 +70,7 @@ A specimen can be ordered, collected, accessioned, labelled, benched, entered, r
 | [Referral programme](./referral-programme.md) | `/profile/referrals` |
 | [Platform administration](./platform-administration.md) | `/admin/*`, `/maintenance` |
 
-## Two rules that apply everywhere
+## Two rules that apply everywhere {/* #two-rules-that-apply-everywhere */}
 
 **One writer per value.** Anything cached in this system is written by exactly one path, and no client role can write it directly. A specimen's status is a fold of its custody trail; a result's status changes only through one transition function. Two paths writing one field is how a laboratory system starts disagreeing with itself.
 

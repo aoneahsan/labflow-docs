@@ -17,7 +17,7 @@ A mobile app that collects a person's health data from US hospitals and laborato
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/andaman7/). This page is about making the move.
 
-## Before you move
+## Before you move {/* #before-you-move */}
 
 - Choose Andaman7 if your care is in the US, because it pulls from thousands of hospitals there and lets you decide what to share with whom and change it later.
 - Choose LabFlow if your laboratories are not in that network, and you want the result to come from the laboratory's own release rather than a retrieval after the fact.
@@ -26,7 +26,7 @@ What you would give up, going by Andaman7's own pages:
 
 - Share one section only (one test, one report). A share opens one whole report. There is no grant for the ECG only or the X-ray only.
 
-## The move, step by step
+## The move, step by step {/* #the-move-step-by-step */}
 
 There is no way to bring a record across. LabFlow imports nothing from Andaman7 or from any other system.
 
@@ -35,13 +35,13 @@ There is no way to bring a record across. LabFlow imports nothing from Andaman7 
 3. **[Open the patient portal](../user-guide/patient-portal.md)** once a laboratory has linked your account to your record and released something.
 4. **[Share a report, and stop sharing it](../user-guide/patient-portal.md#sharing-and-stopping-it)** when you choose. A share opens one whole report. There is no LabFlow ID to give a laboratory, no access request to accept and no sharing section by section.
 
-## Your circle does not come with you
+## Your circle does not come with you {/* #your-circle-does-not-come-with-you */}
 
 In Andaman7 you may have given relatives or doctors standing access and fine-tuned what each of them sees. LabFlow has no such circle. Its [sharing page](../user-guide/patient-portal.md#sharing-and-stopping-it) lists the clinicians who can read your results, whom you can stop, and anyone else gets a link to one result that ends after seven days. Someone who looks after a parent's results will find that harder work.
 
 Nor will LabFlow go and collect. Andaman7 gathers from US hospitals and laboratories; LabFlow holds only what a LabFlow laboratory has released. Most people should therefore leave Andaman7 in charge of the whole history and treat LabFlow as the source for one laboratory. If a report there matters to the larger picture, ask the laboratory for a copy you can add to Andaman7 by hand, where that app allows it.
 
-## Andaman7's prices
+## Andaman7's prices {/* #andaman7s-prices */}
 
 As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
@@ -50,7 +50,7 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | Andaman7 for patients | Free | Collecting your data is free, as the page states; clinical-trial and company services are priced separately and not on the page | <a href="https://www.andaman7.com/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 
-## What each one says it does
+## What each one says it does {/* #what-each-one-says-it-does */}
 
 "Not stated on the pages we checked" is not a no. Ask Andaman7. LabFlow's column lists only what has shipped.
 
@@ -68,6 +68,6 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | Works in a browser | Not stated on the pages we checked | Yes |
 
 
-## What LabFlow does not have
+## What LabFlow does not have {/* #what-labflow-does-not-have */}
 
 LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. [Status and limits](../roadmap.md) has the full list.

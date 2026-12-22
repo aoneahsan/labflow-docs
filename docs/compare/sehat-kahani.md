@@ -17,12 +17,12 @@ A Pakistani telehealth app for doctor consultations from a desktop or phone that
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/sehat-kahani/). This page is about making the move.
 
-## Before you move
+## Before you move {/* #before-you-move */}
 
 - Choose Sehat Kahani if what you need is a doctor on a video call in Pakistan, with the consultation notes and prescriptions kept together afterwards.
 - Choose LabFlow if the record you want to keep is the laboratory result itself, released by the laboratory under a quality gate and shared by you on your terms.
 
-## The move, step by step
+## The move, step by step {/* #the-move-step-by-step */}
 
 There is no way to bring a record across. LabFlow imports nothing from Sehat Kahani or from any other system.
 
@@ -31,13 +31,13 @@ There is no way to bring a record across. LabFlow imports nothing from Sehat Kah
 3. **[Open the patient portal](../user-guide/patient-portal.md)** once a laboratory has linked your account to your record and released something.
 4. **[Share a report, and stop sharing it](../user-guide/patient-portal.md#sharing-and-stopping-it)** when you choose. A share opens one whole report. There is no LabFlow ID to give a laboratory, no access request to accept and no sharing section by section.
 
-## Keep your doctor's app
+## Keep your doctor's app {/* #keep-your-doctors-app */}
 
 Sehat Kahani gives you a doctor, and LabFlow does not. There is no consultation to book here for a patient looking for advice, no prescription, and nobody who will tell you what a number means. Please do not leave one for the other.
 
 What can move is the laboratory side of the story. If your laboratory uses LabFlow, its report is in your account, and before a video call you can [create a link](../user-guide/patient-portal.md#sharing-and-stopping-it) and send it to the doctor. You can stop it afterwards. Doctors who order tests often can ask the laboratory for a [clinician account](../user-guide/clinician-portal.md), which shows them the orders they placed and the results as they are released. Notes from the consultation stay in Sehat Kahani.
 
-## Sehat Kahani's prices
+## Sehat Kahani's prices {/* #sehat-kahanis-prices */}
 
 As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
@@ -46,7 +46,7 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | Sehat Kahani | No price stated | No price stated on the page | <a href="https://sehatkahani.com/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 
-## What each one says it does
+## What each one says it does {/* #what-each-one-says-it-does */}
 
 "Not stated on the pages we checked" is not a no. Ask Sehat Kahani. LabFlow's column lists only what has shipped.
 
@@ -64,6 +64,6 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | Works in a browser | Yes (<a href="https://sehatkahani.com/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
 
 
-## What LabFlow does not have
+## What LabFlow does not have {/* #what-labflow-does-not-have */}
 
 LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. [Status and limits](../roadmap.md) has the full list.

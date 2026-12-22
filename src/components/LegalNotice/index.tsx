@@ -1,6 +1,8 @@
 import React, { useEffect, useRef, useState, type ReactNode } from 'react';
 import { defineStorage } from 'strata-storage';
 
+import Rich from '@site/src/components/Rich';
+import words from '@words/notice.json';
 import styles from './styles.module.css';
 
 /**
@@ -77,11 +79,13 @@ export default function LegalNotice(): ReactNode {
         }}
       >
         <p className={styles.text}>
-          By using LabFlow, you agree to our <a href={`${SITE}/privacy-policy`}>Privacy Policy</a> and{' '}
-          <a href={`${SITE}/terms`}>Terms of Service</a>.
+          <Rich text={words.text} tags={{
+            privacy: (inside) => <a href={`${SITE}/privacy-policy`}>{inside}</a>,
+            terms: (inside) => <a href={`${SITE}/terms`}>{inside}</a>,
+          }} />
         </p>
         <button type="button" className="button button--primary button--sm" onClick={close}>
-          Okay
+          {words.okay}
         </button>
       </div>
     </div>

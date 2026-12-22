@@ -14,7 +14,7 @@ image: /img/labflow-social-card.png
 
 # Your profile and identity verification
 
-## Your profile
+## Your profile {/* #your-profile */}
 
 **`/profile`** holds what belongs to **you**, not to a laboratory: given name, family name and a direct phone number. Your display name is built from the two names by the same save.
 
@@ -22,13 +22,13 @@ Your email address lives on the account itself and is changed through the accoun
 
 Anything that belongs to a laboratory — your role, your release scope, your job title — is per-laboratory and lives on the membership. See [users and access](./users-and-access.md).
 
-## Identity verification
+## Identity verification {/* #identity-verification */}
 
 **`/profile/verification`**.
 
 **Each laboratory verifies independently.** One verification record exists per person **per laboratory**, because a laboratory that has satisfied itself about who you are has not done so on another laboratory's behalf. Resubmitting restarts the review on the same record rather than opening a new one.
 
-### What is checked
+### What is checked {/* #what-is-checked */}
 
 Exactly three things, and they are mechanical:
 
@@ -40,7 +40,7 @@ Exactly three things, and they are mechanical:
 LabFlow does not read the document, does not extract a name or a date, and does not compare either against your profile. Claiming otherwise would describe a check that is not performed.
 :::
 
-### Nobody views the document here
+### Nobody views the document here {/* #nobody-views-the-document-here */}
 
 An uploaded document is stored as a **private object**, and its storage identifier is **not readable by the browser at all** — not yours, not anyone's. The page promises "no view here, for you or for anybody else", and the permission model is what makes that true rather than a policy nobody can check.
 

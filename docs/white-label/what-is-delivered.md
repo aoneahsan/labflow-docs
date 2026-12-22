@@ -14,7 +14,7 @@ last_update:
 
 A licence covers the platforms paid for. LabFlow is licensed on the two it ships today.
 
-## The web app
+## The web app {/* #the-web-app */}
 
 Every laboratory screen, the patient portal, the clinician portal and the public directory, at your domain. Your name, logo and colours are applied across all of them. Behind them are the same release gate, quality control and audit trail every LabFlow laboratory runs on; a licence does not switch any of them off.
 
@@ -30,7 +30,7 @@ In practice that means a laboratory can work a whole day in it without meeting o
 
 What you will not find in it is listed in [status and limits](../roadmap.md), and it applies to a licensed copy too: no live analyser or hospital interface, no on-premise installation, no bulk import.
 
-## The Android and iOS app
+## The Android and iOS app {/* #the-android-and-ios-app */}
 
 The same product as a phone app under your name, built from the same code as the web app. On Android it is the version a phlebotomist carries: a [home visit](../user-guide/home-collection.md) recorded without a signal is kept on the phone and sent when the connection returns.
 
@@ -38,7 +38,7 @@ The iOS build is delivered when you provide or fund an Apple developer account. 
 
 Choosing both platforms costs less than the two apart. The [pricing page](https://labflow.aoneahsan.com/white-label/pricing/) shows the discount and the total.
 
-## Not included
+## Not included {/* #not-included */}
 
 - **Source code.** Only a [buyout](https://labflow.aoneahsan.com/white-label/buyout/) hands it over.
 - **Exclusivity.** Until LabFlow is bought outright, it may be licensed to other buyers too.

@@ -15,7 +15,7 @@ image: /img/labflow-social-card.png
 
 LabFlow carries two guides of its own. A **page tour** explains the page you are on. **How LabFlow works** explains the product as a whole, one screen at a time.
 
-## Page tours
+## Page tours {/* #page-tours */}
 
 Ten pages have a tour: the home page, the dashboard, Patients, Orders, Specimens, Results, Result review, Settings, Pricing and [Get LabFlow](https://labflow.aoneahsan.com/apps/).
 
@@ -27,7 +27,7 @@ Ten pages have a tour: the home page, the dashboard, Patients, Orders, Specimens
 
 The tour on the home page, for example, follows a specimen *from specimen to signed result*: six links — patient, order, specimen, test, result and report — and a reference range that is a function, not a column.
 
-## How LabFlow works
+## How LabFlow works {/* #how-labflow-works */}
 
 [How LabFlow works](https://labflow.aoneahsan.com/how-labflow-works/) is a public page, reachable signed out, in six steps, each with a real screen and three short points:
 

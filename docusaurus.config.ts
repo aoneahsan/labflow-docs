@@ -3,6 +3,7 @@ import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 import sitePages, {withLastmod} from './plugins/site-pages.ts';
 import {withLocaleAlternates} from './plugins/sitemap-locales.ts';
+import pageWords from './plugins/page-words.ts';
 import lazyHighlighter from './plugins/lazy-highlighter.ts';
 
 /** The docs' ten languages, English (the default) first; the sitemap lists every page in each. */
@@ -169,6 +170,8 @@ const config: Config = {
         },
         blog: {
           showReadingTime: true,
+          // The headings' fixed addresses are not words anybody reads.
+          readingTime: ({content, locale, defaultReadingTime}) => defaultReadingTime({content: content.replace(/\{\/\*.*?\*\/\}/g, ''), locale}),
           showLastUpdateTime: true,
           feedOptions: {
             type: ['rss', 'atom'],
@@ -220,6 +223,7 @@ const config: Config = {
     ['docusaurus-plugin-pagefind', {}],
     // `/sitemap` and `/feed` for people, `/feed.xml` for feed readers (kit TASK-032).
     lazyHighlighter,
+    pageWords,
     sitePages({blogPath: '/blog'}),
     // The old tag pages' addresses (`plugins/blog-topics.ts`).
     seoRedirects,

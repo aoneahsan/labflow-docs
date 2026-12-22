@@ -17,7 +17,7 @@ Epic's patient app: a person sees results, visits and bills from organisations t
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/mychart/). This page is about making the move.
 
-## Before you move
+## Before you move {/* #before-you-move */}
 
 - Choose MyChart if the places you get care run Epic, because the record then arrives on its own, across organisations, with one Epic ID.
 - Choose LabFlow if your laboratories are independent ones that will never run a hospital EHR, and you want each result frozen, shareable by a link you can revoke, and kept in an account that is yours rather than the hospital's.
@@ -26,7 +26,7 @@ What you would give up, going by MyChart's own pages:
 
 - Share one section only (one test, one report). A share opens one whole report. There is no grant for the ECG only or the X-ray only.
 
-## The move, step by step
+## The move, step by step {/* #the-move-step-by-step */}
 
 There is no way to bring a record across. LabFlow imports nothing from MyChart or from any other system.
 
@@ -35,13 +35,13 @@ There is no way to bring a record across. LabFlow imports nothing from MyChart o
 3. **[Open the patient portal](../user-guide/patient-portal.md)** once a laboratory has linked your account to your record and released something.
 4. **[Share a report, and stop sharing it](../user-guide/patient-portal.md#sharing-and-stopping-it)** when you choose. A share opens one whole report. There is no LabFlow ID to give a laboratory, no access request to accept and no sharing section by section.
 
-## You will probably end up with both
+## You will probably end up with both {/* #you-will-probably-end-up-with-both */}
 
 MyChart belongs to the hospital or clinic that gave it to you, and it goes on filling up as long as you are seen there. Nothing you do in LabFlow closes it. So this is less a move than a second place, for results from an independent laboratory that has no link to Epic.
 
 The useful thing to carry across is knowledge. If MyChart shows five years of one blood test, download it and take a copy to the new laboratory, because LabFlow will begin with an empty list and the person reading your next result will not see the old ones. Then sign in to the [patient portal](../user-guide/patient-portal.md) with the Google account your laboratory has on file. A result appears after somebody there has [released it](../user-guide/result-review-and-release.md), and not while it is still being checked.
 
-## MyChart's prices
+## MyChart's prices {/* #mycharts-prices */}
 
 As its own pages stated them on 20 December 2026, not converted between currencies. MyChart's site, now at mychart.org, refuses automated reads. We read its pages on that date through a reader service that returns a page's text, and not in a browser, so check anything that matters to you on the site itself. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
@@ -50,7 +50,7 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | MyChart | No price stated | No price stated on the page | <a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 
-## What each one says it does
+## What each one says it does {/* #what-each-one-says-it-does */}
 
 "Not stated on the pages we checked" is not a no. Ask MyChart. LabFlow's column lists only what has shipped.
 
@@ -68,6 +68,6 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | Works in a browser | Not stated on the pages we checked | Yes |
 
 
-## What LabFlow does not have
+## What LabFlow does not have {/* #what-labflow-does-not-have */}
 
 LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. [Status and limits](../roadmap.md) has the full list.

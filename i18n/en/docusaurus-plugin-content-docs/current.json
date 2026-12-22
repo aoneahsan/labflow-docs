@@ -1,0 +1,38 @@
+{
+  "version.label": {
+    "message": "Next",
+    "description": "The label for version current"
+  },
+  "sidebar.tutorialSidebar.category.Getting Started": {
+    "message": "Getting Started",
+    "description": "The label for category 'Getting Started' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.User Guide": {
+    "message": "User Guide",
+    "description": "The label for category 'User Guide' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Portals & Platform": {
+    "message": "Portals & Platform",
+    "description": "The label for category 'Portals & Platform' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Moving to LabFlow": {
+    "message": "Moving to LabFlow",
+    "description": "The label for category 'Moving to LabFlow' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.White-label & licensing": {
+    "message": "White-label & licensing",
+    "description": "The label for category 'White-label & licensing' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Developers": {
+    "message": "Developers",
+    "description": "The label for category 'Developers' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Architecture": {
+    "message": "Architecture",
+    "description": "The label for category 'Architecture' in sidebar 'tutorialSidebar'"
+  },
+  "sidebar.tutorialSidebar.category.Hosting & Publishing": {
+    "message": "Hosting & Publishing",
+    "description": "The label for category 'Hosting & Publishing' in sidebar 'tutorialSidebar'"
+  }
+}

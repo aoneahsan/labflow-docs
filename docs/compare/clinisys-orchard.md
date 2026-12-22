@@ -17,12 +17,12 @@ A web-based pathology module in the Clinisys range, for laboratories that want e
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/clinisys-orchard/). This page is about making the move.
 
-## Before you move
+## Before you move {/* #before-you-move */}
 
 - Choose Clinisys Orchard if you are a hospital or enterprise pathology laboratory buying through a procurement team and want a vendor with a wide range of connected modules.
 - Choose LabFlow if you are an independent laboratory that wants to sign up, see the price and release a result the same week, with the patient reading it online.
 
-## The move, step by step
+## The move, step by step {/* #the-move-step-by-step */}
 
 1. **Get your data out of Clinisys Orchard Pathology first.** Ask Clinisys Orchard Pathology how your data leaves it before you cancel anything; we have not checked that. Keep the copy: LabFlow reads none of it directly.
 2. **[Create an account](../getting-started/quick-start.md).** Sign-in is with Google, and there is no password to set.
@@ -33,13 +33,13 @@ The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site]
 7. **[Take orders](../user-guide/orders.md).** A system that sends HL7 v2 order messages can hand them over one at a time as files, each becoming a draft order, as [interoperability](../user-guide/interoperability.md) explains. There is no live feed.
 8. **[Enter](../user-guide/result-entry.md) and [release](../user-guide/result-review-and-release.md) a result** on a real sample before you switch the bench over, and run both systems side by side until you trust it.
 
-## Keep tissue where it is
+## Keep tissue where it is {/* #keep-tissue-where-it-is */}
 
 Orchard Pathology handles cases. LabFlow handles specimens and the tests on them, with no grossing, no staining steps and no synoptic report, so a pathology department should not move. The page is here for the laboratory next door to it: the one doing blood counts and chemistry that was put on a hospital system because the hospital had one.
 
 That laboratory loses its device connections. LabFlow has [no live interface](../roadmap.md), so somebody enters each instrument's results, and you should time that on your busiest morning before deciding. It gains [chain of custody](../user-guide/specimens.md) for each tube and a portal its own patients can sign in to. Ask your hospital's IT team how they want results returned, since they will receive files.
 
-## Clinisys Orchard Pathology's prices
+## Clinisys Orchard Pathology's prices {/* #clinisys-orchard-pathologys-prices */}
 
 As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
@@ -48,7 +48,7 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | Orchard Pathology Module | Quote only | Quote only (contact our team); no price on the page | <a href="https://www.clinisys.com/us/en/products/clinisys-orchard-enterprise-pathology/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 
-## What each one says it does
+## What each one says it does {/* #what-each-one-says-it-does */}
 
 "Not stated on the pages we checked" is not a no. Ask Clinisys Orchard Pathology. LabFlow's column lists only what has shipped.
 
@@ -76,6 +76,6 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | Open source | Not stated on the pages we checked | No |
 
 
-## What LabFlow does not have
+## What LabFlow does not have {/* #what-labflow-does-not-have */}
 
 LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. [Status and limits](../roadmap.md) has the full list.

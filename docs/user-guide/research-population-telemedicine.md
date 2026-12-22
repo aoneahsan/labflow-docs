@@ -15,7 +15,7 @@ image: /img/labflow-social-card.png
 
 These three areas are deliberately small, and each is a module a platform administrator can switch off for everybody (see [Platform administration](./platform-administration.md#platform-settings-and-maintenance)). Each has one page with tabs.
 
-## Research
+## Research {/* #research */}
 
 **`/research/biospecimens`**, **`/research/consents`**, **`/research/analytics`**, **`/research/deidentify`**, **`/research/genomics`** — *"Specimens kept for research, and the consent that lets you keep them."*
 
@@ -26,7 +26,7 @@ These three areas are deliberately small, and each is a module a platform admini
 - **De-identified export** produces a dataset a researcher may take away. The re-identification key stays in the laboratory.
 - **Genomics** records a referral to another destination and, later, the date the report arrived.
 
-## Population health
+## Population health {/* #population-health */}
 
 **`/population/surveillance`**, **`/population/chronic-care`**, **`/population/sdoh`**, **`/population/vaccinations`** — *"Counts, not people."* The area answers "how many", never "who".
 
@@ -35,7 +35,7 @@ These three areas are deliberately small, and each is a module a platform admini
 - **Collection-point view** aggregates by collection point only, never by a characteristic of a person, and suppresses every count under five.
 - **Serology** counts results *"consistent with immunity"* — never "immune". Which results count is a per-test setting on the test form.
 
-## Telemedicine
+## Telemedicine {/* #telemedicine */}
 
 **`/telemedicine/consultations`**, **`/telemedicine/education`**, **`/telemedicine/medications`**, **`/telemedicine/symptom-checker`** — *"Four remote surfaces, and none of them practises medicine."*
 

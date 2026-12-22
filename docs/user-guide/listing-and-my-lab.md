@@ -18,7 +18,7 @@ A laboratory appears in the public directory at `/laboratories` only after a per
 
 This page is for laboratory owners. Creating a laboratory workspace itself is covered in [Create or join a laboratory](../getting-started/create-or-join-a-laboratory.md).
 
-## Applying
+## Applying {/* #applying */}
 
 **`/apply-lab-owner`** — four steps: *"Four things, and a person reads the fourth."*
 
@@ -31,7 +31,7 @@ This page is for laboratory owners. Creating a laboratory workspace itself is co
 
 An application can be left half-finished; the draft is kept until you send it. **Nothing is published until the review passes, and a rejected application publishes nothing at all.**
 
-## Following the application
+## Following the application {/* #following-the-application */}
 
 **`/lab-application/status`** shows where it has reached. The outcomes are:
 
@@ -41,7 +41,7 @@ An application can be left half-finished; the draft is kept until you send it. *
 
 The reviewer's side is described in [Platform administration](./platform-administration.md#the-review-queue).
 
-## My lab
+## My lab {/* #my-lab */}
 
 The owner's area, on the owner's navigation under **My laboratory** and **Requests**.
 
@@ -61,7 +61,7 @@ The three lists are read by the public directory, so an entry left wrong in them
 
 `/my-lab/analytics` shows nothing until there is enough work to measure: *"Fewer than 30 results is noise."* The peer comparison shows no heading when there are fewer than five comparable laboratories.
 
-## Requests
+## Requests {/* #requests */}
 
 A request asks a laboratory *"whether it can take this work"* — it is not a booking and not a quote. It goes to one laboratory; sending the same work to three is three requests.
 

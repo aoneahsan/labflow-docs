@@ -15,7 +15,7 @@ image: /img/labflow-social-card.png
 
 # Compliance, audit trail and signatures
 
-## The audit trail has no edit and no delete
+## The audit trail has no edit and no delete {/* #the-audit-trail-has-no-edit-and-no-delete */}
 
 **`/audit-trail`** — one read over every append-only trail the product keeps.
 
@@ -31,7 +31,7 @@ investigation asks is almost always who *looked*.
 **An export is itself audited** — it appears in the trail with the filter that produced it, written
 before the export is offered rather than after.
 
-## The coverage table lists what is not covered
+## The coverage table lists what is not covered {/* #the-coverage-table-lists-what-is-not-covered */}
 
 **`/compliance/hipaa`** publishes what the product actually records, counted, per tenant — and an
 action with no source reports nothing rather than a zero.
@@ -40,7 +40,7 @@ action with no source reports nothing rather than a zero.
 
 One row is an open admission: an empty search is not recorded, and the page says so.
 
-## Incidents carry a CAPA state machine
+## Incidents carry a CAPA state machine {/* #incidents-carry-a-capa-state-machine */}
 
 **`/compliance/incidents`** — an incident moves through investigation to corrective and preventive
 action, and each transition is an event rather than a field somebody overwrites.
@@ -48,7 +48,7 @@ action, and each transition is an event rather than a field somebody overwrites.
 **`/compliance/documents`**, **`/compliance/training`** and **`/compliance/reports`** share one shell,
 reached from its tab strip.
 
-## A signature binds a version, not a document
+## A signature binds a version, not a document {/* #a-signature-binds-a-version-not-a-document */}
 
 **`/signatures`** — 21 CFR Part 11 attestations.
 

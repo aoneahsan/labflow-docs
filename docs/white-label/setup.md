@@ -19,7 +19,7 @@ last_update:
 
 No timescale is promised for step 4: it depends on your domain's DNS and on the branding files arriving.
 
-## The laboratory's half of the work
+## The laboratory's half of the work {/* #the-laboratorys-half-of-the-work */}
 
 When the address answers, it is an empty LabFlow. Four things only your laboratory can put in, in the order they depend on each other:
 
@@ -32,12 +32,12 @@ When the address answers, it is an empty LabFlow. Four things only your laborato
 
 Then register one test patient, order one test and take it all the way to a [released result](../user-guide/result-review-and-release.md) in your own branding, before a real specimen arrives.
 
-## Things worth settling before you pay
+## Things worth settling before you pay {/* #things-worth-settling-before-you-pay */}
 
 - **Who holds the domain login.** Connecting your address means adding a DNS record, and that is the step that most often waits for somebody.
 - **Whether your staff have Google accounts.** LabFlow keeps no passwords, in a licensed deployment or in ours.
 - **What happens to past results.** Nothing is imported, so your old system has to stay readable.
 
-## What the deployment serves
+## What the deployment serves {/* #what-the-deployment-serves */}
 
 Every licensed deployment serves its licence file at `/.well-known/labflow-white-label-license.json` and its certificate beside it as a PDF. We add both when we deploy; you do not need to. Anyone can check them on the [verify page](https://labflow.aoneahsan.com/verify-license/).

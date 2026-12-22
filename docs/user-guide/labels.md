@@ -15,7 +15,7 @@ image: /img/labflow-social-card.png
 
 # Labels and barcodes
 
-## The label designer
+## The label designer {/* #the-label-designer */}
 
 **`/labels`** — *what prints on a tube, and exactly where*.
 
@@ -25,7 +25,7 @@ A **template** is saved for this laboratory, at a stock size, in millimetres. Th
 
 **Saving a template changes nothing already queued.** A job carries the template it was queued with.
 
-## The print queue
+## The print queue {/* #the-print-queue */}
 
 Accessioning tells the person holding the rack that labels are queued. The queue is where they wait, which is what makes that sentence true rather than hopeful: the tube is numbered at the desk in one transaction, and the sticker prints in a batch a minute later, without anybody standing at a printer holding a specimen.
 
@@ -34,7 +34,7 @@ Two rules in it are deliberate:
 - **A printed job is kept, greyed and unselectable, rather than removed.** *"Was this label ever produced?"* is a question about a tube that may still be travelling.
 - **A reprint is a new job, never a re-run of the old one.** The first label exists somewhere — possibly on a tube, possibly on a floor. A queue that quietly reissued it could not answer how many labels for this accession were produced, or when, which is the only question anybody asks after two tubes turn up wearing the same number.
 
-## The barcode generator
+## The barcode generator {/* #the-barcode-generator */}
 
 **`/tools/barcode-generator`** — *a real Code 128 symbol, not a picture of one*.
 

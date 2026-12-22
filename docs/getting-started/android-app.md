@@ -20,7 +20,7 @@ The Android app is **the same application as the website**, packaged in a native
 
 There is **no iOS app**, in any form.
 
-## What the native shell adds
+## What the native shell adds {/* #what-the-native-shell-adds */}
 
 | Capability | What it does |
 |---|---|
@@ -31,11 +31,11 @@ There is **no iOS app**, in any form.
 
 None of these load on the website.
 
-## Permissions
+## Permissions {/* #permissions */}
 
 The [app permissions page](https://labflow.aoneahsan.com/app-permissions) explains each Android permission and what happens when you refuse it. The [Google Play listing](https://play.google.com/store/apps/details?id=com.aoneahsan.labflow) marks LabFlow as **containing ads** and gives its current Data safety disclosure. Permissions depend on the feature you use and the version installed; the app does not ask for every permission when it opens.
 
-## Links
+## Links {/* #links */}
 
 Links to `labflow.aoneahsan.com` open in the app on a build from Google Play once the Play signing fingerprint is published; until then they open in the browser. The `labflow://` scheme works either way.
 

@@ -21,14 +21,14 @@ https://yqsjetrfhjjollsyjyie.supabase.co/functions/v1/api/v1
 curl -H "Authorization: Bearer $LABFLOW_KEY" "https://yqsjetrfhjjollsyjyie.supabase.co/functions/v1/api/v1/equipment?limit=5"
 ```
 
-## Reference
+## Reference {/* #reference */}
 
 | File | Address |
 |---|---|
 | OpenAPI 3.1, JSON | [`/v1/openapi.json`](https://yqsjetrfhjjollsyjyie.supabase.co/functions/v1/api/v1/openapi.json) |
 | The same, as Markdown | [`/v1/openapi.md`](https://yqsjetrfhjjollsyjyie.supabase.co/functions/v1/api/v1/openapi.md) |
 
-## Resources
+## Resources {/* #resources */}
 
 Every resource answers `GET` only: a list and one record by id.
 
@@ -40,7 +40,7 @@ Every resource answers `GET` only: a list and one record by id.
 Staff resources are built from columns that cannot identify a patient: workload comes out as counts and median
 minutes per laboratory, day and department, never as rows about a specimen.
 
-## Pagination
+## Pagination {/* #pagination */}
 
 Lists return **20 rows a page**, **50 at most**. When more follow, `meta.next_cursor` is set; send it back as
 `cursor`. Limits and errors are on [Access keys](./authentication.md#rate-limits-and-errors).

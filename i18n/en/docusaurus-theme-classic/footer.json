@@ -1,0 +1,106 @@
+{
+  "link.title.Get LabFlow": {
+    "message": "Get LabFlow",
+    "description": "The title of the footer links column with title=Get LabFlow in the footer"
+  },
+  "link.title.Documentation": {
+    "message": "Documentation",
+    "description": "The title of the footer links column with title=Documentation in the footer"
+  },
+  "link.title.Project": {
+    "message": "Project",
+    "description": "The title of the footer links column with title=Project in the footer"
+  },
+  "link.title.Contact": {
+    "message": "Contact",
+    "description": "The title of the footer links column with title=Contact in the footer"
+  },
+  "link.item.label.LabFlow web app": {
+    "message": "LabFlow web app",
+    "description": "The label of footer link with label=LabFlow web app linking to https://labflow.aoneahsan.com"
+  },
+  "link.item.label.Google Play": {
+    "message": "Google Play",
+    "description": "The label of footer link with label=Google Play linking to https://play.google.com/store/apps/details?id=com.aoneahsan.labflow"
+  },
+  "link.item.label.All apps": {
+    "message": "All apps",
+    "description": "The label of footer link with label=All apps linking to /apps"
+  },
+  "link.item.label.Plans and prices": {
+    "message": "Plans and prices",
+    "description": "The label of footer link with label=Plans and prices linking to https://labflow.aoneahsan.com/pricing/"
+  },
+  "link.item.label.Introduction": {
+    "message": "Introduction",
+    "description": "The label of footer link with label=Introduction linking to /docs/intro"
+  },
+  "link.item.label.Getting Started": {
+    "message": "Getting Started",
+    "description": "The label of footer link with label=Getting Started linking to /docs/getting-started/quick-start"
+  },
+  "link.item.label.User Guide": {
+    "message": "User Guide",
+    "description": "The label of footer link with label=User Guide linking to /docs/user-guide/overview"
+  },
+  "link.item.label.Architecture": {
+    "message": "Architecture",
+    "description": "The label of footer link with label=Architecture linking to /docs/architecture/overview"
+  },
+  "link.item.label.Status and limits": {
+    "message": "Status and limits",
+    "description": "The label of footer link with label=Status and limits linking to /docs/roadmap"
+  },
+  "link.item.label.Documentation source": {
+    "message": "Documentation source",
+    "description": "The label of footer link with label=Documentation source linking to https://github.com/aoneahsan/labflow-docs"
+  },
+  "link.item.label.Blog": {
+    "message": "Blog",
+    "description": "The label of footer link with label=Blog linking to /blog"
+  },
+  "link.item.label.RSS Feed": {
+    "message": "RSS Feed",
+    "description": "The label of footer link with label=RSS Feed linking to https://labflow-docs.aoneahsan.com/blog/rss.xml"
+  },
+  "link.item.label.The LabFlow project page": {
+    "message": "The LabFlow project page",
+    "description": "The label of footer link with label=The LabFlow project page linking to https://aoneahsan.com/projects/com.aoneahsan.labflow"
+  },
+  "link.item.label.About the developer": {
+    "message": "About the developer",
+    "description": "The label of footer link with label=About the developer linking to /about-developer"
+  },
+  "link.item.label.More from Zaions": {
+    "message": "More from Zaions",
+    "description": "The label of footer link with label=More from Zaions linking to /ecosystem"
+  },
+  "link.item.label.Sitemap": {
+    "message": "Sitemap",
+    "description": "The label of footer link with label=Sitemap linking to /sitemap"
+  },
+  "link.item.label.Feed": {
+    "message": "Feed",
+    "description": "The label of footer link with label=Feed linking to /feed"
+  },
+  "link.item.label.About LabFlow": {
+    "message": "About LabFlow",
+    "description": "The label of footer link with label=About LabFlow linking to /docs/author"
+  },
+  "link.item.label.Email the LabFlow team": {
+    "message": "Email the LabFlow team",
+    "description": "The label of footer link with label=Email the LabFlow team linking to mailto:aoneahsan@gmail.com"
+  },
+  "link.item.label.Support the Project": {
+    "message": "Support the Project",
+    "description": "The label of footer link with label=Support the Project linking to https://aoneahsan.com/payment?project-id=labflow&project-identifier=com.aoneahsan.labflow"
+  },
+  "copyright": {
+    "message": "LabFlow — developed with love by the Zaions team · © 2026 LabFlow",
+    "description": "The footer copyright"
+  },
+  "logo.alt": {
+    "message": "LabFlow logo",
+    "description": "The alt text of footer logo"
+  }
+}

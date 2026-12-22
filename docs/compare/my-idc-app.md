@@ -17,12 +17,12 @@ The patient app and online reporting system of Islamabad Diagnostic Centre, a Pa
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/my-idc-app/). This page is about making the move.
 
-## Before you move
+## Before you move {/* #before-you-move */}
 
 - Choose MY IDC APP if your tests are done at IDC, because online reports and home sampling for that chain are already in it.
 - Choose LabFlow if you want one account that holds results from every laboratory you visit, with a share link you can revoke, rather than one app per chain.
 
-## The move, step by step
+## The move, step by step {/* #the-move-step-by-step */}
 
 There is no way to bring a record across. LabFlow imports nothing from MY IDC APP or from any other system.
 
@@ -31,13 +31,13 @@ There is no way to bring a record across. LabFlow imports nothing from MY IDC AP
 3. **[Open the patient portal](../user-guide/patient-portal.md)** once a laboratory has linked your account to your record and released something.
 4. **[Share a report, and stop sharing it](../user-guide/patient-portal.md#sharing-and-stopping-it)** when you choose. A share opens one whole report. There is no LabFlow ID to give a laboratory, no access request to accept and no sharing section by section.
 
-## Scans and blood tests part ways
+## Scans and blood tests part ways {/* #scans-and-blood-tests-part-ways */}
 
 Islamabad Diagnostic Centre does imaging and laboratory work, and its app serves both. LabFlow is for the laboratory half. There is no scan viewer, so an ultrasound or CT report has to stay in MY IDC APP, or in a folder of your own, whatever you decide about blood tests.
 
 Save your past reports first, since nothing is copied across. After that, what you will notice is how a result arrives. In LabFlow each number has [the usual range beside it](../user-guide/panels-and-reference-ranges.md) and a few plain words saying whether it is inside, and a corrected report is shown as a new version with the old one still readable. Ask at the counter how to get your account linked, because a [Google sign-in](../getting-started/quick-start.md) by itself shows nothing until the laboratory connects it to your record.
 
-## MY IDC APP's prices
+## MY IDC APP's prices {/* #my-idc-apps-prices */}
 
 As its own pages stated them on 20 December 2026, not converted between currencies. IDC's site turned away a direct request on that date. Its home page was read through a tool that fetches a page and returns its words, so check anything that matters to you on the site itself. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
@@ -46,7 +46,7 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | MY IDC APP | No price stated | No price stated for the app on the page | <a href="https://idc.net.pk/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 
-## What each one says it does
+## What each one says it does {/* #what-each-one-says-it-does */}
 
 "Not stated on the pages we checked" is not a no. Ask MY IDC APP. LabFlow's column lists only what has shipped.
 
@@ -64,6 +64,6 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | Works in a browser | Yes (<a href="https://idc.net.pk/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
 
 
-## What LabFlow does not have
+## What LabFlow does not have {/* #what-labflow-does-not-have */}
 
 LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. [Status and limits](../roadmap.md) has the full list.

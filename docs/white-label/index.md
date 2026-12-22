@@ -20,7 +20,7 @@ The code changes hands only once, with a **source buyout**: the buyer receives e
 
 Prices are not repeated in these docs. They are read from our licensing service and shown on the [white-label pricing page](https://labflow.aoneahsan.com/white-label/pricing/), which quotes the total for the exact platforms you choose.
 
-## The two paths
+## The two paths {/* #the-two-paths */}
 
 | | White-label licence | Source buyout |
 |---|---|---|
@@ -32,7 +32,7 @@ Prices are not repeated in these docs. They are read from our licensing service 
 
 A licence is not the **Platform** plan on the [pricing page](https://labflow.aoneahsan.com/pricing/). That plan runs laboratories inside LabFlow, under LabFlow's name. A licence is a separate deployment under yours.
 
-## In this section
+## In this section {/* #in-this-section */}
 
 - [What is delivered](./what-is-delivered.md): the web app, the Android and iOS app, and what each covers.
 - [Setting up a licensed deployment](./setup.md): from payment to the address answering.

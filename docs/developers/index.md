@@ -15,7 +15,7 @@ image: /img/labflow-social-card.png
 manager can pull turnaround and QC into a spreadsheet or hear the moment an analyser goes out of service. Nothing
 outside LabFlow ever writes, and no staff connection ever sees who a patient is.
 
-## Who reaches what?
+## Who reaches what? {/* #who-reaches-what */}
 
 | You are | Outside apps may read | Never |
 |---|---|---|
@@ -24,7 +24,7 @@ outside LabFlow ever writes, and no staff connection ever sees who a patient is.
 
 Patients connect from **Sign-in and apps** in the portal; staff from **Settings → Apps and assistants**.
 
-## Which door do you need?
+## Which door do you need? {/* #which-door-do-you-need */}
 
 | You want | Use |
 |---|---|
@@ -34,7 +34,7 @@ Patients connect from **Sign-in and apps** in the portal; staff from **Settings 
 | Visits or equipment due dates in your calendar | A [calendar feed](./calendar-feed.md) |
 | Your account protected while any of this is on | [Two-factor](./two-factor.md) |
 
-## Limits
+## Limits {/* #limits */}
 
 | Limit | Free | Single laboratory | Multi-site | Platform |
 |---|---|---|---|---|

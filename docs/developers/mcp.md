@@ -22,17 +22,17 @@ https://yqsjetrfhjjollsyjyie.supabase.co/functions/v1/mcp
 The address is also on **Sign-in and apps** (patients) and **Settings → Apps and assistants** (staff), with a copy
 button. You never paste a key into an assistant.
 
-## Claude
+## Claude {/* #claude */}
 
 1. **Settings → Connectors → Add custom connector**, name it LabFlow, paste the address.
 2. Press **Connect**, sign in to LabFlow, tick what it may read and approve.
 
-## ChatGPT
+## ChatGPT {/* #chatgpt */}
 
 1. **Settings → Apps and connectors**, developer mode on under **Advanced**, then **Create**.
 2. Name it LabFlow, paste the address, then approve on LabFlow's page.
 
-## Claude Code
+## Claude Code {/* #claude-code */}
 
 ```bash
 claude mcp add --transport http labflow https://yqsjetrfhjjollsyjyie.supabase.co/functions/v1/mcp
@@ -40,17 +40,17 @@ claude mcp add --transport http labflow https://yqsjetrfhjjollsyjyie.supabase.co
 
 Then run `/mcp` and choose **labflow** to sign in.
 
-## Cursor
+## Cursor {/* #cursor */}
 
 ```json
 { "mcpServers": { "labflow": { "url": "https://yqsjetrfhjjollsyjyie.supabase.co/functions/v1/mcp" } } }
 ```
 
-## What the approval page shows
+## What the approval page shows {/* #what-the-approval-page-shows */}
 
 The app's name, the address it returns to (shown large), your account, and what it may read, in the same groups
 as an [access key](./authentication.md#scopes). With two-factor on you enter a code first.
 
-## Disconnect
+## Disconnect {/* #disconnect */}
 
 **Remove** under Connected apps cuts the assistant off at once, even mid-conversation.

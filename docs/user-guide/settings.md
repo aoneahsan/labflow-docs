@@ -19,7 +19,7 @@ image: /img/labflow-social-card.png
 
 Settings are **one model and one form**, parameterised per section, rather than a page hand-rolled per topic. The rail, the mobile menu and the route table are all generated from the same registry, so a link can never exist in one and not the others.
 
-## The sections
+## The sections {/* #the-sections */}
 
 | Group | Sections |
 |---|---|
@@ -28,7 +28,7 @@ Settings are **one model and one form**, parameterised per section, rather than 
 | **Security** | Security, with subsections: Two-factor · Password · Sessions · Security keys · Alerts |
 | **Organisation** | Administration · Plan and billing · Integrations · Updates |
 
-## Settings worth knowing about
+## Settings worth knowing about {/* #settings-worth-knowing-about */}
 
 **General** carries the workspace display name, the time zone, measurement units, the first day of the week, and where sign-in lands.
 
@@ -44,7 +44,7 @@ Settings are **one model and one form**, parameterised per section, rather than 
 LabFlow's own sign-in is Google only, so a mistyped password is refused by Google before this product sees anything — there is no failed sign-in here for it to report. **Security keys are not registrable yet**, and a **per-device list is not available**. A session is not a device, and the page says so rather than implying otherwise.
 :::
 
-## Plan & billing and Integrations
+## Plan & billing and Integrations {/* #plan--billing-and-integrations */}
 
 **Plan & billing** shows the plan this workspace is on, what it is limited to, and when that changes. While card payments are switched on, the laboratory's owner pays for Single laboratory or Multi-site by card here, on the web: the card is entered on the payment provider's page, and LabFlow never holds a card number. A paid plan renews until it is cancelled; cancelling stops the renewal and keeps the plan to the end of the period. While they are off, a change of plan is arranged with the LabFlow team and applied by an administrator. The mobile app shows the plan and has no card form. **Going over a limit never deletes anything** — records past the ceiling become read-only, and the page says which. Plan enforcement is switched off by default ([Platform administration](./platform-administration.md#plans-and-limits)).
 

@@ -17,7 +17,7 @@ A LIMS from BITLOGIX for diagnostic laboratories, priced in rupees: Nexus Pro Cl
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/nexus-pro/). This page is about making the move.
 
-## Before you move
+## Before you move {/* #before-you-move */}
 
 - Choose Nexus Pro if you want an on-premise option as well as cloud, a radiology module beside the laboratory, and reports delivered by SMS, WhatsApp and email from the system.
 - Choose LabFlow if you want a failed control run to hold back the results measured on it, a free plan that keeps twelve months of records where its Freemium keeps ninety days, and a record the patient controls rather than a report channel.
@@ -26,7 +26,7 @@ What you would give up, going by Nexus Pro LIMS's own pages:
 
 - Reports sent by SMS or WhatsApp from the system. An SMS link opens on the handset. Nothing is sent from the system.
 
-## The move, step by step
+## The move, step by step {/* #the-move-step-by-step */}
 
 1. **Get your data out of Nexus Pro LIMS first.** Ask Nexus Pro LIMS how your data leaves it before you cancel anything; we have not checked that. Keep the copy: LabFlow reads none of it directly.
 2. **[Create an account](../getting-started/quick-start.md).** Sign-in is with Google, and there is no password to set.
@@ -37,7 +37,7 @@ What you would give up, going by Nexus Pro LIMS's own pages:
 7. **[Take orders](../user-guide/orders.md).** A system that sends HL7 v2 order messages can hand them over one at a time as files, each becoming a draft order, as [interoperability](../user-guide/interoperability.md) explains. There is no live feed.
 8. **[Enter](../user-guide/result-entry.md) and [release](../user-guide/result-review-and-release.md) a result** on a real sample before you switch the bench over, and run both systems side by side until you trust it.
 
-## Two free plans, counted differently
+## Two free plans, counted differently {/* #two-free-plans-counted-differently */}
 
 Nexus Pro now puts its prices on the page, and each product has a free plan, so start by comparing what the two free plans hold. Nexus Pro's Freemium allows three centers and ten cases a day, and keeps data for 90 days. LabFlow's Free plan allows one site and 2,000 tests a month, and keeps records for 12 months before they turn read-only. A case and a test are different units, so count an ordinary week of your own work both ways before you choose. Above the free plans, Nexus Pro's Standard is PKR 7,999 a month plus PKR 2 for each case, and LabFlow's [paid plans](https://labflow.aoneahsan.com/pricing/) are a flat monthly price in dollars with nothing added per test.
 
@@ -45,7 +45,7 @@ Some things do not come with you. Nexus Pro connects analysers, and in LabFlow y
 
 Home collection carries over better. A phlebotomist works from the [Android app](../getting-started/android-app.md), records the visit without a signal, and only the person assigned to a visit can read its address. [How a home visit runs](../user-guide/home-collection.md) describes the nine states it can be in. Before you close a Nexus Pro account, ask how long its records stay readable afterwards. For Freemium the page says data is kept for 90 days.
 
-## Nexus Pro LIMS's prices
+## Nexus Pro LIMS's prices {/* #nexus-pro-limss-prices */}
 
 As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
@@ -57,7 +57,7 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | Nexus Pro On-Prem | Quote only | Quote only (Custom Pricing); on your own servers | <a href="https://www.nexusprolims.com/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 
-## What each one says it does
+## What each one says it does {/* #what-each-one-says-it-does */}
 
 "Not stated on the pages we checked" is not a no. Ask Nexus Pro LIMS. LabFlow's column lists only what has shipped.
 
@@ -85,6 +85,6 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | Open source | Not stated on the pages we checked | No |
 
 
-## What LabFlow does not have
+## What LabFlow does not have {/* #what-labflow-does-not-have */}
 
 LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. [Status and limits](../roadmap.md) has the full list.

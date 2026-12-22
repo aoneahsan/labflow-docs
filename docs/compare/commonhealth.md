@@ -17,12 +17,12 @@ A public-service app from The Commons Project that collects a person's health da
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/commonhealth/). This page is about making the move.
 
-## Before you move
+## Before you move {/* #before-you-move */}
 
 - Choose CommonHealth if you want your data kept only on your own phone, never in a cloud, and your providers already offer the connections it imports from.
 - Choose LabFlow if the laboratories you use are the ones producing the result, because the record is written there once and reaches you without an import, and it is still there if the phone is lost.
 
-## The move, step by step
+## The move, step by step {/* #the-move-step-by-step */}
 
 There is no way to bring a record across. LabFlow imports nothing from CommonHealth or from any other system.
 
@@ -31,13 +31,13 @@ There is no way to bring a record across. LabFlow imports nothing from CommonHea
 3. **[Open the patient portal](../user-guide/patient-portal.md)** once a laboratory has linked your account to your record and released something.
 4. **[Share a report, and stop sharing it](../user-guide/patient-portal.md#sharing-and-stopping-it)** when you choose. A share opens one whole report. There is no LabFlow ID to give a laboratory, no access request to accept and no sharing section by section.
 
-## Your data stays on that phone
+## Your data stays on that phone {/* #your-data-stays-on-that-phone */}
 
 CommonHealth keeps what it has collected on your device. Deleting the app may delete the only copy, so do not remove it to make room for LabFlow. There is nothing to replace: LabFlow cannot read what is on your phone, and it offers no connection for CommonHealth to collect from.
 
 What changes is where the new results live. A laboratory that uses LabFlow keeps them in a hosted account, which you open by [signing in](../getting-started/quick-start.md) from a phone or a computer. If you chose CommonHealth because you did not want your health data on a company's servers, read [how LabFlow separates laboratories and patients](../architecture/tenancy-and-rls.md) before you agree, and say no if it does not satisfy you. The laboratory can give you paper.
 
-## CommonHealth's prices
+## CommonHealth's prices {/* #commonhealths-prices */}
 
 As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
@@ -46,7 +46,7 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | CommonHealth | No price stated | No price stated on the page | <a href="https://www.commonhealth.org/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 
-## What each one says it does
+## What each one says it does {/* #what-each-one-says-it-does */}
 
 "Not stated on the pages we checked" is not a no. Ask CommonHealth. LabFlow's column lists only what has shipped.
 
@@ -64,6 +64,6 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | Works in a browser | Not stated on the pages we checked | Yes |
 
 
-## What LabFlow does not have
+## What LabFlow does not have {/* #what-labflow-does-not-have */}
 
 LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. [Status and limits](../roadmap.md) has the full list.

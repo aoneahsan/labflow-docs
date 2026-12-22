@@ -18,7 +18,7 @@ LabFlow sends **transactional email only** — a message because something happe
 Every email uses one branded layout with a plain-text part. Everything an email mentions is also in the application, so treat an email as a notice and the application as the record.
 :::
 
-## No clinical content in an email
+## No clinical content in an email {/* #no-clinical-content-in-an-email */}
 
 **An email never carries a result, a value, a test name or a patient's name.** It says that something is waiting and asks you to sign in:
 
@@ -28,7 +28,7 @@ Every email uses one branded layout with a plain-text part. Everything an email 
 
 Two emails an older version of the product sent are gone for the same reason: **no two-factor code is sent by email** (two-factor is an authenticator app), and **LabFlow never mails a report link** to an address somebody typed — a patient shares a result with the [one-result link](./patient-portal.md#sharing-and-stopping-it) instead.
 
-## What is emailed
+## What is emailed {/* #what-is-emailed */}
 
 | Group | Emails |
 |---|---|
@@ -41,7 +41,7 @@ Two emails an older version of the product sent are gone for the same reason: **
 
 There is **no welcome email**: every account begins with an invitation or an approved application, and both are already emailed.
 
-## Feedback requests
+## Feedback requests {/* #feedback-requests */}
 
 A feedback email goes to the patient's portal account address. The link opens `/feedback/:token`, which signs nobody in and shows no result. See [Feedback after a visit](./patient-portal.md#feedback-after-a-visit).
 

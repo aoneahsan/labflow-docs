@@ -17,7 +17,7 @@ A cloud laboratory management system from Lahore with published rupee prices, re
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/labsoftware-pk/). This page is about making the move.
 
-## Before you move
+## Before you move {/* #before-you-move */}
 
 - Choose Labsoftware.pk if you want a Pakistani vendor with a rupee price on the page, report dispatch by SMS and WhatsApp, and database backups on the Growth and Enterprise plans.
 - Choose LabFlow if you want a free plan with no set-up charge, quality control that holds a result until it passes, and a patient account that outlives any one laboratory rather than a report looked up by ID.
@@ -27,7 +27,7 @@ What you would give up, going by Labsoftware.pk's own pages:
 - A backup commitment stated on the page. No backup or recovery commitment is made today.
 - Reports sent by SMS or WhatsApp from the system. An SMS link opens on the handset. Nothing is sent from the system.
 
-## The move, step by step
+## The move, step by step {/* #the-move-step-by-step */}
 
 1. **Get your data out of Labsoftware.pk first.** Ask Labsoftware.pk how your data leaves it before you cancel anything; we have not checked that. Keep the copy: LabFlow reads none of it directly.
 2. **[Create an account](../getting-started/quick-start.md).** Sign-in is with Google, and there is no password to set.
@@ -38,13 +38,13 @@ What you would give up, going by Labsoftware.pk's own pages:
 7. **[Take orders](../user-guide/orders.md).** A system that sends HL7 v2 order messages can hand them over one at a time as files, each becoming a draft order, as [interoperability](../user-guide/interoperability.md) explains. There is no live feed.
 8. **[Enter](../user-guide/result-entry.md) and [release](../user-guide/result-review-and-release.md) a result** on a real sample before you switch the bench over, and run both systems side by side until you trust it.
 
-## Patients who know their report by a number
+## Patients who know their report by a number {/* #patients-who-know-their-report-by-a-number */}
 
 On Labsoftware.pk a patient types an ID to see a report. LabFlow has no such page. The patient signs in with Google, after your laboratory has linked that account to their record, so plan for a few weeks in which people ring to ask where their number went. Printing the portal address on the receipt helps.
 
 Before closing the old account, save every report you may be asked for. LabFlow has no import for past results, and Labsoftware.pk's pages name database backups only on the two larger plans. Prices change currency too: you paid in rupees with a one-time server charge, and LabFlow charges in US dollars by the month or the year with no set-up fee. The free plan allows 2,000 tests a month, against 500 patient entries on Starter.
 
-## Labsoftware.pk's prices
+## Labsoftware.pk's prices {/* #labsoftwarepks-prices */}
 
 As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
@@ -55,7 +55,7 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | Enterprise | PKR 100,000 a year | Unlimited patient registration; multiple collection centers; database backups; server configuration charge Rs. 10,000 one-time | <a href="https://www.labsoftware.pk/pricing" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 
-## What each one says it does
+## What each one says it does {/* #what-each-one-says-it-does */}
 
 "Not stated on the pages we checked" is not a no. Ask Labsoftware.pk. LabFlow's column lists only what has shipped.
 
@@ -83,6 +83,6 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | Open source | Not stated on the pages we checked | No |
 
 
-## What LabFlow does not have
+## What LabFlow does not have {/* #what-labflow-does-not-have */}
 
 LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. [Status and limits](../roadmap.md) has the full list.

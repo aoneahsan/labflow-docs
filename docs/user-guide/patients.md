@@ -19,13 +19,13 @@ image: /img/labflow-social-card.png
 
 A patient is a **person, not a visit**. One record carries every order they have ever had.
 
-## Finding a patient
+## Finding a patient {/* #finding-a-patient */}
 
 The search box writes what you typed into the address (`?q=`), so a search can be shared, bookmarked and reopened where you left it.
 
 The identifier in the address is an internal one. **It is the only identifier that ever appears in a LabFlow URL, and the reason it is safe there is that it means nothing outside this database** — it is not a name, an MRN or a national number.
 
-## The medical record number
+## The medical record number {/* #the-medical-record-number */}
 
 MRN issuance is a **per-laboratory choice**, held on the laboratory's own settings record:
 
@@ -34,11 +34,11 @@ MRN issuance is a **per-laboratory choice**, held on the laboratory's own settin
 
 Changing an MRN **re-labels every future specimen and does not re-label the printed ones**. Labels already on tubes stay as they were printed.
 
-## The national health number
+## The national health number {/* #the-national-health-number */}
 
 The number the hospital's own system uses for the patient is entered on the record's edit page. It is optional, at most 32 characters, and **one patient per number within a laboratory** — a number already on another record is refused, without saying whose record it is. Every change (added, changed, cleared) is written to the record's history; the history says that it changed, not what it was.
 
-## The fields that do clinical work
+## The fields that do clinical work {/* #the-fields-that-do-clinical-work */}
 
 Most of the record is demographic. Four fields are read by the rest of the system:
 
@@ -53,11 +53,11 @@ Ward and bed are free text, because the list differs per site and a fixed one go
 
 The patient's own contact details are for the patient. They are **never used to send a result**: a result goes to a clinician.
 
-## Patient alerts
+## Patient alerts {/* #patient-alerts */}
 
 An alert is one line, read at a glance, with a tone — a warning or an error. It records **who added it and what it changes**, because that is what stops the next reader deleting it when they cannot tell whether it still applies.
 
-## Merging a duplicate
+## Merging a duplicate {/* #merging-a-duplicate */}
 
 Two records for one person happen. Merging asks for the record that **survives**; the other becomes its duplicate.
 

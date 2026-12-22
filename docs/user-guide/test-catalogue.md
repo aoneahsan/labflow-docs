@@ -23,7 +23,7 @@ Orders reference the catalogue rather than free text. That is what lets a haemog
 LabFlow ships **no pre-loaded national test menu**. Shipping one would mean shipping somebody else's clinical decisions as your default.
 :::
 
-## What a catalogue entry carries
+## What a catalogue entry carries {/* #what-a-catalogue-entry-carries */}
 
 | Field | Notes |
 |---|---|
@@ -45,11 +45,11 @@ LabFlow ships **no pre-loaded national test menu**. Shipping one would mean ship
 **Changing a unit later does not convert released results — it changes what the next one means.** A unit change is normally a new test definition, not an edit.
 :::
 
-## Leaving the critical value blank
+## Leaving the critical value blank {/* #leaving-the-critical-value-blank */}
 
 Blank means **this test never escalates**. That is a decision, not a default, and it is worth making on purpose.
 
-## Three states, and why nothing is deleted
+## Three states, and why nothing is deleted {/* #three-states-and-why-nothing-is-deleted */}
 
 | State | Orderable | Notes |
 |---|---|---|

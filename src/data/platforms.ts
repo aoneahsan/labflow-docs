@@ -7,29 +7,18 @@ export type PlatformId = 'web' | 'android' | 'docs';
 
 export interface Platform {
   id: PlatformId;
-  /** Store or surface name (a proper name, not copy). */
+  /** Its English name, for the menus in `docusaurus.config.ts`; the page's words are in `src/words/<language>/apps.json`. */
   name: string;
   href: string;
-  /** What this surface is for, in LabFlow's words. */
-  title: string;
-  text: string;
-  cta: string;
   primary?: boolean;
   verified: string;
 }
 
 export const PLATFORMS: readonly Platform[] = [
-  {id: 'web', name: 'LabFlow web app', href: 'https://labflow.aoneahsan.com', title: 'At the bench and the front desk', text: 'Register samples, run tests, review results and release reports from any computer in the lab.', cta: 'Open LabFlow', primary: true, verified: '2026-11-20'},
-  {id: 'android', name: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.aoneahsan.labflow', title: 'On your Android phone', text: 'Check a sample, a pending result or today\'s worklist away from the workstation.', cta: 'Get it on Google Play', verified: '2026-11-20'},
-  {id: 'docs', name: 'Documentation', href: 'https://labflow-docs.aoneahsan.com', title: 'These docs', text: 'The user guide, how the lab workflow fits together, and what is on the roadmap.', cta: 'Read the docs', verified: '2026-11-20'},
+  {id: 'web', name: 'LabFlow web app', href: 'https://labflow.aoneahsan.com', primary: true, verified: '2026-11-20'},
+  {id: 'android', name: 'Google Play', href: 'https://play.google.com/store/apps/details?id=com.aoneahsan.labflow', verified: '2026-11-20'},
+  {id: 'docs', name: 'Documentation', href: 'https://labflow-docs.aoneahsan.com', verified: '2026-11-20'},
 ];
-
-export const APPS_PAGE = {
-  title: 'Get LabFlow on the web and Android',
-  description:
-    'Every place LabFlow is released: the web app, the Android app on Google Play and these docs, with what each one is for and where a new laboratory should start.',
-  lead: 'The lab on the workstation and in your pocket, with these guides a tab away.',
-} as const;
 
 /** This site is the docs surface. */
 export const CURRENT_SURFACE: PlatformId = 'docs';

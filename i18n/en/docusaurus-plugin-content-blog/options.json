@@ -1,0 +1,14 @@
+{
+  "title": {
+    "message": "LabFlow blog: laboratory systems and QC",
+    "description": "The title for the blog used in SEO"
+  },
+  "description": {
+    "message": "Longer reads on clinical laboratory work from the LabFlow team: what a LIMS is, HL7 v2 against FHIR R4 for results, and the Westgard rules for quality control.",
+    "description": "The description for the blog used in SEO"
+  },
+  "sidebar.title": {
+    "message": "Recent posts",
+    "description": "The label for the left sidebar"
+  }
+}

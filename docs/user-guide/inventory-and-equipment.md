@@ -15,7 +15,7 @@ image: /img/labflow-social-card.png
 
 # Stock and equipment
 
-## There is no `expired` column
+## There is no `expired` column {/* #there-is-no-expired-column */}
 
 **`/inventory`** — reagent and control lots, with what is left of each.
 
@@ -29,13 +29,13 @@ nowhere. Receipts, issues and adjustments are appended; the quantity is what the
 > A stored quantity plus a movement trail is two writers on one number, and they disagree the first
 > time one of them fails halfway.
 
-## An expired lot cannot establish control
+## An expired lot cannot establish control {/* #an-expired-lot-cannot-establish-control */}
 
 This is a patient-safety statement, not a housekeeping one. QC run against an expired lot does not
 establish that an analyser is in control — so **results produced against that lot are not
 releasable**, and the release gate enforces it rather than trusting the page to say it.
 
-## An analyser's status is a fold, not a field
+## An analyser's status is a fold, not a field {/* #an-analysers-status-is-a-fold-not-a-field */}
 
 **`/equipment`** — the instrument register.
 
@@ -52,7 +52,7 @@ is stored — but only ever by the fold, never by a caller.
 
 > A cache earns its place when the value has rules, not merely when it is derived.
 
-## An out-of-service analyser cannot establish control either
+## An out-of-service analyser cannot establish control either {/* #an-out-of-service-analyser-cannot-establish-control-either */}
 
 The same rule as the expired lot, for the same reason, and it is enforced in the same place: results
 produced on an instrument that is out of service are not releasable.

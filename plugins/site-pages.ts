@@ -19,7 +19,6 @@ import type { BlogContent } from '@docusaurus/plugin-content-blog';
 import type { LoadedContent as DocsContent } from '@docusaurus/plugin-content-docs';
 import type { AllContent, LoadContext, Plugin, PluginModule } from '@docusaurus/types';
 import { topicsOf } from './blog-topics.ts';
-import PRODUCT_PAGES from '../src/data/products.pages.json';
 import { DEVELOPER_LASTMOD, ECOSYSTEM_LASTMOD, PRODUCTS } from '../src/data/products.ts';
 import { APPS_LASTMOD } from '../src/data/platforms.ts';
 
@@ -382,9 +381,12 @@ export default function sitePages({ blogPath }: SitePagesOptions): PluginModule 
           modules: { site },
         });
         // One page a product, each with only its own words in its bundle.
+        const productPages = JSON.parse(
+          readFileSync(path.join(context.siteDir, 'src/words', context.i18n.currentLocale, 'product-pages.json'), 'utf8'),
+        ) as Readonly<Record<string, object | undefined>>;
         for (const product of PRODUCTS) {
-          const words = (PRODUCT_PAGES as Readonly<Record<string, object | undefined>>)[product.id];
-          if (words === undefined) throw new Error(`src/data/products.pages.json has no page for ${product.id}`);
+          const words = productPages[product.id];
+          if (words === undefined) throw new Error(`product-pages.json has no page for ${product.id}`);
           const page = await actions.createData(`product-${product.id}.json`, JSON.stringify({ id: product.id, ...words }));
           actions.addRoute({
             path: `${base}/ecosystem/${product.id}`,

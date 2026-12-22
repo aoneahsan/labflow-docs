@@ -17,12 +17,12 @@ A UK patient-held record, free to the person and paid for by organisations, avai
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/patients-know-best/). This page is about making the move.
 
-## Before you move
+## Before you move {/* #before-you-move */}
 
 - Choose Patients Know Best if you are in the UK and your hospitals and GP already feed it, because test results then arrive without you doing anything, inside the NHS App.
 - Choose LabFlow if you are outside the NHS, your laboratories are independent, and you want the laboratory and the patient on the same record from the day the specimen is collected.
 
-## The move, step by step
+## The move, step by step {/* #the-move-step-by-step */}
 
 There is no way to bring a record across. LabFlow imports nothing from Patients Know Best or from any other system.
 
@@ -31,13 +31,13 @@ There is no way to bring a record across. LabFlow imports nothing from Patients 
 3. **[Open the patient portal](../user-guide/patient-portal.md)** once a laboratory has linked your account to your record and released something.
 4. **[Share a report, and stop sharing it](../user-guide/patient-portal.md#sharing-and-stopping-it)** when you choose. A share opens one whole report. There is no LabFlow ID to give a laboratory, no access request to accept and no sharing section by section.
 
-## Who is sending results today?
+## Who is sending results today? {/* #who-is-sending-results-today */}
 
 A Patients Know Best record is filled by the hospitals and surgeries that joined it. Leaving it would cut you off from them and gain you nothing, since none of those organisations sends to LabFlow. Keep it, above all if you open it through the NHS App.
 
 LabFlow enters the picture when you pay a private laboratory yourself. Ask that laboratory two things: whether it can add results to Patients Know Best, and whether it runs LabFlow. If the second answer is yes, you get an account that holds its results, and [a link to one report](../user-guide/patient-portal.md#sharing-and-stopping-it) is how you show them to a doctor. The link stops after seven days. There is no way to connect the two records, so nothing will appear in both unless you put it there.
 
-## Patients Know Best's prices
+## Patients Know Best's prices {/* #patients-know-bests-prices */}
 
 As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
@@ -46,7 +46,7 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | Patients Know Best | Free | Free to the person; paid for by organisations | <a href="https://patientsknowbest.com/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 
-## What each one says it does
+## What each one says it does {/* #what-each-one-says-it-does */}
 
 "Not stated on the pages we checked" is not a no. Ask Patients Know Best. LabFlow's column lists only what has shipped.
 
@@ -64,6 +64,6 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | Works in a browser | Yes (<a href="https://patientsknowbest.com/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
 
 
-## What LabFlow does not have
+## What LabFlow does not have {/* #what-labflow-does-not-have */}
 
 LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. [Status and limits](../roadmap.md) has the full list.

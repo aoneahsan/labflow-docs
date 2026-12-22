@@ -19,13 +19,13 @@ image: /img/labflow-social-card.png
 
 This is the only screen in LabFlow that releases a result.
 
-## The queue
+## The queue {/* #the-queue */}
 
 Entered results arrive here **the moment a value is entered at the bench**. There is no batch job and nothing waits for a schedule.
 
 The delta check — this result against this patient's previous one — **lives here, not on a report**. A haemoglobin that moved several units since yesterday is either a real emergency or a mislabelled tube, and both need a person now, before release rather than after.
 
-## Who may release
+## Who may release {/* #who-may-release */}
 
 Releasing is a property of the role. Four roles carry it: **senior technician, pathologist, laboratory manager and quality officer.**
 
@@ -33,7 +33,7 @@ On top of the role sits the **release scope** — the disciplines a particular m
 
 Both are enforced **in the database**, not only in the screen. A person without the role, or releasing outside their disciplines, is refused by the database even if the request never went through the page.
 
-## Critical results and escalation
+## Critical results and escalation {/* #critical-results-and-escalation */}
 
 A critical value is a communication obligation, not a flag colour.
 
@@ -47,7 +47,7 @@ The channels are telephone, in person, secure message, or other.
 There is no automated outbound telephony and no auto-fax.
 :::
 
-## Validation rules
+## Validation rules {/* #validation-rules */}
 
 **`/results/validation-rules`** — *rules that read every result and are not allowed to release one*.
 
@@ -57,7 +57,7 @@ With no rules defined, every result reaches review with no suggestion attached �
 
 **A rule change is not applied backwards.** It governs results produced after it, exactly as a reference-range change does.
 
-## Amendment: a new version, never an edit
+## Amendment: a new version, never an edit {/* #amendment-a-new-version-never-an-edit */}
 
 There is deliberately no status called `amended`, and it is not in the filter.
 
@@ -65,7 +65,7 @@ A released result that is later corrected becomes a **new version** carrying a r
 
 Every version above the first **requires a reason**, enforced by the database rather than by a convention.
 
-## The statuses in use
+## The statuses in use {/* #the-statuses-in-use */}
 
 `pending` · `in_progress` · `entered` · `released` · `rejected` · `cancelled`
 

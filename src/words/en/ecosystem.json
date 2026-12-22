@@ -1,0 +1,56 @@
+{
+  "name": "More from Zaions",
+  "band": {
+    "lead": "LabFlow's makers have other products. Each is separate from LabFlow. This is the first thing you would do in each one.",
+    "previous": "Previous product",
+    "next": "Next product",
+    "play": "Play",
+    "pause": "Pause",
+    "count": "{at} of {total}",
+    "all": "See all products from Zaions"
+  },
+  "card": {
+    "visit": "Visit {product}",
+    "first": "First steps",
+    "firstWith": "First steps with {product}"
+  },
+  "page": {
+    "title": "Other products from the makers of LabFlow",
+    "description": "The other products Zaions makes, with the first thing you do in each, a page of first steps and a link to its site, beside LabFlow's own guides.",
+    "lead": "You are in LabFlow's documentation, and nothing below is part of LabFlow or needed by a laboratory. These are the other things the same people make. The line beside each name says what you would do first there. If you came for laboratory software, go back to <intro>the LabFlow introduction</intro>, or read <developer>who makes all of this</developer>.",
+    "viewsLabel": "How the products are shown",
+    "views": {
+      "grid": "Grid",
+      "list": "List",
+      "table": "Table"
+    },
+    "main": "Main products",
+    "other": "Packages and smaller apps",
+    "columns": {
+      "name": "Name",
+      "kind": "What it is",
+      "first": "What you do first",
+      "links": "Links"
+    },
+    "docs": "Documentation"
+  },
+  "product": {
+    "home": "Home",
+    "order": "In this order",
+    "note": "Good to know",
+    "docs": "Read its documentation",
+    "separate": "{product} is separate from LabFlow. For the laboratory software, open <intro>the LabFlow introduction</intro>.",
+    "around": "Other products"
+  },
+  "kinds": {
+    "web": "Web app",
+    "android": "Android app",
+    "extension": "Browser extension",
+    "wordpress": "WordPress plugin",
+    "updates": "Update service",
+    "package": "npm package",
+    "cleanup": "Clean-up tool",
+    "slack": "Slack archive",
+    "person": "Developer"
+  }
+}

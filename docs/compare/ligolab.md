@@ -17,12 +17,12 @@ An LIS and revenue-cycle platform sold in four tiers to pathology, molecular and
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/ligolab/). This page is about making the move.
 
-## Before you move
+## Before you move {/* #before-you-move */}
 
 - Choose LigoLab if anatomic pathology and an integrated billing and revenue-cycle operation matter more than a published price, and your monthly budget is above the floor the page names.
 - Choose LabFlow if you want to see the price before the conversation, start on your own on a free plan, and grow into a paid one without a sales call.
 
-## The move, step by step
+## The move, step by step {/* #the-move-step-by-step */}
 
 1. **Get your data out of LigoLab first.** Ask LigoLab how your data leaves it before you cancel anything; we have not checked that. Keep the copy: LabFlow reads none of it directly.
 2. **[Create an account](../getting-started/quick-start.md).** Sign-in is with Google, and there is no password to set.
@@ -33,13 +33,13 @@ The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site]
 7. **[Take orders](../user-guide/orders.md).** A system that sends HL7 v2 order messages can hand them over one at a time as files, each becoming a draft order, as [interoperability](../user-guide/interoperability.md) explains. There is no live feed.
 8. **[Enter](../user-guide/result-entry.md) and [release](../user-guide/result-review-and-release.md) a result** on a real sample before you switch the bench over, and run both systems side by side until you trust it.
 
-## Split the billing from the bench first
+## Split the billing from the bench first {/* #split-the-billing-from-the-bench-first */}
 
 LigoLab keeps the laboratory and the revenue cycle together, so a move means deciding where the second half goes. LabFlow records [invoices, payments and claims](../user-guide/billing.md), including a denial and its appeal, and a person types each of them. It submits nothing to a payer. If claims leave your laboratory electronically today, line up the billing service before you touch the bench.
 
 Then look at what you run. Pathology cases built from blocks and slides have no home in LabFlow; its [slide viewer](../user-guide/interoperability.md#slide-viewer) holds one uploaded image per specimen and no more. A group with both kinds of work could move routine chemistry and haematology first, keep tissue where it is, and judge the [release gate](../user-guide/result-review-and-release.md) on the part LabFlow was made for.
 
-## LigoLab's prices
+## LigoLab's prices {/* #ligolabs-prices */}
 
 As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
@@ -48,7 +48,7 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | Essential, Professional, Advanced, Enterprise | Quote only | Quote only. The page says: if your current budget is under $2,000/month, we may not be the right fit today | <a href="https://www.ligolab.com/tiers-overview" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 
-## What each one says it does
+## What each one says it does {/* #what-each-one-says-it-does */}
 
 "Not stated on the pages we checked" is not a no. Ask LigoLab. LabFlow's column lists only what has shipped.
 
@@ -76,6 +76,6 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | Open source | Not stated on the pages we checked | No |
 
 
-## What LabFlow does not have
+## What LabFlow does not have {/* #what-labflow-does-not-have */}
 
 LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. [Status and limits](../roadmap.md) has the full list.
