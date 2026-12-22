@@ -1,0 +1,81 @@
+---
+slug: /compare/xifin-empower-lis
+title: "Mudar do XiFin Empower LIS para o LabFlow"
+description: "Mudar do XiFin Empower LIS para o LabFlow: o que vem junto e o que não vem, com os preços e recursos dele segundo as próprias páginas em 20 de dezembro de 2026."
+keywords:
+  - alternativa ao XiFin Empower LIS
+  - mudar do XiFin Empower LIS
+  - LabFlow comparado com o XiFin Empower LIS
+image: /img/labflow-social-card.png
+last_update:
+  date: 2026-12-20
+---
+
+# Mudar do XiFin Empower LIS para o LabFlow
+
+Um sistema de laboratório SaaS para laboratórios de várias especialidades, de alto volume e alta complexidade, vendido ao lado do produto de ciclo de receita da XiFin. **Última verificação: 20 de dezembro de 2026.** <a href="https://www.xifin.com" target="_blank" rel="noopener noreferrer nofollow">Confira o XiFin Empower LIS você mesmo</a>: se uma página diz algo mais novo do que esta, ela é que está certa.
+
+A comparação lado a lado, com os limites do próprio LabFlow, está [no site do LabFlow](https://labflow.aoneahsan.com/compare/xifin-empower-lis/). Esta página é sobre como fazer a mudança.
+
+## Antes de mudar {/* #before-you-move */}
+
+- Escolha o XiFin Empower LIS se você tem um laboratório de alto volume e várias especialidades nos EUA e quer o sistema e o ciclo de receita do mesmo fornecedor, com patologia digital e ditado por voz ao alcance.
+- Escolha o LabFlow se o seu laboratório é pequeno, os seus pacientes precisam de um portal próprio e a gestão do ciclo de receita não é o problema que você quer resolver.
+
+## A mudança, passo a passo {/* #the-move-step-by-step */}
+
+1. **Primeiro, tire os seus dados do XiFin Empower LIS.** Pergunte ao XiFin Empower LIS como os seus dados saem dele antes de cancelar qualquer coisa; isso nós não verificamos. Guarde a cópia: o LabFlow não lê nada dela diretamente.
+2. **[Crie uma conta](../getting-started/quick-start.md).** O login é com o Google, e não há senha para definir.
+3. **[Configure o laboratório](../getting-started/create-or-join-a-laboratory.md).** São cinco etapas, com o nome, os setores e o fuso horário.
+4. **[Monte o catálogo de exames](../user-guide/test-catalogue.md)** e depois os [painéis e intervalos de referência](../user-guide/panels-and-reference-ranges.md). Tudo isso é digitado. Não há importação em massa.
+5. **[Convide a sua equipe](../user-guide/users-and-access.md)** e dê uma função a cada pessoa.
+6. **[Cadastre os pacientes](../user-guide/patients.md)** conforme eles chegam. Não há importação em massa de pacientes nem de resultados antigos, então o seu sistema antigo continua sendo o arquivo do que veio antes.
+7. **[Receba pedidos](../user-guide/orders.md).** Um sistema que envia mensagens de pedido HL7 v2 pode entregá-las uma por vez, como arquivos, e cada uma vira um pedido em rascunho, como explica a página de [interoperabilidade](../user-guide/interoperability.md). Não há fluxo em tempo real.
+8. **[Registre](../user-guide/result-entry.md) e [libere](../user-guide/result-review-and-release.md) um resultado** de uma amostra de verdade antes de passar a bancada para o novo sistema, e use os dois lado a lado até confiar nele.
+
+## Veja o volume antes dos recursos {/* #check-the-volume-before-the-features */}
+
+O Empower LIS é feito para laboratórios com muitas especialidades e uma contagem diária pesada. Nenhum laboratório usa ainda o LabFlow em produção, então ninguém pode dizer como ele se comporta nesse tamanho, e não vamos adivinhar. Se você processa milhares de amostras por dia, não planeje uma mudança completa.
+
+Um posto de atendimento menor ou uma nova filial é outra questão. Pode ser configurado como um laboratório próprio, com os seus próprios [números de amostra](../user-guide/accessioning.md), enquanto a sede fica como está. Os resultados não passam sozinhos de um sistema para o outro; um laudo liberado pode ser [levado como um arquivo HL7 ou FHIR](../user-guide/interoperability.md) e carregado onde for preciso. O ditado por voz e a visualização de lâminas ficam para trás, assim como o faturamento do XiFin.
+
+## Os preços do XiFin Empower LIS {/* #xifin-empower-liss-prices */}
+
+Como as próprias páginas os informavam em 20 de dezembro de 2026, sem conversão entre moedas. Os do LabFlow estão na [página de preços](https://labflow.aoneahsan.com/pricing/).
+
+| Plano | Preço | O que a página diz | Origem |
+|---|---|---|---|
+| XiFin Empower LIS | Somente mediante orçamento | Só sob orçamento; sem preço na página | <a href="https://www.xifin.com/what-we-do/laboratory-information-systems/" target="_blank" rel="noopener noreferrer nofollow">Fonte</a> |
+
+
+## O que cada um diz que faz {/* #what-each-one-says-it-does */}
+
+"Não informado nas páginas que consultamos" não é um não. Pergunte ao XiFin Empower LIS. A coluna do LabFlow lista só o que já foi lançado.
+
+| O que procuramos | XiFin Empower LIS | LabFlow |
+|---|---|---|
+| Preço na página pública | Não (<a href="https://www.xifin.com/what-we-do/laboratory-information-systems/" target="_blank" rel="noopener noreferrer nofollow">fonte</a>) | Sim |
+| Plano gratuito ou sem custo para a pessoa | Não informado nas páginas que consultamos | Sim |
+| Pacientes consultam seus resultados pela internet | Não informado nas páginas que consultamos | Sim. Para resultados de laboratórios que usam o LabFlow. |
+| A pessoa decide quem pode ver um registro | Não informado nas páginas que consultamos | Sim. Um laudo fechado por vez, por um link que a pessoa pode revogar. |
+| Compartilhar apenas uma parte (um exame, um laudo) | Não informado nas páginas que consultamos | Não. O compartilhamento abre o laudo inteiro. Não existe permissão apenas para o ECG ou apenas para o raio X. |
+| Um laboratório pede acesso pelo identificador da pessoa, que aceita o pedido | Não informado nas páginas que consultamos | Não. Não existe no produto hoje. Não há identificador para fornecer nem pedido para aceitar. |
+| O acesso pode ser revogado depois | Não informado nas páginas que consultamos | Sim |
+| Guarda dos registros por anos, declarada na página | Não informado nas páginas que consultamos | Em parte. O Grátis guarda 12 meses e depois deixa só para leitura. Os planos pagos não têm limite. Não se promete um número de anos. |
+| Controle de qualidade integrado | Sim (<a href="https://www.xifin.com/what-we-do/laboratory-information-systems/" target="_blank" rel="noopener noreferrer nofollow">fonte</a>) | Sim |
+| Interfaces HL7 ou FHIR | Não informado nas páginas que consultamos | Em parte. Em arquivos, na entrada e na saída. Sem fluxo em tempo real. |
+| Várias unidades ou filiais na mesma conta | Sim (<a href="https://www.xifin.com/what-we-do/laboratory-information-systems/" target="_blank" rel="noopener noreferrer nofollow">fonte</a>) | Sim |
+| Aplicativo para Android | Não informado nas páginas que consultamos | Sim |
+| Funciona no navegador | Não informado nas páginas que consultamos | Sim |
+| Aplicativo para computador | Não informado nas páginas que consultamos | Não. Não existe no produto hoje. Apenas navegador e Android. |
+| Compromisso de backup declarado na página | Não informado nas páginas que consultamos | Não. Hoje não assumimos compromisso de backup ou recuperação. |
+| Análises de dados para o laboratório | Sim (<a href="https://www.xifin.com/what-we-do/laboratory-information-systems/" target="_blank" rel="noopener noreferrer nofollow">fonte</a>) | Sim |
+| A coleta continua sem conexão | Não informado nas páginas que consultamos | Sim |
+| Laudos enviados por SMS ou WhatsApp pelo sistema | Não informado nas páginas que consultamos | Não. Um link para SMS abre no celular. Nada é enviado pelo sistema. |
+| Hospedado pelo fornecedor na nuvem | Sim (<a href="https://www.xifin.com/what-we-do/laboratory-information-systems/" target="_blank" rel="noopener noreferrer nofollow">fonte</a>) | Sim. Somente hospedagem. Não oferecemos instalação local. |
+| Código aberto | Não informado nas páginas que consultamos | Não |
+
+
+## O que o LabFlow não tem {/* #what-labflow-does-not-have */}
+
+O LabFlow não tem um ID que uma pessoa possa dar a um laboratório, nem pedidos de acesso feitos por laboratórios, nem compartilhamento seção por seção. Não tem aplicativo para computador, não promete um prazo de guarda e não assume compromisso de backup. Nenhum laboratório o usa em produção. A lista completa está em [Situação e limites](../roadmap.md).

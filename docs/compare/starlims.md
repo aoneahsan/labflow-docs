@@ -17,12 +17,12 @@ A LIMS and lab informatics platform (LIMS, SDMS, LES, ELN, analytics) for resear
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/starlims/). This page is about making the move.
 
-## Before you move
+## Before you move {/* #before-you-move */}
 
 - Choose STARLIMS if you want one vendor's LIMS, SDMS, LES and ELN together and your laboratory spans research as well as diagnostics.
 - Choose LabFlow if you are a clinical laboratory first, want patients and referring clinicians on the same record, and want the price on the page.
 
-## The move, step by step
+## The move, step by step {/* #the-move-step-by-step */}
 
 1. **Get your data out of STARLIMS first.** Ask STARLIMS how your data leaves it before you cancel anything; we have not checked that. Keep the copy: LabFlow reads none of it directly.
 2. **[Create an account](../getting-started/quick-start.md).** Sign-in is with Google, and there is no password to set.
@@ -33,13 +33,13 @@ The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site]
 7. **[Take orders](../user-guide/orders.md).** A system that sends HL7 v2 order messages can hand them over one at a time as files, each becoming a draft order, as [interoperability](../user-guide/interoperability.md) explains. There is no live feed.
 8. **[Enter](../user-guide/result-entry.md) and [release](../user-guide/result-review-and-release.md) a result** on a real sample before you switch the bench over, and run both systems side by side until you trust it.
 
-## Move one department, not the platform
+## Move one department, not the platform {/* #move-one-department-not-the-platform */}
 
 STARLIMS is sold as several products on one platform, and a laboratory may be using a data archive and a notebook along with the LIMS. LabFlow replaces none of those two. Ask which of them your clinical bench really opens, because an archive that quality staff rely on will have to stay.
 
 A sensible trial is one department for one month. Register it as a laboratory with a [single department](../getting-started/create-or-join-a-laboratory.md), enter the twenty tests it reports most, and set up its [control materials](../user-guide/quality-control.md) with the mean and standard deviation you already have on file. LabFlow wants those figures from at least twenty runs. When the month ends you will know whether the fixed workflow suits you, and nothing in STARLIMS has been touched.
 
-## STARLIMS's prices
+## STARLIMS's prices {/* #starlimss-prices */}
 
 As its own pages stated them on 20 December 2026, not converted between currencies. STARLIMS's site turned away a direct request on that date. Its home and pricing pages were read through a tool that fetches a page and returns its words, so check anything that matters to you on the site itself. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
@@ -48,7 +48,7 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | STARLIMS | Quote only | Quote only; no price on the page | <a href="https://www.starlims.com/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 
-## What each one says it does
+## What each one says it does {/* #what-each-one-says-it-does */}
 
 "Not stated on the pages we checked" is not a no. Ask STARLIMS. LabFlow's column lists only what has shipped.
 
@@ -76,6 +76,6 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | Open source | Not stated on the pages we checked | No |
 
 
-## What LabFlow does not have
+## What LabFlow does not have {/* #what-labflow-does-not-have */}
 
 LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. [Status and limits](../roadmap.md) has the full list.

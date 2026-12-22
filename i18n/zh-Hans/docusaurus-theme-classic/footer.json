@@ -1,0 +1,80 @@
+{
+  "link.title.Get LabFlow": {
+    "message": "获取 LabFlow"
+  },
+  "link.title.Documentation": {
+    "message": "文档"
+  },
+  "link.title.Project": {
+    "message": "项目"
+  },
+  "link.title.Contact": {
+    "message": "联系我们"
+  },
+  "link.item.label.LabFlow web app": {
+    "message": "LabFlow 网页应用"
+  },
+  "link.item.label.Google Play": {
+    "message": "Google Play"
+  },
+  "link.item.label.All apps": {
+    "message": "全部应用"
+  },
+  "link.item.label.Plans and prices": {
+    "message": "套餐与价格"
+  },
+  "link.item.label.Introduction": {
+    "message": "简介"
+  },
+  "link.item.label.Getting Started": {
+    "message": "入门"
+  },
+  "link.item.label.User Guide": {
+    "message": "用户指南"
+  },
+  "link.item.label.Architecture": {
+    "message": "架构"
+  },
+  "link.item.label.Status and limits": {
+    "message": "状态与限制"
+  },
+  "link.item.label.Documentation source": {
+    "message": "文档源文件"
+  },
+  "link.item.label.Blog": {
+    "message": "博客"
+  },
+  "link.item.label.RSS Feed": {
+    "message": "RSS 订阅"
+  },
+  "link.item.label.The LabFlow project page": {
+    "message": "LabFlow 项目页面"
+  },
+  "link.item.label.About the developer": {
+    "message": "关于开发者"
+  },
+  "link.item.label.More from Zaions": {
+    "message": "Zaions 的其他产品"
+  },
+  "link.item.label.Sitemap": {
+    "message": "网站地图"
+  },
+  "link.item.label.Feed": {
+    "message": "订阅"
+  },
+  "link.item.label.About LabFlow": {
+    "message": "关于 LabFlow"
+  },
+  "link.item.label.Email the LabFlow team": {
+    "message": "给 LabFlow 团队发邮件"
+  },
+  "link.item.label.Support the Project": {
+    "message": "支持本项目"
+  },
+  "copyright": {
+    "message": "LabFlow——由 Zaions 团队用心开发 · © 2026 LabFlow"
+  },
+  "logo.alt": {
+    "message": "LabFlow 徽标"
+  }
+}

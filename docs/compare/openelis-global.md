@@ -17,16 +17,16 @@ An open-source, FHIR-native laboratory information system under the Mozilla Publ
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/openelis-global/). This page is about making the move.
 
-## Before you move
+## Before you move {/* #before-you-move */}
 
 - Choose OpenELIS Global if you are a ministry, a public-health network or an implementer with technical staff, and a FHIR-native system with no licence cost across many facilities is the goal.
 - Choose LabFlow if you are one laboratory without an implementation team, want hosting, a patient portal and a marketplace listing included, and can accept HL7 and FHIR as files rather than a live feed.
 
 What you would give up, going by OpenELIS Global's own pages:
 
-- Open source. 
+- Open source.
 
-## The move, step by step
+## The move, step by step {/* #the-move-step-by-step */}
 
 1. **Get your data out of OpenELIS Global first.** OpenELIS Global is open source and you run it, so a copy of your database is already yours to take. Keep it: LabFlow reads none of it directly.
 2. **[Create an account](../getting-started/quick-start.md).** Sign-in is with Google, and there is no password to set.
@@ -37,13 +37,13 @@ What you would give up, going by OpenELIS Global's own pages:
 7. **[Take orders](../user-guide/orders.md).** A system that sends HL7 v2 order messages can hand them over one at a time as files, each becoming a draft order, as [interoperability](../user-guide/interoperability.md) explains. There is no live feed.
 8. **[Enter](../user-guide/result-entry.md) and [release](../user-guide/result-review-and-release.md) a result** on a real sample before you switch the bench over, and run both systems side by side until you trust it.
 
-## Ask who else depends on your data
+## Ask who else depends on your data {/* #ask-who-else-depends-on-your-data */}
 
 An OpenELIS Global site is often one of many. A ministry, a programme or a reference laboratory may be reading from it over FHIR, and LabFlow will break that, because it only [writes FHIR as a file](../user-guide/interoperability.md) when somebody asks for one. Find out who is downstream before you plan a date. If a national report is built from your instance, the move is not yours alone to make.
 
 A private laboratory running it by itself has an easier time. Take a backup, keep the old instance readable, and start LabFlow with new patients from a chosen Monday. LabFlow does not file anything with a public-health authority; its [population pages](../user-guide/research-population-telemedicine.md) count and stop there, so statutory notification stays a manual job.
 
-## OpenELIS Global's prices
+## OpenELIS Global's prices {/* #openelis-globals-prices */}
 
 As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
@@ -52,7 +52,7 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | OpenELIS Global | Free | Zero licensing cost; open source (MPL); hosting and implementation are your own cost | <a href="https://openelis-global.org/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 
-## What each one says it does
+## What each one says it does {/* #what-each-one-says-it-does */}
 
 "Not stated on the pages we checked" is not a no. Ask OpenELIS Global. LabFlow's column lists only what has shipped.
 
@@ -80,6 +80,6 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | Open source | Yes (<a href="https://openelis-global.org/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | No |
 
 
-## What LabFlow does not have
+## What LabFlow does not have {/* #what-labflow-does-not-have */}
 
 LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. [Status and limits](../roadmap.md) has the full list.

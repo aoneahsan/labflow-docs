@@ -17,16 +17,16 @@ An open-source LIMS under GPLv2 that you install yourself with Docker or from Py
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/senaite/). This page is about making the move.
 
-## Before you move
+## Before you move {/* #before-you-move */}
 
 - Choose SENAITE if you have someone to run a Linux server, want the source code in your own hands and no licence fee, and your laboratory is a testing laboratory rather than a patient-facing one.
 - Choose LabFlow if you do not want to host anything, want patients to read their results and clinicians to order through the same record, and want the free plan to be hosted for you.
 
 What you would give up, going by SENAITE LIMS's own pages:
 
-- Open source. 
+- Open source.
 
-## The move, step by step
+## The move, step by step {/* #the-move-step-by-step */}
 
 1. **Get your data out of SENAITE LIMS first.** SENAITE LIMS is open source and you run it, so a copy of your database is already yours to take. Keep it: LabFlow reads none of it directly.
 2. **[Create an account](../getting-started/quick-start.md).** Sign-in is with Google, and there is no password to set.
@@ -37,13 +37,13 @@ What you would give up, going by SENAITE LIMS's own pages:
 7. **[Take orders](../user-guide/orders.md).** A system that sends HL7 v2 order messages can hand them over one at a time as files, each becoming a draft order, as [interoperability](../user-guide/interoperability.md) explains. There is no live feed.
 8. **[Enter](../user-guide/result-entry.md) and [release](../user-guide/result-review-and-release.md) a result** on a real sample before you switch the bench over, and run both systems side by side until you trust it.
 
-## You are handing over the server
+## You are handing over the server {/* #you-are-handing-over-the-server */}
 
 With SENAITE you own the database, so getting data out is in your hands: make a full backup, and keep a running copy of the old instance on a spare machine for looking up past results. LabFlow reads none of it. After the move there is no server for you to patch, and none for you to open up either. There is no database login, and exports are the [files the screens offer](../user-guide/interoperability.md) plus a [read-only API](../developers/index.md).
 
 SENAITE's words also differ. Its clients are organisations that send samples; in LabFlow the centre is a patient, and the ordering doctor gets a [clinician account](../user-guide/clinician-portal.md). If your customers are companies sending water or food samples, stop here, because LabFlow has no such customer.
 
-## SENAITE LIMS's prices
+## SENAITE LIMS's prices {/* #senaite-limss-prices */}
 
 As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
@@ -52,7 +52,7 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | SENAITE LIMS | Free | No license fees; open source (GPLv2); hosting and support are your own cost | <a href="https://www.senaite.com/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 
-## What each one says it does
+## What each one says it does {/* #what-each-one-says-it-does */}
 
 "Not stated on the pages we checked" is not a no. Ask SENAITE LIMS. LabFlow's column lists only what has shipped.
 
@@ -80,6 +80,6 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | Open source | Yes (<a href="https://www.senaite.com/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | No |
 
 
-## What LabFlow does not have
+## What LabFlow does not have {/* #what-labflow-does-not-have */}
 
 LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. [Status and limits](../roadmap.md) has the full list.

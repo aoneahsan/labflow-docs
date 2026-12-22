@@ -17,17 +17,17 @@ A Pakistani laboratory POS and management system for diagnostic and pathology la
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/cloudpos-laboratory/). This page is about making the move.
 
-## Before you move
+## Before you move {/* #before-you-move */}
 
 - Choose CloudPOS if billing, FBR and provincial tax integration and WhatsApp report dispatch are what your Pakistani laboratory needs first, and a local vendor with a demo call suits you.
 - Choose LabFlow if you want the clinical record itself: a release gate, quality control, custody of every specimen and a portal the patient keeps, with the price on the page and a free plan to start on.
 
 What you would give up, going by CloudPOS Medical Laboratory Software's own pages:
 
-- A backup commitment stated on the page. No backup or recovery commitment is made today.
-- Reports sent by SMS or WhatsApp from the system. An SMS link opens on the handset. Nothing is sent from the system.
+- A backup commitment stated on the page. In LabFlow: no backup or recovery commitment is made today.
+- Reports sent by SMS or WhatsApp from the system. In LabFlow: an SMS link opens on the handset. Nothing is sent from the system.
 
-## The move, step by step
+## The move, step by step {/* #the-move-step-by-step */}
 
 1. **Get your data out of CloudPOS Medical Laboratory Software first.** Ask CloudPOS Medical Laboratory Software how your data leaves it before you cancel anything; we have not checked that. Keep the copy: LabFlow reads none of it directly.
 2. **[Create an account](../getting-started/quick-start.md).** Sign-in is with Google, and there is no password to set.
@@ -38,13 +38,13 @@ What you would give up, going by CloudPOS Medical Laboratory Software's own page
 7. **[Take orders](../user-guide/orders.md).** A system that sends HL7 v2 order messages can hand them over one at a time as files, each becoming a draft order, as [interoperability](../user-guide/interoperability.md) explains. There is no live feed.
 8. **[Enter](../user-guide/result-entry.md) and [release](../user-guide/result-review-and-release.md) a result** on a real sample before you switch the bench over, and run both systems side by side until you trust it.
 
-## Keep the till, change the bench
+## Keep the till, change the bench {/* #keep-the-till-change-the-bench */}
 
 CloudPOS does the counter: invoices, branches, tax reporting to FBR and the provincial authorities. LabFlow has no tax integration for any country. If the same screen prints your tax invoice today, you will need to keep CloudPOS or another point of sale for it, and enter the laboratory part of the visit separately.
 
 What the bench gets in exchange is control over release. Each test can carry a [critical value](../user-guide/test-catalogue.md) that has to be acknowledged, and each [control run](../user-guide/quality-control.md) is judged against the material's own statistics. Reports on WhatsApp stop going out by themselves, so tell patients beforehand how to [open theirs](../user-guide/patient-portal.md). With several branches, look at the Multi-site plan, which is one price for the organisation and not one for each branch.
 
-## CloudPOS Medical Laboratory Software's prices
+## CloudPOS Medical Laboratory Software's prices {/* #cloudpos-medical-laboratory-softwares-prices */}
 
 As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
@@ -53,7 +53,7 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | CloudPOS Medical Laboratory Software | Quote only | Quote only (Book a Free Demo); no price on the page | <a href="https://cloudpos.pk/medical-laboratory-software" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 
-## What each one says it does
+## What each one says it does {/* #what-each-one-says-it-does */}
 
 "Not stated on the pages we checked" is not a no. Ask CloudPOS Medical Laboratory Software. LabFlow's column lists only what has shipped.
 
@@ -81,6 +81,6 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | Open source | Not stated on the pages we checked | No |
 
 
-## What LabFlow does not have
+## What LabFlow does not have {/* #what-labflow-does-not-have */}
 
 LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. [Status and limits](../roadmap.md) has the full list.

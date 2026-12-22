@@ -14,7 +14,7 @@ image: /img/labflow-social-card.png
 
 # Home visits, routes and the phone
 
-## Unsuccessful is not cancelled
+## Unsuccessful is not cancelled {/* #unsuccessful-is-not-cancelled */}
 
 **`/home-collection`** — every visit and the stage it has reached.
 
@@ -26,7 +26,7 @@ loses the only fact that generates work.
 There are nine states in one vocabulary, and the patient-facing portal renders friendlier words over
 the same values rather than keeping a second model that drifts out of step.
 
-## The address is on one device, and nowhere else
+## The address is on one device, and nowhere else {/* #the-address-is-on-one-device-and-nowhere-else */}
 
 This is the only piece of directly identifying data LabFlow holds about where somebody lives, and it
 is treated accordingly.
@@ -40,7 +40,7 @@ while the visit is actually under way. Not their colleague on the other shift. N
 can see everything else about the booking. **Every successful read is recorded**, so a manager sees
 *that* the address was read, and how often, without ever seeing the line itself.
 
-## The routes page shows how far, never where
+## The routes page shows how far, never where {/* #the-routes-page-shows-how-far-never-where */}
 
 **`/home-collection/routes`** — the day's rounds as an ordered stop list, with a schematic beside it.
 
@@ -52,7 +52,7 @@ form, and this is a manager's page. The distances and travel times you see are m
 phlebotomist's own device, which already holds the addresses legitimately; the manager gets the
 numbers without the locations.
 
-## The optimiser proposes; a person accepts
+## The optimiser proposes; a person accepts {/* #the-optimiser-proposes-a-person-accepts */}
 
 It cannot see that the 10:00 patient is dialysing at 11. So a reordering that saves nine minutes is
 a suggestion with its reasoning shown — never a change that happens to somebody's morning while they
@@ -62,7 +62,7 @@ When there is nothing worth proposing, the buttons are **gone** rather than grey
 "Accept the new order" implies a proposal exists. Refusing a suggestion is recorded too: the
 suggestion stays visible, because the reason to refuse it may not hold tomorrow.
 
-## The phone works with no signal
+## The phone works with no signal {/* #the-phone-works-with-no-signal */}
 
 **`/home-collection/mobile-capture`** — one stop at a time, one-handed, designed for 320–390 pixels
 rather than a desktop. It is the only screen in LabFlow built that way, and it is why the actions are

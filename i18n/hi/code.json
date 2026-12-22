@@ -1,25 +1,155 @@
 {
-  "docs.sitemap.title": { "message": "साइटमैप" },
-  "docs.sitemap.meta.description": { "message": "LabFlow के सभी दस्तावेज़ एक जगह देखें और खोजें: शुरुआत, उपयोगकर्ता गाइड, पोर्टल, संरचना और ब्लॉग।" },
-  "docs.sitemap.intro": { "message": "LabFlow के दस्तावेज़ विषय के अनुसार देखें या कोई पेज खोजें।" },
-  "docs.sitemap.files.label": { "message": "फ़ाइलें" },
-  "docs.sitemap.file.sitemap_xml.label": { "message": "sitemap.xml" },
-  "docs.sitemap.file.sitemap_xml.hint": { "message": "इन्हीं पेजों की सूची, खोज इंजन के पढ़ने योग्य प्रारूप में।" },
-  "docs.sitemap.file.feed_xml.label": { "message": "feed.xml" },
-  "docs.sitemap.file.feed_xml.hint": { "message": "फ़ीड रीडर में पढ़ने के लिए ब्लॉग की नई पोस्ट।" },
-  "docs.sitemap.file.rss.label": { "message": "RSS फ़ीड" },
-  "docs.sitemap.file.rss.hint": { "message": "feed.xml वाली ही पोस्ट, ब्लॉग के पते पर।" },
-  "docs.sitemap.file.atom.label": { "message": "Atom फ़ीड" },
-  "docs.sitemap.file.atom.hint": { "message": "वही पोस्ट Atom प्रारूप में।" },
-  "docs.sitemap.file.llms.label": { "message": "llms.txt" },
-  "docs.sitemap.file.llms.hint": { "message": "हर पेज की कड़ी के साथ दस्तावेज़ों का सादा पाठ सारांश।" },
-  "docs.sitemap.search.label": { "message": "पेज खोजें" },
-  "docs.sitemap.search.placeholder": { "message": "“नमूना संख्या” या “परिणाम जारी करना” खोजें" },
-  "docs.sitemap.search.count": { "message": "1 पेज|{count} पेज" },
-  "docs.sitemap.search.count_query": { "message": "“{query}” के लिए 1 पेज|“{query}” के लिए {count} पेज" },
-  "docs.sitemap.group.docs": { "message": "दस्तावेज़" },
-  "docs.sitemap.group.posts": { "message": "ब्लॉग" },
-  "docs.sitemap.empty.title": { "message": "“{query}” से मेल खाने वाला कोई पेज नहीं" },
-  "docs.sitemap.empty.body": { "message": "छोटा शब्द खोजें या सभी पेज देखने के लिए खोज हटाएँ।" },
-  "docs.sitemap.empty.action": { "message": "खोज हटाएँ" }
+  "docs.feed.item.published": {
+    "message": "प्रकाशित: {published_date}"
+  },
+  "docs.feed.title": {
+    "message": "LabFlow ब्लॉग की फ़ीड, सबसे नया लेख पहले"
+  },
+  "docs.feed.meta.description": {
+    "message": "LabFlow ब्लॉग का हर लेख, सबसे नया पहले, और फ़ीड रीडर में चिपकाने के लिए RSS और Atom के पते, ताकि प्रयोगशाला के नए गाइड छपते ही आप तक पहुँच जाएँ।"
+  },
+  "docs.feed.intro": {
+    "message": "LabFlow ब्लॉग का हर लेख, सबसे नया पहले।"
+  },
+  "docs.feed.rss.heading": {
+    "message": "RSS से जुड़े रहें"
+  },
+  "docs.feed.rss.body": {
+    "message": "RSS नए लेखों की एक सादी सूची है जिसे फ़ीड रीडर आपके लिए देखता रहता है। नीचे का लिंक अपने रीडर में कॉपी करें, और नए लेख वहाँ अपने आप दिखने लगेंगे।"
+  },
+  "docs.feed.rss.link_label": {
+    "message": "RSS लिंक"
+  },
+  "docs.feed.copy": {
+    "message": "लिंक कॉपी करें"
+  },
+  "docs.feed.copied": {
+    "message": "कॉपी हो गया"
+  },
+  "docs.feed.copy_failed": {
+    "message": "लिंक कॉपी नहीं हो सका। उसे चुनकर ख़ुद कॉपी कर लें।"
+  },
+  "docs.feed.atom.label": {
+    "message": "Atom फ़ीड"
+  },
+  "docs.feed.atom.hint": {
+    "message": "वही लेख, Atom में।"
+  },
+  "docs.feed.item.read": {
+    "message": "लेख पढ़ें"
+  },
+  "docs.feed.empty.title": {
+    "message": "अभी कोई लेख नहीं है"
+  },
+  "docs.feed.empty.body": {
+    "message": "पहला लेख प्रकाशित होते ही यहाँ और आपके फ़ीड रीडर में दिखेगा।"
+  },
+  "docs.sitemap.title": {
+    "message": "LabFlow दस्तावेज़ों के हर पेज का साइटमैप"
+  },
+  "docs.sitemap.meta.description": {
+    "message": "LabFlow के दस्तावेज़ों का हर पेज एक जगह, समूहों में और खोजने लायक़: शुरुआत, उपयोगकर्ता गाइड, पोर्टल, ढाँचा और ब्लॉग।"
+  },
+  "docs.sitemap.intro": {
+    "message": "LabFlow के दस्तावेज़ों का हर पेज, समूहों में और खोजने लायक़।"
+  },
+  "docs.sitemap.files.label": {
+    "message": "फ़ाइलें"
+  },
+  "docs.sitemap.file.sitemap_xml.label": {
+    "message": "sitemap.xml"
+  },
+  "docs.sitemap.file.sitemap_xml.hint": {
+    "message": "यही सूची, उस फ़ॉर्मैट में जिसे सर्च इंजन पढ़ते हैं।"
+  },
+  "docs.sitemap.file.feed_xml.label": {
+    "message": "feed.xml"
+  },
+  "docs.sitemap.file.feed_xml.hint": {
+    "message": "ब्लॉग के नए लेख, फ़ीड रीडर के लिए।"
+  },
+  "docs.sitemap.file.rss.label": {
+    "message": "RSS फ़ीड"
+  },
+  "docs.sitemap.file.rss.hint": {
+    "message": "feed.xml वाले ही लेख, ब्लॉग के पते पर।"
+  },
+  "docs.sitemap.file.atom.label": {
+    "message": "Atom फ़ीड"
+  },
+  "docs.sitemap.file.atom.hint": {
+    "message": "वही लेख, Atom में।"
+  },
+  "docs.sitemap.file.llms.label": {
+    "message": "llms.txt"
+  },
+  "docs.sitemap.file.llms.hint": {
+    "message": "दस्तावेज़ों का सादे टेक्स्ट में सार, हर पेज के लिंक के साथ।"
+  },
+  "docs.sitemap.search.label": {
+    "message": "पेज खोजें"
+  },
+  "docs.sitemap.search.placeholder": {
+    "message": "“नमूना” या “जारी करना” लिखकर देखें"
+  },
+  "docs.sitemap.search.count": {
+    "message": "1 पेज|{count} पेज"
+  },
+  "docs.sitemap.search.count_query": {
+    "message": "“{query}” से 1 पेज मिला|“{query}” से {count} पेज मिले"
+  },
+  "docs.sitemap.group.docs": {
+    "message": "दस्तावेज़"
+  },
+  "docs.sitemap.group.posts": {
+    "message": "ब्लॉग"
+  },
+  "docs.sitemap.empty.title": {
+    "message": "“{query}” से कोई पेज नहीं मिला"
+  },
+  "docs.sitemap.empty.body": {
+    "message": "कोई छोटा शब्द लिखकर देखें, या सारे पेज देखने के लिए खोज साफ़ करें।"
+  },
+  "docs.sitemap.empty.action": {
+    "message": "खोज साफ़ करें"
+  },
+  "docs.sitemap.topic.lims": {
+    "message": "LIMS"
+  },
+  "docs.sitemap.topic.quality-control": {
+    "message": "गुणवत्ता नियंत्रण"
+  },
+  "docs.sitemap.topic.integration": {
+    "message": "दूसरी प्रणालियों से जुड़ाव"
+  },
+  "docs.sitemap.topic.healthcare": {
+    "message": "स्वास्थ्य सेवा"
+  },
+  "docs.sitemap.topic.primer": {
+    "message": "बुनियादी जानकारी"
+  },
+  "docs.sitemap.topic.comparison": {
+    "message": "तुलना"
+  },
+  "docs.search.button": {
+    "message": "खोजें"
+  },
+  "docs.search.clear": {
+    "message": "खोज साफ़ करें"
+  },
+  "docs.search.placeholder": {
+    "message": "इन दस्तावेज़ों में खोजें"
+  },
+  "docs.search.error": {
+    "message": "खोज लोड नहीं हुई"
+  },
+  "docs.search.error.help": {
+    "message": "अपना कनेक्शन जाँचें, फिर दोबारा कोशिश करें।"
+  },
+  "docs.search.none": {
+    "message": "कोई पेज नहीं मिला:"
+  },
+  "docs.search.try": {
+    "message": "ये शब्द आज़माएँ"
+  }
 }

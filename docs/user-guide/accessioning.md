@@ -14,7 +14,7 @@ image: /img/labflow-social-card.png
 
 # Accessioning and the bench
 
-## Receiving a delivery
+## Receiving a delivery {/* #receiving-a-delivery */}
 
 **`/samples/register`** — *receive a delivery, one accession per tube*.
 
@@ -22,7 +22,7 @@ Accessioning is the moment the laboratory takes responsibility for a specimen. I
 
 **One accession per tube.** Two tubes from one order get two numbers, because from here they have separate custody and can have separate outcomes.
 
-### The accession number
+### The accession number {/* #the-accession-number */}
 
 The format is `A-YY-NNNNNNN-C`: the issue year, a seven-digit sequence held **per laboratory**, and a **check digit**.
 
@@ -33,7 +33,7 @@ Two facts about it are load-bearing:
 
 An accession that this laboratory does not hold matches nothing. **Nothing is invented to fill the gap** — no partial match, no nearest guess.
 
-## Scanning onto a bench
+## Scanning onto a bench {/* #scanning-onto-a-bench */}
 
 **`/samples/scan`** — *scan tubes onto the bench*.
 

@@ -1,0 +1,41 @@
+{
+  "title": {
+    "message": "LabFlow"
+  },
+  "logo.alt": {
+    "message": "LabFlow का लोगो"
+  },
+  "item.label.Documentation": {
+    "message": "दस्तावेज़"
+  },
+  "item.label.User Guide": {
+    "message": "उपयोगकर्ता गाइड"
+  },
+  "item.label.Architecture": {
+    "message": "ढाँचा"
+  },
+  "item.label.Status": {
+    "message": "स्थिति"
+  },
+  "item.label.Blog": {
+    "message": "ब्लॉग"
+  },
+  "item.label.About": {
+    "message": "परिचय"
+  },
+  "item.label.Get LabFlow": {
+    "message": "LabFlow पाएँ"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub"
+  },
+  "item.label.LabFlow web app": {
+    "message": "LabFlow वेब ऐप"
+  },
+  "item.label.Google Play": {
+    "message": "Google Play"
+  },
+  "item.label.All apps": {
+    "message": "सभी ऐप"
+  }
+}

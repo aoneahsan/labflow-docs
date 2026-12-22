@@ -1,0 +1,41 @@
+{
+  "title": {
+    "message": "LabFlow"
+  },
+  "logo.alt": {
+    "message": "Logotipo do LabFlow"
+  },
+  "item.label.Documentation": {
+    "message": "Documentação"
+  },
+  "item.label.User Guide": {
+    "message": "Guia do usuário"
+  },
+  "item.label.Architecture": {
+    "message": "Arquitetura"
+  },
+  "item.label.Status": {
+    "message": "Situação"
+  },
+  "item.label.Blog": {
+    "message": "Blog"
+  },
+  "item.label.About": {
+    "message": "Sobre"
+  },
+  "item.label.Get LabFlow": {
+    "message": "Obter o LabFlow"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub"
+  },
+  "item.label.LabFlow web app": {
+    "message": "Aplicativo web do LabFlow"
+  },
+  "item.label.Google Play": {
+    "message": "Google Play"
+  },
+  "item.label.All apps": {
+    "message": "Todos os aplicativos"
+  }
+}

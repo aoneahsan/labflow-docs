@@ -17,12 +17,12 @@ A browser-based laboratory informatics platform (LIMS, ELN, LES, SDMS) sold as S
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/labvantage/). This page is about making the move.
 
-## Before you move
+## Before you move {/* #before-you-move */}
 
 - Choose LabVantage if your laboratory is a research, QC or manufacturing operation that wants LIMS, ELN and SDMS on one platform and one contract.
 - Choose LabFlow if your work is clinical, your patients need their own portal, and you want a plan you can start today without a procurement cycle.
 
-## The move, step by step
+## The move, step by step {/* #the-move-step-by-step */}
 
 1. **Get your data out of LabVantage LIMS first.** Ask LabVantage LIMS how your data leaves it before you cancel anything; we have not checked that. Keep the copy: LabFlow reads none of it directly.
 2. **[Create an account](../getting-started/quick-start.md).** Sign-in is with Google, and there is no password to set.
@@ -33,13 +33,13 @@ The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site]
 7. **[Take orders](../user-guide/orders.md).** A system that sends HL7 v2 order messages can hand them over one at a time as files, each becoming a draft order, as [interoperability](../user-guide/interoperability.md) explains. There is no live feed.
 8. **[Enter](../user-guide/result-entry.md) and [release](../user-guide/result-review-and-release.md) a result** on a real sample before you switch the bench over, and run both systems side by side until you trust it.
 
-## Sort the samples that have a patient from those that don't
+## Sort the samples that have a patient from those that don't {/* #sort-the-samples-that-have-a-patient-from-those-that-dont */}
 
 LabVantage covers notebooks, execution and scientific data as well as samples. LabFlow takes over only the clinical part, so begin by dividing last month's work in two. Samples that came with a person's request can move. Stability studies, product batches and research notebooks cannot, and there is nothing here to put them in.
 
 For the first pile, the new part is the person. LabFlow wants a [patient record](../user-guide/patients.md) before an order, and it resolves a reference range from that patient's age and sex, so bands you may have kept as product specifications have to be [entered as ranges](../user-guide/panels-and-reference-ranges.md). Staff who used LabVantage in a browser will find the same here. Keep read access to the old system for as long as your studies need it.
 
-## LabVantage LIMS's prices
+## LabVantage LIMS's prices {/* #labvantage-limss-prices */}
 
 As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
@@ -48,7 +48,7 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | LabVantage LIMS | Quote only | Quote only (Book a demo); no price on the page | <a href="https://www.labvantage.com/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 
-## What each one says it does
+## What each one says it does {/* #what-each-one-says-it-does */}
 
 "Not stated on the pages we checked" is not a no. Ask LabVantage LIMS. LabFlow's column lists only what has shipped.
 
@@ -76,6 +76,6 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | Open source | Not stated on the pages we checked | No |
 
 
-## What LabFlow does not have
+## What LabFlow does not have {/* #what-labflow-does-not-have */}
 
 LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. [Status and limits](../roadmap.md) has the full list.

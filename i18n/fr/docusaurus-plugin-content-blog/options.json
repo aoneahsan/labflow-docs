@@ -1,14 +1,11 @@
 {
   "title": {
-    "message": "Blog LabFlow",
-    "description": "The title for the blog used in SEO"
+    "message": "Blog LabFlow : systèmes de laboratoire et contrôle qualité"
   },
   "description": {
-    "message": "Actualités, notes de version et articles techniques détaillés.",
-    "description": "The description for the blog used in SEO"
+    "message": "Des lectures plus longues sur le travail au laboratoire, par l’équipe LabFlow : ce qu’est un LIMS, HL7 v2 face à FHIR R4 et les règles de Westgard."
   },
   "sidebar.title": {
-    "message": "Articles récents",
-    "description": "The label for the left sidebar"
+    "message": "Articles récents"
   }
 }

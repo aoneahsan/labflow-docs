@@ -148,8 +148,50 @@ html[data-theme='dark'] {
   }
 }
 
-/* Footer-duplicated nav links step out between the phone menu and 1200 px, so the bar never overlaps (2026-11-20). */
-@media (min-width: 997px) and (max-width: 1199px) { .navbar > .navbar__inner .nav-step-out { display: none; } }
+/* The bar on a desktop: the name whole, every label on one line. Links the footer repeats fold away as the bar runs
+   short, Status and Blog first, then About and GitHub, then Architecture, the language's name and the search keys. Each
+   language folds at the widths its own words need, measured on 2026-12-22. Under 997 px the menu button carries all. */
+.navbar__brand { flex-shrink: 0; }
+.navbar__link { white-space: nowrap; }
+@media (min-width: 997px) and (max-width: 1199px) {
+  :root:is(:lang(zh), :lang(hi), :lang(ar), :lang(ur)) .navbar > .navbar__inner .nav-fold-1 { display: none; }
+}
+@media (min-width: 997px) and (max-width: 1079px) {
+  :root:is(:lang(zh), :lang(hi), :lang(ar), :lang(ur)) .navbar > .navbar__inner .nav-fold-2 { display: none; }
+}
+@media (min-width: 997px) and (max-width: 1339px) {
+  :root:lang(en) .navbar > .navbar__inner .nav-fold-1 { display: none; }
+}
+@media (min-width: 997px) and (max-width: 1209px) {
+  :root:lang(en) .navbar > .navbar__inner .nav-fold-2 { display: none; }
+}
+@media (min-width: 997px) and (max-width: 1039px) {
+  :root:lang(en) .navbar > .navbar__inner .nav-fold-3,
+  :root:lang(en) .navbar > .navbar__inner .DocSearch-Button-Keys { display: none; }
+  :root:lang(en) .navbar > .navbar__inner .nav-language { display: inline-flex; align-items: center; vertical-align: middle; font-size: 0; }
+}
+@media (min-width: 997px) and (max-width: 1489px) {
+  :root:is(:lang(es), :lang(fr), :lang(pt), :lang(ja)) .navbar > .navbar__inner .nav-fold-1 { display: none; }
+}
+@media (min-width: 997px) and (max-width: 1349px) {
+  :root:is(:lang(es), :lang(fr), :lang(pt), :lang(ja)) .navbar > .navbar__inner .nav-fold-2 { display: none; }
+}
+@media (min-width: 997px) and (max-width: 1179px) {
+  :root:is(:lang(es), :lang(fr), :lang(pt), :lang(ja)) .navbar > .navbar__inner .nav-fold-3,
+  :root:is(:lang(es), :lang(fr), :lang(pt), :lang(ja)) .navbar > .navbar__inner .DocSearch-Button-Keys { display: none; }
+  :root:is(:lang(es), :lang(fr), :lang(pt), :lang(ja)) .navbar > .navbar__inner .nav-language { display: inline-flex; align-items: center; vertical-align: middle; font-size: 0; }
+}
+@media (min-width: 997px) and (max-width: 1619px) {
+  :root:lang(ru) .navbar > .navbar__inner .nav-fold-1 { display: none; }
+}
+@media (min-width: 997px) and (max-width: 1449px) {
+  :root:lang(ru) .navbar > .navbar__inner .nav-fold-2 { display: none; }
+}
+@media (min-width: 997px) and (max-width: 1239px) {
+  :root:lang(ru) .navbar > .navbar__inner .nav-fold-3,
+  :root:lang(ru) .navbar > .navbar__inner .DocSearch-Button-Keys { display: none; }
+  :root:lang(ru) .navbar > .navbar__inner .nav-language { display: inline-flex; align-items: center; vertical-align: middle; font-size: 0; }
+}
 
 /* The footer is slate in both themes. The brand violet is too dark for links there; this lighter step reads. */
 .footer {
@@ -158,6 +200,38 @@ html[data-theme='dark'] {
 }
 .footer__copyright a {
   color: #bbb6ee;
+}
+
+/* The footer's last line: the language button, then the copyright. The list opens upward, away from the page edge. */
+.footer-last-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem 1.5rem;
+}
+.footer-language .navbar__item {
+  display: inline-flex;
+  padding: 0;
+}
+.footer-language .navbar__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0 0.75rem;
+  border: 1px solid #6b6a86;
+  border-radius: var(--ifm-global-radius);
+  color: #ebedf0;
+}
+.footer-language .navbar__link:hover {
+  border-color: #bbb6ee;
+  color: #fff;
+}
+.footer-language .dropdown__menu {
+  top: auto;
+  bottom: 100%;
+  max-height: min(60vh, 24rem);
+  text-align: start;
 }
 
 /* What the first screen does not show waits (SEO-34, 2026-12-21). A closed menu keeps its contents (ten language
@@ -183,4 +257,10 @@ html[data-theme='dark'] {
   .footer__links {
     contain-intrinsic-size: auto 380px;
   }
+}
+
+/* On the Arabic and Urdu pages an address, a field name or a command runs in the direction of its own letters.
+   Not `direction: ltr`: the build mirrors the stylesheet for those pages and would turn it round. */
+[dir='rtl'] :not(pre) > code {
+  unicode-bidi: plaintext;
 }

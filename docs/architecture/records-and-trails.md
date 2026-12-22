@@ -17,7 +17,7 @@ image: /img/labflow-social-card.png
 
 Three rules decide how LabFlow stores anything that matters. Each exists because its absence was measured in the application this replaces.
 
-## One writer per value
+## One writer per value {/* #one-writer-per-value */}
 
 **Anything derived is written by exactly one path, and no client role can write it directly.**
 
@@ -25,7 +25,7 @@ The clearest case is a specimen's status. It is a cache of the last custody row,
 
 The rule that follows is less obvious and is the one that gets missed: **the constraint lives in the derivation, not in the caller.** Refusing an illegal append in the screen that appends it fixes the path a person takes; it does nothing about the other paths. A rule enforced only where a human can see it is not a rule the data has.
 
-## Trails are appended, never edited
+## Trails are appended, never edited {/* #trails-are-appended-never-edited */}
 
 | Trail | Records |
 |---|---|
@@ -40,13 +40,13 @@ The authentication trail is deliberately server-only: the new-device alert is de
 
 Each row also **stamps the role that applied when it was written**, rather than leaving it to be looked up later. A role read at query time answers "what can this person do now", which is the wrong question about something that happened in March.
 
-## The result status model
+## The result status model {/* #the-result-status-model */}
 
 One enum, **one transition function, one writer**. No client role holds insert, update or delete on results — every change goes through the function, which is where the rules about who may release, and within which disciplines, actually live.
 
 This is the single most damaging thing that goes wrong in a laboratory system when it is not done. In the application LabFlow replaces, a result's status had **three writers using two vocabularies**, one of them a raw update from a page, and the field that decides whether a result may reach a clinician was whichever of them wrote last.
 
-### An amendment is a new version
+### An amendment is a new version {/* #an-amendment-is-a-new-version */}
 
 There is no `amended` status, and there will not be one.
 
@@ -54,7 +54,7 @@ A corrected result is a **new row at the next version**, pointing at the row it 
 
 Every version above the first requires a reason, and the database enforces it. A unique index guarantees there is exactly one current version of every ordered test at all times.
 
-## Nothing is deleted
+## Nothing is deleted {/* #nothing-is-deleted */}
 
 A withdrawn membership, a rejected specimen, a retired test, a merged patient record and a superseded result all still exist. Each is referenced by something a laboratory may one day have to explain — and a record that vanishes is a laboratory that cannot explain it.
 

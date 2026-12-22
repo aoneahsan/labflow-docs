@@ -1,0 +1,41 @@
+{
+  "title": {
+    "message": "LabFlow"
+  },
+  "logo.alt": {
+    "message": "LabFlowのロゴ"
+  },
+  "item.label.Documentation": {
+    "message": "ドキュメント"
+  },
+  "item.label.User Guide": {
+    "message": "ユーザーガイド"
+  },
+  "item.label.Architecture": {
+    "message": "アーキテクチャ"
+  },
+  "item.label.Status": {
+    "message": "現状"
+  },
+  "item.label.Blog": {
+    "message": "ブログ"
+  },
+  "item.label.About": {
+    "message": "LabFlowについて"
+  },
+  "item.label.Get LabFlow": {
+    "message": "LabFlowを利用する"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub"
+  },
+  "item.label.LabFlow web app": {
+    "message": "LabFlowウェブアプリ"
+  },
+  "item.label.Google Play": {
+    "message": "Google Play"
+  },
+  "item.label.All apps": {
+    "message": "すべてのアプリ"
+  }
+}

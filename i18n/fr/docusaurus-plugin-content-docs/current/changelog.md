@@ -1,0 +1,56 @@
+---
+sidebar_position: 89
+slug: /changelog
+sidebar_label: Journal des modifications
+title: "Journal des modifications : ce qui a changé dans LabFlow, et quand"
+description: "Chaque version web de LabFlow depuis la mise en ligne de la refonte, de la plus récente à la plus ancienne, en mots simples, pour ceux qui s’en servent."
+keywords:
+  - journal des modifications de LabFlow
+  - notes de version de LabFlow
+image: /img/labflow-social-card.png
+---
+
+# Journal des modifications
+
+**La version refaite de LabFlow est l’application en ligne sur [labflow.aoneahsan.com](https://labflow.aoneahsan.com) depuis le 24 août 2026.** Chaque entrée ci-dessous est une version de l’application web, la plus récente d’abord. L’application Android suit les mêmes versions ; son état se trouve dans [L’application Android](./getting-started/android-app.md).
+
+## 2 décembre 2026 : vérification des résultats et affirmations publiques {/* #2-december-2026--result-review-and-public-claims */}
+
+- La personne qui a saisi un résultat ne peut pas le diffuser ; une rectification faite par une personne repasse par la vérification avant diffusion.
+- Une rectification diffusée met en file un avis pour les cliniciens concernés. La démonstration publique montre maintenant les six règles de contrôle qualité, les sept types d’événement de traçabilité, le partage d’un compte rendu figé et la limite de dix personnes de la formule Gratuite.
+
+## 20 novembre 2026 : connexions et second facteur {/* #20-november-2026--connections-and-two-factor-sign-in */}
+
+- Des clés d’accès, une API à portées limitées avec un document OpenAPI, une connexion MCP et des webhooks sont disponibles pour d’autres systèmes. Voyez le [guide du développeur](./developers/index.md).
+- La connexion à deux facteurs ajoute dix codes de récupération à usage unique et, si vous le voulez, un navigateur mémorisé pendant sept jours. Les pages d’administration et la signature des comptes rendus exigent toujours un code récent. Voyez [Deux facteurs](./developers/two-factor.md).
+
+## 14 octobre 2026 : l’aide par IA pour le personnel {/* #14-october-2026--staff-ai-help */}
+
+- Le personnel peut poser des questions sur l’utilisation de LabFlow et rédiger des procédures écrites à partir de notes tapées ou de paroles enregistrées avec Speak. Aucun dossier de patient n’est traité. Voyez [L’aide par IA pour le personnel](./user-guide/ai-help.md).
+
+## 10 octobre 2026 : paiement par carte {/* #10-october-2026--card-payments */}
+
+- Les propriétaires de laboratoire peuvent acheter les formules Laboratoire unique ou Multisite sur le web, dans Paramètres → Formule et facturation. Le paiement se fait sur la page du prestataire. Voyez les [paramètres](./user-guide/settings.md).
+
+## 27 septembre 2026 : e-mails, vitesse et administration {/* #27-september-2026--email-speed-and-administration */}
+
+- Tous les e-mails ont pris une même présentation à la marque, avec une version en texte brut, et partent d’une seule boîte d’envoi. Voyez [Notifications par e-mail](./user-guide/email-notifications.md).
+- Les pages publiques se chargent à partir de HTML préparé d’avance, et le premier écran demande moins de code.
+- Administration de la plateforme : les formules et leurs limites, les récompenses de parrainage, l’accès d’assistance et les interrupteurs de la plateforme. Voyez [Administration de la plateforme](./user-guide/platform-administration.md).
+
+## 26 septembre 2026 : rapports, recherche et interopérabilité {/* #26-september-2026--reporting-research-and-interoperability */}
+
+- Des définitions de rapport enregistrées, des tableaux de bord d’activité et des constats qui nomment leur règle. Voyez [Rapports et analyses](./user-guide/analytics.md).
+- Les études de recherche, le consentement et les exports dépersonnalisés ; des comptages de population qui masquent les petits nombres. Voyez [Recherche, santé des populations et télémédecine](./user-guide/research-population-telemedicine.md).
+- HL7 v2 et FHIR R4 exportés et importés sous forme de fichiers, et la visionneuse de lames. Voyez [Interopérabilité](./user-guide/interoperability.md).
+
+## 25 septembre 2026 : les portails patient et clinicien {/* #25-september-2026--the-patient-and-clinician-portals */}
+
+- Le portail patient : des résultats en mots simples, des comptes rendus figés, des factures, le partage et son arrêt. Voyez [Le portail patient](./user-guide/patient-portal.md).
+- Le portail clinicien, les candidatures de laboratoires et Mon laboratoire. Voyez [Le portail clinicien](./user-guide/clinician-portal.md) et [Inscrire un laboratoire et Mon laboratoire](./user-guide/listing-and-my-lab.md).
+
+## 24 août 2026 : la refonte est mise en ligne {/* #24-august-2026--the-rebuild-goes-live */}
+
+- L’application refaite a remplacé la précédente à la même adresse, avec les mêmes adresses publiques.
+
+Ce qui manque encore est tenu à jour dans [état et limites](./roadmap.md). Les changements de l’API et des webhooks ont [leur propre journal](./developers/changelog.md). Les nouveaux articles arrivent aussi dans [le flux du site](/feed), et les plus anciens sont dans [le blog](/blog).

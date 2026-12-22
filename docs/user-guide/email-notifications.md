@@ -18,7 +18,7 @@ LabFlow sends **transactional email only** — a message because something happe
 Every email uses one branded layout with a plain-text part. Everything an email mentions is also in the application, so treat an email as a notice and the application as the record.
 :::
 
-## No clinical content in an email
+## No clinical content in an email {/* #no-clinical-content-in-an-email */}
 
 **An email never carries a result, a value, a test name or a patient's name.** It says that something is waiting and asks you to sign in:
 
@@ -26,9 +26,9 @@ Every email uses one branded layout with a plain-text part. Everything an email 
 - A staff member's *"A critical result is verified"* follows the same rule: no patient, test or value.
 - *"An order is placed for your patient"* does not name the patient.
 
-Two emails an older version of the product sent are gone for the same reason: **no two-factor code is sent by email** (two-factor is an authenticator app), and **LabFlow never mails a report link** to an address somebody typed — a patient shares a result with the [one-result link](./patient-portal.md#sharing-and-stopping-it) instead.
+Two emails an older version of the product sent are gone for the same reason: **no two-factor code is sent by email** (two-factor is an authenticator app), and **LabFlow never mails a report link** to an address somebody typed — a patient shares a report with the [one-report link](./patient-portal.md#sharing-and-stopping-it) instead.
 
-## What is emailed
+## What is emailed {/* #what-is-emailed */}
 
 | Group | Emails |
 |---|---|
@@ -36,12 +36,13 @@ Two emails an older version of the product sent are gone for the same reason: **
 | **Review decisions** | Identity check approved, more asked for, or rejected · Laboratory application approved or rejected |
 | **Contact and data requests** | A contact message or data request reaching the LabFlow inbox · Confirmation to the person who made a data request · The answer: acknowledged, carried out or withdrawn |
 | **Patients** | A report is ready · An invoice is waiting · A laboratory asks for feedback · A visit is confirmed, has a new time, or is cancelled |
-| **Staff notices** | A critical result is verified · A control run is rejected · A specimen is rejected at receipt · An order is placed for your patient · An invoice passes 30 days · A report you signed is amended |
+| **Staff notices** | A critical result is verified · A control run is rejected · A specimen is rejected at receipt · An invoice passes 30 days · A report you signed is amended |
+| **Clinicians** | An order is placed for your patient. Off until you turn it on under **Your details → Emails** |
 | **Platform notices** | The terms or the privacy policy change · Plan limits start being enforced |
 
 There is **no welcome email**: every account begins with an invitation or an approved application, and both are already emailed.
 
-## Feedback requests
+## Feedback requests {/* #feedback-requests */}
 
 A feedback email goes to the patient's portal account address. The link opens `/feedback/:token`, which signs nobody in and shows no result. See [Feedback after a visit](./patient-portal.md#feedback-after-a-visit).
 

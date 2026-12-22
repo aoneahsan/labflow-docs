@@ -17,12 +17,12 @@ An enterprise LIMS for laboratories of every industry, offered as LabWare SaaS, 
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/labware/). This page is about making the move.
 
-## Before you move
+## Before you move {/* #before-you-move */}
 
 - Choose LabWare if you are an enterprise laboratory, clinical or not, that needs a LIMS configured to its own workflows, instrument interfacing at scale and a choice of where it is deployed.
 - Choose LabFlow if you run a small clinical laboratory, want a patient-facing portal rather than a stakeholder portal, and would rather read a price than request a demo.
 
-## The move, step by step
+## The move, step by step {/* #the-move-step-by-step */}
 
 1. **Get your data out of LabWare LIMS first.** Ask LabWare LIMS how your data leaves it before you cancel anything; we have not checked that. Keep the copy: LabFlow reads none of it directly.
 2. **[Create an account](../getting-started/quick-start.md).** Sign-in is with Google, and there is no password to set.
@@ -33,13 +33,13 @@ The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site]
 7. **[Take orders](../user-guide/orders.md).** A system that sends HL7 v2 order messages can hand them over one at a time as files, each becoming a draft order, as [interoperability](../user-guide/interoperability.md) explains. There is no live feed.
 8. **[Enter](../user-guide/result-entry.md) and [release](../user-guide/result-review-and-release.md) a result** on a real sample before you switch the bench over, and run both systems side by side until you trust it.
 
-## Write down the configuration you actually use
+## Write down the configuration you actually use {/* #write-down-the-configuration-you-actually-use */}
 
 A LabWare installation has usually been shaped over years, and nobody in the building remembers all of it. Before anything else, list the workflows, calculated fields and approvals your staff touched last month. Most of that list will not be rebuilt, because LabFlow's order of work is fixed: order, collect, accession, result, review, release.
 
 What you do set up is content. Departments come from a list of nine, tests and their methods go into the [catalogue](../user-guide/test-catalogue.md), and who may release what is a [scope on each person](../user-guide/users-and-access.md). Anything on your list that fits none of those is a reason to stay. Also check your data policy: LabFlow is hosted by us and cannot be installed on your own servers, whichever way LabWare runs for you now.
 
-## LabWare LIMS's prices
+## LabWare LIMS's prices {/* #labware-limss-prices */}
 
 As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
@@ -48,7 +48,7 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | LabWare LIMS | Quote only | Quote only (Request Demo); no price on the page | <a href="https://www.labware.com/lims" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 
-## What each one says it does
+## What each one says it does {/* #what-each-one-says-it-does */}
 
 "Not stated on the pages we checked" is not a no. Ask LabWare LIMS. LabFlow's column lists only what has shipped.
 
@@ -76,6 +76,6 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | Open source | Not stated on the pages we checked | No |
 
 
-## What LabFlow does not have
+## What LabFlow does not have {/* #what-labflow-does-not-have */}
 
 LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. [Status and limits](../roadmap.md) has the full list.

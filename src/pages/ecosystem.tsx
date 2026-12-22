@@ -5,20 +5,24 @@ import {useHistory, useLocation} from '@docusaurus/router';
 import useIsBrowser from '@docusaurus/useIsBrowser';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
+import Rich, {fill} from '@site/src/components/Rich';
 import {ProductCard} from '@site/src/components/Ecosystem';
 import styles from '@site/src/components/Ecosystem/styles.module.css';
 import {
-  kindOf, lineFor, MAIN_PRODUCTS, OTHER_PRODUCTS, pathOf, productNode, PRODUCTS, visitNameOf, type EcosystemProduct,
+  MAIN_PRODUCTS, OTHER_PRODUCTS, pathOf, productNode, PRODUCTS, visitNameOf, type EcosystemProduct,
 } from '@site/src/data/products';
+import {kindOf, lineFor} from '@site/src/data/product-words';
+import words from '@words/ecosystem.json';
 
-const VIEWS = {grid: 'Grid', list: 'List', table: 'Table'} as const;
+const {page} = words;
+const VIEWS = page.views;
 type View = keyof typeof VIEWS;
 const isView = (value: string | null): value is View => value !== null && value in VIEWS;
 
 const list = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
-  name: 'More from Zaions',
+  name: words.name,
   itemListElement: PRODUCTS.map((product, i) => ({'@type': 'ListItem', position: i + 1, item: productNode(product, lineFor(product))})),
 };
 
@@ -33,7 +37,7 @@ function Products({products, view, label}: {readonly products: readonly Ecosyste
   return (
     <div className={styles.scroller} role="region" aria-label={label} tabIndex={0}>
       <table className={styles.table}>
-        <thead><tr><th scope="col">Name</th><th scope="col">What it is</th><th scope="col">What you do first</th><th scope="col">Links</th></tr></thead>
+        <thead><tr><th scope="col">{page.columns.name}</th><th scope="col">{page.columns.kind}</th><th scope="col">{page.columns.first}</th><th scope="col">{page.columns.links}</th></tr></thead>
         <tbody>
           {products.map((product) => (
             <tr key={product.id}>
@@ -41,8 +45,8 @@ function Products({products, view, label}: {readonly products: readonly Ecosyste
               <td>{kindOf(product)}</td>
               <td>{lineFor(product)}</td>
               <td>
-                <Link href={product.liveUrl}>Visit {visitNameOf(product)}</Link>
-                {product.docsUrl === undefined ? null : <><br /><Link href={product.docsUrl}>Documentation</Link></>}
+                <Link href={product.liveUrl}>{fill(words.card.visit, {product: visitNameOf(product)})}</Link>
+                {product.docsUrl === undefined ? null : <><br /><Link href={product.docsUrl}>{page.docs}</Link></>}
               </td>
             </tr>
           ))}
@@ -61,18 +65,18 @@ export default function Ecosystem(): ReactNode {
   const view: View = isView(asked) ? asked : 'grid';
   return (
     <Layout
-      title="Other products from the makers of LabFlow"
-      description="The other products Zaions makes, with the first thing you do in each, a page of first steps and a link to its site, beside LabFlow's own guides.">
+      title={page.title}
+      description={page.description}>
       <Head><script type="application/ld+json">{JSON.stringify(list)}</script></Head>
-      <main className="container margin-vert--xl" lang="en" dir="ltr">
-        <Heading as="h1">More from Zaions</Heading>
+      <main className="container margin-vert--xl">
+        <Heading as="h1">{words.name}</Heading>
         <p>
-          You are in LabFlow's documentation, and nothing below is part of LabFlow or needed by a laboratory. These are the
-          other things the same people make. The line beside each name says what you would do first there. If you came for
-          laboratory software, go back to <Link to="/docs/intro">the LabFlow introduction</Link>, or read
-          {' '}<Link to="/about-developer">who makes all of this</Link>.
+          <Rich text={page.lead} tags={{
+            intro: (inside) => <Link to="/docs/intro">{inside}</Link>,
+            developer: (inside) => <Link to="/about-developer">{inside}</Link>,
+          }} />
         </p>
-        <div className={styles.views} role="group" aria-label="How the products are shown">
+        <div className={styles.views} role="group" aria-label={page.viewsLabel}>
           {(Object.keys(VIEWS) as View[]).map((id) => (
             <button key={id} type="button" className={styles.view} aria-pressed={view === id}
               onClick={() => history.replace({pathname, search: id === 'grid' ? '' : `?view=${id}`})}>
@@ -80,10 +84,10 @@ export default function Ecosystem(): ReactNode {
             </button>
           ))}
         </div>
-        <Heading as="h2" className="margin-top--lg">Main products</Heading>
-        <Products products={MAIN_PRODUCTS} view={view} label="Main products" />
-        <Heading as="h2" className="margin-top--lg">Packages and smaller apps</Heading>
-        <Products products={OTHER_PRODUCTS} view={view} label="Packages and smaller apps" />
+        <Heading as="h2" className="margin-top--lg">{page.main}</Heading>
+        <Products products={MAIN_PRODUCTS} view={view} label={page.main} />
+        <Heading as="h2" className="margin-top--lg">{page.other}</Heading>
+        <Products products={OTHER_PRODUCTS} view={view} label={page.other} />
       </main>
     </Layout>
   );

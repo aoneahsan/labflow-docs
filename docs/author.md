@@ -17,7 +17,7 @@ image: /img/labflow-social-card.png
 
 LabFlow is a multi-tenant Laboratory Information Management System for clinical laboratories, designed, built and maintained by **the LabFlow team**.
 
-## Contact the LabFlow team
+## Contact the LabFlow team {/* #contact-the-labflow-team */}
 
 | Channel | |
 |---|---|
@@ -27,22 +27,22 @@ LabFlow is a multi-tenant Laboratory Information Management System for clinical 
 
 If you want LabFlow at your laboratory, email is the fastest channel.
 
-## What LabFlow is built with
+## What LabFlow is built with {/* #what-labflow-is-built-with */}
 
 React 19 and TypeScript on the front, one hosted Supabase Postgres project behind it, and row-level security as the actual access boundary rather than a layer of application checks over an open database. The schema is declared in TypeScript and the migrations are generated from it.
 
 The design principles that shape it are on the [architecture pages](./architecture/overview.md): one writer per value, append-only trails, versioned results, and no number on a screen that the database did not compute.
 
-## Licensing
+## Licensing {/* #licensing */}
 
 The **LabFlow application repository is private**. This **documentation repository is public**, so the docs can be indexed, read and corrected without exposing the application's source.
 
-## Supporting the project
+## Supporting the project {/* #supporting-the-project */}
 
 1. **Contribute financially** — [Support LabFlow](https://aoneahsan.com/payment?project-id=labflow&project-identifier=com.aoneahsan.labflow).
 2. **Send corrections.** If a page here describes something that does not match the product, that is a defect in the documentation and worth an email or an issue. Accuracy is the point of this site.
 
-## Citing LabFlow
+## Citing LabFlow {/* #citing-labflow */}
 
 ```text
 LabFlow team. LabFlow — Multi-tenant Laboratory Information Management System.
@@ -50,7 +50,7 @@ Documentation: https://labflow-docs.aoneahsan.com
 Application: https://labflow.aoneahsan.com
 ```
 
-## Acknowledgements
+## Acknowledgements {/* #acknowledgements */}
 
 - **React**, **TanStack** (Query, Router) and **React Aria Components** — the runtime, the routing and data layer, and the accessibility primitives.
 - **Supabase** and **PostgreSQL** — the database, and the row-level security that makes multi-tenancy provable rather than promised.

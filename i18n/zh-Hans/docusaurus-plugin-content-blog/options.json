@@ -1,0 +1,11 @@
+{
+  "title": {
+    "message": "LabFlow 博客：实验室系统与质控"
+  },
+  "description": {
+    "message": "LabFlow 团队关于临床实验室工作的长文：LIMS 是什么、传输检验结果时 HL7 v2 与 FHIR R4 的对比，以及用于质量控制的 Westgard 规则。"
+  },
+  "sidebar.title": {
+    "message": "近期文章"
+  }
+}

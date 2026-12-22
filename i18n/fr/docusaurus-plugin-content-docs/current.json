@@ -1,38 +1,29 @@
 {
   "version.label": {
-    "message": "Suivant",
-    "description": "The label for version current"
+    "message": "Suivante"
   },
   "sidebar.tutorialSidebar.category.Getting Started": {
-    "message": "Premiers pas",
-    "description": "The label for category 'Getting Started' in sidebar 'tutorialSidebar'"
+    "message": "Premiers pas"
   },
   "sidebar.tutorialSidebar.category.User Guide": {
-    "message": "Guide d’utilisation",
-    "description": "The label for category 'User Guide' in sidebar 'tutorialSidebar'"
+    "message": "Guide d’utilisation"
   },
   "sidebar.tutorialSidebar.category.Portals & Platform": {
-    "message": "Portails et plateforme",
-    "description": "The label for category 'Portals & Platform' in sidebar 'tutorialSidebar'"
+    "message": "Portails et plateforme"
   },
   "sidebar.tutorialSidebar.category.Moving to LabFlow": {
-    "message": "Passer à LabFlow",
-    "description": "The label for category 'Moving to LabFlow' in sidebar 'tutorialSidebar'"
+    "message": "Passer à LabFlow"
   },
   "sidebar.tutorialSidebar.category.White-label & licensing": {
-    "message": "Marque blanche et licences",
-    "description": "The label for category 'White-label & licensing' in sidebar 'tutorialSidebar'"
+    "message": "Marque blanche et licences"
   },
   "sidebar.tutorialSidebar.category.Developers": {
-    "message": "Développeurs",
-    "description": "The label for category 'Developers' in sidebar 'tutorialSidebar'"
+    "message": "Développeurs"
   },
   "sidebar.tutorialSidebar.category.Architecture": {
-    "message": "Architecture",
-    "description": "The label for category 'Architecture' in sidebar 'tutorialSidebar'"
+    "message": "Architecture"
   },
   "sidebar.tutorialSidebar.category.Hosting & Publishing": {
-    "message": "Hébergement et publication",
-    "description": "The label for category 'Hosting & Publishing' in sidebar 'tutorialSidebar'"
+    "message": "Hébergement et publication"
   }
 }

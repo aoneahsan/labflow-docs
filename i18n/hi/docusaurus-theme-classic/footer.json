@@ -1,0 +1,80 @@
+{
+  "link.title.Get LabFlow": {
+    "message": "LabFlow पाएँ"
+  },
+  "link.title.Documentation": {
+    "message": "दस्तावेज़"
+  },
+  "link.title.Project": {
+    "message": "प्रोजेक्ट"
+  },
+  "link.title.Contact": {
+    "message": "संपर्क"
+  },
+  "link.item.label.LabFlow web app": {
+    "message": "LabFlow वेब ऐप"
+  },
+  "link.item.label.Google Play": {
+    "message": "Google Play"
+  },
+  "link.item.label.All apps": {
+    "message": "सभी ऐप"
+  },
+  "link.item.label.Plans and prices": {
+    "message": "प्लान और कीमतें"
+  },
+  "link.item.label.Introduction": {
+    "message": "परिचय"
+  },
+  "link.item.label.Getting Started": {
+    "message": "शुरुआत"
+  },
+  "link.item.label.User Guide": {
+    "message": "उपयोगकर्ता गाइड"
+  },
+  "link.item.label.Architecture": {
+    "message": "ढाँचा"
+  },
+  "link.item.label.Status and limits": {
+    "message": "स्थिति और सीमाएँ"
+  },
+  "link.item.label.Documentation source": {
+    "message": "दस्तावेज़ों का सोर्स"
+  },
+  "link.item.label.Blog": {
+    "message": "ब्लॉग"
+  },
+  "link.item.label.RSS Feed": {
+    "message": "RSS फ़ीड"
+  },
+  "link.item.label.The LabFlow project page": {
+    "message": "LabFlow का प्रोजेक्ट पेज"
+  },
+  "link.item.label.About the developer": {
+    "message": "डेवलपर के बारे में"
+  },
+  "link.item.label.More from Zaions": {
+    "message": "Zaions के और उत्पाद"
+  },
+  "link.item.label.Sitemap": {
+    "message": "साइटमैप"
+  },
+  "link.item.label.Feed": {
+    "message": "फ़ीड"
+  },
+  "link.item.label.About LabFlow": {
+    "message": "LabFlow के बारे में"
+  },
+  "link.item.label.Email the LabFlow team": {
+    "message": "LabFlow टीम को ईमेल करें"
+  },
+  "link.item.label.Support the Project": {
+    "message": "प्रोजेक्ट को सहयोग दें"
+  },
+  "copyright": {
+    "message": "LabFlow — Zaions की टीम ने प्यार से बनाया · © 2026 LabFlow"
+  },
+  "logo.alt": {
+    "message": "LabFlow का लोगो"
+  }
+}

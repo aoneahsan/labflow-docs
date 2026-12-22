@@ -17,16 +17,16 @@ A cloud LIS for diagnostic laboratories, priced in tiers for the US and Canada a
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/creliohealth/). This page is about making the move.
 
-## Before you move
+## Before you move {/* #before-you-move */}
 
 - Choose CrelioHealth if you want assisted onboarding, an account manager and SMS or WhatsApp report dispatch from the system, and the tiered price fits your volume.
 - Choose LabFlow if you are a small or new laboratory that wants quality control and a patient portal on every plan, including the free one, with no onboarding fee and one price for the laboratory rather than a tier by user count.
 
 What you would give up, going by CrelioHealth's own pages:
 
-- Reports sent by SMS or WhatsApp from the system. An SMS link opens on the handset. Nothing is sent from the system.
+- Reports sent by SMS or WhatsApp from the system. In LabFlow: an SMS link opens on the handset. Nothing is sent from the system.
 
-## The move, step by step
+## The move, step by step {/* #the-move-step-by-step */}
 
 1. **Get your data out of CrelioHealth first.** Ask CrelioHealth how your data leaves it before you cancel anything; we have not checked that. Keep the copy: LabFlow reads none of it directly.
 2. **[Create an account](../getting-started/quick-start.md).** Sign-in is with Google, and there is no password to set.
@@ -37,13 +37,13 @@ What you would give up, going by CrelioHealth's own pages:
 7. **[Take orders](../user-guide/orders.md).** A system that sends HL7 v2 order messages can hand them over one at a time as files, each becoming a draft order, as [interoperability](../user-guide/interoperability.md) explains. There is no live feed.
 8. **[Enter](../user-guide/result-entry.md) and [release](../user-guide/result-review-and-release.md) a result** on a real sample before you switch the bench over, and run both systems side by side until you trust it.
 
-## Timing it around a yearly contract
+## Timing it around a yearly contract {/* #timing-it-around-a-yearly-contract */}
 
 CrelioHealth's tiers are quoted by the year, with monthly billing 15% dearer, and the US tiers above Smart add an onboarding fee. So the first date to find is your renewal. A laboratory that starts LabFlow on the [free plan](https://labflow.aoneahsan.com/pricing/) two or three months earlier can type in its catalogue and run a few real samples while the old subscription still covers the bench.
 
 The habit that will need replacing is dispatch. CrelioHealth's pages describe reports going out by SMS or WhatsApp. In LabFlow a released report waits in the [patient portal](../user-guide/patient-portal.md), so write down which patients have no email address today and decide what the front desk does for them. LabFlow does send [email notices](../user-guide/email-notifications.md), and they never contain the result.
 
-## CrelioHealth's prices
+## CrelioHealth's prices {/* #creliohealths-prices */}
 
 As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
@@ -62,7 +62,7 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | Lab Collector's Friend (specialty licence) | $100 a month | Onboarding $500; 1 user, additional users at $15/mo | <a href="https://creliohealth.com/lab-software/lis-pricing/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 
-## What each one says it does
+## What each one says it does {/* #what-each-one-says-it-does */}
 
 "Not stated on the pages we checked" is not a no. Ask CrelioHealth. LabFlow's column lists only what has shipped.
 
@@ -90,6 +90,6 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | Open source | Not stated on the pages we checked | No |
 
 
-## What LabFlow does not have
+## What LabFlow does not have {/* #what-labflow-does-not-have */}
 
 LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. [Status and limits](../roadmap.md) has the full list.

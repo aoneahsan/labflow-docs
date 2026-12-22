@@ -19,17 +19,17 @@ image: /img/labflow-social-card.png
 
 The address carries the **accession**, not an internal id. That is deliberate: an accession is not a name and not a date of birth, and it is the one identifier a person holding a tube can actually type.
 
-## One order, more than one tube
+## One order, more than one tube {/* #one-order-more-than-one-tube */}
 
 Tubes drawn for one order are **separate specimens with separate accessions, separate custody and separate outcomes.** One can be rejected while the other is worked. Collapsing them into one record is what makes a laboratory system unable to express half of a real day.
 
-## The custody trail
+## The custody trail {/* #the-custody-trail */}
 
 Every hand a specimen passes through is a row: who, when, where, and what condition it was in. That record is what an investigation reads six months later when a result is questioned, and it is why **a rejected specimen carries a reason rather than only a status**.
 
 The trail is **append-only**. Nothing in it is edited, and nothing is removed.
 
-### Seven event kinds
+### Seven event kinds {/* #seven-event-kinds */}
 
 | Kind | Moves the status? |
 |---|---|
@@ -43,7 +43,7 @@ The trail is **append-only**. Nothing in it is edited, and nothing is removed.
 
 An excursion recorded late is recorded, **not overwritten**. LabFlow records that an excursion happened and who or what reported it; it does not read your refrigerator.
 
-### Six statuses
+### Six statuses {/* #six-statuses */}
 
 `expected` · `collected` · `received` · `stored` · `rejected` · `discarded`
 
@@ -53,7 +53,7 @@ An excursion recorded late is recorded, **not overwritten**. LabFlow records tha
 **A specimen's status is a cache of the last custody row, and no role holds permission to write it directly.** It is recomputed from the whole trail whenever an event is appended. That is what makes the status and the trail unable to disagree — including for a refused specimen, which cannot be quietly un-rejected by scanning it onto a bench.
 :::
 
-## Collection runs
+## Collection runs {/* #collection-runs */}
 
 **`/samples/collections`** — *the circuits that bring specimens in*. A run is `scheduled`, `running` or `complete`; each stop is `pending`, `en route` or `done`.
 

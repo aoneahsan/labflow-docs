@@ -1,0 +1,117 @@
+{
+  "title": "Guides pour le personnel, les patients et les cliniciens",
+  "description": "La documentation de LabFlow : créer un laboratoire, recevoir les prélèvements, saisir et diffuser les résultats, suivre le contrôle qualité, utiliser les portails.",
+  "heading": "Documentation de LabFlow",
+  "definition": "LabFlow est un logiciel de laboratoire qui suit le prélèvement d’un patient de la demande au résultat diffusé, avec une seconde personne qui valide chaque résultat en chemin.",
+  "quickStart": "Démarrage rapide",
+  "openGuide": "Ouvrir le guide d’utilisation",
+  "openApp": "Ouvrir LabFlow",
+  "alsoOn": "Aussi sur",
+  "allApps": "Toutes les applications",
+  "what": {
+    "heading": "Ce qu’est LabFlow",
+    "paragraphs": [
+      "<home>LabFlow</home> est le système dans lequel un laboratoire d’analyses travaille toute la journée. L’accueil enregistre le patient et la demande. La paillasse reçoit le tube, lui donne un numéro et saisit le résultat. Une seconde personne le relit et le diffuse, puis le patient et le médecin qui a demandé l’analyse le lisent chacun dans son portail.",
+      "Deux points sont plus stricts que ce dont vous avez peut-être l’habitude. Un résultat ne peut pas sortir tant que la série de contrôle dont il dépend est en échec, et un résultat diffusé n’est jamais modifié : une rectification devient une nouvelle version, et l’ancienne reste lisible. Les deux règles sont imposées dans la base de données, tout comme la séparation entre les dossiers d’un laboratoire et ceux d’un autre. La page <tenancy>Laboratoires et sécurité par ligne</tenancy> montre comment.",
+      "Ces pages décrivent ce qui fonctionne aujourd’hui, écran par écran. Ce qui manque à LabFlow tient sur une page, <status>état et limites</status>, à lire avant de vous engager : pas de connexion directe aux automates, pas d’importation en masse et pas d’installation sur votre propre serveur. Les prix sont sur la <pricing>page des formules</pricing>, et l’<android>application Android</android> peut être <apps>téléchargée ici</apps>."
+    ]
+  },
+  "start": {
+    "heading": "Commencez ici",
+    "lead": "Ces cinq étapes mènent un patient inventé de la demande au résultat diffusé, avant qu’un vrai tube n’entre en jeu.",
+    "steps": {
+      "quick-start": {
+        "label": "Créer votre compte",
+        "text": "Connectez-vous avec l’adresse Google sous laquelle votre laboratoire vous connaîtra. Il n’y a pas de mot de passe à choisir."
+      },
+      "create-or-join-a-laboratory": {
+        "label": "Configurer le laboratoire",
+        "text": "Cinq étapes courtes : vos coordonnées, le laboratoire, ses secteurs, vos collègues, puis une relecture avant tout enregistrement."
+      },
+      "test-catalogue": {
+        "label": "Saisir les analyses que vous réalisez",
+        "text": "Elles se saisissent à la main, car il n’y a pas d’importation en masse. Commencez par quelques analyses fréquentes, chacune avec son unité, sa méthode et son tube."
+      },
+      "orders": {
+        "label": "Demander une analyse pour un patient inventé",
+        "text": "Prélevez ensuite le tube et recevez-le, pour voir la chaîne de traçabilité se remplir."
+      },
+      "result-review-and-release": {
+        "label": "Saisir un résultat et le faire diffuser par quelqu’un d’autre",
+        "text": "La personne qui a saisi un résultat ne peut pas le diffuser : il vous faudra donc un second compte."
+      }
+    }
+  },
+  "guides": {
+    "heading": "Guides les plus lus",
+    "items": {
+      "specimens": {
+        "label": "Prélèvements et chaîne de traçabilité",
+        "text": "toutes les mains par lesquelles passe un tube, et ce que signifie en rejeter un"
+      },
+      "accessioning": {
+        "label": "Enregistrement",
+        "text": "la réception des tubes et l’origine du numéro de prélèvement"
+      },
+      "result-entry": {
+        "label": "Saisir les résultats à la paillasse",
+        "text": "y compris ce qui se passe quand la connexion tombe"
+      },
+      "quality-control": {
+        "label": "Contrôle qualité",
+        "text": "cartes de contrôle, règles de Westgard et résultats retenus"
+      },
+      "panels-and-reference-ranges": {
+        "label": "Bilans et intervalles de référence",
+        "text": "choisir le bon intervalle selon l’âge, le sexe et la méthode"
+      },
+      "users-and-access": {
+        "label": "Utilisateurs et accès",
+        "text": "les rôles, qui peut diffuser pour quel secteur, et le retrait d’une personne"
+      },
+      "patient-portal": {
+        "label": "Le portail patient",
+        "text": "ce que voit un patient, et comment il partage un seul compte rendu"
+      },
+      "clinician-portal": {
+        "label": "Le portail clinicien",
+        "text": "passer une demande et accuser réception d’un résultat critique"
+      },
+      "home-collection": {
+        "label": "Visites à domicile",
+        "text": "la réservation, les tournées et un prélèvement noté sans réseau"
+      },
+      "interoperability": {
+        "label": "Fichiers HL7 et FHIR",
+        "text": "ce qui peut être enregistré ou lu sous forme de fichier, puisqu’il n’y a pas de flux direct"
+      }
+    },
+    "more": "Vous venez d’un autre système ? <compare>Les guides de changement</compare> couvrent 22 produits. Pour lire LabFlow depuis un script ou un assistant, voyez <developers>le guide des développeurs</developers>. Des lectures plus longues sur le laboratoire se trouvent dans <blog>le blog</blog>."
+  },
+  "questions": {
+    "heading": "Les premières questions",
+    "items": [
+      {
+        "question": "Combien coûte LabFlow ?",
+        "answer": "Une formule gratuite couvre un laboratoire, jusqu’à dix personnes et 2 000 analyses par mois. La formule Laboratoire unique coûte 9,99 $ par mois ou 99,90 $ par an, et la formule Multisite 29,99 $ par mois ou 299,90 $ par an pour toute l’organisation."
+      },
+      {
+        "question": "LabFlow peut-il se connecter à nos automates ?",
+        "answer": "Non. Il n’y a de connexion directe à aucun automate, système hospitalier ou dossier médical. Votre personnel saisit les résultats. Un compte rendu diffusé peut être enregistré en fichier HL7 v2 ou FHIR, et une demande HL7 peut être lue depuis un fichier."
+      },
+      {
+        "question": "Pouvons-nous reprendre nos anciens patients et résultats ?",
+        "answer": "Pas en masse. Un laboratoire repart de zéro pour son catalogue et ses patients, et garde l’ancien système consultable pour les résultats passés."
+      },
+      {
+        "question": "Qui peut diffuser un résultat ?",
+        "answer": "Une personne dont le rôle le permet, pour un secteur qui lui a été confié, et jamais celle qui l’a saisi. Si une série de contrôle de cette analyse a échoué, le résultat attend que l’échec soit traité."
+      },
+      {
+        "question": "Est-ce que cela fonctionne sur un téléphone ?",
+        "answer": "Oui. La même application fonctionne dans le navigateur d’un téléphone et en application Android sur Google Play. Il n’y a pas d’application pour iPhone."
+      }
+    ]
+  },
+  "updated": "Dernière mise à jour le <date>{date}</date> par <team>l’équipe LabFlow</team>."
+}

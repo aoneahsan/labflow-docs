@@ -19,7 +19,7 @@ Read this first: LabFlow has no bulk import, of patients, results or anything el
 
 To weigh the products against each other rather than move between them, use the [comparison pages on the LabFlow site](https://labflow.aoneahsan.com/compare/).
 
-## Coming from laboratory software
+## Coming from laboratory software {/* #coming-from-laboratory-software */}
 
 - [CrelioHealth](./creliohealth.md): A cloud LIS for diagnostic laboratories, priced in tiers for the US and Canada and separately for India, with onboarding charged on the assisted tiers.
 - [LigoLab](./ligolab.md): An LIS and revenue-cycle platform sold in four tiers to pathology, molecular and reference laboratories, with no price on the page.
@@ -34,7 +34,7 @@ To weigh the products against each other rather than move between them, use the 
 - [Labsoftware.pk](./labsoftware-pk.md): A cloud laboratory management system from Lahore with published rupee prices, report dispatch by SMS, email and WhatsApp, and a patient online report page opened by patient ID.
 - [Nexus Pro LIMS](./nexus-pro.md): A LIMS from BITLOGIX for diagnostic laboratories, priced in rupees: Nexus Pro Cloud has a free plan and a monthly plan, and the on-premise edition is quoted, with mobile apps for patients, clinicians and riders.
 
-## Coming from a patient records app
+## Coming from a patient records app {/* #coming-from-a-patient-records-app */}
 
 - [MyChart](./mychart.md): Epic's patient app: a person sees results, visits and bills from organisations that run Epic, and can view, download or send a copy of their record.
 - [CommonHealth](./commonhealth.md): A public-service app from The Commons Project that collects a person's health data from several providers, stores it only on the device and shares it with the services the person trusts.

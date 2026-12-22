@@ -16,13 +16,13 @@ image: /img/labflow-social-card.png
 
 LabFlow sends nothing on your behalf. The link is the only thing the page makes.
 
-## Your link
+## Your link {/* #your-link */}
 
 The link has the form `/register?ref=CODE`. It counts only for a **new** account, attached when that account is created and never more than an hour after. An account that already existed cannot be referred.
 
 A referral is **confirmed when the account is created**: sign-in is through Google, so the address is already verified. A referral later found to be from a removed or abusive account is marked **void**; it stays counted rather than disappearing, and a correction row removes what it added.
 
-## What a confirmed referral adds
+## What a confirmed referral adds {/* #what-a-confirmed-referral-adds */}
 
 The page states the current rule in one sentence, built from the administrator's numbers. The pieces are:
 
@@ -34,11 +34,11 @@ The page states the current rule in one sentence, built from the administrator's
 
 Everything earned is listed in an **append-only** table. Nothing is edited after it is written; a correction is its own row.
 
-## When the programme is paused
+## When the programme is paused {/* #when-the-programme-is-paused */}
 
 Your link still works and a new account is still attached to it, but **nothing is awarded**. The page says so in one sentence.
 
-## What an administrator controls
+## What an administrator controls {/* #what-an-administrator-controls */}
 
 Under **Referral programme** in the platform settings (see [Platform administration](./platform-administration.md#platform-settings-and-maintenance)), every number is an administrator field, read by the server when a referral is confirmed:
 

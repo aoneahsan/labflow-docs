@@ -17,12 +17,12 @@ The NHS's own app in England: test results, GP letters and family or carer acces
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/nhs-app/). This page is about making the move.
 
-## Before you move
+## Before you move {/* #before-you-move */}
 
 - Choose the NHS App if you are registered with a GP in England, because your results and letters are already there and nothing has to be set up.
 - Choose LabFlow if your laboratory is a private or independent one that does not report into the NHS, and you want its results in an account you control.
 
-## The move, step by step
+## The move, step by step {/* #the-move-step-by-step */}
 
 There is no way to bring a record across. LabFlow imports nothing from NHS App or from any other system.
 
@@ -31,13 +31,13 @@ There is no way to bring a record across. LabFlow imports nothing from NHS App o
 3. **[Open the patient portal](../user-guide/patient-portal.md)** once a laboratory has linked your account to your record and released something.
 4. **[Share a report, and stop sharing it](../user-guide/patient-portal.md#sharing-and-stopping-it)** when you choose. A share opens one whole report. There is no LabFlow ID to give a laboratory, no access request to accept and no sharing section by section.
 
-## Nothing to move for NHS care
+## Nothing to move for NHS care {/* #nothing-to-move-for-nhs-care */}
 
 Results your GP surgery holds are in the NHS App already, and they stay there. LabFlow cannot receive them, and no setting on either side changes that. If every test you have is ordered by the NHS, you can close this page.
 
 It is worth reading on if you had a private test. The laboratory may offer you a LabFlow account, and the result will sit there and nowhere else. Two habits make that work. Tell your surgery about any result it ought to know, because it will not find out by itself, and [make a link to the report](../user-guide/patient-portal.md#sharing-and-stopping-it) if the doctor wants to read it. That link stops after seven days, so send it close to the appointment, and download the report if you want a copy that lasts.
 
-## NHS App's prices
+## NHS App's prices {/* #nhs-apps-prices */}
 
 As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
@@ -46,7 +46,7 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | NHS App | No price stated | No price stated on the page | <a href="https://www.nhs.uk/nhs-app/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 
-## What each one says it does
+## What each one says it does {/* #what-each-one-says-it-does */}
 
 "Not stated on the pages we checked" is not a no. Ask NHS App. LabFlow's column lists only what has shipped.
 
@@ -64,6 +64,6 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | Works in a browser | Yes (<a href="https://www.nhs.uk/nhs-app/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
 
 
-## What LabFlow does not have
+## What LabFlow does not have {/* #what-labflow-does-not-have */}
 
 LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. [Status and limits](../roadmap.md) has the full list.

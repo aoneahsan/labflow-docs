@@ -16,7 +16,7 @@ image: /img/labflow-social-card.png
 
 **Every product area planned for LabFlow is built, and the web application is live at [labflow.aoneahsan.com](https://labflow.aoneahsan.com).** The [user guide](./user-guide/overview.md) documents each one. This page lists what is still being finished, what is not built, and the claims LabFlow does not make.
 
-## Built, not yet finished
+## Newest parts, and where each one stands {/* #built-not-yet-finished */}
 
 | Area | Where it stands |
 |---|---|
@@ -24,7 +24,7 @@ image: /img/labflow-social-card.png
 | **Card payments** | On. A laboratory's owner pays for Single laboratory or Multi-site by card on the website, under Settings → Plan & billing; see [settings](./user-guide/settings.md) |
 | **API, MCP and webhooks** | Shipped with access keys, an OpenAPI document and scoped reads. See the [developer guide](./developers/index.md) for what each connection can reach |
 
-## Things frequently assumed to exist
+## Things frequently assumed to exist {/* #things-frequently-assumed-to-exist */}
 
 Some of these are named because an earlier version of this site claimed them. None is true today.
 
@@ -45,7 +45,7 @@ Some of these are named because an earlier version of this site claimed them. No
 | HIPAA compliance, FDA clearance, CAP or CLIA accreditation, SOC 2 | **Not claimed.** LabFlow is HIPAA-conscious — see [On compliance](./intro.md#on-compliance-said-honestly) |
 | On-premise deployment, a dedicated VPC, a BAA, 24/7 phone support | **Not offered** |
 
-## Two result statuses that exist but are never written
+## Two result statuses that exist but are never written {/* #two-result-statuses-that-exist-but-are-never-written */}
 
 The `result_status` vocabulary carries eight values. Six are reachable from the application. **`preliminary` and `validated` are present and not written by any screen** — they are in the vocabulary and in the filter because the workflow they belong to is real. A status no screen can produce is documented here rather than quietly removed.
 

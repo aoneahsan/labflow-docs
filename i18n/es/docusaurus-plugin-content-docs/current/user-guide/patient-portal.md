@@ -1,0 +1,70 @@
+---
+slug: /user-guide/patient-portal
+title: El portal del paciente
+description: "Qué ve un paciente en LabFlow: resultados con palabras sencillas, su historial, informes y versiones, facturas, compartir y detener el acceso, y enlaces a un informe."
+keywords:
+  - portal del paciente
+  - portal de resultados de laboratorio
+  - compartir resultados de laboratorio
+  - factura del paciente
+  - descarga HL7 v2
+  - descarga FHIR R4
+image: /img/labflow-social-card.png
+---
+
+# El portal del paciente
+
+El portal es un espacio aparte para los pacientes, en **`/portal`**. Muestra los resultados que un laboratorio le ha emitido, de todos los laboratorios que ha usado, y nada que un laboratorio no haya emitido. No es una membresía de laboratorio: una cuenta de paciente no puede ver una lista de trabajo, una muestra ni la ficha de nadie más.
+
+El laboratorio conecta su cuenta con su ficha de paciente. Hasta que un laboratorio emite algo, el portal lo dice claramente: *“Ningún laboratorio ha compartido un resultado con usted.”*
+
+## Las páginas {/* #the-pages */}
+
+| Dirección | Qué muestra |
+|---|---|
+| `/portal` | Los resultados que llegaron hace poco, cada uno con una lectura de una línea y lo que sucede después |
+| `/portal/history` | *“Todo, con lo más antiguo al final.”* Cada resultado y cada mensaje, de todos los laboratorios, en una lista de la que no se quita nada. Filtros: Todo, Resultados, Mensajes |
+| `/portal/notifications` | Mensajes sobre sus resultados y visitas |
+| `/portal/reports/:reportId` | Un informe, con sus versiones y sus notas |
+| `/portal/invoices/:invoiceId` | Una factura y cómo se salda |
+| `/portal/orders/:orderId` · `/portal/home-collections/:collectionId` | Una solicitud, o una visita a domicilio reservada |
+| `/portal/shares` | Quién puede leer sus resultados, y el enlace a un solo informe |
+| `/portal/profile` | *“Qué tenemos sobre usted y quién lo puso ahí.”* |
+
+## Resultados con palabras sencillas {/* #results-in-plain-words */}
+
+La tarjeta de un resultado dice si cada número está dentro o fuera del intervalo habitual, y nada más. **No es un diagnóstico.** El portal dice que *“un resultado fuera del intervalo habitual no es automáticamente un problema”*, y a propósito no le dice qué significa un número para usted: el médico que pidió la prueba conoce su historia y puede hacerlo.
+
+“Qué sucede después” se construye con lo que el registro contiene de verdad. Cuando la solicitud nombra a un profesional clínico con una relación aceptada con el laboratorio, la página dice que su médico tiene el resultado. Cuando no, dice quién solicitó la prueba y que *“el laboratorio no envía resultados a nadie más en su nombre.”*
+
+## Los informes y sus versiones {/* #reports-and-their-versions */}
+
+Un informe es una copia fija de resultados emitidos que reúne el laboratorio. Nunca se edita:
+
+- Un informe corregido es una **versión nueva**. La anterior se conserva exactamente como estaba, y la página le dice qué versión está leyendo y si hay una más reciente.
+- A las **preguntas y notas** que hay bajo un informe solo se agrega. Nada de lo que se escribe ahí se edita ni se elimina.
+- **Descargar** entrega el informe como **mensaje HL7 v2** o como **paquete FHIR R4**: *“archivos para que los lea otro sistema. No hay conexión en tiempo real, así que no se envía nada a ningún lugar a menos que usted mismo envíe el archivo.”* Vea [HL7 v2 y FHIR como archivos](./interoperability.md#hl7-v2-and-fhir-r4-as-files).
+
+## Facturas, sin proceso de pago {/* #invoices-without-a-checkout */}
+
+La página de una factura muestra qué incluye y de quién es. **En el portal no se puede comprar nada.** La página de pago (`/portal/invoices/:invoiceId/pay`) le permite decirle al laboratorio que tiene la intención de pagar; en palabras del propio producto, *“no acepta tarjetas, no es un proceso de pago, y pulsar el botón no mueve dinero.”* La factura sigue sin pagar hasta que el laboratorio registra el pago.
+
+## Compartir, y dejar de hacerlo {/* #sharing-and-stopping-it */}
+
+**`/portal/shares`** enumera a todos los que pueden leer sus resultados. Detener el acceso de alguien es inmediato, no exige un motivo y no se le avisa. La página es franca sobre el límite: detener el acceso *“no puede hacer que olvide lo que ya leyó.”*
+
+**Un laboratorio nunca puede ver esta lista**, así que no puede saber que usted también usa otro.
+
+**Devolver el acceso.** Un profesional clínico al que detuvo sigue en la página, marcado con el día en que lo hizo y con **Devolver el acceso**. Vale de inmediato, y la confirmación ofrece **Deshacer**. Si ya no trabaja con el laboratorio que hizo sus pruebas, la página lo dice en lugar de ofrecer el botón. Un enlace a un informe no se puede devolver; cree uno nuevo.
+
+**Enlace a un solo informe.** Para mostrarle un informe a alguien que no está en la lista, cree un enlace para ese informe. Se abre en `/portal/shared/:token`, no pide iniciar sesión, muestra ese informe con todas sus pruebas y nada más, y **deja de funcionar solo a los siete días**. Puede detenerlo antes. Un enlace no es un inicio de sesión: cualquiera que lo tenga puede abrir ese único informe, así que envíelo como enviaría algo privado.
+
+## Sus datos {/* #your-details */}
+
+`/portal/profile` separa lo que usted mismo puede cambiar (el nombre con el que se le contacta, un teléfono, el idioma de los mensajes, si se le avisa cuando un resultado está listo) de lo que solo un laboratorio puede corregir, porque forma parte de una historia clínica. Las ofertas de laboratorios cercanos están **apagadas, a menos que usted las active**.
+
+## Su opinión después de una visita {/* #feedback-after-a-visit */}
+
+Un laboratorio puede pedirle su opinión con un enlace a `/feedback/:token`. Esa página no inicia la sesión de nadie ni muestra ningún resultado. Los comentarios los lee el equipo de calidad del laboratorio y ningún programa los puntúa. *“Nadie responde a este cuadro, y nada de aquí llega a un profesional clínico.”*
+
+**Relacionado:** [Avisos por correo](./email-notifications.md) · [Portal clínico](./clinician-portal.md)

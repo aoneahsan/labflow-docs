@@ -2,7 +2,10 @@ import {useRef, type ReactNode} from 'react';
 import Link from '@docusaurus/Link';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import Heading from '@theme/Heading';
-import {lineFor, MAIN_PRODUCTS, markOf, pathOf, visitNameOf, type EcosystemProduct} from '@site/src/data/products';
+import {fill} from '@site/src/components/Rich';
+import {lineFor} from '@site/src/data/product-words';
+import {MAIN_PRODUCTS, markOf, pathOf, visitNameOf, type EcosystemProduct} from '@site/src/data/products';
+import words from '@words/ecosystem.json';
 import {useCarousel} from './useCarousel';
 import styles from './styles.module.css';
 
@@ -21,8 +24,8 @@ export function ProductCard({product}: {readonly product: EcosystemProduct}): Re
       </div>
       <p className={styles.line}>{lineFor(product)}</p>
       <p className={styles.links}>
-        <Link href={product.liveUrl}>Visit {visitNameOf(product)}</Link>
-        <Link to={pathOf(product)} aria-label={`First steps with ${product.name}`}>First steps</Link>
+        <Link href={product.liveUrl}>{fill(words.card.visit, {product: visitNameOf(product)})}</Link>
+        <Link to={pathOf(product)} aria-label={fill(words.card.firstWith, {product: product.name})}>{words.card.first}</Link>
       </p>
     </>
   );
@@ -45,27 +48,25 @@ function Control({icon, label, onPress}: {readonly icon: keyof typeof ICONS; rea
   );
 }
 
-/** "More from Zaions", above the footer on every page. Its words are English in every locale, and marked so. */
+/** "More from Zaions", above the footer on every page. */
 export default function EcosystemBand(): ReactNode {
   const band = useRef<HTMLElement>(null);
   const track = useRef<HTMLUListElement>(null);
   const {at, isStopped, isMoving, go, toggle} = useCarousel(band, track);
   return (
-    <aside className={`ecosystem-band ${styles.band}`} aria-labelledby="more-from-zaions" lang="en" dir="ltr" ref={band}>
+    <aside className={`ecosystem-band ${styles.band}`} aria-labelledby="more-from-zaions" ref={band}>
       <div className="container">
-        <Heading as="h2" id="more-from-zaions" className={styles.heading}>More from Zaions</Heading>
-        <p className={styles.lead}>
-          LabFlow's makers have other products. Each is separate from LabFlow. This is the first thing you would do in each one.
-        </p>
+        <Heading as="h2" id="more-from-zaions" className={styles.heading}>{words.name}</Heading>
+        <p className={styles.lead}>{words.band.lead}</p>
         <ul className={styles.track} ref={track}>
           {MAIN_PRODUCTS.map((product) => <li key={product.id} className={styles.slide}><ProductCard product={product} /></li>)}
         </ul>
         <div className={styles.foot}>
-          <Control icon="back" label="Previous product" onPress={() => go(-1)} />
-          <Control icon="next" label="Next product" onPress={() => go(1)} />
-          <Control icon={isStopped ? 'play' : 'pause'} label={isStopped ? 'Play' : 'Pause'} onPress={toggle} />
-          <span className={styles.count} aria-live={isMoving ? 'off' : 'polite'}>{at + 1} of {MAIN_PRODUCTS.length}</span>
-          <Link className={styles.all} to="/ecosystem">See all products from Zaions</Link>
+          <Control icon="back" label={words.band.previous} onPress={() => go(-1)} />
+          <Control icon="next" label={words.band.next} onPress={() => go(1)} />
+          <Control icon={isStopped ? 'play' : 'pause'} label={isStopped ? words.band.play : words.band.pause} onPress={toggle} />
+          <span className={styles.count} aria-live={isMoving ? 'off' : 'polite'}>{fill(words.band.count, {at: at + 1, total: MAIN_PRODUCTS.length})}</span>
+          <Link className={styles.all} to="/ecosystem">{words.band.all}</Link>
         </div>
       </div>
     </aside>

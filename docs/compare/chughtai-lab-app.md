@@ -17,12 +17,12 @@ The patient app of a large Pakistani pathology chain: a profile with the complet
 
 The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site](https://labflow.aoneahsan.com/compare/chughtai-lab-app/). This page is about making the move.
 
-## Before you move
+## Before you move {/* #before-you-move */}
 
 - Choose the Chughtai Lab App if your tests are done at Chughtai Lab, because its reports, home sampling and centre finder are all in that one app and the central laboratory is CAP accredited.
 - Choose LabFlow if you use more than one laboratory, because the record belongs to you rather than to the chain, and a result from any LabFlow laboratory lands in the same account.
 
-## The move, step by step
+## The move, step by step {/* #the-move-step-by-step */}
 
 There is no way to bring a record across. LabFlow imports nothing from Chughtai Lab App or from any other system.
 
@@ -31,13 +31,13 @@ There is no way to bring a record across. LabFlow imports nothing from Chughtai 
 3. **[Open the patient portal](../user-guide/patient-portal.md)** once a laboratory has linked your account to your record and released something.
 4. **[Share a report, and stop sharing it](../user-guide/patient-portal.md#sharing-and-stopping-it)** when you choose. A share opens one whole report. There is no LabFlow ID to give a laboratory, no access request to accept and no sharing section by section.
 
-## Your old reports stay with Chughtai
+## Your old reports stay with Chughtai {/* #your-old-reports-stay-with-chughtai */}
 
 The app's history belongs to Chughtai Lab, and another laboratory cannot pull it. Open the reports you care about, save them as files and name them by date, for instance an HbA1c from each year. A new laboratory's doctor will ask for exactly those, and LabFlow has no screen where you could load them yourself.
 
 Booking changes as well. The Chughtai app arranges sampling with its own centres. In LabFlow a [home visit](../user-guide/home-collection.md) is booked by the laboratory you have chosen, and the [directory](https://labflow.aoneahsan.com/laboratories/) shows which ones offer it. It listed none on 20 December 2026, so ask your laboratory directly whether it uses LabFlow before you plan around it.
 
-## Chughtai Lab App's prices
+## Chughtai Lab App's prices {/* #chughtai-lab-apps-prices */}
 
 As its own pages stated them on 20 December 2026, not converted between currencies. LabFlow's are on the [pricing page](https://labflow.aoneahsan.com/pricing/).
 
@@ -46,7 +46,7 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | Chughtai Lab App | No price stated | No price stated for the app on the page | <a href="https://chughtailab.com/" target="_blank" rel="noopener noreferrer nofollow">Source</a> |
 
 
-## What each one says it does
+## What each one says it does {/* #what-each-one-says-it-does */}
 
 "Not stated on the pages we checked" is not a no. Ask Chughtai Lab App. LabFlow's column lists only what has shipped.
 
@@ -64,6 +64,6 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 | Works in a browser | In part (<a href="https://chughtailab.com/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
 
 
-## What LabFlow does not have
+## What LabFlow does not have {/* #what-labflow-does-not-have */}
 
 LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. [Status and limits](../roadmap.md) has the full list.

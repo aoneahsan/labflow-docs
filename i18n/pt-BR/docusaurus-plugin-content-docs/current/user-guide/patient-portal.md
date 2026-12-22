@@ -1,0 +1,70 @@
+---
+slug: /user-guide/patient-portal
+title: O portal do paciente
+description: "O que um paciente vê no LabFlow: resultados em palavras simples, histórico, laudos e versões, faturas, dar e retirar acesso, e links de um só laudo."
+keywords:
+  - portal do paciente
+  - portal de resultados de exames
+  - compartilhar resultados de exames
+  - fatura do paciente
+  - baixar HL7 v2
+  - baixar FHIR R4
+image: /img/labflow-social-card.png
+---
+
+# O portal do paciente
+
+O portal é uma área separada para pacientes, em **`/portal`**. Ele mostra os resultados que um laboratório liberou para você, de todos os laboratórios que você já usou, e nada que um laboratório não tenha liberado. Não é um vínculo com um laboratório: uma conta de paciente não vê uma lista de trabalho, uma amostra nem o registro de outra pessoa.
+
+Quem liga a sua conta ao seu registro de paciente é o laboratório. Até que um laboratório libere alguma coisa, o portal diz isso com clareza: *"Nenhum laboratório compartilhou um resultado com você."*
+
+## As páginas {/* #the-pages */}
+
+| Endereço | O que mostra |
+|---|---|
+| `/portal` | Os resultados que chegaram há pouco, cada um com uma leitura de uma linha e o que acontece a seguir |
+| `/portal/history` | *"Tudo, com o mais antigo no fim."* Todos os resultados e todas as mensagens, de todos os laboratórios, em uma lista de que nada é removido. Filtros: Tudo, Resultados, Mensagens |
+| `/portal/notifications` | Mensagens sobre os seus resultados e as suas visitas |
+| `/portal/reports/:reportId` | Um laudo, com as versões e as observações |
+| `/portal/invoices/:invoiceId` | Uma fatura e como ela é quitada |
+| `/portal/orders/:orderId` · `/portal/home-collections/:collectionId` | Um pedido, ou uma visita domiciliar agendada |
+| `/portal/shares` | Quem pode ler os seus resultados, e o link de um só laudo |
+| `/portal/profile` | *"O que guardamos sobre você, e quem colocou ali."* |
+
+## Resultados em palavras simples {/* #results-in-plain-words */}
+
+O cartão de um resultado diz se cada número está dentro ou fora do intervalo habitual, e nada mais. **Não é um diagnóstico.** O portal informa que *um resultado fora do intervalo habitual não é automaticamente um problema* e, de propósito, não diz o que um número significa para você: o médico que pediu o exame tem o seu histórico e pode dizer.
+
+O que acontece a seguir é montado com o que o registro de fato contém. Quando o pedido cita um profissional com vínculo aceito pelo laboratório, a página diz que o seu médico tem o resultado. Quando não cita, ela diz quem pediu o exame e que *o laboratório não envia resultados a mais ninguém em seu nome*.
+
+## Laudos e as suas versões {/* #reports-and-their-versions */}
+
+Um laudo é um retrato fixo de resultados liberados, montado pelo laboratório. Ele nunca é editado:
+
+- Um laudo corrigido é uma **nova versão**. A anterior é mantida exatamente como era, e a página diz qual versão você está lendo e se existe uma mais nova.
+- **Perguntas e observações** abaixo de um laudo só recebem acréscimos. Nada escrito ali é editado ou excluído.
+- **Baixar** entrega o laudo como uma **mensagem HL7 v2** ou um **pacote FHIR R4**: *"Arquivos para outro sistema ler. Não há fluxo em tempo real, então nada é enviado a lugar nenhum, a menos que você mesmo envie o arquivo."* Veja [HL7 v2 e FHIR em arquivos](./interoperability.md#hl7-v2-and-fhir-r4-as-files).
+
+## Faturas, sem tela de pagamento {/* #invoices-without-a-checkout */}
+
+A página de uma fatura mostra o que ela cobre e de quem é. **Nada pode ser comprado no portal.** A página de pagamento (`/portal/invoices/:invoiceId/pay`) permite avisar o laboratório de que você pretende pagar; ela mesma diz que não aceita cartão, que não é uma tela de pagamento e que apertar o botão não movimenta dinheiro. A fatura continua em aberto até o laboratório registrar o pagamento.
+
+## Compartilhar, e parar de compartilhar {/* #sharing-and-stopping-it */}
+
+**`/portal/shares`** lista todos os que podem ler os seus resultados. Retirar o acesso de alguém vale na hora, não exige motivo, e a pessoa não é avisada. A página é honesta sobre o limite: retirar o acesso não desfaz o que a pessoa já leu.
+
+**Um laboratório nunca vê essa lista**, então um laboratório não tem como saber que você também usa outro.
+
+**Devolver o acesso.** Um profissional cujo acesso você retirou continua na página, com o dia em que você o retirou e o botão **Devolver o acesso**. Isso vale na hora, e a confirmação oferece **Desfazer**. Se o profissional não trabalha mais com o laboratório que fez os seus exames, a página diz isso em vez de oferecer o botão. Um link de um só laudo não pode ser devolvido; crie um novo.
+
+**Link de um só laudo.** Para mostrar um laudo a alguém que não está na lista, crie um link para ele. Ele abre em `/portal/shared/:token`, não pede login, mostra aquele laudo com todos os seus exames e mais nada, e **deixa de funcionar sozinho depois de sete dias**. Você pode encerrá-lo antes. Um link não é um login: qualquer pessoa que o tenha pode abrir aquele laudo, então envie-o como enviaria qualquer coisa particular.
+
+## Os seus dados {/* #your-details */}
+
+`/portal/profile` separa o que você mesmo pode mudar (o nome usado no contato, um telefone, o idioma das mensagens, se quer ser avisado quando um resultado está pronto) do que só um laboratório pode corrigir, porque faz parte de um registro clínico. As ofertas de laboratórios perto de você ficam **desligadas, a menos que você as ligue**.
+
+## Opinião depois de uma visita {/* #feedback-after-a-visit */}
+
+Um laboratório pode pedir a sua opinião por um link para `/feedback/:token`. Essa página não faz login de ninguém e não mostra nenhum resultado. Os comentários são lidos pela equipe de qualidade do laboratório e não são pontuados por software. *"Ninguém responde a esta caixa, e nada daqui chega a um profissional de saúde."*
+
+**Relacionado:** [Avisos por e-mail](./email-notifications.md) · [Portal do profissional de saúde](./clinician-portal.md)

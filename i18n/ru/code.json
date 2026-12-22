@@ -1,25 +1,155 @@
 {
-  "docs.sitemap.title": { "message": "Карта сайта" },
-  "docs.sitemap.meta.description": { "message": "Все документы LabFlow в одном месте с поиском и разделами: начало работы, руководство, порталы, архитектура и блог." },
-  "docs.sitemap.intro": { "message": "Просматривайте документы LabFlow по разделам или найдите нужную страницу." },
-  "docs.sitemap.files.label": { "message": "Файлы" },
-  "docs.sitemap.file.sitemap_xml.label": { "message": "sitemap.xml" },
-  "docs.sitemap.file.sitemap_xml.hint": { "message": "Тот же список страниц в формате для поисковых систем." },
-  "docs.sitemap.file.feed_xml.label": { "message": "feed.xml" },
-  "docs.sitemap.file.feed_xml.hint": { "message": "Новые статьи блога для чтения через ленту." },
-  "docs.sitemap.file.rss.label": { "message": "Лента RSS" },
-  "docs.sitemap.file.rss.hint": { "message": "Те же статьи, что и в feed.xml, по адресу блога." },
-  "docs.sitemap.file.atom.label": { "message": "Лента Atom" },
-  "docs.sitemap.file.atom.hint": { "message": "Те же статьи в формате Atom." },
-  "docs.sitemap.file.llms.label": { "message": "llms.txt" },
-  "docs.sitemap.file.llms.hint": { "message": "Краткий текстовый обзор документации со ссылкой на каждую страницу." },
-  "docs.sitemap.search.label": { "message": "Поиск страниц" },
-  "docs.sitemap.search.placeholder": { "message": "Например, «номер образца» или «выпуск результатов»" },
-  "docs.sitemap.search.count": { "message": "{count} страница|{count} страницы|{count} страниц|{count} страницы" },
-  "docs.sitemap.search.count_query": { "message": "По запросу «{query}»: {count} страница|По запросу «{query}»: {count} страницы|По запросу «{query}»: {count} страниц|По запросу «{query}»: {count} страницы" },
-  "docs.sitemap.group.docs": { "message": "Документация" },
-  "docs.sitemap.group.posts": { "message": "Блог" },
-  "docs.sitemap.empty.title": { "message": "По запросу «{query}» ничего не найдено" },
-  "docs.sitemap.empty.body": { "message": "Попробуйте более короткое слово или очистите поиск, чтобы увидеть все страницы." },
-  "docs.sitemap.empty.action": { "message": "Очистить поиск" }
+  "docs.feed.item.published": {
+    "message": "Опубликовано {published_date}"
+  },
+  "docs.feed.title": {
+    "message": "Лента блога LabFlow, сначала новые статьи"
+  },
+  "docs.feed.meta.description": {
+    "message": "Все статьи блога LabFlow, сначала новые, и адреса RSS и Atom для программы чтения лент, чтобы новые руководства для лабораторий приходили к вам сразу после выхода."
+  },
+  "docs.feed.intro": {
+    "message": "Все статьи блога LabFlow, сначала новые."
+  },
+  "docs.feed.rss.heading": {
+    "message": "Подписка по RSS"
+  },
+  "docs.feed.rss.body": {
+    "message": "RSS — это простой список новых статей, который программа для чтения лент проверяет за вас. Скопируйте ссылку ниже в свою программу, и новые статьи будут появляться там сами."
+  },
+  "docs.feed.rss.link_label": {
+    "message": "Ссылка RSS"
+  },
+  "docs.feed.copy": {
+    "message": "Копировать ссылку"
+  },
+  "docs.feed.copied": {
+    "message": "Скопировано"
+  },
+  "docs.feed.copy_failed": {
+    "message": "Не удалось скопировать ссылку. Выделите её и скопируйте вручную."
+  },
+  "docs.feed.atom.label": {
+    "message": "Лента Atom"
+  },
+  "docs.feed.atom.hint": {
+    "message": "Те же статьи в формате Atom."
+  },
+  "docs.feed.item.read": {
+    "message": "Читать статью"
+  },
+  "docs.feed.empty.title": {
+    "message": "Статей пока нет"
+  },
+  "docs.feed.empty.body": {
+    "message": "Первая появится здесь и в вашей программе для чтения лент, когда выйдет."
+  },
+  "docs.sitemap.title": {
+    "message": "Карта сайта: все страницы документации LabFlow"
+  },
+  "docs.sitemap.meta.description": {
+    "message": "Все страницы документации LabFlow в одном месте, по группам и с поиском: начало работы, руководство пользователя, порталы, архитектура и блог."
+  },
+  "docs.sitemap.intro": {
+    "message": "Все страницы документации LabFlow, по группам и с поиском."
+  },
+  "docs.sitemap.files.label": {
+    "message": "Файлы"
+  },
+  "docs.sitemap.file.sitemap_xml.label": {
+    "message": "sitemap.xml"
+  },
+  "docs.sitemap.file.sitemap_xml.hint": {
+    "message": "Тот же список в формате, который читают поисковые системы."
+  },
+  "docs.sitemap.file.feed_xml.label": {
+    "message": "feed.xml"
+  },
+  "docs.sitemap.file.feed_xml.hint": {
+    "message": "Новые статьи блога для программы чтения лент."
+  },
+  "docs.sitemap.file.rss.label": {
+    "message": "Лента RSS"
+  },
+  "docs.sitemap.file.rss.hint": {
+    "message": "Те же статьи, что в feed.xml, по адресу блога."
+  },
+  "docs.sitemap.file.atom.label": {
+    "message": "Лента Atom"
+  },
+  "docs.sitemap.file.atom.hint": {
+    "message": "Те же статьи в формате Atom."
+  },
+  "docs.sitemap.file.llms.label": {
+    "message": "llms.txt"
+  },
+  "docs.sitemap.file.llms.hint": {
+    "message": "Краткое изложение документации простым текстом со ссылкой на каждую страницу."
+  },
+  "docs.sitemap.search.label": {
+    "message": "Поиск по страницам"
+  },
+  "docs.sitemap.search.placeholder": {
+    "message": "Попробуйте «образец» или «выдача»"
+  },
+  "docs.sitemap.search.count": {
+    "message": "{count} страница|{count} страницы|{count} страниц|{count} страницы"
+  },
+  "docs.sitemap.search.count_query": {
+    "message": "По запросу «{query}» найдена {count} страница|По запросу «{query}» найдены {count} страницы|По запросу «{query}» найдено {count} страниц|По запросу «{query}» найдено {count} страницы"
+  },
+  "docs.sitemap.group.docs": {
+    "message": "Документация"
+  },
+  "docs.sitemap.group.posts": {
+    "message": "Блог"
+  },
+  "docs.sitemap.empty.title": {
+    "message": "По запросу «{query}» страниц не найдено"
+  },
+  "docs.sitemap.empty.body": {
+    "message": "Попробуйте слово короче или очистите поиск, чтобы увидеть все страницы."
+  },
+  "docs.sitemap.empty.action": {
+    "message": "Очистить поиск"
+  },
+  "docs.sitemap.topic.lims": {
+    "message": "ЛИС"
+  },
+  "docs.sitemap.topic.quality-control": {
+    "message": "Контроль качества"
+  },
+  "docs.sitemap.topic.integration": {
+    "message": "Интеграция"
+  },
+  "docs.sitemap.topic.healthcare": {
+    "message": "Здравоохранение"
+  },
+  "docs.sitemap.topic.primer": {
+    "message": "Основы"
+  },
+  "docs.sitemap.topic.comparison": {
+    "message": "Сравнение"
+  },
+  "docs.search.button": {
+    "message": "Поиск"
+  },
+  "docs.search.clear": {
+    "message": "Очистить поиск"
+  },
+  "docs.search.placeholder": {
+    "message": "Поиск по документации"
+  },
+  "docs.search.error": {
+    "message": "Поиск не загрузился"
+  },
+  "docs.search.error.help": {
+    "message": "Проверьте подключение и попробуйте ещё раз."
+  },
+  "docs.search.none": {
+    "message": "Страница не найдена:"
+  },
+  "docs.search.try": {
+    "message": "Можно попробовать"
+  }
 }

@@ -5,40 +5,56 @@ import Link from '@docusaurus/Link';
 import Layout from '@theme/Layout';
 import Heading from '@theme/Heading';
 
-import {HOME_UPDATED, POPULAR_GUIDES, PRODUCT_LINKS, QUESTIONS, START_HERE} from '@site/src/data/home';
+import Rich from '@site/src/components/Rich';
+import {HOME_UPDATED, pairs, POPULAR_GUIDES, PRODUCT_LINKS, START_HERE} from '@site/src/data/home';
 import {OTHER_PLATFORMS, PRIMARY_PLATFORM} from '@site/src/data/platforms';
-import facts from '@site/seo/project.seo.json';
+import {useDay} from '@site/src/data/dates';
+import apps from '@words/apps.json';
+import words from '@words/home.json';
 import styles from './index.module.css';
 
 const faq = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
-  mainEntity: QUESTIONS.map(({question, answer}) => ({
+  mainEntity: words.questions.items.map(({question, answer}) => ({
     '@type': 'Question',
     name: question,
     acceptedAnswer: {'@type': 'Answer', text: answer},
   })),
 };
 
-const updated = new Intl.DateTimeFormat('en-GB', {day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'}).format(new Date(HOME_UPDATED));
+const to = (address: string) => (inside: string): ReactNode => <Link to={address}>{inside}</Link>;
+
+const LINKS = {
+  home: to(PRODUCT_LINKS.home),
+  pricing: to(PRODUCT_LINKS.pricing),
+  tenancy: to('/docs/architecture/tenancy-and-rls'),
+  status: to('/docs/roadmap'),
+  android: to('/docs/getting-started/android-app'),
+  apps: to('/apps'),
+  compare: to('/docs/compare'),
+  developers: to('/docs/developers'),
+  blog: to('/blog'),
+  team: to('/docs/author'),
+};
 
 function HomepageHeader(): ReactNode {
   return (
     <header className={clsx('hero hero--primary', styles.heroBanner)}>
       <div className="container">
-        <Heading as="h1" className="hero__title">LabFlow Documentation</Heading>
-        <p className="hero__subtitle">{facts.definition}</p>
+        <Heading as="h1" className="hero__title">{words.heading}</Heading>
+        <p className="hero__subtitle">{words.definition}</p>
         <div className={styles.buttons}>
-          <Link className="button button--secondary button--lg" to="/docs/getting-started/quick-start">Quick start</Link>
-          <Link className="button button--outline button--lg" to="/docs/user-guide/overview">Open the user guide</Link>
-          <Link className="button button--outline button--lg" href={PRIMARY_PLATFORM.href}>Open LabFlow</Link>
+          <Link className="button button--secondary button--lg" to="/docs/getting-started/quick-start">{words.quickStart}</Link>
+          <Link className="button button--outline button--lg" to="/docs/user-guide/overview">{words.openGuide}</Link>
+          <Link className="button button--outline button--lg" href={PRIMARY_PLATFORM.href}>{words.openApp}</Link>
         </div>
         <p className={styles.also}>
-          <span>Also on</span>
+          <span>{words.alsoOn}</span>
           {OTHER_PLATFORMS.filter((platform) => !platform.primary).map((platform) => (
-            <Link key={platform.id} href={platform.href}>{platform.name}</Link>
+            <Link key={platform.id} href={platform.href}>{apps.platforms[platform.id].name}</Link>
           ))}
-          <Link to="/apps">All apps</Link>
+          <Link to="/apps">{words.allApps}</Link>
         </p>
       </div>
     </header>
@@ -46,63 +62,41 @@ function HomepageHeader(): ReactNode {
 }
 
 export default function Home(): ReactNode {
+  const day = useDay();
+  const {what, start, guides, questions} = words;
   return (
-    <Layout
-      title="Guides for staff, patients and clinicians"
-      description="LabFlow's documentation: set up a laboratory, receive specimens, enter and release results, run quality control, and use the patient and clinician portals.">
+    <Layout title={words.title} description={words.description}>
       <Head><script type="application/ld+json">{JSON.stringify(faq)}</script></Head>
       <HomepageHeader />
       <main className={clsx('container', styles.page)}>
         <section aria-labelledby="what-labflow-is">
-          <Heading as="h2" id="what-labflow-is">What LabFlow is</Heading>
-          <p>
-            <Link href={PRODUCT_LINKS.home}>LabFlow</Link> is the system a clinical laboratory works in all day. Reception
-            registers the patient and the order. The bench receives the tube, gives it a number and enters the result. A
-            second person reviews it and releases it, and the patient and the doctor who asked for the test read it in
-            portals of their own.
-          </p>
-          <p>
-            Two things are stricter than you may be used to. A result cannot go out while the control run it depends on has
-            failed, and a released result is never edited: a correction becomes a new version, and the old one stays
-            readable. Both are enforced in the database, as is the line between one laboratory's records and
-            another's. <Link to="/docs/architecture/tenancy-and-rls">Tenancy and row-level security</Link> shows how.
-          </p>
-          <p>
-            These pages describe what works today, screen by screen. What LabFlow lacks is on one page,{' '}
-            <Link to="/docs/roadmap">status and limits</Link>, and it is worth reading before you commit: there is no live
-            analyser connection, no bulk import and no installation on your own server. Prices are on the{' '}
-            <Link href={PRODUCT_LINKS.pricing}>plans page</Link>, and the{' '}
-            <Link to="/docs/getting-started/android-app">Android app</Link> can be <Link to="/apps">downloaded from here</Link>.
-          </p>
+          <Heading as="h2" id="what-labflow-is">{what.heading}</Heading>
+          {what.paragraphs.map((text) => <p key={text}><Rich text={text} tags={LINKS} /></p>)}
         </section>
 
         <section aria-labelledby="start-here">
-          <Heading as="h2" id="start-here">Start here</Heading>
-          <p>These five take one invented patient from order to released result, before a real tube is involved.</p>
+          <Heading as="h2" id="start-here">{start.heading}</Heading>
+          <p>{start.lead}</p>
           <ol className={styles.steps}>
-            {START_HERE.map((step) => (
-              <li key={step.to}><Link to={step.to}>{step.label}</Link>. {step.text}</li>
+            {pairs(START_HERE).map(([id, address]) => (
+              <li key={id}><Link to={address}>{start.steps[id].label}</Link>. {start.steps[id].text}</li>
             ))}
           </ol>
         </section>
 
         <section aria-labelledby="popular-guides">
-          <Heading as="h2" id="popular-guides">Popular guides</Heading>
+          <Heading as="h2" id="popular-guides">{guides.heading}</Heading>
           <ul className={styles.guides}>
-            {POPULAR_GUIDES.map((guide) => (
-              <li key={guide.to}><Link to={guide.to}>{guide.label}</Link><span>{guide.text}</span></li>
+            {pairs(POPULAR_GUIDES).map(([id, address]) => (
+              <li key={id}><Link to={address}>{guides.items[id].label}</Link><span>{guides.items[id].text}</span></li>
             ))}
           </ul>
-          <p>
-            Coming from another system? <Link to="/docs/compare">The moving guides</Link> cover 22 products. To read LabFlow
-            from a script or an assistant, see <Link to="/docs/developers">the developer guide</Link>. Longer reads on laboratory subjects
-            are in <Link to="/blog">the blog</Link>.
-          </p>
+          <p><Rich text={guides.more} tags={LINKS} /></p>
         </section>
 
         <section aria-labelledby="questions">
-          <Heading as="h2" id="questions">Questions people ask first</Heading>
-          {QUESTIONS.map(({question, answer}) => (
+          <Heading as="h2" id="questions">{questions.heading}</Heading>
+          {questions.items.map(({question, answer}) => (
             <div key={question} className={styles.question}>
               <Heading as="h3">{question}</Heading>
               <p>{answer}</p>
@@ -111,7 +105,7 @@ export default function Home(): ReactNode {
         </section>
 
         <p className={styles.updated}>
-          Last updated <time dateTime={HOME_UPDATED}>{updated}</time> by <Link to="/docs/author">the LabFlow team</Link>.
+          <Rich text={words.updated} tags={{...LINKS, date: () => <time dateTime={HOME_UPDATED}>{day(HOME_UPDATED)}</time>}} />
         </p>
       </main>
     </Layout>

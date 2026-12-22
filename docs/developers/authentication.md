@@ -15,7 +15,7 @@ image: /img/labflow-social-card.png
 **An access key lets your own script read LabFlow as you.** It starts `lf_pat_`, goes in the `Authorization` header,
 and can only read.
 
-## How do you make one?
+## How do you make one? {/* #how-do-you-make-one */}
 
 1. Patients: **Sign-in and apps** in the portal. Staff: **Settings → Apps and assistants**.
 2. Choose **Make a key** and name it after where it will live.
@@ -23,12 +23,12 @@ and can only read.
 4. Choose 30, 90 or 365 days, or no expiry.
 5. Copy it. LabFlow shows it in full this once.
 
-## Can you see a key again?
+## Can you see a key again? {/* #can-you-see-a-key-again */}
 
 Within **ten minutes of signing in**, yes. After that LabFlow asks you to sign in again, and with two-factor on, for
 a code. A remembered browser never counts here.
 
-## Scopes
+## Scopes {/* #scopes */}
 
 | Scope | Who | Reads |
 |---|---|---|
@@ -41,11 +41,11 @@ a code. A remembered browser never counts here.
 | `inventory:read` | Staff | Stock items, lots and reorder points |
 | `catalogue:read` | Staff | Tests, reference ranges and panels |
 
-## Replace and remove
+## Replace and remove {/* #replace-and-remove */}
 
 **Replace** gives a new key and keeps the old one working for 24 hours. **Remove** stops a key at once.
 
-## Rate limits and errors
+## Rate limits and errors {/* #rate-limits-and-errors */}
 
 Each key may send **120 requests a minute**, and your account has a daily total set by your plan. `RateLimit-*`
 headers say where you stand; past a limit the API answers `429` with `Retry-After`. Every error has one shape:

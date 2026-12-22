@@ -15,7 +15,7 @@ image: /img/labflow-social-card.png
 
 # Quality control
 
-## The chart is drawn against the material's own statistics
+## The chart is drawn against the material's own statistics {/* #the-chart-is-drawn-against-the-materials-own-statistics */}
 
 **`/quality-control`** — control runs, plotted.
 
@@ -29,7 +29,7 @@ against the statistics of the points currently on screen.
 within ninety days of expiring can be filtered for, which is the control the page's own empty state
 had always described.
 
-## A Westgard violation blocks; it does not notify
+## A Westgard violation blocks; it does not notify {/* #a-westgard-violation-blocks-it-does-not-notify */}
 
 When a run breaches a rule, the run's QC state becomes `out_of_control`, and **the release gate
 refuses**. It is not a message somebody might read.
@@ -40,7 +40,7 @@ A run that has not been evaluated is `not_run`, which does **not** block — the
 not the same fact as a failed one, and treating them alike would stop a laboratory that has simply
 not got to its controls yet.
 
-## The four quality tools
+## The four quality tools {/* #the-four-quality-tools */}
 
 **`/quality/tat-optimizer`**, **`/quality/six-sigma`**, **`/quality/inventory-forecast`** and
 **`/quality/csat`** are one screen with four fills, reached from a tab strip.

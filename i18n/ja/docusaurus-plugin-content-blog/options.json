@@ -1,0 +1,11 @@
+{
+  "title": {
+    "message": "LabFlowブログ：検査室システムと精度管理"
+  },
+  "description": {
+    "message": "臨床検査室の仕事について、LabFlowチームが詳しく書いた記事です。LIMSとは何か、検査結果の受け渡しでのHL7 v2とFHIR R4の比較、精度管理のウェストガードのルールを取り上げます。"
+  },
+  "sidebar.title": {
+    "message": "最近の記事"
+  }
+}

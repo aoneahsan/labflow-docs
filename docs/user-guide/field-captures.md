@@ -14,7 +14,7 @@ image: /img/labflow-social-card.png
 
 # Field captures and reconciliation
 
-## Where two records disagree
+## Where two records disagree {/* #where-two-records-disagree */}
 
 **`/samples/field-captures`** — what the collector's device recorded, against what the laboratory
 holds, field by field.
@@ -22,7 +22,7 @@ holds, field by field.
 Specimens collected away from the laboratory arrive with a record made on a handheld. Most of it
 matches. This page is for the part that does not.
 
-## Absent and different are not the same finding
+## Absent and different are not the same finding {/* #absent-and-different-are-not-the-same-finding */}
 
 A field the device never captured is a **gap** in the record. A field both sides recorded
 differently is a **contradiction**, and only one of them can be true. Merging them into a single
@@ -36,7 +36,7 @@ doorstep, before the tube is filled. If nobody asked, the device says so: **"not
 "no"**, and recording a No that was never obtained would be putting a clinical fact into a record on
 the strength of a default.
 
-## Nothing resolves itself
+## Nothing resolves itself {/* #nothing-resolves-itself */}
 
 There is no "accept all", no last-write-wins, and no automatic preference for the laboratory's copy.
 
@@ -44,7 +44,7 @@ Each difference is a person choosing which record is true and being recorded as 
 because a collection time, a collector and a fasting state are all clinical inputs, and a merge
 nobody signed is a clinical input nobody is answerable for.
 
-## Why twenty-seven minutes matters
+## Why twenty-seven minutes matters {/* #why-twenty-seven-minutes-matters */}
 
 Collection time drives every stability window and every delta check. Twenty-seven minutes can be the
 difference between a serum potassium inside its window and one outside it, and the delta check on the
@@ -52,7 +52,7 @@ next result compares against an interval computed from that field.
 
 It is not a formatting problem, and it is never resolved by taking the later value automatically.
 
-## Deciding changes nothing except the answer
+## Deciding changes nothing except the answer {/* #deciding-changes-nothing-except-the-answer */}
 
 Pressing a side records a **decision**. It does not edit either record.
 

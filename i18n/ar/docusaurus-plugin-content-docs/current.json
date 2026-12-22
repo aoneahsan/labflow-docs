@@ -1,0 +1,29 @@
+{
+  "version.label": {
+    "message": "الإصدار القادم"
+  },
+  "sidebar.tutorialSidebar.category.Getting Started": {
+    "message": "بدء الاستخدام"
+  },
+  "sidebar.tutorialSidebar.category.User Guide": {
+    "message": "دليل المستخدم"
+  },
+  "sidebar.tutorialSidebar.category.Portals & Platform": {
+    "message": "البوابات والمنصة"
+  },
+  "sidebar.tutorialSidebar.category.Moving to LabFlow": {
+    "message": "الانتقال إلى LabFlow"
+  },
+  "sidebar.tutorialSidebar.category.White-label & licensing": {
+    "message": "العلامة البيضاء والترخيص"
+  },
+  "sidebar.tutorialSidebar.category.Developers": {
+    "message": "المطوّرون"
+  },
+  "sidebar.tutorialSidebar.category.Architecture": {
+    "message": "البنية"
+  },
+  "sidebar.tutorialSidebar.category.Hosting & Publishing": {
+    "message": "الاستضافة والنشر"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "title": {
+    "message": "LabFlow"
+  },
+  "logo.alt": {
+    "message": "Логотип LabFlow"
+  },
+  "item.label.Documentation": {
+    "message": "Документация"
+  },
+  "item.label.User Guide": {
+    "message": "Руководство пользователя"
+  },
+  "item.label.Architecture": {
+    "message": "Архитектура"
+  },
+  "item.label.Status": {
+    "message": "Состояние"
+  },
+  "item.label.Blog": {
+    "message": "Блог"
+  },
+  "item.label.About": {
+    "message": "О проекте"
+  },
+  "item.label.Get LabFlow": {
+    "message": "Установить LabFlow"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub"
+  },
+  "item.label.LabFlow web app": {
+    "message": "Веб-приложение LabFlow"
+  },
+  "item.label.Google Play": {
+    "message": "Google Play"
+  },
+  "item.label.All apps": {
+    "message": "Все приложения"
+  }
+}

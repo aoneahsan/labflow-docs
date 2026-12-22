@@ -1,0 +1,38 @@
+{
+  "title": "About the developer behind LabFlow and these docs",
+  "description": "Ahsan Mahmood builds LabFlow and keeps its documentation with the team at Zaions. Why the docs admit what is missing, their dated history, and how to reach him.",
+  "home": "Home",
+  "crumb": "About the developer",
+  "heading": "Built by Ahsan Mahmood",
+  "lead": "Ahsan, who goes by aoneahsan online, writes LabFlow's code and answers for what these pages say about it. He is the founder of Zaions and works from Lahore.",
+  "portfolio": "Visit Ahsan's portfolio",
+  "zaions": "See Zaions",
+  "why": {
+    "heading": "Why he started it",
+    "paragraphs": [
+      "Where he lives, a test result is usually a sheet of paper. Lose it, and the laboratory may have nothing left to print again. The people running that laboratory are often no better off: an old program on one computer, no backup, and no way to look anything up from a phone.",
+      "LabFlow is his answer to both. The patient can come back to a released report, and the laboratory has a record that doesn't depend on one machine. He would like patients to hold one record across every laboratory they visit. That part doesn't exist yet, and <status>the status page</status> lists what does."
+    ]
+  },
+  "journey": {
+    "heading": "How these docs came about",
+    "items": {
+      "2026-07-24": "The documentation opens to the public.",
+      "2026-09-01": "Every page is rewritten against the rebuilt LabFlow. Pages about things the product did not do are taken out.",
+      "2026-11-07": "Twenty-two guides explain what moving from another system would mean, including what you would leave behind.",
+      "2026-11-20": "A section for developers covers access keys, the read-only API and webhooks.",
+      "2026-12-20": "A new front page explains LabFlow to somebody who has never seen it."
+    }
+  },
+  "kept": {
+    "heading": "How they are kept",
+    "text": "A guide describes what the running product does. When the two disagree, the page is wrong and gets corrected. The source of this site is public, so anybody can see what changed and suggest a fix. It is built with Docusaurus from plain Markdown files, and its search runs in your browser."
+  },
+  "more": {
+    "heading": "More from Ahsan and Zaions",
+    "ecosystem": "Other Zaions products, with first steps for each",
+    "project": "LabFlow on his portfolio",
+    "projects": "Everything else he has built"
+  },
+  "contact": "For a question about LabFlow or a mistake on a page, see <team>how to reach the LabFlow team</team>."
+}

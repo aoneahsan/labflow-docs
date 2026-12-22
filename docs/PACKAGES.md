@@ -11,10 +11,11 @@ Upgraded with `npx -y npm-check-updates -u`, latest stable. This file is exclude
 | `@docusaurus/core`, `preset-classic` | 3.10.2 | runtime | The site generator and theme |
 | `@mdx-js/react` | ^3.1.1 | runtime | MDX rendering |
 | `clsx` | ^2.1.1 | runtime | Class names in the custom components |
-| `docusaurus-plugin-pagefind` · `pagefind` (dev) | ^0.3.0 · ^1.6.0 | runtime / dev | Static search index built after the site |
+| `docusaurus-plugin-pagefind` · `pagefind` (dev) | ^0.5.0 · ^1.6.0 | runtime / dev | Static search index built after the site |
+| `@docsearch/react` · `@docsearch/css` | ^3.9.0 | runtime | The search box in `src/theme/SearchBar`, which gives it words in every language. Held on 3.x, the major the search plugin's stylesheet and data are written for; move when the plugin does |
 | `prism-react-renderer` | ^2.4.1 | runtime | Code highlighting |
 | `react` / `react-dom` | ^19.3.1 | runtime | The UI runtime |
-| `strata-storage` | 3.1.4 | runtime | The only storage layer the site's components may touch |
+| `strata-storage` | 4.0.1 | runtime | The only storage layer the site's components may touch |
 | `@docusaurus/module-type-aliases`, `plugin-content-blog`, `plugin-content-docs`, `types` | 3.10.2 | dev | Types for `yarn typecheck` |
 | `@types/react` / `@types/react-dom` | ^19.3.0 | dev | React types |
 | `typescript` | ~7.0.2 | dev | `yarn typecheck`. The site runs no `typescript-eslint` and no Capacitor CLI, the two tools that hold the rest of the fleet on 6.0 |

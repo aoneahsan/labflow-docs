@@ -17,13 +17,13 @@ image: /img/labflow-social-card.png
 
 LabFlow uses AI in two places: answering questions about LabFlow itself, and drafting your laboratory's procedures. **It is never given a patient, an order, a specimen or a result.** What you type or say is sent as written, so leave patient names and identifiers out of it.
 
-## Ask about LabFlow
+## Ask about LabFlow {/* #ask-about-labflow */}
 
 Open **Help** in the top bar and choose **Ask about LabFlow**. Type a question such as *how is a corrected result reported?* The answer comes from LabFlow's public help pages and names the ones it used, so you can read them yourself.
 
 When those pages do not cover the question, LabFlow says so instead of guessing, and the question is not counted.
 
-## Draft a procedure
+## Draft a procedure {/* #draft-a-procedure */}
 
 In the procedure editor, under **Draft with AI**, describe the procedure in a sentence or two. *Rejecting haemolysed specimens on receipt* is enough to start from. The draft is written into the editor and is **not saved until you save it**.
 
@@ -31,7 +31,7 @@ In the procedure editor, under **Draft with AI**, describe the procedure in a se
 
 A draft is a starting point. Somebody who does the work still has to read it, correct it and take it through approval like any other version: see [documents and workflow](./documents-and-workflow.md).
 
-## Speak a procedure
+## Speak a procedure {/* #speak-a-procedure */}
 
 **Speak**, on the knowledgebase pages, records up to two minutes. Say the steps in the order they are done. You then see what was heard and a proposed draft, and choose **Open in the editor as a draft** or **Discard**.
 
@@ -39,7 +39,7 @@ In a browser you see two versions of your words: the browser's own and the trans
 
 The recording, its transcripts and the proposed draft are deleted after 24 hours.
 
-## What each plan includes
+## What each plan includes {/* #what-each-plan-includes */}
 
 The allowance belongs to the laboratory, not to each person, and starts again each calendar month in the laboratory's time zone.
 
@@ -52,7 +52,7 @@ The allowance belongs to the laboratory, not to each person, and starts again ea
 
 A request that produces nothing is not counted. At times AI is paused and the panel says when to try again; nothing you wrote is lost.
 
-## Who receives what
+## Who receives what {/* #who-receives-what */}
 
 | Company | What it receives |
 |---|---|

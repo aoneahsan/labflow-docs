@@ -1,0 +1,41 @@
+{
+  "title": {
+    "message": "LabFlow"
+  },
+  "logo.alt": {
+    "message": "شعار LabFlow"
+  },
+  "item.label.Documentation": {
+    "message": "التوثيق"
+  },
+  "item.label.User Guide": {
+    "message": "دليل المستخدم"
+  },
+  "item.label.Architecture": {
+    "message": "البنية"
+  },
+  "item.label.Status": {
+    "message": "الحالة"
+  },
+  "item.label.Blog": {
+    "message": "المدونة"
+  },
+  "item.label.About": {
+    "message": "عن LabFlow"
+  },
+  "item.label.Get LabFlow": {
+    "message": "الحصول على LabFlow"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub"
+  },
+  "item.label.LabFlow web app": {
+    "message": "تطبيق LabFlow على الويب"
+  },
+  "item.label.Google Play": {
+    "message": "Google Play"
+  },
+  "item.label.All apps": {
+    "message": "كل التطبيقات"
+  }
+}

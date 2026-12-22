@@ -11,7 +11,7 @@ image: /img/labflow-social-card.png
 
 # Developer changelog
 
-## 20 November 2026
+## 20 November 2026 {/* #20-november-2026 */}
 
 - Read-only access keys, the `/v1` API with its OpenAPI file, the MCP connection, webhooks and calendar feeds.
 - Patients read their own reports, orders, visits and invoices; staff read workload, QC, equipment, stock and the

@@ -17,7 +17,7 @@ image: /img/labflow-social-card.png
 
 One page, two tabs: **`/tools/calculators`** and **`/tools/document-scanner`**.
 
-## Calculators
+## Calculators {/* #calculators */}
 
 Two, both built in:
 
@@ -30,13 +30,13 @@ Both print their convention beside the number, because both differ between sites
 
 Units are labelled on every field for the same reason: a creatinine in µmol/L put through an mg/dL equation gives a plausible, wrong answer.
 
-### There is no "save to record" button, and there will not be one
+### There is no "save to record" button, and there will not be one {/* #there-is-no-save-to-record-button-and-there-will-not-be-one */}
 
 A calculated value has no specimen, no method and no quality control behind it. Filed into a patient record it would sit beside measured results and look exactly like one — and a delta check would then compare a real measurement against an arithmetic estimate.
 
 If a laboratory reports a calculated quantity, it is **defined as a calculated test on the panel, ordered, and produced through the same result pipeline as everything else.**
 
-## Document scanner
+## Document scanner {/* #document-scanner */}
 
 For requisitions, consent forms and referral letters. JPEG, PNG or PDF, up to 5 MB, at least 1000 × 640, with the whole requisition in frame including the clinician's signature.
 

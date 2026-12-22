@@ -15,7 +15,7 @@ image: /img/labflow-social-card.png
 
 # Documents, the SOP library and workflow rules
 
-## The library is one register read three ways
+## The library is one register read three ways {/* #the-library-is-one-register-read-three-ways */}
 
 **`/files`** — everything the laboratory holds that is not a result: controlled documents,
 scanned requisitions and issued reports, in a keyboard-navigable tree. **Issued reports** lists, by
@@ -37,7 +37,7 @@ the second obligation silently.
 **Opening a document is a disclosure** and is recorded with the actor. That is why the preview does
 not auto-load every file a cursor passes over — it would generate an audit log nobody can read.
 
-## The SOP library is append-only, and a draft is not in force
+## The SOP library is append-only, and a draft is not in force {/* #the-sop-library-is-append-only-and-a-draft-is-not-in-force */}
 
 **`/knowledgebase`** — procedures, with versions and sign-off.
 
@@ -51,7 +51,7 @@ There is **one draft per document**, enforced rather than assumed — two drafts
 version by different people is how a published procedure ends up missing a criterion somebody wrote
 and nobody merged.
 
-## Nothing in the workflow palette releases a result
+## Nothing in the workflow palette releases a result {/* #nothing-in-the-workflow-palette-releases-a-result */}
 
 **`/workflow`** — rules the laboratory runs on its own work: a trigger, conditions, and actions,
 placed by clicking and reordered with the arrow keys.
@@ -68,7 +68,7 @@ six values and refuses any other, so a release step **cannot be stored** by any 
 
 **Flag for review** is the honest equivalent: it queues a human decision.
 
-## The QC block is a gate, not a rule
+## The QC block is a gate, not a rule {/* #the-qc-block-is-a-gate-not-a-rule */}
 
 It appears in the list of rules in force, because a quality officer has to see it — and it carries
 **no steps**, because it does not run here. It gates the result pipeline directly.

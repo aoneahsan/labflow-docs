@@ -20,6 +20,9 @@
       "@docusaurus/theme-classic"
     ],
     "paths": {
+      "@words/*": [
+        "./src/words/en/*"
+      ],
       "@site/*": [
         "./*"
       ]

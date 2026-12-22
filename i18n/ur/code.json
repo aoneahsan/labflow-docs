@@ -1,25 +1,155 @@
 {
-  "docs.sitemap.title": { "message": "سائٹ کا نقشہ" },
-  "docs.sitemap.meta.description": { "message": "LabFlow کی تمام دستاویزات ایک جگہ موضوع کے لحاظ سے دیکھیں اور تلاش کریں: آغاز، صارف رہنما، پورٹل، ساخت اور بلاگ۔" },
-  "docs.sitemap.intro": { "message": "LabFlow کی دستاویزات موضوع کے لحاظ سے دیکھیں یا کوئی صفحہ تلاش کریں۔" },
-  "docs.sitemap.files.label": { "message": "فائلیں" },
-  "docs.sitemap.file.sitemap_xml.label": { "message": "sitemap.xml" },
-  "docs.sitemap.file.sitemap_xml.hint": { "message": "انہی صفحات کی فہرست، سرچ انجن کے لیے موزوں شکل میں۔" },
-  "docs.sitemap.file.feed_xml.label": { "message": "feed.xml" },
-  "docs.sitemap.file.feed_xml.hint": { "message": "فیڈ ریڈر میں پڑھنے کے لیے بلاگ کی نئی تحریریں۔" },
-  "docs.sitemap.file.rss.label": { "message": "RSS فیڈ" },
-  "docs.sitemap.file.rss.hint": { "message": "feed.xml کی وہی تحریریں، بلاگ کے پتے پر۔" },
-  "docs.sitemap.file.atom.label": { "message": "Atom فیڈ" },
-  "docs.sitemap.file.atom.hint": { "message": "وہی تحریریں Atom شکل میں۔" },
-  "docs.sitemap.file.llms.label": { "message": "llms.txt" },
-  "docs.sitemap.file.llms.hint": { "message": "ہر صفحے کے ربط کے ساتھ دستاویزات کا سادہ متن میں خلاصہ۔" },
-  "docs.sitemap.search.label": { "message": "صفحات تلاش کریں" },
-  "docs.sitemap.search.placeholder": { "message": "”نمونے کا نمبر“ یا ”نتائج جاری کرنا“ تلاش کریں" },
-  "docs.sitemap.search.count": { "message": "1 صفحہ|{count} صفحات" },
-  "docs.sitemap.search.count_query": { "message": "”{query}“ کے لیے 1 صفحہ|”{query}“ کے لیے {count} صفحات" },
-  "docs.sitemap.group.docs": { "message": "دستاویزات" },
-  "docs.sitemap.group.posts": { "message": "بلاگ" },
-  "docs.sitemap.empty.title": { "message": "”{query}“ سے ملتا کوئی صفحہ نہیں" },
-  "docs.sitemap.empty.body": { "message": "مختصر لفظ آزمائیں یا تمام صفحات دیکھنے کے لیے تلاش صاف کریں۔" },
-  "docs.sitemap.empty.action": { "message": "تلاش صاف کریں" }
+  "docs.feed.item.published": {
+    "message": "{published_date} کو شائع ہوا"
+  },
+  "docs.feed.title": {
+    "message": "LabFlow بلاگ کی فیڈ، نئی تحریر پہلے"
+  },
+  "docs.feed.meta.description": {
+    "message": "LabFlow بلاگ کی ہر تحریر، نئی پہلے، اور RSS اور Atom کے پتے جو فیڈ ریڈر میں چسپاں کریں تاکہ لیبارٹری کے نئے گائیڈ آتے ہی آپ تک پہنچ جائیں۔"
+  },
+  "docs.feed.intro": {
+    "message": "LabFlow بلاگ کی ہر تحریر، نئی پہلے۔"
+  },
+  "docs.feed.rss.heading": {
+    "message": "RSS سے ساتھ رہیں"
+  },
+  "docs.feed.rss.body": {
+    "message": "RSS نئی تحریروں کی سادہ فہرست ہے جسے فیڈ ریڈر آپ کے لیے دیکھتا رہتا ہے۔ نیچے کا لنک کاپی کر کے اپنے ریڈر میں ڈالیں، نئی تحریریں وہاں خود آ جائیں گی۔"
+  },
+  "docs.feed.rss.link_label": {
+    "message": "RSS لنک"
+  },
+  "docs.feed.copy": {
+    "message": "لنک کاپی کریں"
+  },
+  "docs.feed.copied": {
+    "message": "کاپی ہو گیا"
+  },
+  "docs.feed.copy_failed": {
+    "message": "لنک کاپی نہیں ہو سکا۔ اسے منتخب کر کے خود کاپی کریں۔"
+  },
+  "docs.feed.atom.label": {
+    "message": "Atom فیڈ"
+  },
+  "docs.feed.atom.hint": {
+    "message": "وہی تحریریں Atom میں۔"
+  },
+  "docs.feed.item.read": {
+    "message": "تحریر پڑھیں"
+  },
+  "docs.feed.empty.title": {
+    "message": "ابھی کوئی تحریر نہیں"
+  },
+  "docs.feed.empty.body": {
+    "message": "پہلی تحریر شائع ہوتے ہی یہاں اور آپ کے فیڈ ریڈر میں نظر آئے گی۔"
+  },
+  "docs.sitemap.title": {
+    "message": "LabFlow کی دستاویزات کے ہر صفحے کا نقشہ"
+  },
+  "docs.sitemap.meta.description": {
+    "message": "LabFlow کی دستاویزات کا ہر صفحہ ایک جگہ، گروپوں میں اور تلاش کے ساتھ: آغاز، صارف گائیڈ، پورٹل، ساخت اور بلاگ۔"
+  },
+  "docs.sitemap.intro": {
+    "message": "LabFlow کی دستاویزات کا ہر صفحہ، گروپوں میں اور تلاش کے ساتھ۔"
+  },
+  "docs.sitemap.files.label": {
+    "message": "فائلیں"
+  },
+  "docs.sitemap.file.sitemap_xml.label": {
+    "message": "sitemap.xml"
+  },
+  "docs.sitemap.file.sitemap_xml.hint": {
+    "message": "یہی فہرست، اس شکل میں جو سرچ انجن پڑھتے ہیں۔"
+  },
+  "docs.sitemap.file.feed_xml.label": {
+    "message": "feed.xml"
+  },
+  "docs.sitemap.file.feed_xml.hint": {
+    "message": "بلاگ کی نئی تحریریں، فیڈ ریڈر کے لیے۔"
+  },
+  "docs.sitemap.file.rss.label": {
+    "message": "RSS فیڈ"
+  },
+  "docs.sitemap.file.rss.hint": {
+    "message": "feed.xml والی ہی تحریریں، بلاگ کے پتے پر۔"
+  },
+  "docs.sitemap.file.atom.label": {
+    "message": "Atom فیڈ"
+  },
+  "docs.sitemap.file.atom.hint": {
+    "message": "وہی تحریریں Atom میں۔"
+  },
+  "docs.sitemap.file.llms.label": {
+    "message": "llms.txt"
+  },
+  "docs.sitemap.file.llms.hint": {
+    "message": "دستاویزات کا سادہ متن میں خلاصہ، ہر صفحے کے لنک کے ساتھ۔"
+  },
+  "docs.sitemap.search.label": {
+    "message": "صفحے تلاش کریں"
+  },
+  "docs.sitemap.search.placeholder": {
+    "message": "“نمونہ نمبر” یا “اجرا” آزمائیں"
+  },
+  "docs.sitemap.search.count": {
+    "message": "1 صفحہ|{count} صفحے"
+  },
+  "docs.sitemap.search.count_query": {
+    "message": "“{query}” سے 1 صفحہ ملتا ہے|“{query}” سے {count} صفحے ملتے ہیں"
+  },
+  "docs.sitemap.group.docs": {
+    "message": "دستاویزات"
+  },
+  "docs.sitemap.group.posts": {
+    "message": "بلاگ"
+  },
+  "docs.sitemap.empty.title": {
+    "message": "“{query}” سے کوئی صفحہ نہیں ملتا"
+  },
+  "docs.sitemap.empty.body": {
+    "message": "چھوٹا لفظ آزمائیں، یا ہر صفحہ دیکھنے کے لیے تلاش صاف کریں۔"
+  },
+  "docs.sitemap.empty.action": {
+    "message": "تلاش صاف کریں"
+  },
+  "docs.sitemap.topic.lims": {
+    "message": "LIMS"
+  },
+  "docs.sitemap.topic.quality-control": {
+    "message": "کوالٹی کنٹرول"
+  },
+  "docs.sitemap.topic.integration": {
+    "message": "انضمام"
+  },
+  "docs.sitemap.topic.healthcare": {
+    "message": "صحت کی دیکھ بھال"
+  },
+  "docs.sitemap.topic.primer": {
+    "message": "ابتدائی تعارف"
+  },
+  "docs.sitemap.topic.comparison": {
+    "message": "موازنہ"
+  },
+  "docs.search.button": {
+    "message": "تلاش کریں"
+  },
+  "docs.search.clear": {
+    "message": "تلاش صاف کریں"
+  },
+  "docs.search.placeholder": {
+    "message": "ان دستاویزات میں تلاش کریں"
+  },
+  "docs.search.error": {
+    "message": "تلاش لوڈ نہیں ہوئی"
+  },
+  "docs.search.error.help": {
+    "message": "اپنا کنکشن دیکھیں، پھر دوبارہ کوشش کریں۔"
+  },
+  "docs.search.none": {
+    "message": "کوئی صفحہ نہیں ملا:"
+  },
+  "docs.search.try": {
+    "message": "یہ الفاظ آزمائیں"
+  }
 }

@@ -40,6 +40,13 @@ const roster = JSON.parse(readFileSync(path.join(ROOT, 'src/data/products.roster
 const locales = readdirSync(path.join(ROOT, 'i18n'));
 const builtLocales = locales.filter((locale) => existsSync(path.join(BUILD, locale, 'index.html')));
 
+/** The credit each language's footer owes, from the line its own readers get. */
+const creditOf = (locale: string): string => {
+  const footer = JSON.parse(readFileSync(path.join(ROOT, 'i18n', locale, 'docusaurus-theme-classic/footer.json'), 'utf8')) as {copyright: {message: string}};
+  return footer.copyright.message.split(' · ')[0] ?? '';
+};
+const CREDITS = new Map(locales.map((locale) => [locale, creditOf(locale)]));
+
 const decode = (text: string): string =>
   text.replace(/&#x27;|&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&');
 const textOf = (html: string): string =>
@@ -102,7 +109,8 @@ function checkPage({route, html, graph}: Page): void {
   const profiles = (node('https://aoneahsan.com/#person')?.['sameAs'] ?? []) as string[];
   if (!PROFILE_HOSTS.every((host) => profiles.some((url) => url.startsWith(`https://${host}/`)))) fail(route, 'the publisher Person lacks one of the five profiles');
   if (node('https://zaions.com/#organization') === undefined) fail(route, 'no Zaions Organization');
-  if (!textOf(html).includes('developed with love by the Zaions team')) fail(route, 'no footer credit');
+  const credit = CREDITS.get(locales.find((locale) => route.startsWith(`/${locale}/`)) ?? 'en') ?? '';
+  if (!credit.includes('Zaions') || !textOf(html).includes(credit)) fail(route, 'no footer credit');
   const offers = (node(`${APP}/#app`)?.['offers'] ?? []) as Json[];
   if (offers.map((offer) => offer['price']).join() !== '0,9.99,29.99') fail(route, 'the product does not carry its three offers');
 
@@ -240,8 +248,12 @@ if (builtLocales.length === locales.length) checkSitemap('', [...routesByLocale.
 
 const tagFolders = readdirSync(path.join(BUILD, 'blog', 'tags')).filter((name) => name !== 'index.html' && !REDIRECTS.some((rule) => rule.from === `/blog/tags/${name}`));
 if (tagFolders.length > 0) fail('/blog/tags/', `tag pages are back: ${tagFolders.join(', ')}`);
-for (const name of readdirSync(path.join(BUILD, 'assets', 'js')).filter((file) => file.endsWith('.js'))) {
-  if (/\/home\/|production-projects|finalization-record/.test(readFileSync(path.join(BUILD, 'assets', 'js', name), 'utf8'))) fail(name, 'carries a private path');
+for (const dir of ['', ...builtLocales].map((locale) => path.join(BUILD, locale, 'assets', 'js'))) {
+  const scripts = readdirSync(dir).filter((file) => file.endsWith('.js'));
+  if (scripts.length === 0) fail(path.relative(BUILD, dir), 'no scripts to read');
+  for (const name of scripts) {
+    if (/\/home\/|production-projects|finalization-record/.test(readFileSync(path.join(dir, name), 'utf8'))) fail(path.relative(BUILD, path.join(dir, name)), 'carries a private path');
+  }
 }
 
 if (problems.length > 0) {

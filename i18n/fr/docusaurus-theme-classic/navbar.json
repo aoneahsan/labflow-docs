@@ -1,54 +1,41 @@
 {
   "title": {
-    "message": "LabFlow",
-    "description": "The title in the navbar"
+    "message": "LabFlow"
   },
   "logo.alt": {
-    "message": "Logo LabFlow",
-    "description": "The alt text of navbar logo"
+    "message": "Logo LabFlow"
   },
   "item.label.Documentation": {
-    "message": "Documentation",
-    "description": "Navbar item with label Documentation"
+    "message": "Documentation"
   },
   "item.label.User Guide": {
-    "message": "Guide d’utilisation",
-    "description": "Navbar item with label User Guide"
+    "message": "Guide d’utilisation"
   },
   "item.label.Architecture": {
-    "message": "Architecture",
-    "description": "Navbar item with label Architecture"
+    "message": "Architecture"
   },
   "item.label.Status": {
-    "message": "État du projet",
-    "description": "Navbar item with label Status"
+    "message": "État"
   },
   "item.label.Blog": {
-    "message": "Blog",
-    "description": "Navbar item with label Blog"
+    "message": "Blog"
   },
   "item.label.About": {
-    "message": "À propos",
-    "description": "Navbar item with label About"
+    "message": "À propos"
   },
   "item.label.Get LabFlow": {
-    "message": "Obtenir LabFlow",
-    "description": "Navbar item with label Get LabFlow"
+    "message": "Obtenir LabFlow"
   },
   "item.label.GitHub": {
-    "message": "GitHub",
-    "description": "Navbar item with label GitHub"
+    "message": "GitHub"
   },
   "item.label.LabFlow web app": {
-    "message": "Application web LabFlow",
-    "description": "Navbar item with label LabFlow web app"
+    "message": "Application web LabFlow"
   },
   "item.label.Google Play": {
-    "message": "Google Play",
-    "description": "Navbar item with label Google Play"
+    "message": "Google Play"
   },
   "item.label.All apps": {
-    "message": "Toutes les applications",
-    "description": "Navbar item with label All apps"
+    "message": "Toutes les applications"
   }
 }

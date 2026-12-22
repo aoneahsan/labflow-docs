@@ -18,13 +18,13 @@ image: /img/labflow-social-card.png
 
 *Place a question, then move it with the arrow keys.* Questions are added from a palette of types, worded in the inspector, and reordered with the keyboard rather than a drag handle.
 
-## The requisition form
+## The requisition form {/* #the-requisition-form */}
 
 Opening the builder for the first time creates one form — the **requisition** — from the approved design's own five specimen questions. Opening it again finds that form and creates nothing.
 
 A laboratory has **one requisition to start with**.
 
-## Versions are immutable
+## Versions are immutable {/* #versions-are-immutable */}
 
 A form's first version is **1.0**, and each save publishes the **next minor version, whole**. Nothing ever updates a published version.
 
@@ -32,11 +32,11 @@ The reason is simple to state and expensive to get wrong: *the submissions again
 
 Version numbers are minted under the form's own lock, so two simultaneous saves cannot produce one number.
 
-## Unsaved edits live on your device
+## Unsaved edits live on your device {/* #unsaved-edits-live-on-your-device */}
 
 A draft is held locally until you save, keyed by the form **and by the version it started from** — so a draft begun against 1.1 is never offered on top of a 1.2 that was published elsewhere.
 
-## What saving refuses
+## What saving refuses {/* #what-saving-refuses */}
 
 Stated before the round trip, not after it:
 
@@ -47,11 +47,11 @@ Stated before the round trip, not after it:
 
 An empty form is a legitimate **draft**. It just cannot be published.
 
-## Reading and writing
+## Reading and writing {/* #reading-and-writing */}
 
 The browser **reads** forms and never writes them. Both write paths are server-side functions bounded to laboratory owners and managers.
 
-## The list and the submissions
+## The list and the submissions {/* #the-list-and-the-submissions */}
 
 **`/forms`** lists every form with its version, how many questions it asks, whether any answer identifies a person, how many submissions it has received, and whether it is live or a draft. A draft prints no version. **Build a form** opens the builder.
 

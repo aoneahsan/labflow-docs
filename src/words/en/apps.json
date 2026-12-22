@@ -1,0 +1,26 @@
+{
+  "title": "Get LabFlow on the web and Android",
+  "description": "Every place LabFlow is released: the web app, the Android app on Google Play and these docs, with what each one is for and where a new laboratory should start.",
+  "lead": "The lab on the workstation and in your pocket, with these guides a tab away.",
+  "here": "You're reading it",
+  "platforms": {
+    "web": {
+      "name": "LabFlow web app",
+      "title": "At the bench and the front desk",
+      "text": "Register samples, run tests, review results and release reports from any computer in the lab.",
+      "cta": "Open LabFlow"
+    },
+    "android": {
+      "name": "Google Play",
+      "title": "On your Android phone",
+      "text": "Check a sample, a pending result or today's worklist away from the workstation.",
+      "cta": "Get it on Google Play"
+    },
+    "docs": {
+      "name": "Documentation",
+      "title": "These docs",
+      "text": "The user guide, how the lab workflow fits together, and what is on the roadmap.",
+      "cta": "Read the docs"
+    }
+  }
+}

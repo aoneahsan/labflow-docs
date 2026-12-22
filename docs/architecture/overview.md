@@ -17,7 +17,7 @@ image: /img/labflow-social-card.png
 
 LabFlow is a single-page web application over a hosted Postgres database. That is the whole shape.
 
-## The pieces
+## The pieces {/* #the-pieces */}
 
 | Layer | What |
 |---|---|
@@ -32,17 +32,17 @@ LabFlow is a single-page web application over a hosted Postgres database. That i
 | **Local storage** | `strata-storage`, the single wrapper over browser storage |
 | **Text** | Every user-visible string goes through i18next |
 
-## One database, and dev is prod
+## One database, and dev is prod {/* #one-database-and-dev-is-prod */}
 
 There is **one Supabase project**. It serves development and production, which is a deliberate constraint rather than an oversight: nothing here can be tested against a copy that behaves differently from the real thing, and no destructive database command is available to anyone.
 
-### The schema is TypeScript
+### The schema is TypeScript {/* #the-schema-is-typescript */}
 
 Tables, columns, indexes, enums and row-level-security policies are **declared in TypeScript**, and migrations are generated from those declarations and applied by the Supabase CLI. One source of truth, one applier, one history.
 
 Migrations are forward-only, additive and idempotent. Anything destructive is a separate, explicit decision.
 
-## Where server-side work happens
+## Where server-side work happens {/* #where-server-side-work-happens */}
 
 Two places, and the split is deliberate:
 
@@ -51,7 +51,7 @@ Two places, and the split is deliberate:
 
 Server functions never hand the browser a privilege it does not otherwise have. Where one runs with elevated rights, the actor is pinned from the verified session rather than taken from the request.
 
-## Patient data does not leave the boundary
+## Patient data does not leave the boundary {/* #patient-data-does-not-leave-the-boundary */}
 
 **Not into a URL, an analytics property, a log line or an error payload.**
 
@@ -64,11 +64,11 @@ Server functions never hand the browser a privilege it does not otherwise have. 
 
 The one deliberate exception is patient search, which writes the typed query into `?q=` so a search can be shared and reopened. Browser history and the referrer header are not scrubbed, and that is the accepted residual cost of that decision, stated rather than hidden.
 
-## Every provider is optional
+## Every provider is optional {/* #every-provider-is-optional */}
 
 Sentry, Amplitude, Clarity, Google Analytics and push are each **gated on their own key**. An absent key skips that provider entirely — the application runs without any of them, and no build ever requires a secret to succeed.
 
-## Read next
+## Read next {/* #read-next */}
 
 - [Tenancy and row-level security](./tenancy-and-rls.md) — how two laboratories share one database.
 - [Records and trails](./records-and-trails.md) — one writer per value, append-only history, and versioned results.

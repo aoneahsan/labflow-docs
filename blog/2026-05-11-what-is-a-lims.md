@@ -19,7 +19,7 @@ keywords:
 
 ---
 
-## What a LIMS does (and doesn't)
+## What a LIMS does (and doesn't) {/* #what-a-lims-does-and-doesnt */}
 
 A LIMS owns the operational backbone of a laboratory. Specifically:
 
@@ -45,7 +45,7 @@ The split is sharp on purpose. A LIMS is optimised for the laboratory's idiosync
 
 ---
 
-## LIMS vs LIS — the term-of-art confusion
+## LIMS vs LIS — the term-of-art confusion {/* #lims-vs-lis--the-term-of-art-confusion */}
 
 The two terms are used interchangeably in casual conversation, but historically they meant slightly different things:
 
@@ -61,7 +61,7 @@ As of 2026 the distinction has faded. Cloud-era systems serve both clinical and 
 
 ---
 
-## LIMS vs EMR — the most common confusion
+## LIMS vs EMR — the most common confusion {/* #lims-vs-emr--the-most-common-confusion */}
 
 The EMR (Electronic Medical Record) is the system a clinician uses; the LIMS is the system a laboratory uses. The two systems integrate but do not overlap.
 
@@ -73,13 +73,13 @@ A typical flow:
 4. The LIMS transmits the result back to the EMR via HL7 v2 (`ORU^R01`) or FHIR R4 (`Observation` + `DiagnosticReport`).
 5. The clinician reads the result in the EMR; the patient's chart now carries it.
 
-The two systems are joined at the hip but maintained separately. A clinician never logs into the LIMS; a lab technologist never logs into the EMR. Each system owns its own audit log, its own user list, and its own data model. The integration is a structured message-passing relationship, not a shared database.
+The two systems are joined at the hip but maintained separately. A clinician works in the EMR and a lab technologist works in the LIMS. Each system owns its own audit log, its own user list, and its own data model. The integration is a structured message-passing relationship, not a shared database.
 
-A LIMS that bundles a patient portal (so patients can see their own results without going through the EMR) is a common modern feature. The portal is a LIMS-side surface, not an EMR-side feature. (LabFlow does not have one today — it is [planned and unbuilt](/docs/roadmap).)
+A LIMS that bundles a patient portal (so patients can see their own results without going through the EMR) is a common modern feature. The portal is a LIMS-side surface, not an EMR-side feature. (LabFlow has one: [the patient portal](/docs/user-guide/patient-portal).)
 
 ---
 
-## The modern cloud-multi-tenant pattern
+## The modern cloud-multi-tenant pattern {/* #the-modern-cloud-multi-tenant-pattern */}
 
 The 1990s and 2000s LIMS pattern was a self-hosted, single-tenant Windows application sold per-seat with annual maintenance fees. The 2020s pattern is cloud-hosted, multi-tenant SaaS billed per-tenant or per-test, with these characteristics:
 
@@ -98,7 +98,7 @@ LabFlow is a multi-tenant cloud LIMS on hosted Postgres, with the tenant boundar
 
 ---
 
-## What to look for in a LIMS (the buyer's checklist)
+## What to look for in a LIMS (the buyer's checklist) {/* #what-to-look-for-in-a-lims-the-buyers-checklist */}
 
 The list a hospital procurement team should check, in roughly the order of how easily the answer can be verified:
 
@@ -113,50 +113,50 @@ The list a hospital procurement team should check, in roughly the order of how e
 9. **Per-tenant configuration depth** — branding, report templates, label templates, working hours, integrations, all configurable without vendor engagement.
 10. **Honest pricing transparency** — published per-tenant or per-test pricing, with no "request a demo" gating on the core price tier.
 
-A LIMS that scores well on these ten is in the top quartile of the modern market.
+Ask each vendor to put its answer to all ten in writing.
 
 ---
 
-## Frequently asked questions
+## Frequently asked questions {/* #frequently-asked-questions */}
 
-### Is a LIMS the same as a Laboratory Information System (LIS)?
+### Is a LIMS the same as a Laboratory Information System (LIS)? {/* #is-a-lims-the-same-as-a-laboratory-information-system-lis */}
 
 For practical purposes in 2026, yes. The terms have converged; "LIMS" is now the umbrella term used by most vendors for both clinical and industrial laboratory software. A casual mention of "LIS" in a clinical-laboratory context can be read as a synonym.
 
-### Can a small lab (5 staff, no IT team) run a modern LIMS?
+### Can a small lab (5 staff, no IT team) run a modern LIMS? {/* #can-a-small-lab-5-staff-no-it-team-run-a-modern-lims */}
 
-Yes — cloud-multi-tenant LIMS are explicitly designed for the small-lab case. The lab signs up, configures the tenant settings (branding, working hours, integrations) through a UI, and the system is operational within days. No IT team required for the LIMS itself; the lab's clinic-level IT team handles the network and the integrations with the EMR.
+Yes — cloud-multi-tenant LIMS are explicitly designed for the small-lab case. The lab signs up, configures the tenant settings (branding, working hours, integrations) through a UI, and the system itself is ready within days. A full go-live, with an EMR integration, training and a parallel run, takes longer; the answer on timelines below gives the weeks. No IT team required for the LIMS itself; the lab's clinic-level IT team handles the network and the integrations with the EMR.
 
-### What does a LIMS typically cost?
+### What does a LIMS typically cost? {/* #what-does-a-lims-typically-cost */}
 
 The market range in 2026 is wide. Single-tenant on-premise LIMS from incumbents cost six to seven figures upfront plus maintenance. Cloud-multi-tenant LIMS price per-tenant per-month or per-test. The honest answer is "ask the vendor for a published per-test or per-tenant rate" — vendors who refuse to publish are often the ones with the widest variance.
 
-### Are open-source LIMS viable?
+### Are open-source LIMS viable? {/* #are-open-source-lims-viable */}
 
 OpenELIS, SENAITE, and a few others exist and are used in specific deployments (typically resource-constrained or public-health labs). The trade-off is operational cost: an open-source LIMS shifts the cost from license fees to hosting, maintenance, and customisation. For a small lab without an IT team, a SaaS LIMS is usually cheaper end-to-end. For a large public-health network with engineering staff, open-source is viable.
 
-### How long does a LIMS implementation take?
+### How long does a LIMS implementation take? {/* #how-long-does-a-lims-implementation-take */}
 
 A simple deployment of a cloud-multi-tenant LIMS for a single-site clinical lab can complete in 4-8 weeks (configuration + EMR integration + staff training + parallel-run). A multi-site, multi-EMR deployment can take 6-12 months. The classic on-premise LIMS implementations historically took 18-24 months; cloud has compressed this dramatically.
 
-### Does a LIMS replace the lab's instruments?
+### Does a LIMS replace the lab's instruments? {/* #does-a-lims-replace-the-labs-instruments */}
 
 No. Instruments are the analytical hardware (chemistry analysers, haematology counters, microbiology readers). A LIMS reads results from those instruments — typically via HL7 v2 `ORU^R01` messages or instrument-specific file formats — and provides the operational layer around them. The instrument vendors and the LIMS vendor are usually different companies; the integration is documented per instrument.
 
-### What's the biggest mistake a lab makes when choosing a LIMS?
+### What's the biggest mistake a lab makes when choosing a LIMS? {/* #whats-the-biggest-mistake-a-lab-makes-when-choosing-a-lims */}
 
 Buying for today rather than for the lab's growth trajectory. A LIMS that's perfect for 200 samples/day at a single site becomes a bottleneck at 2000/day across three sites. The reverse mistake — over-provisioning for hypothetical scale — also happens but is less common. The pragmatic move is to assume 5x growth over five years and verify the LIMS handles that without architectural changes.
 
 ---
 
-## Where to read more
+## Where to read more {/* #where-to-read-more */}
 
 - [LabFlow's user guide](/docs/user-guide/overview) — every screen the product actually ships, area by area.
 - [Result review and release](/docs/user-guide/result-review-and-release) — the release gate, critical-value escalation, and why an amendment is a new version rather than an edit.
 - [Tenancy and row-level security](/docs/architecture/tenancy-and-rls) — how two laboratories share one database.
 - [What LabFlow has not built](/docs/roadmap) — including a live analyser or EMR interface.
 
-LabFlow is one example of a multi-tenant cloud LIMS, and it is partly built: its documentation states which areas exist and which do not. Other vendors will document their offerings differently; the buyer's checklist above is vendor-neutral.
+LabFlow is one example of a multi-tenant cloud LIMS, and its documentation states what it does and what it does not. Other vendors will document their offerings differently; the buyer's checklist above is vendor-neutral.
 
 ---
 

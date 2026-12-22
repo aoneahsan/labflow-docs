@@ -10,14 +10,17 @@ export interface Redirect {
   readonly to: string;
 }
 
-const TOPICS: Readonly<Record<string, {readonly label: string; readonly to: string}>> = {
-  lims: {label: 'LIMS', to: '/blog/what-is-a-lims'},
-  'quality-control': {label: 'Quality control', to: '/docs/user-guide/quality-control'},
-  integration: {label: 'Integration', to: '/docs/user-guide/interoperability'},
-  healthcare: {label: 'Healthcare', to: '/docs/user-guide/compliance-and-audit'},
-  primer: {label: 'Primer', to: '/blog/what-is-a-lims'},
-  comparison: {label: 'Comparison', to: '/blog/hl7-v2-vs-fhir-r4'},
-};
+const TOPICS = {
+  lims: '/blog/what-is-a-lims',
+  'quality-control': '/docs/user-guide/quality-control',
+  integration: '/docs/user-guide/interoperability',
+  healthcare: '/docs/user-guide/compliance-and-audit',
+  primer: '/blog/what-is-a-lims',
+  comparison: '/blog/hl7-v2-vs-fhir-r4',
+} as const;
+
+/** A topic's id. Its name in the reader's language: `src/components/SitemapPage/words.ts`. */
+export type Topic = keyof typeof TOPICS;
 
 /** Every address this site used to serve and now redirects. */
 export const REDIRECTS: readonly Redirect[] = [
@@ -26,22 +29,31 @@ export const REDIRECTS: readonly Redirect[] = [
   {from: '/blog/archive', to: '/blog'},
   // One author, the team, beside the same posts `/blog` lists.
   {from: '/blog/authors', to: '/docs/author'},
-  ...Object.entries(TOPICS).map(([topic, {to}]) => ({from: `/blog/tags/${topic}`, to})),
+  ...Object.entries(TOPICS).map(([topic, to]) => ({from: `/blog/tags/${topic}`, to})),
 ];
 
 /**
- * A post's topic labels.
+ * Whether a value is a topic this blog has.
+ *
+ * @param value - an entry of a post's `topics:`
+ * @returns true for a key of `TOPICS`
+ */
+function isTopic(value: unknown): value is Topic {
+  return typeof value === 'string' && Object.hasOwn(TOPICS, value);
+}
+
+/**
+ * A post's topics.
  *
  * @param frontMatter - the post's front matter
- * @returns the labels, in the post's order
+ * @returns the topic ids, in the post's order
  * @throws for a topic with no entry here, so a typed-wrong topic never reaches `/sitemap`
  */
-export function topicsOf(frontMatter: object): string[] {
+export function topicsOf(frontMatter: object): Topic[] {
   const {topics} = frontMatter as {topics?: unknown};
   if (!Array.isArray(topics)) return [];
-  return topics.map((topic) => {
-    const entry = TOPICS[String(topic)];
-    if (entry === undefined) throw new Error(`blog-topics: no topic "${String(topic)}" in plugins/blog-topics.ts`);
-    return entry.label;
+  return topics.map((topic: unknown) => {
+    if (!isTopic(topic)) throw new Error(`blog-topics: no topic "${String(topic)}" in plugins/blog-topics.ts`);
+    return topic;
   });
 }

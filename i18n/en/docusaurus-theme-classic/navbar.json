@@ -1,0 +1,54 @@
+{
+  "title": {
+    "message": "LabFlow",
+    "description": "The title in the navbar"
+  },
+  "logo.alt": {
+    "message": "LabFlow logo",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.Documentation": {
+    "message": "Documentation",
+    "description": "Navbar item with label Documentation"
+  },
+  "item.label.User Guide": {
+    "message": "User Guide",
+    "description": "Navbar item with label User Guide"
+  },
+  "item.label.Architecture": {
+    "message": "Architecture",
+    "description": "Navbar item with label Architecture"
+  },
+  "item.label.Status": {
+    "message": "Status",
+    "description": "Navbar item with label Status"
+  },
+  "item.label.Blog": {
+    "message": "Blog",
+    "description": "Navbar item with label Blog"
+  },
+  "item.label.About": {
+    "message": "About",
+    "description": "Navbar item with label About"
+  },
+  "item.label.Get LabFlow": {
+    "message": "Get LabFlow",
+    "description": "Navbar item with label Get LabFlow"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub",
+    "description": "Navbar item with label GitHub"
+  },
+  "item.label.LabFlow web app": {
+    "message": "LabFlow web app",
+    "description": "Navbar item with label LabFlow web app"
+  },
+  "item.label.Google Play": {
+    "message": "Google Play",
+    "description": "Navbar item with label Google Play"
+  },
+  "item.label.All apps": {
+    "message": "All apps",
+    "description": "Navbar item with label All apps"
+  }
+}

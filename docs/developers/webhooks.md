@@ -16,7 +16,7 @@ image: /img/labflow-social-card.png
 states and times only, never a result value or anything that identifies a patient; read the record through the
 [API](./api.md) with your own key when you need more.
 
-## Events
+## Events {/* #events */}
 
 | Event | Who receives it | Sent when |
 |---|---|---|
@@ -28,12 +28,12 @@ states and times only, never a result value or anything that identifies a patien
 | `inventory.low_stock` | Staff whose role opens stock | On-hand stock reaches the reorder point |
 | `webhook.test` | You | You press **Send a test event** |
 
-## Addresses
+## Addresses {/* #addresses */}
 
 `https://` only, on 443 or 8443. Private, local, link-local and cloud metadata addresses are refused, also when a host
 name resolves to one.
 
-## Checking a request
+## Checking a request {/* #checking-a-request */}
 
 LabFlow follows <a href="https://www.standardwebhooks.com/" target="_blank" rel="noopener noreferrer nofollow">Standard Webhooks</a>: `webhook-id` (the same on every retry),
 `webhook-timestamp` and `webhook-signature` (`v1,` and a base64 HMAC-SHA256). The secret starts `whsec_`.
@@ -46,7 +46,7 @@ const event = wh.verify(rawBody, headers); // throws on a bad signature or an ol
 
 Verify the exact bytes you received, before parsing. Refuse a timestamp more than 300 seconds from now.
 
-## Retries
+## Retries {/* #retries */}
 
 Any `2xx` is delivered. Otherwise LabFlow retries at once, then after 5 seconds, 5 minutes, 30 minutes, 2 hours, 5
 hours, 10 hours and 10 hours. An address is turned off only by `410 Gone` or after 5 days of failing, and you get an

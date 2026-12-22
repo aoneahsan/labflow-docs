@@ -1,0 +1,29 @@
+{
+  "version.label": {
+    "message": "आगामी"
+  },
+  "sidebar.tutorialSidebar.category.Getting Started": {
+    "message": "शुरुआत"
+  },
+  "sidebar.tutorialSidebar.category.User Guide": {
+    "message": "उपयोगकर्ता गाइड"
+  },
+  "sidebar.tutorialSidebar.category.Portals & Platform": {
+    "message": "पोर्टल और प्लैटफ़ॉर्म"
+  },
+  "sidebar.tutorialSidebar.category.Moving to LabFlow": {
+    "message": "LabFlow पर आना"
+  },
+  "sidebar.tutorialSidebar.category.White-label & licensing": {
+    "message": "व्हाइट-लेबल और लाइसेंस"
+  },
+  "sidebar.tutorialSidebar.category.Developers": {
+    "message": "डेवलपर"
+  },
+  "sidebar.tutorialSidebar.category.Architecture": {
+    "message": "ढाँचा"
+  },
+  "sidebar.tutorialSidebar.category.Hosting & Publishing": {
+    "message": "होस्टिंग और प्रकाशन"
+  }
+}

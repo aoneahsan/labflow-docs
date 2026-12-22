@@ -1,0 +1,155 @@
+{
+  "docs.feed.item.published": {
+    "message": "Published {published_date}"
+  },
+  "docs.feed.title": {
+    "message": "LabFlow blog feed, newest post first"
+  },
+  "docs.feed.meta.description": {
+    "message": "Every post on the LabFlow blog, newest first, with the RSS and Atom addresses to paste into a feed reader so new laboratory guides reach you when they appear."
+  },
+  "docs.feed.intro": {
+    "message": "Every post on the LabFlow blog, newest first."
+  },
+  "docs.feed.rss.heading": {
+    "message": "Follow by RSS"
+  },
+  "docs.feed.rss.body": {
+    "message": "RSS is a plain list of new posts that a feed reader checks for you. Copy the link below into yours, and new posts appear there by themselves."
+  },
+  "docs.feed.rss.link_label": {
+    "message": "RSS link"
+  },
+  "docs.feed.copy": {
+    "message": "Copy link"
+  },
+  "docs.feed.copied": {
+    "message": "Copied"
+  },
+  "docs.feed.copy_failed": {
+    "message": "The link could not be copied. Select it and copy it yourself."
+  },
+  "docs.feed.atom.label": {
+    "message": "Atom feed"
+  },
+  "docs.feed.atom.hint": {
+    "message": "The same posts in Atom."
+  },
+  "docs.feed.item.read": {
+    "message": "Read the post"
+  },
+  "docs.feed.empty.title": {
+    "message": "No posts yet"
+  },
+  "docs.feed.empty.body": {
+    "message": "The first one appears here, and in your feed reader, when it is published."
+  },
+  "docs.sitemap.title": {
+    "message": "Sitemap of every LabFlow docs page"
+  },
+  "docs.sitemap.meta.description": {
+    "message": "Every page of the LabFlow documentation in one place, grouped and searchable: getting started, the user guide, the portals, the architecture and the blog."
+  },
+  "docs.sitemap.intro": {
+    "message": "Every page of the LabFlow documentation, grouped and searchable."
+  },
+  "docs.sitemap.files.label": {
+    "message": "Files"
+  },
+  "docs.sitemap.file.sitemap_xml.label": {
+    "message": "sitemap.xml"
+  },
+  "docs.sitemap.file.sitemap_xml.hint": {
+    "message": "The same list, in the format search engines read."
+  },
+  "docs.sitemap.file.feed_xml.label": {
+    "message": "feed.xml"
+  },
+  "docs.sitemap.file.feed_xml.hint": {
+    "message": "New blog posts, for a feed reader."
+  },
+  "docs.sitemap.file.rss.label": {
+    "message": "RSS feed"
+  },
+  "docs.sitemap.file.rss.hint": {
+    "message": "The same posts as feed.xml, at the blog’s address."
+  },
+  "docs.sitemap.file.atom.label": {
+    "message": "Atom feed"
+  },
+  "docs.sitemap.file.atom.hint": {
+    "message": "The same posts in Atom."
+  },
+  "docs.sitemap.file.llms.label": {
+    "message": "llms.txt"
+  },
+  "docs.sitemap.file.llms.hint": {
+    "message": "A plain-text summary of the documentation, with a link to every page."
+  },
+  "docs.sitemap.search.label": {
+    "message": "Search pages"
+  },
+  "docs.sitemap.search.placeholder": {
+    "message": "Try “accession” or “release”"
+  },
+  "docs.sitemap.search.count": {
+    "message": "1 page|{count} pages"
+  },
+  "docs.sitemap.search.count_query": {
+    "message": "1 page matches “{query}”|{count} pages match “{query}”"
+  },
+  "docs.sitemap.group.docs": {
+    "message": "Documentation"
+  },
+  "docs.sitemap.group.posts": {
+    "message": "Blog"
+  },
+  "docs.sitemap.empty.title": {
+    "message": "No pages match “{query}”"
+  },
+  "docs.sitemap.empty.body": {
+    "message": "Try a shorter word, or clear the search to see every page."
+  },
+  "docs.sitemap.empty.action": {
+    "message": "Clear search"
+  },
+  "docs.sitemap.topic.lims": {
+    "message": "LIMS"
+  },
+  "docs.sitemap.topic.quality-control": {
+    "message": "Quality control"
+  },
+  "docs.sitemap.topic.integration": {
+    "message": "Integration"
+  },
+  "docs.sitemap.topic.healthcare": {
+    "message": "Healthcare"
+  },
+  "docs.sitemap.topic.primer": {
+    "message": "Primer"
+  },
+  "docs.sitemap.topic.comparison": {
+    "message": "Comparison"
+  },
+  "docs.search.button": {
+    "message": "Search"
+  },
+  "docs.search.clear": {
+    "message": "Clear the search"
+  },
+  "docs.search.placeholder": {
+    "message": "Search these docs"
+  },
+  "docs.search.error": {
+    "message": "The search didn't load"
+  },
+  "docs.search.error.help": {
+    "message": "Check your connection, then try again."
+  },
+  "docs.search.none": {
+    "message": "No page found:"
+  },
+  "docs.search.try": {
+    "message": "You could try"
+  }
+}

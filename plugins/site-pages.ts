@@ -2,7 +2,7 @@
  * The site-pages plugin: the pages people use to find everything on the site (`/sitemap`, `/feed`), and the feed
  * file machines read at the site root (`/feed.xml`).
  *
- * - `allContentLoaded` reads what the docs and blog plugins loaded (each page's title, description and tags, the
+ * - `allContentLoaded` reads what the docs and blog plugins loaded (each page's title, description and topics, the
  *   sidebar's order, the posts), writes it once as JSON and adds both routes. Docusaurus prerenders them, so every
  *   card and post is in the built HTML before any script runs.
  * - `postBuild` copies the blog's RSS feed to `/feed.xml` with its own self link, so the two never disagree.
@@ -18,8 +18,7 @@ import { setTimeout as delay } from 'node:timers/promises';
 import type { BlogContent } from '@docusaurus/plugin-content-blog';
 import type { LoadedContent as DocsContent } from '@docusaurus/plugin-content-docs';
 import type { AllContent, LoadContext, Plugin, PluginModule } from '@docusaurus/types';
-import { topicsOf } from './blog-topics.ts';
-import PRODUCT_PAGES from '../src/data/products.pages.json';
+import { topicsOf, type Topic } from './blog-topics.ts';
 import { DEVELOPER_LASTMOD, ECOSYSTEM_LASTMOD, PRODUCTS } from '../src/data/products.ts';
 import { APPS_LASTMOD } from '../src/data/platforms.ts';
 
@@ -47,7 +46,7 @@ export interface SitePage {
   readonly permalink: string;
   readonly title: string;
   readonly description: string;
-  readonly tags: readonly string[];
+  readonly topics: readonly Topic[];
 }
 
 /** A blog post, with the day it was published (`YYYY-MM-DD`, UTC). */
@@ -106,7 +105,7 @@ function docPage(doc: DocMetadata): SitePage {
     permalink: doc.permalink,
     title: doc.title,
     description: doc.description,
-    tags: doc.tags.map((tag) => tag.label),
+    topics: [],
   };
 }
 
@@ -148,7 +147,7 @@ function docsGroups(version: DocsVersion): SiteGroup[] {
           permalink: link.permalink,
           title: link.title ?? category.label,
           description: link.description ?? '',
-          tags: [],
+          topics: [],
         },
         into
       );
@@ -202,13 +201,13 @@ function collect(allContent: AllContent, blogPermalink: string): SitePagesData {
       permalink: metadata.permalink,
       title: metadata.title,
       description: metadata.description,
-      tags: topicsOf(metadata.frontMatter),
+      topics: topicsOf(metadata.frontMatter),
       date: metadata.date.toISOString().slice(0, 10),
     }))
     .sort((a, b) => b.date.localeCompare(a.date));
   return {
     groups: version === undefined ? [] : docsGroups(version),
-    blog: { permalink: blogPermalink, title: blog.blogTitle, description: blog.blogDescription, tags: [] },
+    blog: { permalink: blogPermalink, title: blog.blogTitle, description: blog.blogDescription, topics: [] },
     posts,
   };
 }
@@ -382,9 +381,12 @@ export default function sitePages({ blogPath }: SitePagesOptions): PluginModule 
           modules: { site },
         });
         // One page a product, each with only its own words in its bundle.
+        const productPages = JSON.parse(
+          readFileSync(path.join(context.siteDir, 'src/words', context.i18n.currentLocale, 'product-pages.json'), 'utf8'),
+        ) as Readonly<Record<string, object | undefined>>;
         for (const product of PRODUCTS) {
-          const words = (PRODUCT_PAGES as Readonly<Record<string, object | undefined>>)[product.id];
-          if (words === undefined) throw new Error(`src/data/products.pages.json has no page for ${product.id}`);
+          const words = productPages[product.id];
+          if (words === undefined) throw new Error(`product-pages.json has no page for ${product.id}`);
           const page = await actions.createData(`product-${product.id}.json`, JSON.stringify({ id: product.id, ...words }));
           actions.addRoute({
             path: `${base}/ecosystem/${product.id}`,

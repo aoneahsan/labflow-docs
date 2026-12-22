@@ -1,0 +1,56 @@
+{
+  "name": "Autres produits de Zaions",
+  "band": {
+    "lead": "Les créateurs de LabFlow ont d’autres produits. Chacun est distinct de LabFlow. Voici la première chose que vous feriez dans chacun.",
+    "previous": "Produit précédent",
+    "next": "Produit suivant",
+    "play": "Lecture",
+    "pause": "Pause",
+    "count": "{at} sur {total}",
+    "all": "Voir tous les produits de Zaions"
+  },
+  "card": {
+    "visit": "Voir {product}",
+    "first": "Premiers pas",
+    "firstWith": "Premiers pas avec {product}"
+  },
+  "page": {
+    "title": "Les autres produits des créateurs de LabFlow",
+    "description": "Les autres produits de Zaions, avec la première chose à faire dans chacun, une page de premiers pas et un lien vers son site, à côté des guides de LabFlow.",
+    "lead": "Vous êtes dans la documentation de LabFlow, et rien de ce qui suit ne fait partie de LabFlow ni n’est nécessaire à un laboratoire. Ce sont les autres réalisations des mêmes personnes. La ligne à côté de chaque nom dit ce que vous y feriez en premier. Si vous cherchez le logiciel de laboratoire, revenez à <intro>l’introduction à LabFlow</intro>, ou lisez <developer>qui réalise tout cela</developer>.",
+    "viewsLabel": "Affichage des produits",
+    "views": {
+      "grid": "Grille",
+      "list": "Liste",
+      "table": "Tableau"
+    },
+    "main": "Produits principaux",
+    "other": "Paquets et petites applications",
+    "columns": {
+      "name": "Nom",
+      "kind": "Ce que c’est",
+      "first": "Ce que vous faites en premier",
+      "links": "Liens"
+    },
+    "docs": "Documentation"
+  },
+  "product": {
+    "home": "Accueil",
+    "order": "Dans cet ordre",
+    "note": "Bon à savoir",
+    "docs": "Lire sa documentation",
+    "separate": "{product} est distinct de LabFlow. Pour le logiciel de laboratoire, ouvrez <intro>l’introduction à LabFlow</intro>.",
+    "around": "Autres produits"
+  },
+  "kinds": {
+    "web": "Application web",
+    "android": "Application Android",
+    "extension": "Extension de navigateur",
+    "wordpress": "Extension WordPress",
+    "updates": "Service de mises à jour",
+    "package": "Paquet npm",
+    "cleanup": "Outil de nettoyage",
+    "slack": "Archive Slack",
+    "person": "Développeur"
+  }
+}

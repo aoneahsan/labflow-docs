@@ -1,0 +1,80 @@
+{
+  "link.title.Get LabFlow": {
+    "message": "الحصول على LabFlow"
+  },
+  "link.title.Documentation": {
+    "message": "التوثيق"
+  },
+  "link.title.Project": {
+    "message": "المشروع"
+  },
+  "link.title.Contact": {
+    "message": "التواصل"
+  },
+  "link.item.label.LabFlow web app": {
+    "message": "تطبيق LabFlow على الويب"
+  },
+  "link.item.label.Google Play": {
+    "message": "Google Play"
+  },
+  "link.item.label.All apps": {
+    "message": "كل التطبيقات"
+  },
+  "link.item.label.Plans and prices": {
+    "message": "الباقات والأسعار"
+  },
+  "link.item.label.Introduction": {
+    "message": "مقدمة"
+  },
+  "link.item.label.Getting Started": {
+    "message": "بدء الاستخدام"
+  },
+  "link.item.label.User Guide": {
+    "message": "دليل المستخدم"
+  },
+  "link.item.label.Architecture": {
+    "message": "البنية"
+  },
+  "link.item.label.Status and limits": {
+    "message": "الحالة والحدود"
+  },
+  "link.item.label.Documentation source": {
+    "message": "مصدر التوثيق"
+  },
+  "link.item.label.Blog": {
+    "message": "المدونة"
+  },
+  "link.item.label.RSS Feed": {
+    "message": "خلاصة RSS"
+  },
+  "link.item.label.The LabFlow project page": {
+    "message": "صفحة مشروع LabFlow"
+  },
+  "link.item.label.About the developer": {
+    "message": "عن المطوّر"
+  },
+  "link.item.label.More from Zaions": {
+    "message": "المزيد من Zaions"
+  },
+  "link.item.label.Sitemap": {
+    "message": "خريطة الموقع"
+  },
+  "link.item.label.Feed": {
+    "message": "الخلاصة"
+  },
+  "link.item.label.About LabFlow": {
+    "message": "عن LabFlow"
+  },
+  "link.item.label.Email the LabFlow team": {
+    "message": "مراسلة فريق LabFlow بالبريد"
+  },
+  "link.item.label.Support the Project": {
+    "message": "دعم المشروع"
+  },
+  "copyright": {
+    "message": "LabFlow — طُوِّر بحب من فريق Zaions · © 2026 LabFlow"
+  },
+  "logo.alt": {
+    "message": "شعار LabFlow"
+  }
+}
