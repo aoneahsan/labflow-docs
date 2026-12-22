@@ -72,6 +72,6 @@ Opening a submitted document (an identity document or an application's accredita
 
 ## Platform analytics {/* #platform-analytics */}
 
-Three tabs — Activity, Laboratory billing and Telemetry — filtered by a period of at most a year and by laboratory. **Laboratory billing** is what laboratories invoiced their own patients and insurers; it is labelled as not LabFlow's revenue. **Platform revenue is "not computed"**, because no plan carries a published price.
+Three tabs — Activity, Laboratory billing and Telemetry — filtered by a period of at most a year and by laboratory. **Laboratory billing** is what laboratories invoiced their own patients and insurers; it is labelled as not LabFlow's revenue. **Platform revenue is "not computed"**, because the payment provider holds it and it is not copied here.
 
 **Related:** [Listing a laboratory](./listing-and-my-lab.md) · [Compliance and audit](./compliance-and-audit.md)
