@@ -184,3 +184,9 @@ html[data-theme='dark'] {
     contain-intrinsic-size: auto 380px;
   }
 }
+
+/* On the Arabic and Urdu pages an address, a field name or a command runs in the direction of its own letters.
+   Not `direction: ltr`: the build mirrors the stylesheet for those pages and would turn it round. */
+[dir='rtl'] :not(pre) > code {
+  unicode-bidi: plaintext;
+}

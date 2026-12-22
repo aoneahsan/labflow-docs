@@ -130,5 +130,26 @@
   },
   "docs.sitemap.topic.comparison": {
     "message": "Comparison"
+  },
+  "docs.search.button": {
+    "message": "Search"
+  },
+  "docs.search.clear": {
+    "message": "Clear the search"
+  },
+  "docs.search.placeholder": {
+    "message": "Search these docs"
+  },
+  "docs.search.error": {
+    "message": "The search didn't load"
+  },
+  "docs.search.error.help": {
+    "message": "Check your connection, then try again."
+  },
+  "docs.search.none": {
+    "message": "No page found:"
+  },
+  "docs.search.try": {
+    "message": "You could try"
   }
 }

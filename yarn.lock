@@ -6016,6 +6016,8 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "docs-site@workspace:."
   dependencies:
+    "@docsearch/css": "npm:^3.9.0"
+    "@docsearch/react": "npm:^3.9.0"
     "@docusaurus/core": "npm:3.10.2"
     "@docusaurus/module-type-aliases": "npm:3.10.2"
     "@docusaurus/plugin-content-blog": "npm:3.10.2"
