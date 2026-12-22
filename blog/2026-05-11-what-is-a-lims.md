@@ -73,9 +73,9 @@ A typical flow:
 4. The LIMS transmits the result back to the EMR via HL7 v2 (`ORU^R01`) or FHIR R4 (`Observation` + `DiagnosticReport`).
 5. The clinician reads the result in the EMR; the patient's chart now carries it.
 
-The two systems are joined at the hip but maintained separately. A clinician never logs into the LIMS; a lab technologist never logs into the EMR. Each system owns its own audit log, its own user list, and its own data model. The integration is a structured message-passing relationship, not a shared database.
+The two systems are joined at the hip but maintained separately. A clinician works in the EMR and a lab technologist works in the LIMS. Each system owns its own audit log, its own user list, and its own data model. The integration is a structured message-passing relationship, not a shared database.
 
-A LIMS that bundles a patient portal (so patients can see their own results without going through the EMR) is a common modern feature. The portal is a LIMS-side surface, not an EMR-side feature. (LabFlow does not have one today — it is [planned and unbuilt](/docs/roadmap).)
+A LIMS that bundles a patient portal (so patients can see their own results without going through the EMR) is a common modern feature. The portal is a LIMS-side surface, not an EMR-side feature. (LabFlow has one: [the patient portal](/docs/user-guide/patient-portal).)
 
 ---
 
@@ -113,7 +113,7 @@ The list a hospital procurement team should check, in roughly the order of how e
 9. **Per-tenant configuration depth** — branding, report templates, label templates, working hours, integrations, all configurable without vendor engagement.
 10. **Honest pricing transparency** — published per-tenant or per-test pricing, with no "request a demo" gating on the core price tier.
 
-A LIMS that scores well on these ten is in the top quartile of the modern market.
+Ask each vendor to put its answer to all ten in writing.
 
 ---
 
@@ -156,7 +156,7 @@ Buying for today rather than for the lab's growth trajectory. A LIMS that's perf
 - [Tenancy and row-level security](/docs/architecture/tenancy-and-rls) — how two laboratories share one database.
 - [What LabFlow has not built](/docs/roadmap) — including a live analyser or EMR interface.
 
-LabFlow is one example of a multi-tenant cloud LIMS, and it is partly built: its documentation states which areas exist and which do not. Other vendors will document their offerings differently; the buyer's checklist above is vendor-neutral.
+LabFlow is one example of a multi-tenant cloud LIMS, and its documentation states what it does and what it does not. Other vendors will document their offerings differently; the buyer's checklist above is vendor-neutral.
 
 ---
 

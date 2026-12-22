@@ -18,7 +18,7 @@ keywords:
 
 **Westgard rules are the statistical patterns a clinical laboratory uses to decide whether a quality-control (QC) run is in-control or out-of-control.** First published by James Westgard in *Clinical Chemistry* in 1981, the six base rules — `1-2s`, `1-3s`, `2-2s`, `R-4s`, `4-1s`, `10-x` — combine into multi-rule sets that catch both random and systematic analytical errors with a low false-rejection rate. This post is a working reference: the precise trigger condition for each rule, the clinical interpretation, why `1-2s` is a warning rather than a rejection, the canonical multi-rule set, and how to read a Levey-Jennings chart that visualises everything together. This post is a standalone primer for anyone who needs the rules, independent of any product.
 
-:::note This is a primer
+:::note[This is a primer]
 This post explains the Westgard rules in general. How LabFlow applies them — a violation blocks release of the run's patient results — is on [quality control](/docs/user-guide/quality-control).
 :::
 
@@ -66,7 +66,7 @@ Each rule's name encodes its trigger: "how many consecutive measurements, how ma
 
 **Verdict:** Reject.
 
-**Clinical interpretation:** A measurement at >3 SD has a natural-occurrence probability of about 0.27% (twice the area beyond ±3 SD on a normal distribution). A 1-3s trip on a true in-control run is rare; it usually signals a single random error — a sample mishandling, a pipetting mistake, a one-off analyser glitch. Look at the most recent maintenance or operator change; re-run the QC.
+**Clinical interpretation:** A measurement at >3 SD has a natural-occurrence probability of about 0.27% (the area beyond ±3 SD on a normal distribution, both sides together). A 1-3s trip on a true in-control run is rare; it usually signals a single random error — a sample mishandling, a pipetting mistake, a one-off analyser glitch. Look at the most recent maintenance or operator change; re-run the QC.
 
 ### 2-2s — the systematic-shift catcher {/* #2-2s--the-systematic-shift-catcher */}
 
@@ -74,7 +74,7 @@ Each rule's name encodes its trigger: "how many consecutive measurements, how ma
 
 **Verdict:** Reject.
 
-**Clinical interpretation:** Two consecutive measurements both >2 SD on the same side rarely happens by chance (probability about 0.05%). It usually signals a systematic shift — a new reagent lot needs recalibration, the analyser's calibration has drifted, an instrument temperature is off. The fix is a recalibration or reagent-lot change followed by re-QC.
+**Clinical interpretation:** Two consecutive measurements both >2 SD on the same side rarely happens by chance (probability about 0.1%). It usually signals a systematic shift — a new reagent lot needs recalibration, the analyser's calibration has drifted, an instrument temperature is off. The fix is a recalibration or reagent-lot change followed by re-QC.
 
 The "same side" condition is key. Two measurements at +2.1 SD and -2.1 SD do not trip 2-2s; those would trip R-4s instead (random-error increased imprecision). The directional consistency is what makes 2-2s a systematic signal.
 
@@ -187,7 +187,7 @@ When a rule rejects, the QC run is marked out-of-control and the system locks pa
 | **Instrument fault — service call** | A hardware issue; the analyser needs a service technician |
 | **Override (with a documented clinical reason)** | A lab manager overrides the lock for a documented reason; the override is audit-logged and surfaces on the affected patient reports as a footnote |
 
-Patient reporting unlocks automatically when the next QC pass is in-control. The override path requires a Lab Manager with the explicit `qc.override` permission, and the audit row carries the manager's name and the reason.
+Patient reporting unlocks automatically when the next QC pass is in-control. An override belongs to a named person with the authority to make it, and the audit row carries that name and the reason.
 
 ---
 
@@ -233,7 +233,7 @@ Sigma metrics aren't enforced in rule evaluation; they're an evidence artefact f
 
 ### Why isn't 1-2s a rejection rule? {/* #why-isnt-1-2s-a-rejection-rule */}
 
-Because about 5% of in-control runs naturally trip 1-2s by chance (the area beyond ±2 SD on a normal distribution). Treating every 1-2s as a rejection produces a 5% false-rejection rate — far too high to run a routine clinical workflow. Westgard's 1981 paper specifically warned against this; CLSI EP18 and EP23 echo the warning. Use 1-2s as the trigger that escalates evaluation of the stricter rules.
+Because about 5% of in-control runs naturally trip 1-2s by chance (the area beyond ±2 SD on a normal distribution). Treating every 1-2s as a rejection produces a 5% false-rejection rate — far too high to run a routine clinical workflow. Westgard's 1981 paper specifically warned against this. Use 1-2s as the trigger that escalates evaluation of the stricter rules.
 
 ### How many in-house measurements do I need before I can switch from manufacturer's mean / SD to in-house? {/* #how-many-in-house-measurements-do-i-need-before-i-can-switch-from-manufacturers-mean--sd-to-in-house */}
 
@@ -245,19 +245,19 @@ QC is tracked per (analyte + analyzer + level + lot). A lab with two Cobas analy
 
 ### What's the difference between Westgard and CLSI rules? {/* #whats-the-difference-between-westgard-and-clsi-rules */}
 
-CLSI EP23 and EP18 are the formal standards-body documents that codify and extend Westgard's work for the clinical laboratory. The CLSI documents are normative for accreditation purposes (CAP, CLIA, ISO 15189) and add the procedural overlay — how to run QC, how often, how to document overrides. The Westgard rules themselves remain unchanged; the CLSI documents are the canonical place to find them quoted in a regulator-accepted form.
+They answer different questions. The Westgard rules say when a run should be rejected. The CLSI guidelines say how to plan quality control around rules like these: C24 covers statistical quality control for quantitative measurement procedures, and EP23 covers laboratory quality control based on risk management. A laboratory preparing for accreditation (CAP, CLIA, ISO 15189) usually needs both: a plan for how often it runs controls and what it documents, and the rules it applies to each run.
 
 ### Can I run Westgard rules on qualitative tests (positive / negative results)? {/* #can-i-run-westgard-rules-on-qualitative-tests-positive--negative-results */}
 
-Not directly — Westgard rules are designed for quantitative measurements that follow a roughly normal distribution. Qualitative tests use a different QC scheme: typically, a positive control and a negative control are run with each batch, and the QC pass/fail is binary (did the positive control read positive and the negative control read negative?). The CLSI EP12 standard covers qualitative QC.
+Not directly — Westgard rules are designed for quantitative measurements that follow a roughly normal distribution. Qualitative tests use a different QC scheme: typically, a positive control and a negative control are run with each batch, and the QC pass/fail is binary (did the positive control read positive and the negative control read negative?).
 
 ### What's the false-rejection rate of the canonical multi-rule set? {/* #whats-the-false-rejection-rate-of-the-canonical-multi-rule-set */}
 
-About 0.03 to 0.05 percent per run — i.e. one false rejection in every 2000-3000 in-control runs. This is well below the 1% threshold most labs target. The false-rejection rate of a poorly-chosen rule set can climb much higher; the canonical multi-rule was specifically designed to keep this low while maintaining good error detection.
+Higher than that of any single rule in it. 1-3s alone falsely rejects about 0.27% of in-control measurements, so the full set cannot be lower than that, and every added rule and every extra control level raises it a little. It still stays far below the roughly 5% you get from rejecting on 1-2s alone, which is the reason the set exists. Your own rate depends on how many levels you run and which rules you switch on.
 
 ### Do I need to learn the rules myself, or does the LIMS handle them? {/* #do-i-need-to-learn-the-rules-myself-or-does-the-lims-handle-them */}
 
-A LIMS that implements QC handles the rule evaluation and surfaces the violated-rule code on the run; the lab manager needs to understand what each rejection means in order to choose the right corrective action. The clinical knowledge of "1-3s usually means random error → look at the operator or the most recent maintenance" is what the lab manager brings. (LabFlow does not evaluate QC rules today — see [the roadmap](/docs/roadmap).)
+A LIMS that implements QC handles the rule evaluation and surfaces the violated-rule code on the run; the lab manager needs to understand what each rejection means in order to choose the right corrective action. The clinical knowledge of "1-3s usually means random error → look at the operator or the most recent maintenance" is what the lab manager brings. (LabFlow evaluates the six base rules on every control run and holds the patient results of a run that breaks one — see [quality control](/docs/user-guide/quality-control).)
 
 ### Are Westgard rules used outside clinical chemistry? {/* #are-westgard-rules-used-outside-clinical-chemistry */}
 
@@ -269,8 +269,8 @@ Yes — the same rules apply to any quantitative QC, including haematology, immu
 
 - [LabFlow's quality control](/docs/user-guide/quality-control), and [what LabFlow has not built](/docs/roadmap).
 - The original Westgard paper: J.O. Westgard, P.L. Barry, M.R. Hunt, T. Groth, "A Multi-Rule Shewhart Chart for Quality Control in Clinical Chemistry", *Clinical Chemistry* 1981.
-- CLSI EP23 (statistical quality control for quantitative measurement procedures) and CLSI EP18 (laboratory quality control) — the accreditation-relevant documents.
-- WestgardQC.com — the family's reference site, which has detailed worked examples and additional rule combinations.
+- CLSI C24 (statistical quality control for quantitative measurement procedures) and CLSI EP23 (laboratory quality control based on risk management).
+- Westgard.com — the family's reference site, which has detailed worked examples and additional rule combinations.
 
 ---
 
