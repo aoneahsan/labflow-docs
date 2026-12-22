@@ -265,11 +265,12 @@ const config: Config = {
           to: '/docs/architecture/overview',
           label: 'Architecture',
           position: 'left',
+          className: 'nav-fold-3',
         },
-        // Status and Blog are in the footer too; they step out between the phone menu and 1200 px so the bar fits.
-        {to: '/docs/roadmap', label: 'Status', position: 'left', className: 'nav-step-out'},
-        {to: '/blog', label: 'Blog', position: 'left', className: 'nav-step-out'},
-        {to: '/docs/author', label: 'About', position: 'right'},
+        // Links with a `nav-fold` class are in the footer too, and leave the bar when it runs short (custom.css).
+        {to: '/docs/roadmap', label: 'Status', position: 'left', className: 'nav-fold-1'},
+        {to: '/blog', label: 'Blog', position: 'left', className: 'nav-fold-1'},
+        {to: '/docs/author', label: 'About', position: 'right', className: 'nav-fold-2'},
         {
           type: 'dropdown',
           label: 'Get LabFlow',
@@ -279,8 +280,8 @@ const config: Config = {
             {label: 'All apps', to: '/apps'},
           ],
         },
-        {href: DOCS_REPO, label: 'GitHub', position: 'right'},
-        {type: 'localeDropdown', position: 'right'},
+        {href: DOCS_REPO, label: 'GitHub', position: 'right', className: 'nav-fold-2'},
+        {type: 'localeDropdown', position: 'right', className: 'nav-language'},
       ],
     },
     footer: {
