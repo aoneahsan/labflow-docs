@@ -1,1 +1,0 @@
-"use strict";(Array.isArray(globalThis.webpackChunkdocs_site)?globalThis.webpackChunkdocs_site:globalThis.webpackChunkdocs_site=[]).push([[1903],{1912(s){s.exports=JSON.parse('{"blogBasePath":"/ur/blog","blogTitle":"LabFlow blog: laboratory systems and QC","authorsListPath":"/ur/blog/authors"}')}}]);

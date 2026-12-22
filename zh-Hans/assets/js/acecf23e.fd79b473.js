@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkdocs_site)?globalThis.webpackChunkdocs_site:globalThis.webpackChunkdocs_site=[]).push([[1903],{1912(s){s.exports=JSON.parse('{"blogBasePath":"/zh-Hans/blog","blogTitle":"LabFlow \u535a\u5ba2\uff1a\u5b9e\u9a8c\u5ba4\u7cfb\u7edf\u4e0e\u8d28\u63a7","authorsListPath":"/zh-Hans/blog/authors"}')}}]);

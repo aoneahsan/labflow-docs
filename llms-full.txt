@@ -30,7 +30,7 @@ These five take one invented patient from order to released result, before a rea
 - Quality control control charts, Westgard rules and results that are held back
 - Panels and reference ranges choosing the right range by age, sex and method
 - Users and access roles, who may release which department, and removing somebody
-- The patient portal what a patient sees, and how they share one result
+- The patient portal what a patient sees, and how they share one report
 - The clinician portal placing orders and acknowledging a critical result
 - Home visits booking, routes and recording a collection without a signal
 - HL7 and FHIR files what can be saved or read as a file, since there is no live feed
@@ -146,11 +146,11 @@ Most lab-to-EMR integrations in 2026 still use HL7 v2. That sentence is mildly c
 ## TL;DR
 
 Dimension | HL7 v2 | FHIR R4 |
-First published | 1989 (v2.1); 2.5.1 is the most-deployed dialect | 2019 (R4) |
+First published | 1988 (v2.0); 2.5.1 is the most-deployed dialect | 2019 (R4) |
 Wire format | Pipe-delimited segments | JSON or XML |
 Transport | MLLP (TCP), file drop, or HTTPS webhook | REST over HTTPS |
 Schema | Loosely typed; vendor extensions everywhere | Strictly typed via FHIR resources + StructureDefinitions |
-Versioning | v2.x; minor versions break compatibility in practice | R4 is the stable LTS; R5 emerging |
+Versioning | v2.x; minor versions break compatibility in practice | R4 is the stable LTS; R5 was published in 2023 and few systems use it yet |
 Real-world EMR coverage (2026) | Universal — every clinical EMR supports v2 | Climbing — most major EMRs expose FHIR but coverage varies |
 Lab message types | ORM^O01 (order), ORU^R01 (result), ADT^A08 (patient update) | ServiceRequest (order), Observation + DiagnosticReport (result), Patient , Specimen |
 Learning curve | Painful — non-self-documenting, requires the spec on screen | Mild — self-documenting, JSON Schema-friendly |
@@ -159,9 +159,8 @@ Use it for | Production today | Production tomorrow + value-based-care + patient
 
 The pragmatic 2026 stance: support both in the LIMS, prefer v2 when the partner offers both, plan a multi-year migration to FHIR for new integrations. This post explains why.
 
-:::note LabFlow has no integration module today
-This is a domain primer, not a product page. LabFlow has no live HL7 or FHIR interface. It exports a released report as an HL7 v2 message or a FHIR R4 bundle and imports an HL7 v2 order message, as files — see interoperability .
-:::
+What LabFlow does with these formats
+This is a primer on the two standards. LabFlow has no live HL7 or FHIR interface. It exports a released report as an HL7 v2 message or a FHIR R4 bundle and imports an HL7 v2 order message, as files — see interoperability .
 
 ## What HL7 v2 looks like on the wire
 
@@ -257,7 +256,7 @@ The first is inertia . Every clinical EMR has an HL7 v2 integration team that's 
 
 The second is completeness . The HL7 v2 spec covers every clinical-message scenario through 30+ years of accumulated revisions — patient registration ( ADT ), orders ( ORM ), results ( ORU ), scheduling ( SIU ), pharmacy ( RDS ), billing ( DFT ). FHIR R4 covers the equivalent but the equivalents are newer; some edge cases (specific instrument-result patterns, specific reimbursement workflows) still have richer v2 coverage than FHIR coverage.
 
-The third is fall-back tooling . The ecosystem of HL7 v2 integration engines (Mirth Connect, Rhapsody, Iguana, Cloverleaf, NextGen Connect) is mature, well-staffed, and operationally stable. A lab that runs into a v2 integration issue at 2am has documented paths to fix it. The FHIR equivalent (HAPI FHIR Server, Aidbox, Medplum, Microsoft FHIR Server) is competitive on technical merits but the operational depth — the runbook for 2am — is shallower.
+The third is fall-back tooling . The ecosystem of HL7 v2 integration engines (Mirth Connect, Rhapsody, Iguana, Cloverleaf) is mature, well-staffed, and operationally stable. A lab that runs into a v2 integration issue at 2am has documented paths to fix it. The FHIR equivalent (HAPI FHIR Server, Aidbox, Medplum, Microsoft FHIR Server) is competitive on technical merits but the operational depth — the runbook for 2am — is shallower.
 
 The net is that clinical-lab integrations in 2026 are predominantly v2 in production, with FHIR endpoints sitting alongside as a secondary surface. The roadmap is FHIR-everywhere; the production reality is v2-with-FHIR-alongside.
 
@@ -265,7 +264,7 @@ The net is that clinical-lab integrations in 2026 are predominantly v2 in produc
 
 The FHIR R4 wins are concentrated in three areas.
 
-Patient-facing apps and APIs. The 21st Century Cures Act in the United States (2020) mandated that EMRs expose FHIR-based patient APIs. Every certified EMR now does. Patient-facing apps (the patient portal, third-party health apps) connect via FHIR, not v2. A LIMS that wants to be readable by a patient app via the EMR's FHIR endpoint must speak FHIR.
+Patient-facing apps and APIs. In the United States, the 2020 rule that implements the 21st Century Cures Act requires certified EMRs to expose FHIR-based patient APIs. Patient-facing apps (the patient portal, third-party health apps) connect via FHIR, not v2. A LIMS that wants to be readable by a patient app via the EMR's FHIR endpoint must speak FHIR.
 
 Value-based-care reporting. CMS quality-measure submissions and HL7's eCQI reporting use FHIR. A laboratory whose data feeds value-based-care metrics must export FHIR-shaped data.
 
@@ -287,7 +286,7 @@ DFT^P03 (billing event) | ChargeItem + Invoice | Lab → EMR billing |
 ACK (acknowledgement) | HTTP status code or OperationOutcome | Either direction |
 (no direct equivalent) | Subscription (push notification) | Lab → EMR |
 
-The mapping isn't always one-to-one. An ORU^R01 with multiple OBX segments (one per analyte) maps to one DiagnosticReport with many Observation resources. An OBR carries a test panel; the FHIR equivalent is the ServiceRequest.code with a panel LOINC and the constituent ServiceRequest.replaces references.
+The mapping isn't always one-to-one. An ORU^R01 with multiple OBX segments (one per analyte) maps to one DiagnosticReport with many Observation resources. An OBR carries a test panel; the FHIR equivalent is one ServiceRequest whose code is the panel's LOINC, and the results come back together under one DiagnosticReport.result .
 
 A lab that supports both protocols typically maintains a per-connection mapping table that translates partner test codes to LOINC and vice-versa.
 
@@ -344,7 +343,7 @@ A system that takes this stance explicitly treats both protocols as first-class:
 
 ### Is HL7 v2 deprecated by the HL7 standards body?
 
-No. HL7 v2 is still actively maintained by HL7 International. The current version is v2.9 (released 2019); v2.10 is in development. The standards body recognises that v2 is in production everywhere and continues to evolve it alongside FHIR.
+No. HL7 International still maintains v2 alongside FHIR, because v2 is in production everywhere. Most connections run an older release, usually 2.5.1 or earlier, and a newer one on paper does not change what your partner sends.
 
 ### Can I run an EMR integration over FHIR alone, with no HL7 v2 at all?
 
@@ -360,7 +359,7 @@ For the lab-EMR loop, yes — orders, results, patient updates, scheduling, bill
 
 ### How does SMART on FHIR fit in?
 
-SMART on FHIR is a security profile for FHIR — it specifies how an OAuth 2.0 flow works between an EMR (acting as authorization server) and a third-party app (the FHIR client). The 21st Century Cures Act in the US mandates SMART on FHIR for patient-facing apps. From the LIMS perspective, SMART on FHIR governs how patient-facing surfaces (the patient portal, mobile apps) authenticate to the EMR's FHIR endpoint; the LIMS-to-EMR backend integration usually uses a separate machine-to-machine auth (typically OAuth client credentials or mTLS).
+SMART on FHIR is a security profile for FHIR — it specifies how an OAuth 2.0 flow works between an EMR (acting as authorization server) and a third-party app (the FHIR client). In the US, the rule implementing the 21st Century Cures Act requires it for patient-facing apps. From the LIMS perspective, SMART on FHIR governs how patient-facing surfaces (the patient portal, mobile apps) authenticate to the EMR's FHIR endpoint; the LIMS-to-EMR backend integration usually uses a separate machine-to-machine auth (typically OAuth client credentials or mTLS).
 
 ### What about cost — is FHIR cheaper to integrate than v2?
 
@@ -372,7 +371,7 @@ Yes, despite the steep learning curve. v2 is what's running in production today;
 
 ### Does LabFlow support either?
 
-As files, not as a live feed. A released report downloads as an HL7 v2 ORU^R01 message or a FHIR R4 DiagnosticReport bundle, and one HL7 v2 ORM^O01 order message can be imported as a draft order that a person confirms. Nothing is sent or received automatically, no validation has been done against any EMR vendor, and LabFlow exposes no public API — see interoperability and the coded test catalogue .
+As files, not as a live feed. A released report downloads as an HL7 v2 ORU^R01 message or a FHIR R4 DiagnosticReport bundle, and one HL7 v2 ORM^O01 order message can be imported as a draft order that a person confirms. Nothing is sent or received automatically, and no validation has been done against any EMR vendor. LabFlow also has a read-only API of its own, which is not a FHIR endpoint. See interoperability and the coded test catalogue .
 
 ## Where to read more
 
@@ -384,7 +383,7 @@ As files, not as a live feed. A released report downloads as an HL7 v2 ORU^R01 m
 
 - Inferno test suite — the official FHIR conformance test suite, useful for validating a FHIR endpoint.
 
-- Mirth Connect (NextGen Connect) — the canonical open-source v2 integration engine.
+- Mirth Connect (NextGen Connect) — a widely used v2 integration engine. It was open source until version 4.6, released in 2025, which is sold under a commercial licence only.
 
 About LabFlow : written by the LabFlow team. Contact the team at aoneahsan@gmail.com — see About LabFlow .
 
@@ -401,9 +400,8 @@ The LabFlow team
 
 Westgard rules are the statistical patterns a clinical laboratory uses to decide whether a quality-control (QC) run is in-control or out-of-control. First published by James Westgard in Clinical Chemistry in 1981, the six base rules — 1-2s , 1-3s , 2-2s , R-4s , 4-1s , 10-x — combine into multi-rule sets that catch both random and systematic analytical errors with a low false-rejection rate. This post is a working reference: the precise trigger condition for each rule, the clinical interpretation, why 1-2s is a warning rather than a rejection, the canonical multi-rule set, and how to read a Levey-Jennings chart that visualises everything together. This post is a standalone primer for anyone who needs the rules, independent of any product.
 
-:::note This is a primer
+This is a primer
 This post explains the Westgard rules in general. How LabFlow applies them — a violation blocks release of the run's patient results — is on quality control .
-:::
 
 ## The vocabulary first
 
@@ -442,7 +440,7 @@ Trigger: 1 measurement is more than 3 SD from the mean (either side).
 
 Verdict: Reject.
 
-Clinical interpretation: A measurement at >3 SD has a natural-occurrence probability of about 0.27% (twice the area beyond ±3 SD on a normal distribution). A 1-3s trip on a true in-control run is rare; it usually signals a single random error — a sample mishandling, a pipetting mistake, a one-off analyser glitch. Look at the most recent maintenance or operator change; re-run the QC.
+Clinical interpretation: A measurement at >3 SD has a natural-occurrence probability of about 0.27% (the area beyond ±3 SD on a normal distribution, both sides together). A 1-3s trip on a true in-control run is rare; it usually signals a single random error — a sample mishandling, a pipetting mistake, a one-off analyser glitch. Look at the most recent maintenance or operator change; re-run the QC.
 
 ### 2-2s — the systematic-shift catcher
 
@@ -450,7 +448,7 @@ Trigger: 2 consecutive measurements (on the same level or across the lab's run g
 
 Verdict: Reject.
 
-Clinical interpretation: Two consecutive measurements both >2 SD on the same side rarely happens by chance (probability about 0.05%). It usually signals a systematic shift — a new reagent lot needs recalibration, the analyser's calibration has drifted, an instrument temperature is off. The fix is a recalibration or reagent-lot change followed by re-QC.
+Clinical interpretation: Two consecutive measurements both >2 SD on the same side rarely happens by chance (probability about 0.1%). It usually signals a systematic shift — a new reagent lot needs recalibration, the analyser's calibration has drifted, an instrument temperature is off. The fix is a recalibration or reagent-lot change followed by re-QC.
 
 The "same side" condition is key. Two measurements at +2.1 SD and -2.1 SD do not trip 2-2s; those would trip R-4s instead (random-error increased imprecision). The directional consistency is what makes 2-2s a systematic signal.
 
@@ -572,7 +570,7 @@ Each QC measurement is a dot on the chart. Visual patterns to spot:
 
 - One dot above +2 SD and the next below -2 SD — R-4s rejection.
 
-- Four consecutive dots above +1 SD (or below) — 4-1s rejection.
+- Four consecutive dots above +1 SD (or all below -1 SD) — 4-1s rejection.
 
 - Ten consecutive dots all above the mean (or all below) — 10-x rejection.
 
@@ -591,7 +589,7 @@ Operator error — re-run | An obvious one-off (a pipetting error) — re-run wi
 Instrument fault — service call | A hardware issue; the analyser needs a service technician |
 Override (with a documented clinical reason) | A lab manager overrides the lock for a documented reason; the override is audit-logged and surfaces on the affected patient reports as a footnote |
 
-Patient reporting unlocks automatically when the next QC pass is in-control. The override path requires a Lab Manager with the explicit qc.override permission, and the audit row carries the manager's name and the reason.
+Patient reporting unlocks automatically when the next QC pass is in-control. An override belongs to a named person with the authority to make it, and the audit row carries that name and the reason.
 
 ## Beyond the six base rules
 
@@ -629,7 +627,7 @@ Sigma metrics aren't enforced in rule evaluation; they're an evidence artefact f
 
 ### Why isn't 1-2s a rejection rule?
 
-Because about 5% of in-control runs naturally trip 1-2s by chance (the area beyond ±2 SD on a normal distribution). Treating every 1-2s as a rejection produces a 5% false-rejection rate — far too high to run a routine clinical workflow. Westgard's 1981 paper specifically warned against this; CLSI EP18 and EP23 echo the warning. Use 1-2s as the trigger that escalates evaluation of the stricter rules.
+Because about 5% of in-control runs naturally trip 1-2s by chance (the area beyond ±2 SD on a normal distribution). Treating every 1-2s as a rejection produces a 5% false-rejection rate — far too high to run a routine clinical workflow. Westgard's 1981 paper specifically warned against this. Use 1-2s as the trigger that escalates evaluation of the stricter rules.
 
 ### How many in-house measurements do I need before I can switch from manufacturer's mean / SD to in-house?
 
@@ -641,19 +639,19 @@ QC is tracked per (analyte + analyzer + level + lot). A lab with two Cobas analy
 
 ### What's the difference between Westgard and CLSI rules?
 
-CLSI EP23 and EP18 are the formal standards-body documents that codify and extend Westgard's work for the clinical laboratory. The CLSI documents are normative for accreditation purposes (CAP, CLIA, ISO 15189) and add the procedural overlay — how to run QC, how often, how to document overrides. The Westgard rules themselves remain unchanged; the CLSI documents are the canonical place to find them quoted in a regulator-accepted form.
+They answer different questions. The Westgard rules say when a run should be rejected. The CLSI guidelines say how to plan quality control around rules like these: C24 covers statistical quality control for quantitative measurement procedures, and EP23 covers laboratory quality control based on risk management. A laboratory preparing for accreditation (CAP, CLIA, ISO 15189) usually needs both: a plan for how often it runs controls and what it documents, and the rules it applies to each run.
 
 ### Can I run Westgard rules on qualitative tests (positive / negative results)?
 
-Not directly — Westgard rules are designed for quantitative measurements that follow a roughly normal distribution. Qualitative tests use a different QC scheme: typically, a positive control and a negative control are run with each batch, and the QC pass/fail is binary (did the positive control read positive and the negative control read negative?). The CLSI EP12 standard covers qualitative QC.
+Not directly — Westgard rules are designed for quantitative measurements that follow a roughly normal distribution. Qualitative tests use a different QC scheme: typically, a positive control and a negative control are run with each batch, and the QC pass/fail is binary (did the positive control read positive and the negative control read negative?).
 
 ### What's the false-rejection rate of the canonical multi-rule set?
 
-About 0.03 to 0.05 percent per run — i.e. one false rejection in every 2000-3000 in-control runs. This is well below the 1% threshold most labs target. The false-rejection rate of a poorly-chosen rule set can climb much higher; the canonical multi-rule was specifically designed to keep this low while maintaining good error detection.
+Higher than that of any single rule in it. 1-3s alone falsely rejects about 0.27% of in-control measurements, so the full set cannot be lower than that, and every added rule and every extra control level raises it a little. It still stays far below the roughly 5% you get from rejecting on 1-2s alone, which is the reason the set exists. Your own rate depends on how many levels you run and which rules you switch on.
 
 ### Do I need to learn the rules myself, or does the LIMS handle them?
 
-A LIMS that implements QC handles the rule evaluation and surfaces the violated-rule code on the run; the lab manager needs to understand what each rejection means in order to choose the right corrective action. The clinical knowledge of "1-3s usually means random error → look at the operator or the most recent maintenance" is what the lab manager brings. (LabFlow does not evaluate QC rules today — see the roadmap .)
+A LIMS that implements QC handles the rule evaluation and surfaces the violated-rule code on the run; the lab manager needs to understand what each rejection means in order to choose the right corrective action. The clinical knowledge of "1-3s usually means random error → look at the operator or the most recent maintenance" is what the lab manager brings. (LabFlow evaluates the six base rules on every control run and holds the patient results of a run that breaks one — see quality control .)
 
 ### Are Westgard rules used outside clinical chemistry?
 
@@ -665,9 +663,9 @@ Yes — the same rules apply to any quantitative QC, including haematology, immu
 
 - The original Westgard paper: J.O. Westgard, P.L. Barry, M.R. Hunt, T. Groth, "A Multi-Rule Shewhart Chart for Quality Control in Clinical Chemistry", Clinical Chemistry 1981.
 
-- CLSI EP23 (statistical quality control for quantitative measurement procedures) and CLSI EP18 (laboratory quality control) — the accreditation-relevant documents.
+- CLSI C24 (statistical quality control for quantitative measurement procedures) and CLSI EP23 (laboratory quality control based on risk management).
 
-- WestgardQC.com — the family's reference site, which has detailed worked examples and additional rule combinations.
+- Westgard.com — the family's reference site, which has detailed worked examples and additional rule combinations.
 
 About LabFlow : written by the LabFlow team. Contact the team at aoneahsan@gmail.com — see About LabFlow .
 
@@ -736,9 +734,9 @@ A typical flow:
 
 - The clinician reads the result in the EMR; the patient's chart now carries it.
 
-The two systems are joined at the hip but maintained separately. A clinician never logs into the LIMS; a lab technologist never logs into the EMR. Each system owns its own audit log, its own user list, and its own data model. The integration is a structured message-passing relationship, not a shared database.
+The two systems are joined at the hip but maintained separately. A clinician works in the EMR and a lab technologist works in the LIMS. Each system owns its own audit log, its own user list, and its own data model. The integration is a structured message-passing relationship, not a shared database.
 
-A LIMS that bundles a patient portal (so patients can see their own results without going through the EMR) is a common modern feature. The portal is a LIMS-side surface, not an EMR-side feature. (LabFlow does not have one today — it is planned and unbuilt .)
+A LIMS that bundles a patient portal (so patients can see their own results without going through the EMR) is a common modern feature. The portal is a LIMS-side surface, not an EMR-side feature. (LabFlow has one: the patient portal .)
 
 ## The modern cloud-multi-tenant pattern
 
@@ -780,7 +778,7 @@ The list a hospital procurement team should check, in roughly the order of how e
 
 - Honest pricing transparency — published per-tenant or per-test pricing, with no "request a demo" gating on the core price tier.
 
-A LIMS that scores well on these ten is in the top quartile of the modern market.
+Ask each vendor to put its answer to all ten in writing.
 
 ## Frequently asked questions
 
@@ -790,7 +788,7 @@ For practical purposes in 2026, yes. The terms have converged; "LIMS" is now the
 
 ### Can a small lab (5 staff, no IT team) run a modern LIMS?
 
-Yes — cloud-multi-tenant LIMS are explicitly designed for the small-lab case. The lab signs up, configures the tenant settings (branding, working hours, integrations) through a UI, and the system is operational within days. No IT team required for the LIMS itself; the lab's clinic-level IT team handles the network and the integrations with the EMR.
+Yes — cloud-multi-tenant LIMS are explicitly designed for the small-lab case. The lab signs up, configures the tenant settings (branding, working hours, integrations) through a UI, and the system itself is ready within days. A full go-live, with an EMR integration, training and a parallel run, takes longer; the answer on timelines below gives the weeks. No IT team required for the LIMS itself; the lab's clinic-level IT team handles the network and the integrations with the EMR.
 
 ### What does a LIMS typically cost?
 
@@ -822,7 +820,7 @@ Buying for today rather than for the lab's growth trajectory. A LIMS that's perf
 
 - What LabFlow has not built — including a live analyser or EMR interface.
 
-LabFlow is one example of a multi-tenant cloud LIMS, and it is partly built: its documentation states which areas exist and which do not. Other vendors will document their offerings differently; the buyer's checklist above is vendor-neutral.
+LabFlow is one example of a multi-tenant cloud LIMS, and its documentation states what it does and what it does not. Other vendors will document their offerings differently; the buyer's checklist above is vendor-neutral.
 
 About LabFlow : written by the LabFlow team. Contact the team at aoneahsan@gmail.com — see About LabFlow .
 
@@ -895,7 +893,7 @@ Sentry, Amplitude, Clarity, Google Analytics and push are each gated on their ow
 How one laboratory is kept from reading another's rows is the subject of tenancy and row-level security . Where each part is served from is on hosting and publishing , and what changed is in the changelog .
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -948,7 +946,7 @@ A withdrawn membership, a rejected specimen, a retired test, a merged patient re
 You can watch these rules at work on a specimen's custody trail and in an amended result .
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -993,7 +991,7 @@ Policies, grants and row-level-security status are verified against the database
 For the people side of the same rules, see roles, release rights and removing access . The wider picture is the architecture overview .
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -1053,7 +1051,7 @@ Application: https://labflow.aoneahsan.com
 Every page here is listed in the sitemap , every post is listed on the blog , and the feed has the newest. A laboratory that wants its own branded copy should read what a white-label licence delivers and how one is set up .
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -1112,7 +1110,7 @@ The rebuilt LabFlow has been the live application at labflow.aoneahsan.com since
 What is still missing is kept on status and limits . Changes to the API and webhooks have their own changelog . New posts also reach the site feed , and older ones are on the blog .
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -1195,7 +1193,7 @@ The side-by-side comparison, with LabFlow's own limits, is on the LabFlow site .
 
 What you would give up, going by Andaman7's own pages:
 
-- Share one section only (one test, one report). A share opens one whole report. There is no grant for the ECG only or the X-ray only.
+- Share one section only (one test, one report). In LabFlow: a share opens one whole report. There is no grant for the ECG only or the X-ray only.
 
 ## The move, step by step
 
@@ -1211,7 +1209,7 @@ There is no way to bring a record across. LabFlow imports nothing from Andaman7 
 
 ## Your circle does not come with you
 
-In Andaman7 you may have given relatives or doctors standing access and fine-tuned what each of them sees. LabFlow has no such circle. Its sharing page lists the clinicians who can read your results, whom you can stop, and anyone else gets a link to one result that ends after seven days. Someone who looks after a parent's results will find that harder work.
+In Andaman7 you may have given relatives or doctors standing access and fine-tuned what each of them sees. LabFlow has no such circle. Its sharing page lists the clinicians who can read your results, whom you can stop, and anyone else gets a link to one report that ends after seven days. Someone who looks after a parent's results will find that harder work.
 
 Nor will LabFlow go and collect. Andaman7 gathers from US hospitals and laboratories; LabFlow holds only what a LabFlow laboratory has released. Most people should therefore leave Andaman7 in charge of the whole history and treat LabFlow as the source for one laboratory. If a report there matters to the larger picture, ask the laboratory for a copy you can add to Andaman7 by hand, where that app allows it.
 
@@ -1407,9 +1405,9 @@ The side-by-side comparison, with LabFlow's own limits, is on the LabFlow site .
 
 What you would give up, going by CloudPOS Medical Laboratory Software's own pages:
 
-- A backup commitment stated on the page. No backup or recovery commitment is made today.
+- A backup commitment stated on the page. In LabFlow: no backup or recovery commitment is made today.
 
-- Reports sent by SMS or WhatsApp from the system. An SMS link opens on the handset. Nothing is sent from the system.
+- Reports sent by SMS or WhatsApp from the system. In LabFlow: an SMS link opens on the handset. Nothing is sent from the system.
 
 ## The move, step by step
 
@@ -1557,7 +1555,7 @@ The side-by-side comparison, with LabFlow's own limits, is on the LabFlow site .
 
 What you would give up, going by CrelioHealth's own pages:
 
-- Reports sent by SMS or WhatsApp from the system. An SMS link opens on the handset. Nothing is sent from the system.
+- Reports sent by SMS or WhatsApp from the system. In LabFlow: an SMS link opens on the handset. Nothing is sent from the system.
 
 ## The move, step by step
 
@@ -1651,9 +1649,9 @@ The side-by-side comparison, with LabFlow's own limits, is on the LabFlow site .
 
 What you would give up, going by Labsoftware.pk's own pages:
 
-- A backup commitment stated on the page. No backup or recovery commitment is made today.
+- A backup commitment stated on the page. In LabFlow: no backup or recovery commitment is made today.
 
-- Reports sent by SMS or WhatsApp from the system. An SMS link opens on the handset. Nothing is sent from the system.
+- Reports sent by SMS or WhatsApp from the system. In LabFlow: an SMS link opens on the handset. Nothing is sent from the system.
 
 ## The move, step by step
 
@@ -1979,7 +1977,7 @@ The side-by-side comparison, with LabFlow's own limits, is on the LabFlow site .
 
 What you would give up, going by My Health Record's own pages:
 
-- Share one section only (one test, one report). A share opens one whole report. There is no grant for the ECG only or the X-ray only.
+- Share one section only (one test, one report). In LabFlow: a share opens one whole report. There is no grant for the ECG only or the X-ray only.
 
 ## The move, step by step
 
@@ -2111,7 +2109,7 @@ The side-by-side comparison, with LabFlow's own limits, is on the LabFlow site .
 
 What you would give up, going by MyChart's own pages:
 
-- Share one section only (one test, one report). A share opens one whole report. There is no grant for the ECG only or the X-ray only.
+- Share one section only (one test, one report). In LabFlow: a share opens one whole report. There is no grant for the ECG only or the X-ray only.
 
 ## The move, step by step
 
@@ -2179,7 +2177,7 @@ The side-by-side comparison, with LabFlow's own limits, is on the LabFlow site .
 
 What you would give up, going by Nexus Pro LIMS's own pages:
 
-- Reports sent by SMS or WhatsApp from the system. An SMS link opens on the handset. Nothing is sent from the system.
+- Reports sent by SMS or WhatsApp from the system. In LabFlow: an SMS link opens on the handset. Nothing is sent from the system.
 
 ## The move, step by step
 
@@ -2332,7 +2330,7 @@ The side-by-side comparison, with LabFlow's own limits, is on the LabFlow site .
 
 What you would give up, going by OneRecord's own pages:
 
-- Share one section only (one test, one report). A share opens one whole report. There is no grant for the ECG only or the X-ray only.
+- Share one section only (one test, one report). In LabFlow: a share opens one whole report. There is no grant for the ECG only or the X-ray only.
 
 ## The move, step by step
 
@@ -2871,7 +2869,7 @@ Search is Pagefind , indexing the emitted static HTML in a post-build step. It r
 The site is configured to fail the build on a broken internal link , which is why a link here either resolves or the site does not ship. A page whose target was deleted is a build error, not a 404 discovered by a reader.
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -2912,7 +2910,7 @@ Calendar feeds | 2 | 10 | 20 | 20 |
 A patient account always uses the Free row. A member of staff uses the highest plan among their laboratories.
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -2953,7 +2951,7 @@ Lists return 20 rows a page , 50 at most . When more follow, meta.next_cursor is
 cursor . Limits and errors are on Access keys .
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3009,7 +3007,7 @@ headers say where you stand; past a limit the API answers 429 with Retry-After .
 Program against code . Quote correlation_id if you write to us about a request.
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3046,7 +3044,7 @@ catalogue, never anything that identifies a patient.
 - Recovery codes and remembered browsers for two-factor.
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3101,7 +3099,7 @@ as an access key . With two-factor on you enter a code first.
 Remove under Connected apps cuts the assistant off at once, even mid-conversation.
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3136,7 +3134,7 @@ Contact your laboratory's support or LabFlow support. After two independent chec
 quotes a support reference, and LabFlow emails you.
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3186,7 +3184,7 @@ hours, 10 hours and 10 hours. An address is turned off only by 410 Gone or after
 email when that happens. Send again , the delivery log and Pause are on the address's row.
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3222,7 +3220,7 @@ Links to labflow.aoneahsan.com open in the app on a build from Google Play once 
 Related: Quick start · Finding your way around
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3282,7 +3280,7 @@ New colleagues can take a tour of each page the first time they sign in. A labor
 Next: Finding your way around →
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3331,7 +3329,7 @@ Patient search is the deliberate exception: the search box writes what you typed
 If you would rather be shown than told, take a page tour . When you know your way, the user guide has a page for every area, and laboratory-wide choices are in settings .
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3396,7 +3394,7 @@ While maintenance mode is on, everybody except platform administrators sees the 
 Next: Create or join a laboratory →
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3443,7 +3441,7 @@ How LabFlow works is a public page, reachable signed out, in six steps, each wit
 The menu a tour points at is explained in finding your way around , and the first account in quick start .
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3517,7 +3515,7 @@ Independent clinical laboratories and reference laboratories that want patients,
 Next: Quick start →
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3527,7 +3525,7 @@ Source: https://labflow-docs.aoneahsan.com/docs/roadmap/
 
 Every product area planned for LabFlow is built, and the web application is live at labflow.aoneahsan.com . The user guide documents each one. This page lists what is still being finished, what is not built, and the claims LabFlow does not make.
 
-## Built, not yet finished
+## Newest parts, and where each one stands
 
 Area | Where it stands |
 The Android app | On Google Play . Each new version is released there after the website has it. See The Android app |
@@ -3563,7 +3561,7 @@ See result review and release for the statuses that are in use.
 What has been finished is dated in the changelog . If you are weighing LabFlow against a system you already have, the moving guides name what would be left behind.
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3602,7 +3600,7 @@ A specimen that was rejected cannot be scanned back onto a bench as though nothi
 Next: Labels and barcodes →
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3659,7 +3657,7 @@ The privacy policy carries the full list.
 Next: Documents and workflow →
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3699,7 +3697,7 @@ Where the product's data cannot run a rule, it says so rather than faking a resu
 
 - Staffing shows "This laboratory records no roster, so these rules have nothing to read." — never "found nothing", which would claim the rules ran.
 
-- A count of people under five is not shown.
+- A count of fewer than five people is not shown.
 
 ## Quality tools
 
@@ -3712,7 +3710,7 @@ Research registers, population counts and telemedicine bookings have their own p
 Related: Dashboard · Laboratory analytics in My lab
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3773,7 +3771,7 @@ transaction, so exactly one of them gets it and the other is told immediately an
 one. Validating in the browser is courtesy; it is never the thing that prevents a double booking.
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3846,7 +3844,7 @@ take for a perfect month rather than an empty one.
 An invoice starts from an order , and a patient sees theirs in the portal . Takings over time are in reports and analytics .
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3893,7 +3891,7 @@ Only records they are clinically involved in: orders placed by them or their pra
 Related: Result review and release · Patient portal
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3947,7 +3945,7 @@ A green tick over content nobody approved is worse than no tick at all.
 The audit trail here is a reading of the rules set out in records and trails . Who holds which role today is on users and access .
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -3988,7 +3986,7 @@ New ones appear the moment they are flagged, and they escalate whether or not th
 For figures over a longer stretch than today, open reports and analytics . A count that looks wrong is usually a queue, so start with the release queue or specimens in transit .
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4060,7 +4058,7 @@ Modelling it as an ordinary rule would put a patient-safety control behind a pau
 builder screen.
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4083,7 +4081,7 @@ An email never carries a result, a value, a test name or a patient's name. It sa
 
 - "An order is placed for your patient" does not name the patient.
 
-Two emails an older version of the product sent are gone for the same reason: no two-factor code is sent by email (two-factor is an authenticator app), and LabFlow never mails a report link to an address somebody typed — a patient shares a result with the one-result link instead.
+Two emails an older version of the product sent are gone for the same reason: no two-factor code is sent by email (two-factor is an authenticator app), and LabFlow never mails a report link to an address somebody typed — a patient shares a report with the one-report link instead.
 
 ## What is emailed
 
@@ -4092,7 +4090,8 @@ Account and access | Staff invitation · Patient portal invitation · Clinician 
 Review decisions | Identity check approved, more asked for, or rejected · Laboratory application approved or rejected |
 Contact and data requests | A contact message or data request reaching the LabFlow inbox · Confirmation to the person who made a data request · The answer: acknowledged, carried out or withdrawn |
 Patients | A report is ready · An invoice is waiting · A laboratory asks for feedback · A visit is confirmed, has a new time, or is cancelled |
-Staff notices | A critical result is verified · A control run is rejected · A specimen is rejected at receipt · An order is placed for your patient · An invoice passes 30 days · A report you signed is amended |
+Staff notices | A critical result is verified · A control run is rejected · A specimen is rejected at receipt · An invoice passes 30 days · A report you signed is amended |
+Clinicians | An order is placed for your patient. Off until you turn it on under Your details → Emails |
 Platform notices | The terms or the privacy policy change · Plan limits start being enforced |
 
 There is no welcome email : every account begins with an invitation or an approved application, and both are already emailed.
@@ -4104,7 +4103,7 @@ A feedback email goes to the patient's portal account address. The link opens /f
 Related: Patient portal · Settings
 
 Edit this page
-Last updated on Dec 2, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4165,7 +4164,7 @@ would leave nobody able to say what was decided.
 Most of these records begin as a home visit , and the side they are compared with is the specimen record . Questions you want answered every time are better asked with a form .
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4222,7 +4221,7 @@ The browser reads forms and never writes them. Both write paths are server-side 
 A form is usually filled in beside a patient record at the front desk. What a collector's device records at the doorstep is different: it is compared with the laboratory's record under field captures .
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4298,7 +4297,7 @@ work at the end of a shift because nobody could tell whether the last three stop
 What the phlebotomist records on the phone is described in field captures , and the app itself on the Android page . The tube then joins the others at accessioning .
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4344,7 +4343,7 @@ If you are choosing between the two file formats, HL7 v2 and FHIR R4 side by sid
 Related: Orders · Stock and equipment
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4399,7 +4398,7 @@ produced on an instrument that is out of service are not releasable.
 An analyser on this register is the one a control run is recorded against and the one a test names in the catalogue .
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4442,7 +4441,7 @@ Stretched out of ratio | The bar-to-space ratio is the encoding; distorting it d
 Labels are printed for a tube that has been through accessioning and carry the number its specimen record keeps for good.
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4508,7 +4507,7 @@ A request asks a laboratory "whether it can take this work" — it is not a book
 Related: Users and access · Referral programme
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4555,7 +4554,7 @@ The order list filters by status, priority and free text, and every filter is he
 After an order is placed, the tube gets its own record: how a specimen is collected, moved and rejected . If somebody goes to the patient instead, start from booking a home visit . What the order costs is under invoices and payments .
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4611,7 +4610,7 @@ Email notifications | What is emailed, to whom, and what an email never contains
 ## Portals and the platform
 
 Page | Covers |
-Patient portal | /portal/* , the one-result link, feedback |
+Patient portal | /portal/* , the one-report link, feedback |
 Clinician portal | /clinician/* |
 Referral programme | /profile/referrals |
 Platform administration | /admin/* , /maintenance |
@@ -4625,7 +4624,7 @@ Nothing is deleted. A withdrawn membership, a rejected specimen, a retired test,
 New to the subject? Start with what a LIMS is . All pages are also on the sitemap , where you can search them.
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4671,7 +4670,7 @@ Changing an override never rewrites a result that already exists. The then-and-n
 The range chosen here is what a technician sees during result entry , and it is stored with the result when a reviewer releases it .
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4692,7 +4691,7 @@ Address | What it shows |
 /portal/reports/:reportId | One report, with its versions and notes |
 /portal/invoices/:invoiceId | One invoice and how it is settled |
 /portal/orders/:orderId · /portal/home-collections/:collectionId | An order, or a booked home visit |
-/portal/shares | Who can read your results, and the one-result link |
+/portal/shares | Who can read your results, and the one-report link |
 /portal/profile | "What we hold about you, and who put it there." |
 
 ## Results in plain words
@@ -4721,9 +4720,9 @@ An invoice page shows what it covers and who it is from. Nothing is purchasable 
 
 A laboratory can never see this list , so a laboratory cannot tell that you also use another laboratory.
 
-Giving access back. A clinician you stopped stays on the page, marked with the day you stopped them, with Give access back . It takes effect at once, and the confirmation offers Undo . If the clinician no longer works with the laboratory that ran your tests, the page says so instead of offering the button. A one-result link cannot be given back; create a new one.
+Giving access back. A clinician you stopped stays on the page, marked with the day you stopped them, with Give access back . It takes effect at once, and the confirmation offers Undo . If the clinician no longer works with the laboratory that ran your tests, the page says so instead of offering the button. A one-report link cannot be given back; create a new one.
 
-One-result link. To show a single result to somebody who is not on the list, create a link for that one result. It opens at /portal/shared/:token , needs no sign-in, shows that result and nothing else, and stops working on its own after seven days . You can stop it sooner. A link is not a login: anybody holding it can open that one result, so send it the way you would send anything private.
+One-report link. To show a report to somebody who is not on the list, create a link for it. It opens at /portal/shared/:token , needs no sign-in, shows that report with every test in it and nothing else, and stops working on its own after seven days . You can stop it sooner. A link is not a login: anybody holding it can open that one report, so send it the way you would send anything private.
 
 ## Your details
 
@@ -4736,7 +4735,7 @@ A laboratory may ask for feedback through a link to /feedback/:token . That page
 Related: Email notifications · Clinician portal
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4795,7 +4794,7 @@ The merge note is kept on both records permanently , and the guidance in the for
 With the record in place, the next page is ordering a test for that patient . Intake questions are set up under forms your laboratory designs , and the patient's own view is the patient portal .
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4866,12 +4865,12 @@ Opening a submitted document (an identity document or an application's accredita
 
 ## Platform analytics
 
-Three tabs — Activity, Laboratory billing and Telemetry — filtered by a period of at most a year and by laboratory. Laboratory billing is what laboratories invoiced their own patients and insurers; it is labelled as not LabFlow's revenue. Platform revenue is "not computed" , because no plan carries a published price.
+Three tabs — Activity, Laboratory billing and Telemetry — filtered by a period of at most a year and by laboratory. Laboratory billing is what laboratories invoiced their own patients and insurers; it is labelled as not LabFlow's revenue. Platform revenue is "not computed" , because the payment provider holds it and it is not copied here.
 
 Related: Listing a laboratory · Compliance and audit
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4915,7 +4914,7 @@ A reviewer on the LabFlow team opens the document server-side, and the opening i
 Your role is not set here. A manager gives it to you in users and access , and which messages you receive depends on it.
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -4964,7 +4963,7 @@ counts and a mean. Comments are read, never scored.
 A failed run is felt on two other pages: result review and release , where results wait, and the equipment register , where a faulty analyser is taken out of service. For the rules themselves, read the Westgard rules explained .
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -5015,7 +5014,7 @@ Cap on plan months per rolling year | Blank means no cap, the default. Over the 
 A change applies to the next confirmed referral. Nothing already awarded is rewritten.
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -5035,7 +5034,7 @@ These three areas are deliberately small, and each is a module a platform admini
 
 - A consent records the version of the information sheet the patient agreed to. A withdrawal is recorded as history, never as a delete.
 
-- Cohort counts use an age band, never a date of birth, and a count under five is not shown.
+- Cohort counts use an age band, never a date of birth, and a count of fewer than five people is not shown.
 
 - De-identified export produces a dataset a researcher may take away. The re-identification key stays in the laboratory.
 
@@ -5049,7 +5048,7 @@ These three areas are deliberately small, and each is a module a platform admini
 
 - Chronic care counts three fixed cohorts matched by LOINC code (HbA1c, eGFR, LDL on the last two results). A test counts only when the laboratory has mapped its LOINC code.
 
-- Collection-point view aggregates by collection point only, never by a characteristic of a person, and suppresses every count under five.
+- Collection-point view aggregates by collection point only, never by a characteristic of a person, and hides every count below five.
 
 - Serology counts results "consistent with immunity" — never "immune". Which results count is a per-test setting on the test form.
 
@@ -5070,7 +5069,7 @@ A sample kept for a study starts out as an ordinary specimen taken from a regist
 Related: Reports and analytics · Compliance and audit
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -5115,7 +5114,7 @@ Before typing a value, check the test's unit and precision and the range it will
 Next: Result review and release →
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -5136,6 +5135,8 @@ The delta check — this result against this patient's previous one — lives he
 ## Who may release
 
 Releasing is a property of the role. Four roles carry it: senior technician, pathologist, laboratory manager and quality officer.
+
+The person who entered a result cannot release it, whatever their role.
 
 On top of the role sits the release scope — the disciplines a particular membership may release, granted at /users beside the role. An empty scope means enters only .
 
@@ -5183,7 +5184,7 @@ Two further values, preliminary and validated , exist in the vocabulary and are 
 Two pages sit behind this one: entering a result at the bench , which comes before it, and quality control , which can stop it. Who may release which department is decided in users and access .
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -5198,25 +5199,29 @@ Settings are one model and one form , parameterised per section, rather than a p
 ## The sections
 
 Group | Sections |
-Workspace | General · Laboratory · Custom fields · Validation rules |
-You | Notifications · Display · Keyboard · Biometric sign-in |
-Security | Security, with subsections: Two-factor · Password · Sessions · Security keys · Alerts |
+Workspace | General · Laboratory · Validation rules |
+You | Notifications · Display · Keyboard · Apps and assistants |
+Security | Security, with subsections: Two-factor · Sign-in · Sessions · Security keys · Alerts |
 Organisation | Administration · Plan and billing · Integrations · Updates |
 
 ## Settings worth knowing about
 
 General carries the workspace display name, the time zone, measurement units, the first day of the week, and where sign-in lands.
 
-Laboratory carries the registered legal name, the licence number, the accession prefix and check-digit setting, and whether the laboratory accepts specimens from other sites.
+Laboratory keeps the registered legal name and the licence number, so anyone on the team can quote them exactly. Reports do not print either. The page also shows how an accession number is built: a letter, the year, a sequence and a check digit.
 
-Administration decides who may invite a colleague, the default role for an invited user, the inactivity sign-out, and whether bulk export of patient data is allowed.
+Notifications decides which events reach you by email. Each person sets their own, and every event is off until you turn it on. An email about a critical result is always sent.
+
+Administration decides who may invite a colleague, the default role for an invited user, and how long an unattended screen stays signed in: 15 minutes, 30 minutes or 2 hours. It starts at 30 minutes and applies to everyone who works in the laboratory. A warning comes one minute before. A device with no connection, or with work still waiting to be sent, stays signed in.
+
+Only the laboratory's owner and managers can change Laboratory and Administration.
 
 Two-factor authentication is real. Enrolling an authenticator app produces a TOTP factor on your account, verified before it is active. LabFlow then shows ten single-use recovery codes once. The sign-in screen can remember one browser for seven days if you choose it; a remembered browser never counts for signing a report or opening an admin page. The two-factor guide explains the code and recovery steps.
 
 Forced password rotation is off, deliberately. Rotation makes people pick a weaker password with a number on the end and write it down; length and a second factor do more than a calendar does.
 
 Where the security surface is honest about itself
-LabFlow's own sign-in is Google only, so a mistyped password is refused by Google before this product sees anything — there is no failed sign-in here for it to report. Security keys are not registrable yet , and a per-device list is not available . A session is not a device, and the page says so rather than implying otherwise.
+LabFlow's own sign-in is Google only, so a mistyped password is refused by Google before this product sees anything — there is no failed sign-in here for it to report. Security keys are added to your Google account , where you sign in, not to LabFlow. A per-device list is not available . A session is not a device, and the page says so rather than implying otherwise.
 
 ## Plan & billing and Integrations
 
@@ -5227,7 +5232,7 @@ Integrations lists the partner systems this workspace exchanges files with and t
 Changes made here affect what people see elsewhere: the public listing , the email notices that go out, and the departments a person can be given in users and access .
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -5282,7 +5287,7 @@ The trail on this page is also what chain-of-custody records describes from the 
 Next: Accessioning and the bench →
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -5333,7 +5338,7 @@ A retired test is not editable. Its definition has to keep meaning what it meant
 Tests sold together are grouped under panels and reference ranges . The price a test is invoiced at is a billing matter, and the analyser it runs on is kept in the equipment register .
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -5376,7 +5381,7 @@ A scan is attached to a patient (by medical record number) or an order (by the a
 The page itself stores nothing. The scan is attached through the record that owns it, which is where the retention rule and the audit entry live. A scanner that filed documents on its own would create records nobody could later account for.
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
@@ -5449,7 +5454,7 @@ The Activity tab also lists the results the person entered, checked, released or
 Each person keeps their own name, photo and identity document on their profile , and the laboratory-wide switches are in settings .
 
 Edit this page
-Last updated on Dec 21, 2026
+Last updated on Dec 22, 2026
 
 ---
 
