@@ -14,7 +14,7 @@ const OUT = process.env.WORDS_ROOT ?? ROOT;
 const LANGUAGES = ['zh-Hans', 'hi', 'es', 'ar', 'fr', 'pt-BR', 'ru', 'ja', 'ur'];
 const UNPUBLISHED = /^(?:MANUAL-TASKS|PACKAGES)\.md$|^(?:search-consoles|features)\//;
 /** Front matter that an address, a date or a picture depends on. */
-const FIXED = ['slug', 'image', 'date', 'authors', 'sidebar_position', 'last_update', 'tags', 'id'];
+const FIXED = ['slug', 'image', 'date', 'authors', 'sidebar_position', 'last_update', 'tags', 'topics', 'id'];
 /** The letters each language is written in; the others share the Latin ones. */
 const SCRIPT: Readonly<Record<string, RegExp>> = {
   'zh-Hans': /\p{Script=Han}/u, ja: /[\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Han}]/u, hi: /\p{Script=Devanagari}/u,

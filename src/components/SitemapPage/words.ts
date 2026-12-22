@@ -1,4 +1,5 @@
 import { translate } from '@docusaurus/Translate';
+import type { Topic } from '@site/plugins/blog-topics';
 
 /**
  * The sitemap page's words (LabFlow docs, GATE 4 approved 2026-10-26: kit OD-159, TASK-032). Each goes through
@@ -65,5 +66,13 @@ export function sitemapWords() {
       message: 'Try a shorter word, or clear the search to see every page.',
     }),
     emptyAction: translate({ id: 'docs.sitemap.empty.action', message: 'Clear search' }),
+    topics: {
+      lims: translate({ id: 'docs.sitemap.topic.lims', message: 'LIMS' }),
+      'quality-control': translate({ id: 'docs.sitemap.topic.quality-control', message: 'Quality control' }),
+      integration: translate({ id: 'docs.sitemap.topic.integration', message: 'Integration' }),
+      healthcare: translate({ id: 'docs.sitemap.topic.healthcare', message: 'Healthcare' }),
+      primer: translate({ id: 'docs.sitemap.topic.primer', message: 'Primer' }),
+      comparison: translate({ id: 'docs.sitemap.topic.comparison', message: 'Comparison' }),
+    } satisfies Record<Topic, string>,
   };
 }

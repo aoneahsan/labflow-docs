@@ -3,6 +3,7 @@ import Link from '@docusaurus/Link';
 import { interpolate } from '@docusaurus/Interpolate';
 import { usePluralForm, useQueryString } from '@docusaurus/theme-common';
 import Layout from '@theme/Layout';
+import type { Topic } from '@site/plugins/blog-topics';
 import type { SitePage, SitePagesData } from '@site/plugins/site-pages';
 import { feedWords } from '@site/src/components/FeedPage/words';
 import { GroupIcon, type GroupIconName } from './icons';
@@ -15,6 +16,7 @@ const QUERY_PARAM = 'q';
 
 /** A page's card, with the words its search reads. */
 interface Card extends SitePage {
+  readonly labels: readonly string[];
   readonly haystack: string;
 }
 
@@ -39,13 +41,15 @@ interface SitemapPageProps {
 }
 
 /**
- * A page as a card. Its title, description and tag labels are also the words the search reads.
+ * A page as a card. Its title, description and topic names are also the words the search reads.
  *
  * @param page - the page
+ * @param names - each topic's name in the reader's language
  * @returns the card
  */
-function cardOf(page: SitePage): Card {
-  return { ...page, haystack: [page.title, page.description, ...page.tags].join(' ') };
+function cardOf(page: SitePage, names: Readonly<Record<Topic, string>>): Card {
+  const labels = page.topics.map((topic) => names[topic]);
+  return { ...page, labels, haystack: [page.title, page.description, ...labels].join(' ') };
 }
 
 /**
@@ -59,7 +63,7 @@ function groupId(key: string): string {
 }
 
 /**
- * One page's card: a real link on its title, its description and its tag chips. The link stretches over the whole
+ * One page's card: a real link on its title, its description and its topic chips. The link stretches over the whole
  * card, so the card is one large target, and the link's name stays the page's title.
  */
 function SitemapCard({ card }: { readonly card: Card }): ReactNode {
@@ -71,9 +75,9 @@ function SitemapCard({ card }: { readonly card: Card }): ReactNode {
         </Link>
       </h3>
       {card.description !== '' && <p className={styles.cardText}>{card.description}</p>}
-      {card.tags.length > 0 && (
+      {card.labels.length > 0 && (
         <ul className={styles.tags}>
-          {card.tags.map((tag) => (
+          {card.labels.map((tag) => (
             <li key={tag} className={styles.tag}>
               {tag}
             </li>
@@ -110,17 +114,17 @@ export default function SitemapPage({ site }: SitemapPageProps): ReactNode {
     { path: `${site.blog.permalink}/atom.xml`, ...words.atom },
     { path: '/llms.txt', ...words.llms },
   ];
-  const feedPage: SitePage = { permalink: '/feed', title: feed.title, description: feed.metaDescription, tags: [] };
+  const feedPage: SitePage = { permalink: '/feed', title: feed.title, description: feed.metaDescription, topics: [] };
   const groups: readonly Group[] = [
     ...site.groups.map(
       (group): Group => ({
         key: group.key,
         label: group.kind === 'docs' ? words.groupDocs : group.label,
         icon: group.kind === 'docs' ? 'docs' : 'docs',
-        cards: group.pages.map(cardOf),
+        cards: group.pages.map((page) => cardOf(page, words.topics)),
       })
     ),
-    { key: 'posts', label: words.groupPosts, icon: 'posts', cards: [site.blog, feedPage, ...site.posts].map(cardOf) },
+    { key: 'posts', label: words.groupPosts, icon: 'posts', cards: [site.blog, feedPage, ...site.posts].map((page) => cardOf(page, words.topics)) },
   ];
 
   const asked = text.trim();
