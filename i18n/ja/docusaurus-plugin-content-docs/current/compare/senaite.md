@@ -1,0 +1,85 @@
+---
+slug: /compare/senaite
+title: "SENAITE LIMSからLabFlowへの移行"
+description: "SENAITE LIMSからLabFlowへの移行：引き継げるもの、引き継げないもの、SENAITE LIMS自身のページに2026年12月20日の時点で書かれていた料金と機能をまとめています。"
+keywords:
+  - SENAITE LIMS 代替
+  - SENAITE LIMSからの移行
+  - LabFlowとSENAITE LIMSの比較
+image: /img/labflow-social-card.png
+last_update:
+  date: 2026-12-20
+---
+
+# SENAITE LIMSからLabFlowへの移行
+
+GPLv2のオープンソースLIMS。DockerまたはPyPIから自分でインストールするか、提供事業者を通じて運用します。ライセンス料はかかりません。 **最終確認：2026年12月20日。** <a href="https://www.senaite.com" target="_blank" rel="noopener noreferrer nofollow">SENAITE LIMSをご自身で確かめてください</a>。ここより新しいことが書かれていれば、正しいのはそちらです。
+
+LabFlow自身の制限も含めた項目ごとの比較は、[LabFlowのサイト](https://labflow.aoneahsan.com/compare/senaite/)にあります。このページで扱うのは、移行の進め方です。
+
+## 移る前に {/* #before-you-move */}
+
+- Linuxサーバーを運用できる人がいて、ソースコードを手元に置き、ライセンス料をなくしたく、患者と接するのではなく試験を行う検査室なら、SENAITEを選んでください。
+- 自分では何もホスティングしたくなく、患者が検査結果を読み、臨床医が同じ記録から検査を依頼でき、ホスティング込みの無料プランがよいなら、LabFlowを選んでください。
+
+SENAITE LIMS自身のページによると、手放すことになるもの：
+
+- オープンソースです。
+
+## 移行の手順 {/* #the-move-step-by-step */}
+
+1. **先にSENAITE LIMSからデータを取り出します。** SENAITE LIMSはオープンソースで、自分たちで動かしているので、データベースの写しはすでに自由に取り出せます。残しておいてください。LabFlowがそれを直接読むことはありません。
+2. **[アカウントを作ります](../getting-started/quick-start.md)。** ログインはGoogleで行い、設定するパスワードはありません。
+3. **[検査室を設定します](../getting-started/create-or-join-a-laboratory.md)。** 名前、部門、タイムゾーンなど、5つのステップです。
+4. **[検査項目一覧を作り](../user-guide/test-catalogue.md)**、続いて[検査パネルと基準範囲](../user-guide/panels-and-reference-ranges.md)を作ります。どれも手で入力します。一括の取り込みはありません。
+5. **[スタッフを招待し](../user-guide/users-and-access.md)**、それぞれに役割を与えます。
+6. **[患者を追加します](../user-guide/patients.md)。** 来院した順に登録します。患者も過去の検査結果も一括では取り込めないので、それ以前の記録は、以前のシステムが保管庫になります。
+7. **[検査依頼を受けます](../user-guide/orders.md)。** HL7 v2の検査依頼メッセージを送れるシステムなら、ファイルとして1件ずつ渡せ、それぞれが検査依頼の下書きになります。詳しくは[システム連携](../user-guide/interoperability.md)で説明しています。常時連携はありません。
+8. 作業台を切り替える前に、本物の検体で検査結果を **[入力](../user-guide/result-entry.md)し、[発行](../user-guide/result-review-and-release.md)します**。信頼できるまで、両方のシステムを並べて動かしてください。
+
+## サーバーを手放すことになります {/* #you-are-handing-over-the-server */}
+
+SENAITEではデータベースは自分たちのものなので、データの取り出しも自分たち次第です。完全なバックアップを取り、過去の検査結果を調べるために、以前の環境の写しを予備の機械で動かしておいてください。LabFlowがそれを読むことはありません。移った後は、更新を当てるサーバーがなくなり、中を開けて見られるサーバーもなくなります。データベースへのログインはなく、書き出せるのは[画面から取り出せるファイル](../user-guide/interoperability.md)と[読み取り専用のAPI](../developers/index.md)だけです。
+
+SENAITEとは言葉も違います。SENAITEの「クライアント」は検体を送る組織ですが、LabFlowの中心は患者で、検査を依頼する医師は[臨床医のアカウント](../user-guide/clinician-portal.md)を持ちます。お客様が水や食品のサンプルを送る会社なら、ここで止めてください。LabFlowにそうした顧客の扱いはありません。
+
+## SENAITE LIMSの料金 {/* #senaite-limss-prices */}
+
+2026年12月20日に自身のページに書かれていたもので、通貨の換算はしていません。LabFlowの料金は[料金のページ](https://labflow.aoneahsan.com/pricing/)にあります。
+
+| プラン | 価格 | ページの記載 | 出典ページ |
+|---|---|---|---|
+| SENAITE LIMS | Free | ライセンス料なし、オープンソース（GPLv2）、ホスティングとサポートは自己負担 | <a href="https://www.senaite.com/" target="_blank" rel="noopener noreferrer nofollow">出典</a> |
+
+
+## それぞれが、できると書いていること {/* #what-each-one-says-it-does */}
+
+「確かめたページに記載なし」は「できない」という意味ではありません。SENAITE LIMSに尋ねてください。LabFlowの列には、公開済みのものだけを挙げています。
+
+| 確認した項目 | SENAITE LIMS | LabFlow |
+|---|---|---|
+| 料金が公開ページに載っている | 対応（<a href="https://www.senaite.com/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） | あり |
+| 無料プラン、または本人は無料で利用できる | 対応（<a href="https://www.senaite.com/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） | あり |
+| 患者が自分の結果をオンラインで確認できる | 確認したページには記載なし | あり。LabFlowを使う検査室の結果が対象です。 |
+| 誰に記録を見せるか本人が決められる | 確認したページには記載なし | あり。確定した報告書を1通ずつ、本人が取り下げられるリンクで共有します。 |
+| 一部分だけを共有できる（検査1件、報告書1通） | 確認したページには記載なし | いいえ。共有では報告書全体が開きます。心電図だけ、またはX線画像だけを許可することはできません。 |
+| 検査室が本人の識別番号でアクセスを申請し、本人が承認する | 確認したページには記載なし | いいえ。現在の製品にはありません。渡せる識別番号も、承認する申請もありません。 |
+| 後からアクセス権を取り下げられる | 確認したページには記載なし | あり |
+| 何年も保存することをページに明記している | 確認したページには記載なし | 一部対応。無料プランは12か月保存し、その後は読み取り専用になります。有料プランに上限はありません。何年という約束はしていません。 |
+| 精度管理（QC）機能が組み込まれている | 一部対応（<a href="https://www.senaite.com/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） | あり |
+| HL7またはFHIRのインターフェース | 確認したページには記載なし | 一部対応。ファイルとして入出力します。リアルタイムの連携はありません。 |
+| 一つのアカウントで複数拠点を管理できる | 確認したページには記載なし | あり |
+| Androidアプリ | 確認したページには記載なし | あり |
+| ブラウザーで使える | 対応（<a href="https://www.senaite.com/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） | あり |
+| デスクトップアプリ | 確認したページには記載なし | いいえ。現在の製品にはありません。ブラウザーとAndroidのみです。 |
+| バックアップへの取り組みをページに明記している | 確認したページには記載なし | いいえ。現在、バックアップや復旧について約束していません。 |
+| 検査室向けの分析機能 | 確認したページには記載なし | あり |
+| オフラインでも採取業務を続けられる | 確認したページには記載なし | あり |
+| システムからSMSまたはWhatsAppで報告書を送る | 確認したページには記載なし | いいえ。端末でSMS用のリンクが開きます。システムからは送信されません。 |
+| 提供元がクラウドでホスティングする | 確認したページには記載なし | あり。ホスティングのみです。施設内への設置は提供していません。 |
+| ソースコードが公開されている | 対応（<a href="https://www.senaite.com/" target="_blank" rel="noopener noreferrer nofollow">出典</a>） | いいえ |
+
+
+## LabFlowにないもの {/* #what-labflow-does-not-have */}
+
+LabFlowには、検査室に伝えられる個人のIDも、検査室からのアクセスの申請も、節ごとの共有もありません。デスクトップアプリはなく、保存期間もバックアップも約束していません。本番で使っている検査室はまだありません。全体の一覧は[現状と制限](../roadmap.md)にあります。

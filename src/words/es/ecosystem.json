@@ -1,0 +1,56 @@
+{
+  "name": "Más de Zaions",
+  "band": {
+    "lead": "Los creadores de LabFlow tienen otros productos. Cada uno es independiente de LabFlow. Esto es lo primero que haría en cada uno.",
+    "previous": "Producto anterior",
+    "next": "Producto siguiente",
+    "play": "Reproducir",
+    "pause": "Pausar",
+    "count": "{at} de {total}",
+    "all": "Ver todos los productos de Zaions"
+  },
+  "card": {
+    "visit": "Visitar {product}",
+    "first": "Primeros pasos",
+    "firstWith": "Primeros pasos con {product}"
+  },
+  "page": {
+    "title": "Otros productos de los creadores de LabFlow",
+    "description": "Los otros productos de Zaions, con lo primero que se hace en cada uno, una página de primeros pasos y un enlace a su sitio, junto a las guías de LabFlow.",
+    "lead": "Está en la documentación de LabFlow, y nada de lo que sigue forma parte de LabFlow ni le hace falta a un laboratorio. Son las otras cosas que hacen las mismas personas. La línea junto a cada nombre dice qué haría primero allí. Si vino por el software de laboratorio, vuelva a <intro>la introducción a LabFlow</intro> o lea <developer>quién hace todo esto</developer>.",
+    "viewsLabel": "Cómo se muestran los productos",
+    "views": {
+      "grid": "Cuadrícula",
+      "list": "Lista",
+      "table": "Tabla"
+    },
+    "main": "Productos principales",
+    "other": "Paquetes y aplicaciones más pequeñas",
+    "columns": {
+      "name": "Nombre",
+      "kind": "Qué es",
+      "first": "Qué se hace primero",
+      "links": "Enlaces"
+    },
+    "docs": "Documentación"
+  },
+  "product": {
+    "home": "Inicio",
+    "order": "En este orden",
+    "note": "Conviene saber",
+    "docs": "Leer su documentación",
+    "separate": "{product} es independiente de LabFlow. Para el software de laboratorio, abra <intro>la introducción a LabFlow</intro>.",
+    "around": "Otros productos"
+  },
+  "kinds": {
+    "web": "Aplicación web",
+    "android": "Aplicación para Android",
+    "extension": "Extensión de navegador",
+    "wordpress": "Plugin de WordPress",
+    "updates": "Servicio de actualizaciones",
+    "package": "Paquete npm",
+    "cleanup": "Herramienta de limpieza",
+    "slack": "Archivo de Slack",
+    "person": "Desarrollador"
+  }
+}

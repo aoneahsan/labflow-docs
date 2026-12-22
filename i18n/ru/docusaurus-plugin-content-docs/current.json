@@ -1,0 +1,29 @@
+{
+  "version.label": {
+    "message": "Следующая"
+  },
+  "sidebar.tutorialSidebar.category.Getting Started": {
+    "message": "Начало работы"
+  },
+  "sidebar.tutorialSidebar.category.User Guide": {
+    "message": "Руководство пользователя"
+  },
+  "sidebar.tutorialSidebar.category.Portals & Platform": {
+    "message": "Порталы и платформа"
+  },
+  "sidebar.tutorialSidebar.category.Moving to LabFlow": {
+    "message": "Переход на LabFlow"
+  },
+  "sidebar.tutorialSidebar.category.White-label & licensing": {
+    "message": "White label и лицензии"
+  },
+  "sidebar.tutorialSidebar.category.Developers": {
+    "message": "Разработчикам"
+  },
+  "sidebar.tutorialSidebar.category.Architecture": {
+    "message": "Архитектура"
+  },
+  "sidebar.tutorialSidebar.category.Hosting & Publishing": {
+    "message": "Размещение и публикация"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "title": "Obtenir LabFlow sur le web et sur Android",
+  "description": "Tous les endroits où LabFlow est disponible : l’application web, l’application Android sur Google Play et cette documentation, et par où commencer.",
+  "lead": "Le laboratoire sur le poste de travail et dans votre poche, avec ces guides dans l’onglet d’à côté.",
+  "here": "Vous y êtes",
+  "platforms": {
+    "web": {
+      "name": "Application web LabFlow",
+      "title": "À la paillasse et à l’accueil",
+      "text": "Enregistrez les prélèvements, réalisez les analyses, relisez les résultats et diffusez les comptes rendus depuis n’importe quel ordinateur du laboratoire.",
+      "cta": "Ouvrir LabFlow"
+    },
+    "android": {
+      "name": "Google Play",
+      "title": "Sur votre téléphone Android",
+      "text": "Consultez un prélèvement, un résultat en attente ou la liste de travail du jour loin du poste.",
+      "cta": "Disponible sur Google Play"
+    },
+    "docs": {
+      "name": "Documentation",
+      "title": "Cette documentation",
+      "text": "Le guide d’utilisation, l’enchaînement du travail au laboratoire et ce qui reste à faire.",
+      "cta": "Lire la documentation"
+    }
+  }
+}

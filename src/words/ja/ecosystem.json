@@ -1,0 +1,56 @@
+{
+  "name": "Zaionsのほかの製品",
+  "band": {
+    "lead": "LabFlowの開発元には、ほかの製品もあります。どれもLabFlowとは別の製品です。ここでは、それぞれで最初にすることを紹介します。",
+    "previous": "前の製品",
+    "next": "次の製品",
+    "play": "再生",
+    "pause": "一時停止",
+    "count": "{total}件中{at}件目",
+    "all": "Zaionsの全製品を見る"
+  },
+  "card": {
+    "visit": "{product}を開く",
+    "first": "最初の手順",
+    "firstWith": "{product}の最初の手順"
+  },
+  "page": {
+    "title": "LabFlowの開発元が作るほかの製品",
+    "description": "Zaionsが作るほかの製品を紹介します。それぞれで最初にすること、最初の手順のページ、製品サイトへのリンクを、LabFlowのガイドと並べて載せています。",
+    "lead": "ここはLabFlowのドキュメントです。下の製品はどれもLabFlowの一部ではなく、検査室に必要なものでもありません。同じ人たちが作っている、ほかの製品です。名前の横の一文は、その製品で最初にすることです。検査室ソフトウェアをお探しなら<intro>LabFlowの紹介</intro>へ戻るか、<developer>これらを作っている人</developer>についてお読みください。",
+    "viewsLabel": "製品の表示方法",
+    "views": {
+      "grid": "グリッド",
+      "list": "リスト",
+      "table": "表"
+    },
+    "main": "主な製品",
+    "other": "パッケージと小さなアプリ",
+    "columns": {
+      "name": "名前",
+      "kind": "種類",
+      "first": "最初にすること",
+      "links": "リンク"
+    },
+    "docs": "ドキュメント"
+  },
+  "product": {
+    "home": "ホーム",
+    "order": "この順番で",
+    "note": "知っておきたいこと",
+    "docs": "この製品のドキュメントを読む",
+    "separate": "{product}はLabFlowとは別の製品です。検査室ソフトウェアについては、<intro>LabFlowの紹介</intro>をご覧ください。",
+    "around": "ほかの製品"
+  },
+  "kinds": {
+    "web": "ウェブアプリ",
+    "android": "Androidアプリ",
+    "extension": "ブラウザー拡張機能",
+    "wordpress": "WordPressプラグイン",
+    "updates": "アップデート配信サービス",
+    "package": "npmパッケージ",
+    "cleanup": "クリーンアップツール",
+    "slack": "Slackのアーカイブ",
+    "person": "開発者"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "link.title.Get LabFlow": {
+    "message": "Obtener LabFlow"
+  },
+  "link.title.Documentation": {
+    "message": "Documentación"
+  },
+  "link.title.Project": {
+    "message": "Proyecto"
+  },
+  "link.title.Contact": {
+    "message": "Contacto"
+  },
+  "link.item.label.LabFlow web app": {
+    "message": "Aplicación web de LabFlow"
+  },
+  "link.item.label.Google Play": {
+    "message": "Google Play"
+  },
+  "link.item.label.All apps": {
+    "message": "Todas las aplicaciones"
+  },
+  "link.item.label.Plans and prices": {
+    "message": "Planes y precios"
+  },
+  "link.item.label.Introduction": {
+    "message": "Introducción"
+  },
+  "link.item.label.Getting Started": {
+    "message": "Primeros pasos"
+  },
+  "link.item.label.User Guide": {
+    "message": "Guía de uso"
+  },
+  "link.item.label.Architecture": {
+    "message": "Arquitectura"
+  },
+  "link.item.label.Status and limits": {
+    "message": "Estado y límites"
+  },
+  "link.item.label.Documentation source": {
+    "message": "Código fuente de la documentación"
+  },
+  "link.item.label.Blog": {
+    "message": "Blog"
+  },
+  "link.item.label.RSS Feed": {
+    "message": "Canal RSS"
+  },
+  "link.item.label.The LabFlow project page": {
+    "message": "La página del proyecto LabFlow"
+  },
+  "link.item.label.About the developer": {
+    "message": "Acerca del desarrollador"
+  },
+  "link.item.label.More from Zaions": {
+    "message": "Más de Zaions"
+  },
+  "link.item.label.Sitemap": {
+    "message": "Mapa del sitio"
+  },
+  "link.item.label.Feed": {
+    "message": "Novedades"
+  },
+  "link.item.label.About LabFlow": {
+    "message": "Acerca de LabFlow"
+  },
+  "link.item.label.Email the LabFlow team": {
+    "message": "Escribir al equipo de LabFlow"
+  },
+  "link.item.label.Support the Project": {
+    "message": "Apoyar el proyecto"
+  },
+  "copyright": {
+    "message": "LabFlow: desarrollado con cariño por el equipo de Zaions · © 2026 LabFlow"
+  },
+  "logo.alt": {
+    "message": "Logotipo de LabFlow"
+  }
+}

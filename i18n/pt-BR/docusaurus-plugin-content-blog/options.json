@@ -1,0 +1,11 @@
+{
+  "title": {
+    "message": "Blog do LabFlow: sistemas e controle de qualidade"
+  },
+  "description": {
+    "message": "Leituras mais longas da equipe do LabFlow sobre o laboratório clínico: o que é um LIMS, HL7 v2 e FHIR R4 para resultados, e as regras de Westgard."
+  },
+  "sidebar.title": {
+    "message": "Artigos recentes"
+  }
+}

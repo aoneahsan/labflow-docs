@@ -1,0 +1,80 @@
+{
+  "link.title.Get LabFlow": {
+    "message": "LabFlowを利用する"
+  },
+  "link.title.Documentation": {
+    "message": "ドキュメント"
+  },
+  "link.title.Project": {
+    "message": "プロジェクト"
+  },
+  "link.title.Contact": {
+    "message": "お問い合わせ"
+  },
+  "link.item.label.LabFlow web app": {
+    "message": "LabFlowウェブアプリ"
+  },
+  "link.item.label.Google Play": {
+    "message": "Google Play"
+  },
+  "link.item.label.All apps": {
+    "message": "すべてのアプリ"
+  },
+  "link.item.label.Plans and prices": {
+    "message": "プランと料金"
+  },
+  "link.item.label.Introduction": {
+    "message": "LabFlowの紹介"
+  },
+  "link.item.label.Getting Started": {
+    "message": "はじめに"
+  },
+  "link.item.label.User Guide": {
+    "message": "ユーザーガイド"
+  },
+  "link.item.label.Architecture": {
+    "message": "アーキテクチャ"
+  },
+  "link.item.label.Status and limits": {
+    "message": "現状と制限"
+  },
+  "link.item.label.Documentation source": {
+    "message": "ドキュメントのソース"
+  },
+  "link.item.label.Blog": {
+    "message": "ブログ"
+  },
+  "link.item.label.RSS Feed": {
+    "message": "RSSフィード"
+  },
+  "link.item.label.The LabFlow project page": {
+    "message": "LabFlowのプロジェクトページ"
+  },
+  "link.item.label.About the developer": {
+    "message": "開発者について"
+  },
+  "link.item.label.More from Zaions": {
+    "message": "Zaionsのほかの製品"
+  },
+  "link.item.label.Sitemap": {
+    "message": "サイトマップ"
+  },
+  "link.item.label.Feed": {
+    "message": "フィード"
+  },
+  "link.item.label.About LabFlow": {
+    "message": "LabFlowについて"
+  },
+  "link.item.label.Email the LabFlow team": {
+    "message": "LabFlowチームにメールする"
+  },
+  "link.item.label.Support the Project": {
+    "message": "プロジェクトを支援する"
+  },
+  "copyright": {
+    "message": "LabFlow — Zaionsチームが愛を込めて開発しました · © 2026 LabFlow"
+  },
+  "logo.alt": {
+    "message": "LabFlowのロゴ"
+  }
+}

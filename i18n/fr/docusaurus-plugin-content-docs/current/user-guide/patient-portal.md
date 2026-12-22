@@ -1,0 +1,70 @@
+---
+slug: /user-guide/patient-portal
+title: Le portail patient
+description: "Ce que voit un patient dans LabFlow : des résultats en mots simples, son historique, ses comptes rendus, ses factures, les accès qu’il donne ou retire, et les liens."
+keywords:
+  - portail patient
+  - résultats d’analyses en ligne
+  - partager ses résultats d’analyses
+  - facture du patient
+  - téléchargement HL7 v2
+  - téléchargement FHIR R4
+image: /img/labflow-social-card.png
+---
+
+# Le portail patient
+
+Le portail est un espace à part pour les patients, sous **`/portal`**. Il montre les résultats qu’un laboratoire vous a diffusés, de tous les laboratoires où vous êtes passé, et rien de ce qu’un laboratoire n’a pas diffusé. Ce n’est pas une affiliation à un laboratoire : un compte de patient ne peut voir ni une liste de travail, ni un prélèvement, ni le dossier de quelqu’un d’autre.
+
+C’est le laboratoire qui relie votre compte à votre fiche de patient. Tant qu’aucun laboratoire n’a rien diffusé, le portail le dit clairement : *« Aucun laboratoire n’a partagé de résultat avec vous. »*
+
+## Les pages {/* #the-pages */}
+
+| Adresse | Ce qu’elle montre |
+|---|---|
+| `/portal` | Les résultats arrivés récemment, chacun avec une lecture en une ligne et la suite |
+| `/portal/history` | *« Tout, du plus récent au plus ancien. »* Chaque résultat et chaque message, de tous les laboratoires, dans une seule liste dont rien n’est retiré. Filtres : Tout, Résultats, Messages |
+| `/portal/notifications` | Les messages sur vos résultats et vos visites |
+| `/portal/reports/:reportId` | Un compte rendu, avec ses versions et ses notes |
+| `/portal/invoices/:invoiceId` | Une facture et la façon dont elle se règle |
+| `/portal/orders/:orderId` · `/portal/home-collections/:collectionId` | Une demande, ou une visite à domicile réservée |
+| `/portal/shares` | Qui peut lire vos résultats, et le lien vers un seul compte rendu |
+| `/portal/profile` | *« Ce que nous détenons sur vous, et qui l’y a inscrit. »* |
+
+## Des résultats en mots simples {/* #results-in-plain-words */}
+
+La carte d’un résultat dit si chaque nombre est dans l’intervalle habituel ou en dehors, et rien de plus. **Ce n’est pas un diagnostic.** Le portail précise qu’*« un résultat hors de l’intervalle habituel n’est pas forcément un problème »*, et il ne vous dit volontairement pas ce qu’un nombre signifie pour vous : le médecin qui a demandé l’analyse connaît votre histoire et peut le faire.
+
+La partie « Ce qui se passe ensuite » est construite à partir de ce que contient réellement le dossier. Quand la demande nomme un clinicien lié au laboratoire, la page dit que votre médecin a le résultat. Sinon, elle dit qui a demandé l’analyse et que *« le laboratoire n’envoie les résultats à personne d’autre à votre place ».*
+
+## Les comptes rendus et leurs versions {/* #reports-and-their-versions */}
+
+Un compte rendu est une copie figée de résultats diffusés, assemblée par le laboratoire. Il n’est jamais modifié :
+
+- Un compte rendu corrigé est une **nouvelle version**. La précédente est conservée telle quelle, et la page vous dit quelle version vous lisez et s’il en existe une plus récente.
+- Les **questions et notes** sous un compte rendu sont en ajout seul. Rien de ce qui y est écrit n’est modifié ni supprimé.
+- **Télécharger** donne le compte rendu en **message HL7 v2** ou en **paquet FHIR R4** : *« des fichiers destinés à un autre système. Il n’y a pas de flux en direct ; rien n’est donc envoyé nulle part, sauf si vous envoyez vous-même le fichier. »* Voyez [HL7 v2 et FHIR sous forme de fichiers](./interoperability.md#hl7-v2-and-fhir-r4-as-files).
+
+## Les factures, sans paiement en ligne {/* #invoices-without-a-checkout */}
+
+La page d’une facture montre ce qu’elle couvre et de qui elle vient. **Rien ne s’achète dans le portail.** La page de paiement (`/portal/invoices/:invoiceId/pay`) vous permet de dire au laboratoire que vous avez l’intention de payer : elle ne prend pas de carte, ce n’est pas une caisse, et appuyer sur le bouton ne déplace pas d’argent. La facture reste impayée jusqu’à ce que le laboratoire enregistre le paiement.
+
+## Partager, et arrêter {/* #sharing-and-stopping-it */}
+
+**`/portal/shares`** énumère toutes les personnes qui peuvent lire vos résultats. Retirer l’accès de quelqu’un est immédiat, ne demande aucun motif, et la personne n’est pas prévenue. La page est honnête sur la limite : retirer un accès n’efface pas ce que la personne a déjà lu.
+
+**Un laboratoire ne peut jamais voir cette liste** : il ne peut donc pas savoir que vous passez aussi par un autre laboratoire.
+
+**Rendre l’accès.** Un clinicien dont vous avez retiré l’accès reste sur la page, avec la date du retrait et le bouton **Rendre l’accès**. L’effet est immédiat, et la confirmation propose **Annuler**. Si le clinicien ne travaille plus avec le laboratoire qui a fait vos analyses, la page le dit au lieu de proposer le bouton. Un lien vers un seul compte rendu ne peut pas être rendu ; créez-en un nouveau.
+
+**Le lien vers un seul compte rendu.** Pour montrer un compte rendu à quelqu’un qui n’est pas dans la liste, créez un lien pour celui-ci. Il s’ouvre sous `/portal/shared/:token`, sans connexion, montre ce compte rendu avec toutes ses analyses et rien d’autre, et **cesse tout seul de fonctionner au bout de sept jours**. Vous pouvez l’arrêter avant. Un lien n’est pas une connexion : toute personne qui le détient peut ouvrir ce compte rendu. Envoyez-le donc comme vous enverriez n’importe quoi de confidentiel.
+
+## Vos coordonnées {/* #your-details */}
+
+`/portal/profile` sépare ce que vous pouvez changer vous-même (le nom à employer pour vous contacter, un numéro de téléphone, la langue des messages, si l’on vous prévient quand un résultat est prêt) de ce que seul un laboratoire peut corriger, parce que cela fait partie d’un dossier clinique. Les offres de laboratoires près de chez vous sont **désactivées tant que vous ne les activez pas**.
+
+## Votre avis après une visite {/* #feedback-after-a-visit */}
+
+Un laboratoire peut demander votre avis par un lien vers `/feedback/:token`. Cette page ne connecte personne et ne montre aucun résultat. Les commentaires sont lus par l’équipe qualité du laboratoire et ne sont pas notés par un logiciel. *« Personne ne répond à cette case, et rien d’ici ne parvient à un clinicien. »*
+
+**À lire aussi :** [Notifications par e-mail](./email-notifications.md) · [Portail clinicien](./clinician-portal.md)

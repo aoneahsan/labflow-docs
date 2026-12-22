@@ -1,0 +1,289 @@
+{
+  "rentparty": {
+    "title": "Rent Party : votre première partie",
+    "description": "Comment commencer une première partie de Rent Party : choisir les joueurs, un seul téléphone ou une salle en ligne, et s’arrêter quand il le faut.",
+    "lead": "Vous pouvez jouer avant même d’avoir créé un compte. Le premier choix, c’est l’endroit où chacun est assis.",
+    "steps": [
+      "Ouvrez le site et commencez une nouvelle partie.",
+      "Si tout le monde est dans la pièce, faites passer un seul téléphone. S’il manque quelqu’un, ouvrez une salle en ligne et envoyez-lui le code.",
+      "Remplissez une chaise vide avec un personnage joué par l’ordinateur.",
+      "Arrêtez quand il le faut. La table est dressée de la même façon à votre retour."
+    ],
+    "note": "Personne n’a besoin de connaître les calculs. Loyers, enchères et hypothèques sont réglés par le jeu : un débutant peut donc apprendre en jouant."
+  },
+  "lifewell": {
+    "title": "LifeWell : la première personne que vous ajoutez",
+    "description": "Commencez LifeWell avec une seule personne : écrivez ce que vous savez, ajoutez une photo, reliez la famille, et laissez le reste fermé.",
+    "lead": "LifeWell a beaucoup de pièces, et une seule suffit le premier jour. Commencez par une personne.",
+    "steps": [
+      "Ajoutez quelqu’un que vous connaissez bien.",
+      "Notez une chose que cette personne vous a dite récemment, et joignez une photo de ce jour-là.",
+      "Ajoutez un membre de sa famille et laissez l’arbre les relier.",
+      "Laissez fermées les parties santé et étapes de vie tant que vous n’avez pas de raison de les ouvrir."
+    ],
+    "note": "Ce que vous écrivez reste privé jusqu’à ce que vous décidiez de le partager, et l’exportation est là dès le début. C’est un carnet personnel, qui ne donne aucun conseil médical."
+  },
+  "native-update": {
+    "title": "Native Update : votre première publication",
+    "description": "L’ordre à suivre pour une première mise à jour à distance avec Native Update : ajouter le paquet, signer, publier à quelques-uns, puis à tous.",
+    "lead": "Prévoyez la première publication comme une répétition. Envoyez quelque chose d’inoffensif, regardez-le arriver et apprenez à revenir en arrière.",
+    "steps": [
+      "Ajoutez le paquet correspondant à votre technologie : Capacitor, React Native, Flutter ou Android natif.",
+      "Signez une version qui change une seule petite chose visible.",
+      "Publiez-la sur une petite part des appareils et ouvrez-en un.",
+      "Augmentez la part une fois que tout va bien, puis entraînez-vous au retour en arrière."
+    ],
+    "note": "La formule gratuite a toutes les fonctions : une répétition ne coûte donc rien. Les formules supérieures relèvent les limites. Elles ne débloquent rien."
+  },
+  "aoneahsan-portfolio": {
+    "title": "Travailler avec Ahsan Mahmood",
+    "description": "Ce qui se passe quand vous demandez à Ahsan Mahmood de réaliser quelque chose : un appel, un devis, la réalisation, la remise et le mois suivant.",
+    "lead": "Ahsan a écrit LabFlow, et il prend aussi des projets pour d’autres. Son site explique comment un projet se déroule ; en voici la version courte.",
+    "steps": [
+      "Parcourez les produits de son site et essayez-en un qui est en ligne.",
+      "Réservez un appel et décrivez votre problème.",
+      "Lisez le devis qu’il envoie ensuite.",
+      "À la fin, vous recevez le dépôt de code, tout son historique et un README écrit pour la personne qui prendra la suite."
+    ],
+    "note": "Pendant trente jours après la mise en ligne, il corrige les défauts gratuitement. Il est à Lahore et travaille avec des personnes d’autres pays."
+  },
+  "video-controls-plus": {
+    "title": "Video Controls Plus : une première séance de travail",
+    "description": "Préparez Video Controls Plus pour apprendre avec une vidéo : ralentir, passer en boucle le passage difficile et noter à la bonne seconde.",
+    "lead": "Prenez une vidéo de formation que vous avez déjà vue sans jamais vraiment la suivre. C’est le meilleur test pour cette extension.",
+    "steps": [
+      "Installez-la dans Chrome, Firefox ou Edge et ouvrez la vidéo.",
+      "Baissez la vitesse jusqu’à pouvoir suivre les mains.",
+      "Mettez une boucle autour de l’étape qui vous échappe.",
+      "Écrivez une note à cet endroit. Plus tard, elle vous ramènera à cette seconde."
+    ],
+    "note": "Elle fonctionne sur les pages dotées d’un lecteur HTML5 ordinaire, ce qui n’est pas le cas de tous les sites. Si un cours a été enregistré trop bas, montez le volume au-delà de la limite du lecteur."
+  },
+  "ztools": {
+    "title": "ZTools : trouver l’outil qu’il vous faut",
+    "description": "Comment accomplir une tâche dans ZTools : la chercher, lire où le fichier est traité, puis la lancer sur le web, sur Android ou dans Chrome.",
+    "lead": "Avec plus de cinq cents outils, ZTools se cherche plus facilement qu’il ne se parcourt.",
+    "steps": [
+      "Saisissez la tâche en mots simples, par exemple « split pdf ».",
+      "Lisez la ligne qui dit où le travail se fait.",
+      "Collez le texte ou choisissez le fichier.",
+      "Copiez ou téléchargez ce qui en sort."
+    ],
+    "note": "Prenez l’habitude de la deuxième étape. Certains outils ont besoin d’un serveur, et le fichier d’un patient ne devrait jamais y aller."
+  },
+  "windowsweep": {
+    "title": "windowsweep : un premier passage qui ne supprime rien",
+    "description": "Essayez windowsweep sans risque sous Windows 10 ou 11 : analysez, lisez la liste, faites une simulation, et seulement ensuite nettoyez.",
+    "lead": "Lancez-le deux fois. La première ne sert qu’à lire.",
+    "steps": [
+      "Tapez npx windowsweep dans un terminal, ou installez l’application de bureau.",
+      "Choisissez l’analyse et lisez les chemins affichés.",
+      "Faites une simulation et comparez avec ce que vous attendiez.",
+      "Videz les caches que vous acceptez de perdre."
+    ],
+    "note": "Il ne supprime rien dans des endroits comme les profils de navigateur, les identifiants et les dossiers synchronisés. Vos gros fichiers sont listés, et c’est à vous de les choisir, ligne par ligne."
+  },
+  "achat": {
+    "title": "AchatAI : votre première conversation",
+    "description": "Commencez une conversation dans AchatAI : choisissez un nom d’utilisateur, envoyez un lien ou un code QR, ou ouvrez un salon sans compte.",
+    "lead": "Il y a deux façons d’entrer. L’une demande un compte, l’autre un simple lien.",
+    "steps": [
+      "Choisissez un nom d’utilisateur. C’est lui que les autres chercheront.",
+      "Envoyez votre lien d’invitation, ou montrez le code QR si la personne est à côté de vous.",
+      "Commencez une discussion, ou créez un groupe si vous êtes plusieurs.",
+      "Pour un échange ponctuel, ouvrez un salon anonyme et faites circuler son lien."
+    ],
+    "note": "Si le réseau tombe, continuez d’écrire. Vos messages partent au retour de la connexion. N’utilisez pas une messagerie pour des résultats de patients ; le portail clinicien de LabFlow est fait pour cela."
+  },
+  "clearhire": {
+    "title": "ClearHire : du profil vide au CV envoyé",
+    "description": "L’ordre à suivre dans ClearHire : remplir un profil, en tirer un CV, demander à un employeur de répondre et suivre les réponses.",
+    "lead": "Remplissez le profil une seule fois, avec soin. Tous les CV que vous ferez ensuite en seront tirés.",
+    "steps": [
+      "Saisissez vos emplois avec leurs dates.",
+      "Créez un CV pour le poste visé et téléchargez-le en PDF ou en DOCX.",
+      "Demandez à un ancien employeur de répondre pour l’un des emplois.",
+      "Notez où vous l’avez envoyé, pour savoir qui a répondu."
+    ],
+    "note": "Un employeur peut mettre quelques jours, ou ne pas répondre du tout, et une ligne sans réponse reste signalée comme telle. C’est vous qui décidez quand un profil ou un lien devient public."
+  },
+  "netcage": {
+    "title": "NetCage : bloquer votre première application",
+    "description": "Créez une première règle dans NetCage : choisir une application, la connexion à refuser, vérifier, et ajouter des horaires si vous le voulez.",
+    "lead": "Commencez par une application facile à vérifier, comme un jeu qui affiche des publicités quand il est en ligne.",
+    "steps": [
+      "Acceptez la demande de VPN affichée par Android. NetCage utilise cet emplacement du téléphone, et il n’y a aucun serveur VPN derrière.",
+      "Choisissez l’application, puis refusez-lui le Wi-Fi, les données mobiles ou les deux.",
+      "Ouvrez l’application et constatez qu’elle est hors ligne.",
+      "Placez la règle dans un profil si elle ne doit valoir qu’à certaines heures."
+    ],
+    "note": "Android n’accorde qu’un emplacement VPN à la fois : NetCage ne peut donc pas fonctionner en même temps qu’une autre application VPN. Rien de ce que vous lisez ou envoyez n’est examiné."
+  },
+  "habitforge": {
+    "title": "HabitForge : la première semaine",
+    "description": "Une première semaine dans HabitForge : une habitude, un pointage par jour, et quoi faire le jour où vous oubliez.",
+    "lead": "Choisissez une seule habitude. Vous en ajouterez d’autres quand celle-ci aura tenu une semaine.",
+    "steps": [
+      "Donnez un nom à l’habitude et pointez aujourd’hui.",
+      "Revenez demain, sur le téléphone ou l’ordinateur. C’est le même compte.",
+      "Si vous manquez un jour, regardez la corde. L’essentiel est encore là.",
+      "Invitez un ami dans un défi si la compagnie vous aide."
+    ],
+    "note": "Il y a un classement. S’il vous gâche le plaisir, retirez-vous-en et continuez."
+  },
+  "empora": {
+    "title": "Empora : installer l’extension",
+    "description": "Installez Empora sur une boutique WooCommerce : une seule extension, la liste des modules, et un seul module activé pour commencer.",
+    "lead": "Sauvegardez d’abord la boutique, comme avant toute nouvelle extension. Puis avancez doucement, un module à la fois.",
+    "steps": [
+      "Installez l’extension dans WordPress.",
+      "Ouvrez sa liste de modules. Laissez-les désactivés pour l’instant.",
+      "Activez les filtres de produits, qui sont gratuits, et regardez la boutique comme le ferait un client.",
+      "Ajoutez le module suivant une fois que le premier a votre confiance."
+    ],
+    "note": "Seuls les modules payants demandent une licence. Les données de la boutique restent dans sa propre base WordPress ; le tableau de bord Empora s’occupe des licences et des boutiques connectées."
+  },
+  "trizlink": {
+    "title": "Trizlink : un code imprimé que vous pouvez rediriger",
+    "description": "Créez dans Trizlink un lien court pour un imprimé : nommez-le, téléchargez le code, testez-le sur papier et déplacez-le plus tard.",
+    "lead": "Ce qui est imprimé se rattrape difficilement. Testez le code sur papier avant d’en commander cinq cents exemplaires.",
+    "steps": [
+      "Collez la longue adresse et choisissez une fin courte, facile à taper.",
+      "Enregistrez le code QR et imprimez une seule page.",
+      "Scannez-la avec deux téléphones différents.",
+      "Quand l’adresse change, modifiez le lien. Le papier n’a besoin de rien."
+    ],
+    "note": "Le nombre de clics est une bonne estimation, sans plus. Pour des dépliants destinés aux patients, renvoyez vers une page publique et jamais vers le compte rendu d’une personne."
+  },
+  "callvault": {
+    "title": "CallVault : l’installer et retrouver un appel",
+    "description": "Installez CallVault depuis son propre site, vérifiez le téléchargement, enregistrez un appel et retrouvez-le grâce à une note.",
+    "lead": "CallVault n’est pas sur Google Play : l’installation comporte donc une étape qui peut vous être inhabituelle.",
+    "steps": [
+      "Téléchargez l’APK depuis le site de CallVault et comparez sa somme de contrôle à celle qui est publiée.",
+      "Installez-le et passez un court appel d’essai.",
+      "Ouvrez l’enregistrement et notez un mot que vous chercheriez.",
+      "Cherchez ce mot."
+    ],
+    "note": "Beaucoup de pays exigent l’accord de l’autre personne avant d’enregistrer. Vérifiez la règle là où vous vivez. La sauvegarde en ligne reste désactivée tant que vous ne l’activez pas."
+  },
+  "pregnancypal": {
+    "title": "PregnancyPal : avant le prochain rendez-vous",
+    "description": "Utilisez PregnancyPal entre deux rendez-vous : notez les mesures sur le moment, réunissez vos questions et ne partagez que ce que vous voulez.",
+    "lead": "L’application est surtout utile dans les semaines entre deux visites, quand les petites choses s’oublient facilement.",
+    "steps": [
+      "Indiquez les dates de votre grossesse.",
+      "Notez une mesure ou un symptôme le jour même.",
+      "Ajoutez chaque question pour le médecin quand elle vous vient.",
+      "Invitez votre partenaire si vous le souhaitez, et choisissez ce qu’il ou elle peut lire."
+    ],
+    "note": "Appelez votre médecin ou votre sage-femme pour tout ce qui vous inquiète. N’attendez pas qu’une application vous le dise, car celle-ci ne pose aucun diagnostic."
+  },
+  "tilawah": {
+    "title": "Tilawah : les leçons d’abord, puis un enseignant",
+    "description": "Une façon de commencer avec Tilawah : regarder une leçon de Tajweed enregistrée, garder sa place, puis réciter devant un enseignant en vidéo.",
+    "lead": "Vous pouvez étudier en solo aussi longtemps que vous le voulez. Une séance en direct vaut davantage quand vous avez quelque chose à réciter.",
+    "steps": [
+      "Commencez un cours de Tajweed enregistré.",
+      "Arrêtez quand vous voulez. Le cours s’ouvre à la même leçon la fois suivante.",
+      "Travaillez un passage à voix haute.",
+      "Réservez une séance individuelle et récitez-le à un enseignant sur Google Meet."
+    ],
+    "note": "Les horaires proposés sont déjà dans votre fuseau. Pour un enfant, c’est un parent qui détient le profil."
+  },
+  "macleanup": {
+    "title": "macleanup : lire une section avant de la lancer",
+    "description": "Découvrez macleanup une section à la fois : la lire, la prévisualiser, la lancer seule et voir où sont allés les fichiers.",
+    "lead": "Ne lancez pas tout le premier jour. Choisissez la section que vous comprenez le mieux.",
+    "steps": [
+      "Ouvrez la liste et lisez ce que couvre la section.",
+      "Prévisualisez-la avec une simulation.",
+      "Lancez cette section seule et répondez à sa question.",
+      "Vérifiez l’espace libre, puis choisissez-en une autre."
+    ],
+    "note": "Certaines sections utilisent la Corbeille : vous pouvez donc changer d’avis. D’autres suppriment les fichiers pour de bon. La description le précise, et elle vaut bien une minute."
+  },
+  "linux-cleanup": {
+    "title": "linux-cleanup : analyser, répéter, supprimer",
+    "description": "Trois passages avec linux-cleanup sur un bureau Linux : une analyse, une répétition, puis une exécution réelle avec son reçu.",
+    "lead": "Il y a trois passages, et vous pouvez vous arrêter après chacun d’eux.",
+    "steps": [
+      "Analysez, avec npx dans un terminal ou dans l’application de bureau.",
+      "Lisez les caches trouvés et répétez la suppression.",
+      "Faites l’exécution réelle.",
+      "Dans l’application de bureau, gardez le reçu avec vos notes d’entretien."
+    ],
+    "note": "La version de bureau est faite pour les machines x86_64. Sur une machine partagée, demandez d’abord : un cache inutile pour vous peut faire gagner une heure à un collègue."
+  },
+  "waylock": {
+    "title": "Waylock : ce que vous pouvez faire aujourd’hui",
+    "description": "Waylock est encore en test. Ce que fait l’application Android aujourd’hui, ce qui est prévu, et ce que vous pouvez lire en attendant.",
+    "lead": "Vous ne pouvez pas encore installer Waylock. Seuls ses testeurs l’ont : cette page parle donc de lecture, pas d’installation.",
+    "steps": [
+      "Lisez les guides pour voir comment une journée d’arrêts est mise en ordre.",
+      "Regardez comment l’itinéraire terminé passe à Google Maps.",
+      "Repérez les réglages décrits comme prévus."
+    ],
+    "note": "Deux des réglages prévus conviendraient à la collecte de prélèvements : garder un arrêt à l’heure promise, et garder l’itinéraire que vous avez choisi. Aucun n’est terminé."
+  },
+  "capacitor-auth-manager": {
+    "title": "capacitor-auth-manager : ajouter la connexion Google",
+    "description": "Ajoutez la connexion Google à une application Capacitor avec capacitor-auth-manager : installer, configurer, appeler, tester partout.",
+    "lead": "L’essentiel du travail se fait dans la console Google Cloud. Le code est la partie courte.",
+    "steps": [
+      "Créez les identifiants client OAuth dont vos plateformes ont besoin.",
+      "Installez le paquet depuis npm et donnez-lui ces identifiants.",
+      "Appelez la connexion depuis votre bouton.",
+      "Testez dans un navigateur et sur un vrai appareil, car chacun a sa façon d’échouer."
+    ],
+    "note": "La version 4 active Google et rien d’autre. L’application Android de LabFlow connecte les utilisateurs avec ce paquet."
+  },
+  "eatthis": {
+    "title": "Eat This : trois points de départ",
+    "description": "Trois façons de commencer dans Eat This : par un nutriment, par ce que vous ressentez ou par l’heure, et comment vérifier un chiffre.",
+    "lead": "L’application pose d’abord une question, et vous pouvez y répondre de trois façons.",
+    "steps": [
+      "Nommez un nutriment, dites comment vous vous sentez, ou laissez-la se servir de l’heure.",
+      "Lisez les aliments proposés et ce que contient une portion.",
+      "Choisissez-en un qui est à votre portée et que vous mangerez vraiment.",
+      "Ouvrez la source d’un chiffre s’il vous surprend."
+    ],
+    "note": "Un compte rendu de laboratoire peut montrer qu’une valeur est basse. Ce qu’il faut en faire se discute avec votre médecin, et l’alimentation n’en est qu’une partie."
+  },
+  "slackvault": {
+    "title": "SlackVault : créer la première archive",
+    "description": "Créez une première archive Slack avec SlackVault : préparer Firebase, autoriser la lecture, charger l’extension et exporter un canal.",
+    "lead": "Prévoyez une demi-heure et un administrateur de l’espace à portée de main. Il y a deux comptes à connecter.",
+    "steps": [
+      "Créez un projet Firebase pour l’équipe et collez-y sa configuration web.",
+      "Acceptez les autorisations de lecture dans Slack.",
+      "Chargez l’extension de navigateur, qui fait la copie, et laissez le navigateur ouvert pendant qu’elle travaille.",
+      "Exportez un canal et ouvrez le fichier, pour savoir que l’archive est bonne."
+    ],
+    "note": "Elle ne peut copier que ce que Slack renvoie encore. Les messages que votre formule a déjà masqués sont hors de portée : commencez donc avant d’en avoir besoin."
+  },
+  "smsapp": {
+    "title": "SMS App : envoyer un premier lot",
+    "description": "Envoyez un premier lot avec SMS App : charger une courte liste, la vérifier, la lancer depuis votre téléphone et surveiller les intervalles.",
+    "lead": "Limitez le premier lot à trois numéros, dont le vôtre.",
+    "steps": [
+      "Connectez-vous sur le téléphone et sur le tableau de bord avec le même compte Google.",
+      "Chargez les numéros depuis les contacts ou un fichier CSV, ou saisissez-les.",
+      "Lisez le message comme le ferait la personne qui le reçoit.",
+      "Lancez le lot. Mettez-le en pause si quelque chose vous semble anormal."
+    ],
+    "note": "Les SMS partent de votre carte SIM, au tarif de votre opérateur et dans ses limites. N’écrivez qu’aux personnes qui l’ont accepté, et ne mettez aucun résultat dans le message."
+  },
+  "strata-storage": {
+    "title": "strata-storage : remplacer un seul appel de stockage",
+    "description": "Introduisez strata-storage dans un projet pas à pas : l’installer, déplacer un réglage, choisir où il vit, puis déplacer le reste.",
+    "lead": "Vous n’avez pas à tout déplacer d’un coup. Un seul réglage enregistré suffit pour voir comment il se comporte.",
+    "steps": [
+      "Installez-le depuis npm. Aucun autre paquet ne vient avec.",
+      "Trouvez un endroit qui écrit dans localStorage et utilisez-y set et get.",
+      "Décidez où cette valeur a sa place : le navigateur, un cookie ou l’espace protégé du téléphone.",
+      "Déplacez les autres endroits la prochaine fois que vous y touchez."
+    ],
+    "note": "Sur un téléphone, gardez les secrets dans le Keychain ou dans des préférences chiffrées. Un navigateur n’a pas d’endroit aussi sûr. LabFlow et cette documentation enregistrent vos réglages avec ce paquet."
+  }
+}

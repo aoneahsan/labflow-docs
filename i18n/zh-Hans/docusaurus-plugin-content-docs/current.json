@@ -1,0 +1,29 @@
+{
+  "version.label": {
+    "message": "下一版"
+  },
+  "sidebar.tutorialSidebar.category.Getting Started": {
+    "message": "入门"
+  },
+  "sidebar.tutorialSidebar.category.User Guide": {
+    "message": "用户指南"
+  },
+  "sidebar.tutorialSidebar.category.Portals & Platform": {
+    "message": "门户与平台"
+  },
+  "sidebar.tutorialSidebar.category.Moving to LabFlow": {
+    "message": "迁移到 LabFlow"
+  },
+  "sidebar.tutorialSidebar.category.White-label & licensing": {
+    "message": "白标与许可"
+  },
+  "sidebar.tutorialSidebar.category.Developers": {
+    "message": "开发者"
+  },
+  "sidebar.tutorialSidebar.category.Architecture": {
+    "message": "架构"
+  },
+  "sidebar.tutorialSidebar.category.Hosting & Publishing": {
+    "message": "托管与发布"
+  }
+}

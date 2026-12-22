@@ -1,25 +1,155 @@
 {
-  "docs.sitemap.title": { "message": "Mapa do site" },
-  "docs.sitemap.meta.description": { "message": "Navegue e pesquise a documentação do LabFlow por assunto: primeiros passos, guias, portais, arquitetura e blog." },
-  "docs.sitemap.intro": { "message": "Navegue pela documentação do LabFlow por assunto ou pesquise uma página." },
-  "docs.sitemap.files.label": { "message": "Arquivos" },
-  "docs.sitemap.file.sitemap_xml.label": { "message": "sitemap.xml" },
-  "docs.sitemap.file.sitemap_xml.hint": { "message": "A mesma lista de páginas em um formato para mecanismos de busca." },
-  "docs.sitemap.file.feed_xml.label": { "message": "feed.xml" },
-  "docs.sitemap.file.feed_xml.hint": { "message": "Novos artigos do blog para acompanhar em um leitor de feeds." },
-  "docs.sitemap.file.rss.label": { "message": "Feed RSS" },
-  "docs.sitemap.file.rss.hint": { "message": "Os mesmos artigos do feed.xml, no endereço do blog." },
-  "docs.sitemap.file.atom.label": { "message": "Feed Atom" },
-  "docs.sitemap.file.atom.hint": { "message": "Os mesmos artigos no formato Atom." },
-  "docs.sitemap.file.llms.label": { "message": "llms.txt" },
-  "docs.sitemap.file.llms.hint": { "message": "Um resumo da documentação em texto simples, com links para as páginas." },
-  "docs.sitemap.search.label": { "message": "Pesquisar páginas" },
-  "docs.sitemap.search.placeholder": { "message": "Experimente “número da amostra” ou “liberação de resultados”" },
-  "docs.sitemap.search.count": { "message": "1 página|{count} páginas" },
-  "docs.sitemap.search.count_query": { "message": "1 página para “{query}”|{count} páginas para “{query}”" },
-  "docs.sitemap.group.docs": { "message": "Documentação" },
-  "docs.sitemap.group.posts": { "message": "Blog" },
-  "docs.sitemap.empty.title": { "message": "Nenhuma página para “{query}”" },
-  "docs.sitemap.empty.body": { "message": "Tente um termo mais curto ou limpe a pesquisa para ver todas as páginas." },
-  "docs.sitemap.empty.action": { "message": "Limpar pesquisa" }
+  "docs.feed.item.published": {
+    "message": "Publicado em {published_date}"
+  },
+  "docs.feed.title": {
+    "message": "Feed do blog do LabFlow, do mais novo ao mais antigo"
+  },
+  "docs.feed.meta.description": {
+    "message": "Todos os artigos do blog do LabFlow, do mais novo ao mais antigo, com os endereços RSS e Atom para colar em um leitor de feeds e receber os novos guias de laboratório assim que saem."
+  },
+  "docs.feed.intro": {
+    "message": "Todos os artigos do blog do LabFlow, do mais novo ao mais antigo."
+  },
+  "docs.feed.rss.heading": {
+    "message": "Seguir por RSS"
+  },
+  "docs.feed.rss.body": {
+    "message": "O RSS é uma lista simples de artigos novos que um leitor de feeds confere por você. Copie o link abaixo para o seu, e os artigos novos aparecem lá sozinhos."
+  },
+  "docs.feed.rss.link_label": {
+    "message": "Link do RSS"
+  },
+  "docs.feed.copy": {
+    "message": "Copiar o link"
+  },
+  "docs.feed.copied": {
+    "message": "Copiado"
+  },
+  "docs.feed.copy_failed": {
+    "message": "Não foi possível copiar o link. Selecione-o e copie você mesmo."
+  },
+  "docs.feed.atom.label": {
+    "message": "Feed Atom"
+  },
+  "docs.feed.atom.hint": {
+    "message": "Os mesmos artigos em Atom."
+  },
+  "docs.feed.item.read": {
+    "message": "Ler o artigo"
+  },
+  "docs.feed.empty.title": {
+    "message": "Ainda não há artigos"
+  },
+  "docs.feed.empty.body": {
+    "message": "O primeiro aparece aqui, e no seu leitor de feeds, quando for publicado."
+  },
+  "docs.sitemap.title": {
+    "message": "Mapa do site de toda a documentação do LabFlow"
+  },
+  "docs.sitemap.meta.description": {
+    "message": "Todas as páginas da documentação do LabFlow em um só lugar, agrupadas e pesquisáveis: primeiros passos, o guia do usuário, os portais, a arquitetura e o blog."
+  },
+  "docs.sitemap.intro": {
+    "message": "Todas as páginas da documentação do LabFlow, agrupadas e pesquisáveis."
+  },
+  "docs.sitemap.files.label": {
+    "message": "Arquivos"
+  },
+  "docs.sitemap.file.sitemap_xml.label": {
+    "message": "sitemap.xml"
+  },
+  "docs.sitemap.file.sitemap_xml.hint": {
+    "message": "A mesma lista, no formato que os buscadores leem."
+  },
+  "docs.sitemap.file.feed_xml.label": {
+    "message": "feed.xml"
+  },
+  "docs.sitemap.file.feed_xml.hint": {
+    "message": "Artigos novos do blog, para um leitor de feeds."
+  },
+  "docs.sitemap.file.rss.label": {
+    "message": "Feed RSS"
+  },
+  "docs.sitemap.file.rss.hint": {
+    "message": "Os mesmos artigos do feed.xml, no endereço do blog."
+  },
+  "docs.sitemap.file.atom.label": {
+    "message": "Feed Atom"
+  },
+  "docs.sitemap.file.atom.hint": {
+    "message": "Os mesmos artigos em Atom."
+  },
+  "docs.sitemap.file.llms.label": {
+    "message": "llms.txt"
+  },
+  "docs.sitemap.file.llms.hint": {
+    "message": "Um resumo da documentação em texto simples, com um link para cada página."
+  },
+  "docs.sitemap.search.label": {
+    "message": "Pesquisar páginas"
+  },
+  "docs.sitemap.search.placeholder": {
+    "message": "Tente “amostra” ou “liberação”"
+  },
+  "docs.sitemap.search.count": {
+    "message": "{count} página|{count} páginas"
+  },
+  "docs.sitemap.search.count_query": {
+    "message": "{count} página corresponde a “{query}”|{count} páginas correspondem a “{query}”"
+  },
+  "docs.sitemap.group.docs": {
+    "message": "Documentação"
+  },
+  "docs.sitemap.group.posts": {
+    "message": "Blog"
+  },
+  "docs.sitemap.empty.title": {
+    "message": "Nenhuma página corresponde a “{query}”"
+  },
+  "docs.sitemap.empty.body": {
+    "message": "Tente uma palavra mais curta, ou limpe a pesquisa para ver todas as páginas."
+  },
+  "docs.sitemap.empty.action": {
+    "message": "Limpar a pesquisa"
+  },
+  "docs.sitemap.topic.lims": {
+    "message": "LIMS"
+  },
+  "docs.sitemap.topic.quality-control": {
+    "message": "Controle de qualidade"
+  },
+  "docs.sitemap.topic.integration": {
+    "message": "Integração"
+  },
+  "docs.sitemap.topic.healthcare": {
+    "message": "Saúde"
+  },
+  "docs.sitemap.topic.primer": {
+    "message": "Introdução"
+  },
+  "docs.sitemap.topic.comparison": {
+    "message": "Comparação"
+  },
+  "docs.search.button": {
+    "message": "Buscar"
+  },
+  "docs.search.clear": {
+    "message": "Limpar a busca"
+  },
+  "docs.search.placeholder": {
+    "message": "Buscar nesta documentação"
+  },
+  "docs.search.error": {
+    "message": "A busca não carregou"
+  },
+  "docs.search.error.help": {
+    "message": "Verifique sua conexão e tente de novo."
+  },
+  "docs.search.none": {
+    "message": "Nenhuma página encontrada:"
+  },
+  "docs.search.try": {
+    "message": "Você pode tentar"
+  }
 }

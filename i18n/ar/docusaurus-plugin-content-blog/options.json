@@ -1,0 +1,11 @@
+{
+  "title": {
+    "message": "مدونة LabFlow: أنظمة المختبر وضبط الجودة"
+  },
+  "description": {
+    "message": "مقالات أطول عن عمل المختبر السريري من فريق LabFlow: ما هو نظام LIMS، وHL7 v2 مقابل FHIR R4 للنتائج، وقواعد Westgard لضبط الجودة."
+  },
+  "sidebar.title": {
+    "message": "أحدث المقالات"
+  }
+}

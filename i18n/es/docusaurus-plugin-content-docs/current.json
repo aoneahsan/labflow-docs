@@ -1,0 +1,29 @@
+{
+  "version.label": {
+    "message": "Siguiente"
+  },
+  "sidebar.tutorialSidebar.category.Getting Started": {
+    "message": "Primeros pasos"
+  },
+  "sidebar.tutorialSidebar.category.User Guide": {
+    "message": "Guía de uso"
+  },
+  "sidebar.tutorialSidebar.category.Portals & Platform": {
+    "message": "Portales y plataforma"
+  },
+  "sidebar.tutorialSidebar.category.Moving to LabFlow": {
+    "message": "Cambiar a LabFlow"
+  },
+  "sidebar.tutorialSidebar.category.White-label & licensing": {
+    "message": "Marca blanca y licencias"
+  },
+  "sidebar.tutorialSidebar.category.Developers": {
+    "message": "Desarrolladores"
+  },
+  "sidebar.tutorialSidebar.category.Architecture": {
+    "message": "Arquitectura"
+  },
+  "sidebar.tutorialSidebar.category.Hosting & Publishing": {
+    "message": "Alojamiento y publicación"
+  }
+}

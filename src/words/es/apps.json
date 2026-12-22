@@ -1,0 +1,26 @@
+{
+  "title": "Obtener LabFlow en la web y en Android",
+  "description": "Todos los lugares donde está LabFlow: la aplicación web, la aplicación para Android en Google Play y esta documentación, para qué sirve cada uno y por dónde empieza un laboratorio nuevo.",
+  "lead": "El laboratorio en la estación de trabajo y en el bolsillo, con estas guías a una pestaña de distancia.",
+  "here": "La está leyendo",
+  "platforms": {
+    "web": {
+      "name": "Aplicación web de LabFlow",
+      "title": "En el puesto de trabajo y en la recepción",
+      "text": "Registre muestras, haga pruebas, revise resultados y emita informes desde cualquier computadora del laboratorio.",
+      "cta": "Abrir LabFlow"
+    },
+    "android": {
+      "name": "Google Play",
+      "title": "En su teléfono Android",
+      "text": "Consulte una muestra, un resultado pendiente o la lista de trabajo del día lejos de la estación de trabajo.",
+      "cta": "Descargar en Google Play"
+    },
+    "docs": {
+      "name": "Documentación",
+      "title": "Esta documentación",
+      "text": "La guía de uso, cómo encajan las etapas del trabajo del laboratorio y lo que está previsto.",
+      "cta": "Leer la documentación"
+    }
+  }
+}

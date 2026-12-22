@@ -1,0 +1,29 @@
+{
+  "version.label": {
+    "message": "اگلا"
+  },
+  "sidebar.tutorialSidebar.category.Getting Started": {
+    "message": "آغاز"
+  },
+  "sidebar.tutorialSidebar.category.User Guide": {
+    "message": "صارف گائیڈ"
+  },
+  "sidebar.tutorialSidebar.category.Portals & Platform": {
+    "message": "پورٹل اور پلیٹ فارم"
+  },
+  "sidebar.tutorialSidebar.category.Moving to LabFlow": {
+    "message": "LabFlow پر آنا"
+  },
+  "sidebar.tutorialSidebar.category.White-label & licensing": {
+    "message": "وائٹ لیبل اور لائسنس"
+  },
+  "sidebar.tutorialSidebar.category.Developers": {
+    "message": "ڈویلپرز"
+  },
+  "sidebar.tutorialSidebar.category.Architecture": {
+    "message": "ساخت"
+  },
+  "sidebar.tutorialSidebar.category.Hosting & Publishing": {
+    "message": "ہوسٹنگ اور اشاعت"
+  }
+}

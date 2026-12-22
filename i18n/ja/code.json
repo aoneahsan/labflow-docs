@@ -1,25 +1,155 @@
 {
-  "docs.sitemap.title": { "message": "サイトマップ" },
-  "docs.sitemap.meta.description": { "message": "LabFlowのドキュメントを、導入、ユーザーガイド、ポータル、設計、ブログの分野別に一覧・検索できます。" },
-  "docs.sitemap.intro": { "message": "LabFlowのドキュメントを分野別に一覧・検索できます。" },
-  "docs.sitemap.files.label": { "message": "ファイル" },
-  "docs.sitemap.file.sitemap_xml.label": { "message": "sitemap.xml" },
-  "docs.sitemap.file.sitemap_xml.hint": { "message": "同じページ一覧を検索エンジン向けの形式で示します。" },
-  "docs.sitemap.file.feed_xml.label": { "message": "feed.xml" },
-  "docs.sitemap.file.feed_xml.hint": { "message": "フィードリーダーで読める新しいブログ記事です。" },
-  "docs.sitemap.file.rss.label": { "message": "RSSフィード" },
-  "docs.sitemap.file.rss.hint": { "message": "feed.xmlと同じ記事をブログのアドレスで提供します。" },
-  "docs.sitemap.file.atom.label": { "message": "Atomフィード" },
-  "docs.sitemap.file.atom.hint": { "message": "同じ記事をAtom形式で提供します。" },
-  "docs.sitemap.file.llms.label": { "message": "llms.txt" },
-  "docs.sitemap.file.llms.hint": { "message": "各ページへのリンクを含む、ドキュメントのテキストによる概要です。" },
-  "docs.sitemap.search.label": { "message": "ページを検索" },
-  "docs.sitemap.search.placeholder": { "message": "「検体番号」や「結果の公開」で検索" },
-  "docs.sitemap.search.count": { "message": "{count} ページ" },
-  "docs.sitemap.search.count_query": { "message": "「{query}」に一致するページ：{count} 件" },
-  "docs.sitemap.group.docs": { "message": "ドキュメント" },
-  "docs.sitemap.group.posts": { "message": "ブログ" },
-  "docs.sitemap.empty.title": { "message": "「{query}」に一致するページはありません" },
-  "docs.sitemap.empty.body": { "message": "短い語で検索するか、検索を消してすべてのページを表示してください。" },
-  "docs.sitemap.empty.action": { "message": "検索を消す" }
+  "docs.feed.item.published": {
+    "message": "{published_date}公開"
+  },
+  "docs.feed.title": {
+    "message": "LabFlowブログのフィード（新しい順）"
+  },
+  "docs.feed.meta.description": {
+    "message": "LabFlowブログの全記事を新しい順に並べています。RSSとAtomのアドレスをフィードリーダーに登録しておくと、検査室向けの新しい記事が公開されたときに届きます。"
+  },
+  "docs.feed.intro": {
+    "message": "LabFlowブログの全記事（新しい順）。"
+  },
+  "docs.feed.rss.heading": {
+    "message": "RSSで購読"
+  },
+  "docs.feed.rss.body": {
+    "message": "RSSは新しい記事を並べた簡単な一覧で、フィードリーダーが代わりに確認してくれます。下のリンクをコピーして登録すると、新しい記事が自動で表示されます。"
+  },
+  "docs.feed.rss.link_label": {
+    "message": "RSSのリンク"
+  },
+  "docs.feed.copy": {
+    "message": "リンクをコピー"
+  },
+  "docs.feed.copied": {
+    "message": "コピーしました"
+  },
+  "docs.feed.copy_failed": {
+    "message": "リンクをコピーできませんでした。選択して、手動でコピーしてください。"
+  },
+  "docs.feed.atom.label": {
+    "message": "Atomフィード"
+  },
+  "docs.feed.atom.hint": {
+    "message": "同じ記事をAtom形式で配信しています。"
+  },
+  "docs.feed.item.read": {
+    "message": "記事を読む"
+  },
+  "docs.feed.empty.title": {
+    "message": "まだ記事はありません"
+  },
+  "docs.feed.empty.body": {
+    "message": "最初の記事が公開されると、ここと、お使いのフィードリーダーに表示されます。"
+  },
+  "docs.sitemap.title": {
+    "message": "LabFlowドキュメントの全ページのサイトマップ"
+  },
+  "docs.sitemap.meta.description": {
+    "message": "LabFlowドキュメントの全ページを1か所にまとめました。はじめに、ユーザーガイド、ポータル、アーキテクチャ、ブログに分かれていて、検索もできます。"
+  },
+  "docs.sitemap.intro": {
+    "message": "LabFlowドキュメントの全ページを、分類し、検索できるようにまとめました。"
+  },
+  "docs.sitemap.files.label": {
+    "message": "ファイル"
+  },
+  "docs.sitemap.file.sitemap_xml.label": {
+    "message": "sitemap.xml"
+  },
+  "docs.sitemap.file.sitemap_xml.hint": {
+    "message": "検索エンジンが読む形式の、同じ一覧です。"
+  },
+  "docs.sitemap.file.feed_xml.label": {
+    "message": "feed.xml"
+  },
+  "docs.sitemap.file.feed_xml.hint": {
+    "message": "フィードリーダー向けの、ブログの新着記事です。"
+  },
+  "docs.sitemap.file.rss.label": {
+    "message": "RSSフィード"
+  },
+  "docs.sitemap.file.rss.hint": {
+    "message": "feed.xmlと同じ記事を、ブログのアドレスで配信しています。"
+  },
+  "docs.sitemap.file.atom.label": {
+    "message": "Atomフィード"
+  },
+  "docs.sitemap.file.atom.hint": {
+    "message": "同じ記事をAtom形式で配信しています。"
+  },
+  "docs.sitemap.file.llms.label": {
+    "message": "llms.txt"
+  },
+  "docs.sitemap.file.llms.hint": {
+    "message": "ドキュメントの概要をテキストでまとめ、全ページへのリンクを付けたものです。"
+  },
+  "docs.sitemap.search.label": {
+    "message": "ページを検索"
+  },
+  "docs.sitemap.search.placeholder": {
+    "message": "「検体受付」や「発行」で試せます"
+  },
+  "docs.sitemap.search.count": {
+    "message": "{count}ページ"
+  },
+  "docs.sitemap.search.count_query": {
+    "message": "「{query}」に一致するページ：{count}件"
+  },
+  "docs.sitemap.group.docs": {
+    "message": "ドキュメント"
+  },
+  "docs.sitemap.group.posts": {
+    "message": "ブログ"
+  },
+  "docs.sitemap.empty.title": {
+    "message": "「{query}」に一致するページはありません"
+  },
+  "docs.sitemap.empty.body": {
+    "message": "短い言葉で試すか、検索を消して全ページを表示してください。"
+  },
+  "docs.sitemap.empty.action": {
+    "message": "検索を消す"
+  },
+  "docs.sitemap.topic.lims": {
+    "message": "LIMS"
+  },
+  "docs.sitemap.topic.quality-control": {
+    "message": "精度管理"
+  },
+  "docs.sitemap.topic.integration": {
+    "message": "連携"
+  },
+  "docs.sitemap.topic.healthcare": {
+    "message": "医療"
+  },
+  "docs.sitemap.topic.primer": {
+    "message": "入門"
+  },
+  "docs.sitemap.topic.comparison": {
+    "message": "比較"
+  },
+  "docs.search.button": {
+    "message": "検索"
+  },
+  "docs.search.clear": {
+    "message": "検索語を消去"
+  },
+  "docs.search.placeholder": {
+    "message": "このドキュメントを検索"
+  },
+  "docs.search.error": {
+    "message": "検索を読み込めませんでした"
+  },
+  "docs.search.error.help": {
+    "message": "接続を確認して、もう一度お試しください。"
+  },
+  "docs.search.none": {
+    "message": "一致するページがありません："
+  },
+  "docs.search.try": {
+    "message": "次の語でもお試しください"
+  }
 }

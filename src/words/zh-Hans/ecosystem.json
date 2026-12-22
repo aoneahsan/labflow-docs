@@ -1,0 +1,56 @@
+{
+  "name": "Zaions 的其他产品",
+  "band": {
+    "lead": "LabFlow 的开发团队还有其他产品，每个都独立于 LabFlow。这里写的是您在每个产品中会做的第一件事。",
+    "previous": "上一个产品",
+    "next": "下一个产品",
+    "play": "播放",
+    "pause": "暂停",
+    "count": "第 {at} 个，共 {total} 个",
+    "all": "查看 Zaions 的全部产品"
+  },
+  "card": {
+    "visit": "访问 {product}",
+    "first": "入门步骤",
+    "firstWith": "{product} 入门步骤"
+  },
+  "page": {
+    "title": "LabFlow 开发团队的其他产品",
+    "description": "Zaions 的其他产品：每个产品中您要做的第一件事、一页入门步骤和网站链接，与 LabFlow 自己的指南放在一起。",
+    "lead": "您现在在 LabFlow 的文档中。下面的产品都不属于 LabFlow，实验室也不需要它们，它们是同一个团队做的其他东西。每个名称旁边的那句话，说的是您在那里会先做什么。如果您是来找实验室软件的，请回到<intro>LabFlow 简介</intro>，或阅读<developer>这一切出自谁手</developer>。",
+    "viewsLabel": "产品的显示方式",
+    "views": {
+      "grid": "网格",
+      "list": "列表",
+      "table": "表格"
+    },
+    "main": "主要产品",
+    "other": "软件包和小型应用",
+    "columns": {
+      "name": "名称",
+      "kind": "类型",
+      "first": "您先做什么",
+      "links": "链接"
+    },
+    "docs": "文档"
+  },
+  "product": {
+    "home": "首页",
+    "order": "按这个顺序",
+    "note": "值得知道",
+    "docs": "阅读它的文档",
+    "separate": "{product} 独立于 LabFlow。如需实验室软件，请打开<intro>LabFlow 简介</intro>。",
+    "around": "其他产品"
+  },
+  "kinds": {
+    "web": "网页应用",
+    "android": "Android 应用",
+    "extension": "浏览器扩展",
+    "wordpress": "WordPress 插件",
+    "updates": "更新服务",
+    "package": "npm 包",
+    "cleanup": "清理工具",
+    "slack": "Slack 存档",
+    "person": "开发者"
+  }
+}

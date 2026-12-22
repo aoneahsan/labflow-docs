@@ -1,0 +1,117 @@
+{
+  "title": "Guias para equipe, pacientes e profissionais de saúde",
+  "description": "A documentação do LabFlow: configure um laboratório, receba amostras, registre e libere resultados, faça o controle de qualidade e use os portais.",
+  "heading": "Documentação do LabFlow",
+  "definition": "O LabFlow é um software de laboratório que acompanha a amostra de um paciente do pedido ao resultado liberado, com uma segunda pessoa aprovando cada resultado no caminho.",
+  "quickStart": "Primeiros passos",
+  "openGuide": "Abrir o guia do usuário",
+  "openApp": "Abrir o LabFlow",
+  "alsoOn": "Também em",
+  "allApps": "Todos os aplicativos",
+  "what": {
+    "heading": "O que é o LabFlow",
+    "paragraphs": [
+      "O <home>LabFlow</home> é o sistema em que um laboratório clínico trabalha o dia todo. A recepção registra o paciente e o pedido. A bancada recebe o tubo, dá um número a ele e registra o resultado. Uma segunda pessoa revisa e libera, e o paciente e o médico que pediu o exame leem o resultado cada um no seu portal.",
+      "Duas coisas são mais rígidas do que talvez você esteja acostumado. Um resultado não sai enquanto a corrida de controle de que ele depende tiver falhado, e um resultado liberado nunca é editado: uma correção vira uma nova versão, e a antiga continua legível. As duas regras são impostas no banco de dados, assim como a linha que separa os registros de um laboratório dos de outro. <tenancy>Isolamento e segurança por linha</tenancy> mostra como.",
+      "Estas páginas descrevem o que funciona hoje, tela por tela. O que falta ao LabFlow está em uma só página, <status>situação e limites</status>, e vale a pena ler antes de se decidir: não há conexão ao vivo com analisadores, nem importação em massa, nem instalação no seu próprio servidor. Os preços estão na <pricing>página de planos</pricing>, e o <android>aplicativo Android</android> pode ser <apps>baixado aqui</apps>."
+    ]
+  },
+  "start": {
+    "heading": "Comece por aqui",
+    "lead": "Estes cinco passos levam um paciente inventado do pedido ao resultado liberado, antes de qualquer tubo de verdade.",
+    "steps": {
+      "quick-start": {
+        "label": "Crie a sua conta",
+        "text": "Entre com o endereço do Google pelo qual o laboratório vai conhecer você. Não há senha para escolher."
+      },
+      "create-or-join-a-laboratory": {
+        "label": "Configure o laboratório",
+        "text": "Cinco passos curtos: os seus dados, o laboratório, os setores, os colegas e uma revisão antes de salvar qualquer coisa."
+      },
+      "test-catalogue": {
+        "label": "Cadastre os exames que você faz",
+        "text": "Eles são digitados, porque não há importação em massa. Comece por alguns que você faz com frequência, cada um com unidade, método e tubo."
+      },
+      "orders": {
+        "label": "Peça um exame para um paciente inventado",
+        "text": "Depois colete e receba o tubo, para ver a cadeia de custódia se preencher."
+      },
+      "result-review-and-release": {
+        "label": "Registre um resultado e peça a outra pessoa que o libere",
+        "text": "Quem digitou um resultado não pode liberá-lo, então você vai precisar de uma segunda conta."
+      }
+    }
+  },
+  "guides": {
+    "heading": "Guias mais procurados",
+    "items": {
+      "specimens": {
+        "label": "Amostras e cadeia de custódia",
+        "text": "cada mão por onde o tubo passa, e o que significa rejeitar uma amostra"
+      },
+      "accessioning": {
+        "label": "Registro de amostras",
+        "text": "receber os tubos, e de onde vem o número da amostra"
+      },
+      "result-entry": {
+        "label": "Registrar resultados na bancada",
+        "text": "inclusive o que acontece quando a conexão cai"
+      },
+      "quality-control": {
+        "label": "Controle de qualidade",
+        "text": "gráficos de controle, regras de Westgard e resultados retidos"
+      },
+      "panels-and-reference-ranges": {
+        "label": "Painéis e intervalos de referência",
+        "text": "escolher o intervalo certo por idade, sexo e método"
+      },
+      "users-and-access": {
+        "label": "Usuários e acesso",
+        "text": "funções, quem pode liberar qual setor e como remover alguém"
+      },
+      "patient-portal": {
+        "label": "O portal do paciente",
+        "text": "o que um paciente vê, e como ele compartilha um laudo"
+      },
+      "clinician-portal": {
+        "label": "O portal do profissional de saúde",
+        "text": "fazer pedidos e confirmar o recebimento de um resultado crítico"
+      },
+      "home-collection": {
+        "label": "Visitas domiciliares",
+        "text": "agendamento, rotas e o registro de uma coleta sem sinal"
+      },
+      "interoperability": {
+        "label": "Arquivos HL7 e FHIR",
+        "text": "o que pode ser salvo ou lido como arquivo, já que não há envio ao vivo"
+      }
+    },
+    "more": "Está vindo de outro sistema? <compare>Os guias de mudança</compare> cobrem 22 produtos. Para ler o LabFlow a partir de um script ou de um assistente, veja <developers>o guia do desenvolvedor</developers>. Leituras mais longas sobre laboratório estão no <blog>blog</blog>."
+  },
+  "questions": {
+    "heading": "O que as pessoas perguntam primeiro",
+    "items": [
+      {
+        "question": "Quanto custa o LabFlow?",
+        "answer": "Há um plano grátis para um laboratório com até dez pessoas e 2.000 exames por mês. O plano Laboratório único custa US$ 9,99 por mês ou US$ 99,90 por ano, e o Várias unidades custa US$ 29,99 por mês ou US$ 299,90 por ano para toda a organização."
+      },
+      {
+        "question": "O LabFlow se conecta aos nossos analisadores?",
+        "answer": "Não. Não há conexão ao vivo com nenhum analisador, sistema hospitalar ou prontuário. A sua equipe registra os resultados. Um laudo liberado pode ser salvo como arquivo HL7 v2 ou FHIR, e um pedido HL7 pode ser lido de um arquivo."
+      },
+      {
+        "question": "Podemos trazer os nossos pacientes e resultados antigos?",
+        "answer": "Em massa, não. O laboratório começa o catálogo e os pacientes do zero e mantém o sistema antigo legível para os resultados passados."
+      },
+      {
+        "question": "Quem pode liberar um resultado?",
+        "answer": "Alguém cuja função permita isso, em um setor que lhe foi atribuído, e nunca a pessoa que registrou o resultado. Se uma corrida de controle daquele exame falhou, o resultado espera até que a falha seja tratada."
+      },
+      {
+        "question": "Funciona no celular?",
+        "answer": "Sim. O mesmo aplicativo roda no navegador do celular e como aplicativo Android no Google Play. Não há aplicativo para iPhone."
+      }
+    ]
+  },
+  "updated": "Última atualização em <date>{date}</date> pela <team>equipe do LabFlow</team>."
+}

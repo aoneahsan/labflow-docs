@@ -1,0 +1,38 @@
+{
+  "title": "Sobre o desenvolvedor por trás do LabFlow e desta documentação",
+  "description": "Ahsan Mahmood faz o LabFlow e cuida da documentação com a equipe da Zaions. Por que ela admite o que falta, a sua história com datas e como falar com ele.",
+  "home": "Início",
+  "crumb": "Sobre o desenvolvedor",
+  "heading": "Feito por Ahsan Mahmood",
+  "lead": "Ahsan, que na internet usa o nome aoneahsan, escreve o código do LabFlow e responde pelo que estas páginas dizem sobre ele. É o fundador da Zaions e trabalha em Lahore.",
+  "portfolio": "Visitar o portfólio de Ahsan",
+  "zaions": "Conhecer a Zaions",
+  "why": {
+    "heading": "Por que ele começou",
+    "paragraphs": [
+      "Onde ele mora, o resultado de um exame costuma ser uma folha de papel. Se ela se perde, talvez o laboratório não tenha mais nada para imprimir de novo. Quem cuida desse laboratório muitas vezes não está em situação melhor: um programa antigo em um único computador, nenhuma cópia de segurança e nenhum jeito de consultar algo pelo celular.",
+      "O LabFlow é a resposta dele para os dois lados. O paciente pode voltar a um laudo liberado, e o laboratório tem um registro que não depende de uma única máquina. Ele gostaria que cada paciente tivesse um só histórico em todos os laboratórios por onde passa. Essa parte ainda não existe, e <status>a página de situação</status> lista o que existe."
+    ]
+  },
+  "journey": {
+    "heading": "Como esta documentação nasceu",
+    "items": {
+      "2026-07-24": "A documentação é aberta ao público.",
+      "2026-09-01": "Todas as páginas são reescritas de acordo com o LabFlow reconstruído. Saem as páginas sobre coisas que o produto não fazia.",
+      "2026-11-07": "Vinte e dois guias explicam o que significaria vir de outro sistema, inclusive o que você deixaria para trás.",
+      "2026-11-20": "Uma seção para desenvolvedores trata das chaves de acesso, da API somente leitura e dos webhooks.",
+      "2026-12-20": "Uma nova página inicial explica o LabFlow a quem nunca o viu."
+    }
+  },
+  "kept": {
+    "heading": "Como ela é mantida",
+    "text": "Um guia descreve o que o produto em funcionamento faz. Quando os dois não batem, a página está errada e é corrigida. O código-fonte deste site é público, então qualquer pessoa pode ver o que mudou e sugerir uma correção. Ele é feito com Docusaurus a partir de arquivos Markdown simples, e a busca roda no seu navegador."
+  },
+  "more": {
+    "heading": "Mais de Ahsan e da Zaions",
+    "ecosystem": "Outros produtos da Zaions, com os primeiros passos de cada um",
+    "project": "O LabFlow no portfólio dele",
+    "projects": "Tudo o mais que ele já fez"
+  },
+  "contact": "Para uma pergunta sobre o LabFlow ou um erro em uma página, veja <team>como falar com a equipe do LabFlow</team>."
+}

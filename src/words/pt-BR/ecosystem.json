@@ -1,0 +1,56 @@
+{
+  "name": "Mais da Zaions",
+  "band": {
+    "lead": "Quem faz o LabFlow tem outros produtos. Cada um é separado do LabFlow. Esta é a primeira coisa que você faria em cada um deles.",
+    "previous": "Produto anterior",
+    "next": "Próximo produto",
+    "play": "Reproduzir",
+    "pause": "Pausar",
+    "count": "{at} de {total}",
+    "all": "Ver todos os produtos da Zaions"
+  },
+  "card": {
+    "visit": "Visitar {product}",
+    "first": "Primeiros passos",
+    "firstWith": "Primeiros passos com {product}"
+  },
+  "page": {
+    "title": "Outros produtos de quem faz o LabFlow",
+    "description": "Os outros produtos da Zaions, com a primeira coisa a fazer em cada um, uma página de primeiros passos e o link do site, ao lado dos guias do LabFlow.",
+    "lead": "Você está na documentação do LabFlow, e nada abaixo faz parte do LabFlow nem é necessário para um laboratório. São as outras coisas que as mesmas pessoas fazem. A linha ao lado de cada nome diz o que você faria primeiro ali. Se você veio pelo software de laboratório, volte para <intro>a introdução ao LabFlow</intro> ou leia <developer>quem faz tudo isto</developer>.",
+    "viewsLabel": "Como os produtos aparecem",
+    "views": {
+      "grid": "Grade",
+      "list": "Lista",
+      "table": "Tabela"
+    },
+    "main": "Produtos principais",
+    "other": "Pacotes e aplicativos menores",
+    "columns": {
+      "name": "Nome",
+      "kind": "O que é",
+      "first": "O que fazer primeiro",
+      "links": "Links"
+    },
+    "docs": "Documentação"
+  },
+  "product": {
+    "home": "Início",
+    "order": "Nesta ordem",
+    "note": "Bom saber",
+    "docs": "Ler a documentação do produto",
+    "separate": "{product} é separado do LabFlow. Para o software de laboratório, abra <intro>a introdução ao LabFlow</intro>.",
+    "around": "Outros produtos"
+  },
+  "kinds": {
+    "web": "Aplicativo web",
+    "android": "Aplicativo Android",
+    "extension": "Extensão de navegador",
+    "wordpress": "Plugin do WordPress",
+    "updates": "Serviço de atualização",
+    "package": "Pacote npm",
+    "cleanup": "Ferramenta de limpeza",
+    "slack": "Arquivo do Slack",
+    "person": "Desenvolvedor"
+  }
+}

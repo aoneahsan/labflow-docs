@@ -125,7 +125,7 @@ For practical purposes in 2026, yes. The terms have converged; "LIMS" is now the
 
 ### Can a small lab (5 staff, no IT team) run a modern LIMS? {/* #can-a-small-lab-5-staff-no-it-team-run-a-modern-lims */}
 
-Yes — cloud-multi-tenant LIMS are explicitly designed for the small-lab case. The lab signs up, configures the tenant settings (branding, working hours, integrations) through a UI, and the system is operational within days. No IT team required for the LIMS itself; the lab's clinic-level IT team handles the network and the integrations with the EMR.
+Yes — cloud-multi-tenant LIMS are explicitly designed for the small-lab case. The lab signs up, configures the tenant settings (branding, working hours, integrations) through a UI, and the system itself is ready within days. A full go-live, with an EMR integration, training and a parallel run, takes longer; the answer on timelines below gives the weeks. No IT team required for the LIMS itself; the lab's clinic-level IT team handles the network and the integrations with the EMR.
 
 ### What does a LIMS typically cost? {/* #what-does-a-lims-typically-cost */}
 

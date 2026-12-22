@@ -1,0 +1,80 @@
+{
+  "link.title.Get LabFlow": {
+    "message": "Установить LabFlow"
+  },
+  "link.title.Documentation": {
+    "message": "Документация"
+  },
+  "link.title.Project": {
+    "message": "Проект"
+  },
+  "link.title.Contact": {
+    "message": "Контакты"
+  },
+  "link.item.label.LabFlow web app": {
+    "message": "Веб-приложение LabFlow"
+  },
+  "link.item.label.Google Play": {
+    "message": "Google Play"
+  },
+  "link.item.label.All apps": {
+    "message": "Все приложения"
+  },
+  "link.item.label.Plans and prices": {
+    "message": "Тарифы и цены"
+  },
+  "link.item.label.Introduction": {
+    "message": "Введение"
+  },
+  "link.item.label.Getting Started": {
+    "message": "Начало работы"
+  },
+  "link.item.label.User Guide": {
+    "message": "Руководство пользователя"
+  },
+  "link.item.label.Architecture": {
+    "message": "Архитектура"
+  },
+  "link.item.label.Status and limits": {
+    "message": "Состояние и ограничения"
+  },
+  "link.item.label.Documentation source": {
+    "message": "Исходный код документации"
+  },
+  "link.item.label.Blog": {
+    "message": "Блог"
+  },
+  "link.item.label.RSS Feed": {
+    "message": "Лента RSS"
+  },
+  "link.item.label.The LabFlow project page": {
+    "message": "Страница проекта LabFlow"
+  },
+  "link.item.label.About the developer": {
+    "message": "О разработчике"
+  },
+  "link.item.label.More from Zaions": {
+    "message": "Другие продукты Zaions"
+  },
+  "link.item.label.Sitemap": {
+    "message": "Карта сайта"
+  },
+  "link.item.label.Feed": {
+    "message": "Лента"
+  },
+  "link.item.label.About LabFlow": {
+    "message": "О LabFlow"
+  },
+  "link.item.label.Email the LabFlow team": {
+    "message": "Написать команде LabFlow"
+  },
+  "link.item.label.Support the Project": {
+    "message": "Поддержать проект"
+  },
+  "copyright": {
+    "message": "LabFlow — сделано с любовью командой Zaions · © 2026 LabFlow"
+  },
+  "logo.alt": {
+    "message": "Логотип LabFlow"
+  }
+}

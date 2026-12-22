@@ -1,25 +1,155 @@
 {
-  "docs.sitemap.title": { "message": "خريطة الموقع" },
-  "docs.sitemap.meta.description": { "message": "تصفّح وثائق LabFlow وابحث فيها حسب الموضوع: البدء، ودليل المستخدم، والبوابات، والبنية، والمدونة." },
-  "docs.sitemap.intro": { "message": "تصفّح وثائق LabFlow حسب الموضوع أو ابحث عن صفحة." },
-  "docs.sitemap.files.label": { "message": "الملفات" },
-  "docs.sitemap.file.sitemap_xml.label": { "message": "sitemap.xml" },
-  "docs.sitemap.file.sitemap_xml.hint": { "message": "قائمة الصفحات نفسها بصيغة تقرؤها محركات البحث." },
-  "docs.sitemap.file.feed_xml.label": { "message": "feed.xml" },
-  "docs.sitemap.file.feed_xml.hint": { "message": "مقالات المدونة الجديدة لقراءتها في قارئ الخلاصات." },
-  "docs.sitemap.file.rss.label": { "message": "خلاصة RSS" },
-  "docs.sitemap.file.rss.hint": { "message": "المقالات نفسها الموجودة في feed.xml، على عنوان المدونة." },
-  "docs.sitemap.file.atom.label": { "message": "خلاصة Atom" },
-  "docs.sitemap.file.atom.hint": { "message": "المقالات نفسها بصيغة Atom." },
-  "docs.sitemap.file.llms.label": { "message": "llms.txt" },
-  "docs.sitemap.file.llms.hint": { "message": "ملخص نصي للوثائق مع رابط إلى كل صفحة." },
-  "docs.sitemap.search.label": { "message": "ابحث في الصفحات" },
-  "docs.sitemap.search.placeholder": { "message": "جرّب «رقم العينة» أو «إصدار النتائج»" },
-  "docs.sitemap.search.count": { "message": "لا توجد صفحات|صفحة واحدة|صفحتان|{count} صفحات|{count} صفحة|{count} صفحة" },
-  "docs.sitemap.search.count_query": { "message": "لا توجد صفحات تطابق «{query}»|صفحة واحدة تطابق «{query}»|صفحتان تطابقان «{query}»|{count} صفحات تطابق «{query}»|{count} صفحة تطابق «{query}»|{count} صفحة تطابق «{query}»" },
-  "docs.sitemap.group.docs": { "message": "الوثائق" },
-  "docs.sitemap.group.posts": { "message": "المدونة" },
-  "docs.sitemap.empty.title": { "message": "لا توجد صفحات تطابق «{query}»" },
-  "docs.sitemap.empty.body": { "message": "جرّب كلمة أقصر أو امسح البحث لعرض جميع الصفحات." },
-  "docs.sitemap.empty.action": { "message": "امسح البحث" }
+  "docs.feed.item.published": {
+    "message": "نُشر في {published_date}"
+  },
+  "docs.feed.title": {
+    "message": "خلاصة مدونة LabFlow، الأحدث أولًا"
+  },
+  "docs.feed.meta.description": {
+    "message": "كل مقالات مدونة LabFlow، الأحدث أولًا، مع عنواني RSS وAtom للصقهما في قارئ الخلاصات فتصلك أدلة المختبر الجديدة فور ظهورها."
+  },
+  "docs.feed.intro": {
+    "message": "كل مقالات مدونة LabFlow، الأحدث أولًا."
+  },
+  "docs.feed.rss.heading": {
+    "message": "المتابعة عبر RSS"
+  },
+  "docs.feed.rss.body": {
+    "message": "RSS قائمة بسيطة بالمقالات الجديدة يتحقق منها قارئ الخلاصات نيابة عنك. يكفي نسخ الرابط أدناه إلى قارئك لتظهر المقالات الجديدة فيه من تلقاء نفسها."
+  },
+  "docs.feed.rss.link_label": {
+    "message": "رابط RSS"
+  },
+  "docs.feed.copy": {
+    "message": "نسخ الرابط"
+  },
+  "docs.feed.copied": {
+    "message": "تم النسخ"
+  },
+  "docs.feed.copy_failed": {
+    "message": "تعذّر نسخ الرابط. يمكن تحديده ونسخه يدويًا."
+  },
+  "docs.feed.atom.label": {
+    "message": "خلاصة Atom"
+  },
+  "docs.feed.atom.hint": {
+    "message": "المقالات نفسها بصيغة Atom."
+  },
+  "docs.feed.item.read": {
+    "message": "قراءة المقال"
+  },
+  "docs.feed.empty.title": {
+    "message": "لا توجد مقالات بعد"
+  },
+  "docs.feed.empty.body": {
+    "message": "يظهر المقال الأول هنا، وفي قارئ الخلاصات لديك، حين يُنشر."
+  },
+  "docs.sitemap.title": {
+    "message": "خريطة كل صفحات توثيق LabFlow"
+  },
+  "docs.sitemap.meta.description": {
+    "message": "كل صفحات توثيق LabFlow في مكان واحد، مجمّعة وقابلة للبحث: بدء الاستخدام ودليل المستخدم والبوابات والبنية والمدونة."
+  },
+  "docs.sitemap.intro": {
+    "message": "كل صفحات توثيق LabFlow، مجمّعة وقابلة للبحث."
+  },
+  "docs.sitemap.files.label": {
+    "message": "الملفات"
+  },
+  "docs.sitemap.file.sitemap_xml.label": {
+    "message": "sitemap.xml"
+  },
+  "docs.sitemap.file.sitemap_xml.hint": {
+    "message": "القائمة نفسها، بالصيغة التي تقرؤها محركات البحث."
+  },
+  "docs.sitemap.file.feed_xml.label": {
+    "message": "feed.xml"
+  },
+  "docs.sitemap.file.feed_xml.hint": {
+    "message": "مقالات المدونة الجديدة، لقارئ الخلاصات."
+  },
+  "docs.sitemap.file.rss.label": {
+    "message": "خلاصة RSS"
+  },
+  "docs.sitemap.file.rss.hint": {
+    "message": "المقالات نفسها الموجودة في feed.xml، على عنوان المدونة."
+  },
+  "docs.sitemap.file.atom.label": {
+    "message": "خلاصة Atom"
+  },
+  "docs.sitemap.file.atom.hint": {
+    "message": "المقالات نفسها بصيغة Atom."
+  },
+  "docs.sitemap.file.llms.label": {
+    "message": "llms.txt"
+  },
+  "docs.sitemap.file.llms.hint": {
+    "message": "ملخص نصي بسيط للتوثيق، مع رابط إلى كل صفحة."
+  },
+  "docs.sitemap.search.label": {
+    "message": "البحث في الصفحات"
+  },
+  "docs.sitemap.search.placeholder": {
+    "message": "مثال: «رقم العينة» أو «إصدار»"
+  },
+  "docs.sitemap.search.count": {
+    "message": "لا صفحات|صفحة واحدة|صفحتان|{count} صفحات|{count} صفحة|{count} صفحة"
+  },
+  "docs.sitemap.search.count_query": {
+    "message": "لا صفحات تطابق «{query}»|صفحة واحدة تطابق «{query}»|صفحتان تطابقان «{query}»|{count} صفحات تطابق «{query}»|{count} صفحة تطابق «{query}»|{count} صفحة تطابق «{query}»"
+  },
+  "docs.sitemap.group.docs": {
+    "message": "التوثيق"
+  },
+  "docs.sitemap.group.posts": {
+    "message": "المدونة"
+  },
+  "docs.sitemap.empty.title": {
+    "message": "لا صفحات تطابق «{query}»"
+  },
+  "docs.sitemap.empty.body": {
+    "message": "يمكن تجربة كلمة أقصر، أو مسح البحث لرؤية كل الصفحات."
+  },
+  "docs.sitemap.empty.action": {
+    "message": "مسح البحث"
+  },
+  "docs.sitemap.topic.lims": {
+    "message": "LIMS"
+  },
+  "docs.sitemap.topic.quality-control": {
+    "message": "ضبط الجودة"
+  },
+  "docs.sitemap.topic.integration": {
+    "message": "التكامل"
+  },
+  "docs.sitemap.topic.healthcare": {
+    "message": "الرعاية الصحية"
+  },
+  "docs.sitemap.topic.primer": {
+    "message": "مدخل تمهيدي"
+  },
+  "docs.sitemap.topic.comparison": {
+    "message": "مقارنة"
+  },
+  "docs.search.button": {
+    "message": "بحث"
+  },
+  "docs.search.clear": {
+    "message": "مسح البحث"
+  },
+  "docs.search.placeholder": {
+    "message": "البحث في هذا التوثيق"
+  },
+  "docs.search.error": {
+    "message": "تعذّر تحميل البحث"
+  },
+  "docs.search.error.help": {
+    "message": "يُرجى التحقق من الاتصال ثم إعادة المحاولة."
+  },
+  "docs.search.none": {
+    "message": "لا توجد صفحة تطابق:"
+  },
+  "docs.search.try": {
+    "message": "يمكن تجربة"
+  }
 }

@@ -1,0 +1,80 @@
+{
+  "link.title.Get LabFlow": {
+    "message": "Obter o LabFlow"
+  },
+  "link.title.Documentation": {
+    "message": "Documentação"
+  },
+  "link.title.Project": {
+    "message": "Projeto"
+  },
+  "link.title.Contact": {
+    "message": "Contato"
+  },
+  "link.item.label.LabFlow web app": {
+    "message": "Aplicativo web do LabFlow"
+  },
+  "link.item.label.Google Play": {
+    "message": "Google Play"
+  },
+  "link.item.label.All apps": {
+    "message": "Todos os aplicativos"
+  },
+  "link.item.label.Plans and prices": {
+    "message": "Planos e preços"
+  },
+  "link.item.label.Introduction": {
+    "message": "Introdução"
+  },
+  "link.item.label.Getting Started": {
+    "message": "Primeiros passos"
+  },
+  "link.item.label.User Guide": {
+    "message": "Guia do usuário"
+  },
+  "link.item.label.Architecture": {
+    "message": "Arquitetura"
+  },
+  "link.item.label.Status and limits": {
+    "message": "Situação e limites"
+  },
+  "link.item.label.Documentation source": {
+    "message": "Código-fonte da documentação"
+  },
+  "link.item.label.Blog": {
+    "message": "Blog"
+  },
+  "link.item.label.RSS Feed": {
+    "message": "Feed RSS"
+  },
+  "link.item.label.The LabFlow project page": {
+    "message": "A página do projeto LabFlow"
+  },
+  "link.item.label.About the developer": {
+    "message": "Sobre o desenvolvedor"
+  },
+  "link.item.label.More from Zaions": {
+    "message": "Mais da Zaions"
+  },
+  "link.item.label.Sitemap": {
+    "message": "Mapa do site"
+  },
+  "link.item.label.Feed": {
+    "message": "Feed"
+  },
+  "link.item.label.About LabFlow": {
+    "message": "Sobre o LabFlow"
+  },
+  "link.item.label.Email the LabFlow team": {
+    "message": "Escrever para a equipe do LabFlow"
+  },
+  "link.item.label.Support the Project": {
+    "message": "Apoiar o projeto"
+  },
+  "copyright": {
+    "message": "LabFlow — desenvolvido com amor pela equipe da Zaions · © 2026 LabFlow"
+  },
+  "logo.alt": {
+    "message": "Logotipo do LabFlow"
+  }
+}

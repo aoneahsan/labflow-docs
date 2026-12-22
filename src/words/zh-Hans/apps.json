@@ -1,0 +1,26 @@
+{
+  "title": "获取 LabFlow：网页应用与 Android 应用",
+  "description": "LabFlow 发布的每个地方：网页应用、Google Play 上的 Android 应用和这套文档，说明各自的用途，以及新实验室应从哪里开始。",
+  "lead": "工作站上有它，您的口袋里也有它，这套指南就在旁边的标签页里。",
+  "here": "您正在阅读",
+  "platforms": {
+    "web": {
+      "name": "LabFlow 网页应用",
+      "title": "在检验台和前台",
+      "text": "在实验室的任何一台电脑上登记样本、进行检验、复核检验结果并签发检验报告。",
+      "cta": "打开 LabFlow"
+    },
+    "android": {
+      "name": "Google Play",
+      "title": "在您的 Android 手机上",
+      "text": "不在工作站旁，也能查看样本、待处理的检验结果或今天的工作列表。",
+      "cta": "前往 Google Play 下载"
+    },
+    "docs": {
+      "name": "文档",
+      "title": "这套文档",
+      "text": "用户指南、实验室工作流程如何衔接，以及路线图上有什么。",
+      "cta": "阅读文档"
+    }
+  }
+}

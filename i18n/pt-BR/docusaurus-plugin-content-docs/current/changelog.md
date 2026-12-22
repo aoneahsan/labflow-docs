@@ -1,0 +1,56 @@
+---
+sidebar_position: 89
+slug: /changelog
+sidebar_label: Histórico de mudanças
+title: "Histórico de mudanças: o que mudou no LabFlow, e quando"
+description: "Cada versão web do LabFlow desde que a nova versão entrou no ar, da mais recente à mais antiga, com o que cada uma trouxe para equipes, pacientes e profissionais."
+keywords:
+  - histórico de mudanças do LabFlow
+  - notas de versão do LabFlow
+image: /img/labflow-social-card.png
+---
+
+# Histórico de mudanças
+
+**O LabFlow reconstruído é o aplicativo no ar em [labflow.aoneahsan.com](https://labflow.aoneahsan.com) desde 24 de agosto de 2026.** Cada item abaixo é uma versão do aplicativo web, da mais recente à mais antiga. O aplicativo Android segue as mesmas versões; a situação dele está em [O aplicativo Android](./getting-started/android-app.md).
+
+## 2 de dezembro de 2026: revisão de resultados e afirmações públicas {/* #2-december-2026--result-review-and-public-claims */}
+
+- Quem registrou um resultado não pode liberá-lo; uma retificação feita por uma pessoa volta à revisão antes da liberação.
+- Uma retificação liberada coloca na fila um aviso para os profissionais de saúde vinculados. A demonstração pública agora mostra as seis regras de controle de qualidade, os sete tipos de evento de custódia, um laudo fechado compartilhado e o limite de dez pessoas do plano Grátis.
+
+## 20 de novembro de 2026: conexões e login em dois fatores {/* #20-november-2026--connections-and-two-factor-sign-in */}
+
+- Chaves de acesso, uma API com escopos e um documento OpenAPI, uma conexão MCP e webhooks ficam disponíveis para outros sistemas. Veja o [guia para desenvolvedores](./developers/index.md).
+- O login em dois fatores ganha dez códigos de recuperação de uso único e a opção de lembrar o navegador por sete dias. As páginas de administração e as assinaturas de laudos continuam exigindo um código novo. Veja [Dois fatores](./developers/two-factor.md).
+
+## 14 de outubro de 2026: ajuda por IA para a equipe {/* #14-october-2026--staff-ai-help */}
+
+- A equipe pode perguntar como usar o LabFlow e redigir procedimentos a partir de anotações digitadas ou da fala gravada com o Speak. Isso não processa registros de pacientes. Veja [Ajuda por IA para a equipe](./user-guide/ai-help.md).
+
+## 10 de outubro de 2026: pagamentos com cartão {/* #10-october-2026--card-payments */}
+
+- Proprietários de laboratório podem comprar os planos Laboratório único ou Várias unidades em Configurações → Plano e cobrança, na web. O pagamento é feito na página do provedor de pagamentos. Veja [Configurações](./user-guide/settings.md).
+
+## 27 de setembro de 2026: e-mail, velocidade e administração {/* #27-september-2026--email-speed-and-administration */}
+
+- Todos os e-mails passaram a um só modelo com a marca e uma parte em texto simples, enviados por uma só fila de saída. Veja [Avisos por e-mail](./user-guide/email-notifications.md).
+- As páginas públicas carregam a partir de HTML já gerado, e a primeira tela pede menos código.
+- Administração da plataforma: planos e limites, recompensas por indicação, acesso de suporte e as chaves da plataforma. Veja [Administração da plataforma](./user-guide/platform-administration.md).
+
+## 26 de setembro de 2026: relatórios, pesquisa e interoperabilidade {/* #26-september-2026--reporting-research-and-interoperability */}
+
+- Definições de relatórios salvas, painéis operacionais e achados baseados em regras que dizem qual é a regra. Veja [Análises](./user-guide/analytics.md).
+- Estudos de pesquisa, consentimento e exportações sem identificação; contagens populacionais que omitem grupos pequenos. Veja [Pesquisa, saúde populacional e telemedicina](./user-guide/research-population-telemedicine.md).
+- HL7 v2 e FHIR R4 exportados e importados como arquivos, e o visualizador de lâminas. Veja [Interoperabilidade](./user-guide/interoperability.md).
+
+## 25 de setembro de 2026: os portais do paciente e do profissional de saúde {/* #25-september-2026--the-patient-and-clinician-portals */}
+
+- O portal do paciente: resultados em palavras simples, laudos fechados, faturas, dar e retirar acesso. Veja [O portal do paciente](./user-guide/patient-portal.md).
+- O portal do profissional de saúde, as candidaturas de laboratórios e a área Meu laboratório. Veja [O portal do profissional de saúde](./user-guide/clinician-portal.md) e [Listar um laboratório e a área Meu laboratório](./user-guide/listing-and-my-lab.md).
+
+## 24 de agosto de 2026: a nova versão entra no ar {/* #24-august-2026--the-rebuild-goes-live */}
+
+- O aplicativo reconstruído substituiu o anterior no mesmo endereço, com as mesmas URLs públicas.
+
+O que ainda falta está em [situação e limites](./roadmap.md). As mudanças na API e nos webhooks têm [o seu próprio histórico](./developers/changelog.md). Os artigos novos também chegam ao [feed do site](/feed), e os antigos estão no [blog](/blog).

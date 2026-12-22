@@ -1,0 +1,41 @@
+{
+  "title": {
+    "message": "LabFlow"
+  },
+  "logo.alt": {
+    "message": "LabFlow کا لوگو"
+  },
+  "item.label.Documentation": {
+    "message": "دستاویزات"
+  },
+  "item.label.User Guide": {
+    "message": "صارف گائیڈ"
+  },
+  "item.label.Architecture": {
+    "message": "ساخت"
+  },
+  "item.label.Status": {
+    "message": "حالت"
+  },
+  "item.label.Blog": {
+    "message": "بلاگ"
+  },
+  "item.label.About": {
+    "message": "تعارف"
+  },
+  "item.label.Get LabFlow": {
+    "message": "LabFlow حاصل کریں"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub"
+  },
+  "item.label.LabFlow web app": {
+    "message": "LabFlow ویب ایپ"
+  },
+  "item.label.Google Play": {
+    "message": "Google Play"
+  },
+  "item.label.All apps": {
+    "message": "تمام ایپس"
+  }
+}

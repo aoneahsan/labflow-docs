@@ -1,0 +1,29 @@
+{
+  "version.label": {
+    "message": "次期"
+  },
+  "sidebar.tutorialSidebar.category.Getting Started": {
+    "message": "はじめに"
+  },
+  "sidebar.tutorialSidebar.category.User Guide": {
+    "message": "ユーザーガイド"
+  },
+  "sidebar.tutorialSidebar.category.Portals & Platform": {
+    "message": "ポータルとプラットフォーム"
+  },
+  "sidebar.tutorialSidebar.category.Moving to LabFlow": {
+    "message": "LabFlowへの移行"
+  },
+  "sidebar.tutorialSidebar.category.White-label & licensing": {
+    "message": "ホワイトラベルとライセンス"
+  },
+  "sidebar.tutorialSidebar.category.Developers": {
+    "message": "開発者"
+  },
+  "sidebar.tutorialSidebar.category.Architecture": {
+    "message": "アーキテクチャ"
+  },
+  "sidebar.tutorialSidebar.category.Hosting & Publishing": {
+    "message": "ホスティングと公開"
+  }
+}

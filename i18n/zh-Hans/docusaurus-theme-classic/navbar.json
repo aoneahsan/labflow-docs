@@ -1,0 +1,41 @@
+{
+  "title": {
+    "message": "LabFlow"
+  },
+  "logo.alt": {
+    "message": "LabFlow 徽标"
+  },
+  "item.label.Documentation": {
+    "message": "文档"
+  },
+  "item.label.User Guide": {
+    "message": "用户指南"
+  },
+  "item.label.Architecture": {
+    "message": "架构"
+  },
+  "item.label.Status": {
+    "message": "状态"
+  },
+  "item.label.Blog": {
+    "message": "博客"
+  },
+  "item.label.About": {
+    "message": "关于"
+  },
+  "item.label.Get LabFlow": {
+    "message": "获取 LabFlow"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub"
+  },
+  "item.label.LabFlow web app": {
+    "message": "LabFlow 网页应用"
+  },
+  "item.label.Google Play": {
+    "message": "Google Play"
+  },
+  "item.label.All apps": {
+    "message": "全部应用"
+  }
+}
