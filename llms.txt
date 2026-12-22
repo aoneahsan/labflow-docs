@@ -69,7 +69,8 @@ read-only. The Android app is on Google Play.
 - [About LabFlow](https://labflow-docs.aoneahsan.com/docs/author/): the LabFlow team — contact, corrections, citation.
 - The LabFlow application source is a single private repository. There is no public source repository; this documentation site is published openly.
 
-- [More from Zaions](https://labflow-docs.aoneahsan.com/ecosystem/): the other products by the same maker.
+- [More from Zaions](https://labflow-docs.aoneahsan.com/ecosystem/): the other products by the same maker, with a page of first steps for each.
+- [About the developer](https://labflow-docs.aoneahsan.com/about-developer/): Ahsan Mahmood, who builds LabFlow, and the dated history of these docs.
 - [The LabFlow project page](https://aoneahsan.com/projects/com.aoneahsan.labflow)
 
 ## Contact

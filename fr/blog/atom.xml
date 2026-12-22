@@ -7,7 +7,7 @@
     <link rel="alternate" href="https://labflow-docs.aoneahsan.com/fr/blog/"/>
     <subtitle>Updates, release notes, and engineering deep-dives from LabFlow.</subtitle>
     <icon>https://labflow-docs.aoneahsan.com/fr/img/favicon.ico</icon>
-    <rights>© 2026 LabFlow.</rights>
+    <rights>LabFlow — developed with love by the Zaions team · © 2026 LabFlow</rights>
     <entry>
         <title type="html"><![CDATA[HL7 v2 vs FHIR R4 for laboratory integration in 2026]]></title>
         <id>https://labflow-docs.aoneahsan.com/fr/blog/hl7-v2-vs-fhir-r4/</id>
