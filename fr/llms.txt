@@ -62,7 +62,7 @@ read-only. The Android app is on Google Play.
 
 ## Moving to LabFlow
 
-- [Moving guides](https://labflow-docs.aoneahsan.com/docs/compare/): 22 products, what would be left behind, facts dated 7 November 2026.
+- [Moving guides](https://labflow-docs.aoneahsan.com/docs/compare/): 22 products, what would be left behind, facts dated 20 December 2026.
 
 ## About and licensing
 
