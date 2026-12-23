@@ -66,6 +66,8 @@ read-only. The Android app is on Google Play.
 
 ## About and licensing
 
+- [White-label and licensing](https://labflow-docs.aoneahsan.com/docs/white-label/): running LabFlow under another organisation's name and domain, and how the source buyout differs.
+- [Verifying a licence](https://labflow-docs.aoneahsan.com/docs/white-label/verify-a-licence/): checking a white-label licence by its key or by its domain.
 - [About LabFlow](https://labflow-docs.aoneahsan.com/docs/author/): the LabFlow team — contact, corrections, citation.
 - The LabFlow application source is a single private repository. There is no public source repository; this documentation site is published openly.
 

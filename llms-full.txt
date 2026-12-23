@@ -2970,7 +2970,7 @@ and can only read.
 
 - Tick what it may read. Staff only see the areas their role opens in LabFlow.
 
-- Choose 30, 90 or 365 days, or no expiry.
+- Choose 30, 90 or 365 days, or no expiry. LabFlow emails you seven days before a key runs out.
 
 - Copy it. LabFlow shows it in full this once.
 
@@ -5974,7 +5974,7 @@ Capacitor Auth Manager is separate from LabFlow. For the laboratory software, op
 
 ---
 
-# ClearHire: from a blank profile to a sent resume
+# ClearHire: blank profile to sent resume
 
 Source: https://labflow-docs.aoneahsan.com/ecosystem/clearhire/
 
@@ -6112,7 +6112,7 @@ linux-cleanup is separate from LabFlow. For the laboratory software, open the La
 
 ---
 
-# macleanup: reading a section before running it
+# macleanup: read a section, then run it
 
 Source: https://labflow-docs.aoneahsan.com/ecosystem/macleanup/
 
