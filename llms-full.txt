@@ -894,7 +894,7 @@ Sentry, Amplitude, Clarity, Google Analytics and push are each gated on their ow
 How one laboratory is kept from reading another's rows is the subject of tenancy and row-level security . Where each part is served from is on hosting and publishing , and what changed is in the changelog .
 
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 23, 2026
 
 ---
 
