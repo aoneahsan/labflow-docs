@@ -59,10 +59,11 @@ Las funciones del servidor nunca le dan al navegador un privilegio que no tenga 
 |---|---|
 | **Registros** | Hay un único módulo de registro, y usar `console` directamente es un error de compilación en cualquier otro lugar. **Elimina los valores que parecen identificadores, sea cual sea el nombre de la clave**, porque fijarse solo en los nombres deja pasar `notes`, `comment`, `details`, `raw`; y en producción rechaza los objetos por los que no puede responder |
 | **Sentry** | Los parámetros de la dirección se quitan tanto del evento como del rastro de navegación. Quitarlos solo del evento no basta: ese rastro se guarda en cada navegación y en cada petición |
-| **Google Analytics** | Las visitas de página automáticas están apagadas. El evento que las reemplaza lleva **el patrón de la ruta**, nunca la dirección visitada |
+| **Google Analytics** | Funciona solo en las páginas públicas, desde la primera vez que el visitante se desplaza, toca o pulsa una tecla, y recibe la dirección de la página **sin los términos de búsqueda** |
+| **Amplitude** | Recibe **el patrón de la ruta**, nunca la dirección visitada |
 | **URL** | Nunca aparece un nombre, un correo ni un número de empleado. Una persona se identifica con una referencia imprimible; una muestra, con su número |
 
-La única excepción deliberada es la búsqueda de pacientes, que escribe en `?q=` lo que se teclea para poder compartir la búsqueda y volver a abrirla. El historial del navegador y la cabecera de procedencia no se limpian, y ese es el costo que queda de esa decisión, aceptado y dicho en lugar de ocultado.
+La única excepción deliberada es la búsqueda de pacientes, que escribe en `?q=` lo que se teclea para poder compartir la búsqueda y volver a abrirla. El historial del navegador no se limpia, y ese es el costo que queda de esa decisión, aceptado y dicho en lugar de ocultado. La cabecera de procedencia lleva el sitio y nada más.
 
 ## Todos los proveedores son opcionales {/* #every-provider-is-optional */}
 

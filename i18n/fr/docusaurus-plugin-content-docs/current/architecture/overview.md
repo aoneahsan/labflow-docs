@@ -59,10 +59,11 @@ Les fonctions du serveur ne donnent jamais au navigateur un droit qu’il n’au
 |---|---|
 | **Journaux** | Un seul outil de journalisation, et l’usage direct de `console` est partout ailleurs une erreur de construction. Il **retire les valeurs qui ressemblent à des identifiants, quel que soit le nom du champ**, car se fier aux noms seuls laisse passer `notes`, `comment`, `details`, `raw` ; en production, il refuse les objets dont il ne peut pas répondre |
 | **Sentry** | Les paramètres de l’adresse sont retirés de l’événement et du fil des actions. Les retirer de l’événement seul ne suffit pas : ce fil note chaque navigation et chaque requête |
-| **Google Analytics** | Les pages vues automatiques sont désactivées. L’événement qui les remplace porte **le modèle de l’adresse**, jamais l’adresse visitée |
+| **Google Analytics** | Il fonctionne seulement sur les pages publiques, à partir du premier défilement, appui ou touche de clavier, et il reçoit l’adresse de la page **sans les termes de recherche** |
+| **Amplitude** | Il reçoit **le modèle de l’adresse**, jamais l’adresse visitée |
 | **Adresses** | Aucun nom, aucune adresse e-mail, aucun matricule n’y figure jamais. Une personne est désignée par une référence imprimable ; un prélèvement, par son numéro |
 
-La seule exception voulue est la recherche de patients, qui inscrit le texte saisi dans `?q=` pour qu’une recherche puisse être partagée et rouverte. L’historique du navigateur et l’en-tête de provenance ne sont pas nettoyés, et c’est le coût restant de cette décision, dit et non caché.
+La seule exception voulue est la recherche de patients, qui inscrit le texte saisi dans `?q=` pour qu’une recherche puisse être partagée et rouverte. L’historique du navigateur n’est pas nettoyé, et c’est le coût restant de cette décision, dit et non caché. L’en-tête de provenance indique le site, et rien de plus.
 
 ## Chaque prestataire est facultatif {/* #every-provider-is-optional */}
 

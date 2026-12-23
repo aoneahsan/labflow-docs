@@ -59,10 +59,11 @@ As funções do servidor nunca entregam ao navegador um privilégio que ele não
 |---|---|
 | **Logs** | Há um só registrador, e o uso direto de `console` em qualquer outro lugar é um erro de compilação. Ele **remove valores que parecem identificadores, seja qual for o nome da chave** (olhar só o nome da chave deixa passar `notes`, `comment`, `details`, `raw`) e, em produção, recusa objetos por que não pode responder |
 | **Sentry** | A parte de consulta do endereço é removida do evento e também do rastro de navegação. Removê-la só do evento não basta: o rastro é gravado em cada navegação e em cada busca de dados |
-| **Google Analytics** | As visualizações automáticas de página estão desligadas. O evento que as substitui leva **o padrão da rota**, nunca o endereço visitado |
+| **Google Analytics** | Funciona só nas páginas públicas, a partir da primeira vez que o visitante rola a página, toca nela ou pressiona uma tecla, e recebe o endereço da página **sem os termos de busca** |
+| **Amplitude** | Recebe **o padrão da rota**, nunca o endereço visitado |
 | **URLs** | Nenhum nome, e-mail ou matrícula jamais aparece em uma. Uma pessoa é identificada por uma referência imprimível; uma amostra, pelo seu número |
 
-A única exceção proposital é a busca de pacientes, que grava em `?q=` o texto digitado, para que uma busca possa ser compartilhada e reaberta. O histórico do navegador e o cabeçalho de referência não são limpos, e esse é o custo que essa decisão deixa, dito e não escondido.
+A única exceção proposital é a busca de pacientes, que grava em `?q=` o texto digitado, para que uma busca possa ser compartilhada e reaberta. O histórico do navegador não é limpo, e esse é o custo que essa decisão deixa, dito e não escondido. O cabeçalho de referência leva o site e nada mais.
 
 ## Todo provedor é opcional {/* #every-provider-is-optional */}
 

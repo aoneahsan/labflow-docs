@@ -59,10 +59,11 @@ Server functions never hand the browser a privilege it does not otherwise have. 
 |---|---|
 | **Logs** | One logger, and direct `console` use is a build error everywhere else. It **strips values that look like identifiers regardless of the key name** — matching on key names alone misses `notes`, `comment`, `details`, `raw` — and in production it refuses objects it cannot vouch for |
 | **Sentry** | The query string is stripped from both the event and the breadcrumbs. Stripping it from the event alone is not enough: breadcrumbs are recorded for every navigation and every fetch |
-| **Google Analytics** | Automatic page views are off. The event that replaces them carries **the route pattern**, never the address that was visited |
+| **Google Analytics** | It runs on the public pages only, from the visitor's first scroll, tap or key press, and it receives the page's address **without any search terms** |
+| **Amplitude** | It receives **the route pattern**, never the address that was visited |
 | **URLs** | No name, email or employee number ever appears in one. A person is addressed by a printable reference; a specimen by its accession |
 
-The one deliberate exception is patient search, which writes the typed query into `?q=` so a search can be shared and reopened. Browser history and the referrer header are not scrubbed, and that is the accepted residual cost of that decision, stated rather than hidden.
+The one deliberate exception is patient search, which writes the typed query into `?q=` so a search can be shared and reopened. Browser history is not scrubbed, and that is the accepted residual cost of that decision, stated rather than hidden. The referrer header names the site and nothing after it.
 
 ## Every provider is optional {/* #every-provider-is-optional */}
 
