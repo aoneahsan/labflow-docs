@@ -207,7 +207,7 @@ const config: Config = {
             ),
         },
         theme: {
-          customCss: './src/css/custom.css',
+          customCss: ['./src/css/custom.css', './src/css/every-device.css'],
         },
       } satisfies Preset.Options,
     ],

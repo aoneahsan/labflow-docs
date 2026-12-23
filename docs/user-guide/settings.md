@@ -3,7 +3,7 @@ sidebar_position: 14
 slug: /user-guide/settings
 sidebar_label: "Settings"
 title: "Settings: workspace, security and MRNs"
-description: "LabFlow settings for the workspace, yourself, security and the organisation: record numbers, email notices, inactivity sign-out, validation rules and two-factor sign-in."
+description: "LabFlow settings for the workspace, yourself and the organisation: record numbers, email notices, inactivity sign-out, validation rules and two-factor sign-in."
 keywords:
   - LabFlow settings
   - laboratory settings

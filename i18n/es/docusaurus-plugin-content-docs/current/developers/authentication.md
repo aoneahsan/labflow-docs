@@ -20,7 +20,7 @@ cabecera `Authorization` y solo puede leer.
 1. Pacientes: **Inicio de sesión y aplicaciones**, en el portal. Personal: **Configuración → Aplicaciones y asistentes**.
 2. Elija **Crear una clave** y póngale el nombre del lugar donde va a estar.
 3. Marque lo que puede leer. El personal solo ve las áreas que su rol abre en LabFlow.
-4. Elija 30, 90 o 365 días, o que no venza.
+4. Elija 30, 90 o 365 días, o que no venza. LabFlow le avisa por correo siete días antes de que venza una clave.
 5. Cópiela. LabFlow la muestra completa solo esta vez.
 
 ## ¿Se puede volver a ver una clave? {/* #can-you-see-a-key-again */}

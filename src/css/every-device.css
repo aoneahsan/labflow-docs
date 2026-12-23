@@ -1,0 +1,47 @@
+/* Reading and touch on every screen (2026-12-23).
+   A line of text stops near 80 characters; tables, code and pictures keep the full column. Arabic and Urdu letters are
+   narrower, so their line is shorter. */
+main :is(p, li, dd, blockquote):not(:where(table *)) { max-inline-size: 34em; }
+main :is(td, th) > p, main td { max-inline-size: 34em; }
+:root:is(:lang(ar), :lang(ur)) main :is(p, li, dd, blockquote):not(:where(table *)) { max-inline-size: 28em; }
+/* Chinese and Japanese break between any two characters, so a narrow column shrinks to one. A table scrolls before that. */
+:root:is(:lang(ja), :lang(zh-Hans)) main :is(th, td) { min-inline-size: 8em; }
+/* A centred line stays centred, and a list that lays out cards or menus keeps the width it was given. */
+main .text--center p, main p.text--center { margin-inline: auto; }
+main :is(nav, aside, article > header, .pagination-nav, [class*='grid'], [class*='cards']) li { max-inline-size: none; }
+
+/* A finger needs 44 px. A link inside a sentence keeps the line it sits in. */
+@media (pointer: coarse) {
+  .navbar__toggle, .navbar__brand, .navbar-sidebar__close,
+  .navbar .navbar__link, .menu__link, .menu__caret,
+  .footer__link-item, .breadcrumbs__link, .button, .theme-edit-this-page,
+  .table-of-contents__link, .DocSearch-Button, .avatar__name a,
+  [class*='sidebarItemLink'], [class*='tocCollapsibleButton'], [class*='toggleButton'] {
+    min-block-size: 2.75rem;
+  }
+  .navbar__toggle, .navbar-sidebar__close, .menu__caret, .DocSearch-Button, [class*='toggleButton'] {
+    min-inline-size: 2.75rem;
+    justify-content: center;
+  }
+  .navbar__toggle, .navbar-sidebar__close,
+  .footer__link-item, .breadcrumbs__link, .button, .theme-edit-this-page,
+  .table-of-contents__link, .avatar__name a, [class*='sidebarItemLink'] {
+    display: inline-flex;
+    align-items: center;
+  }
+  .button { justify-content: center; }
+  .navbar .navbar__link, .breadcrumbs__link { justify-content: center; }
+  .navbar .navbar__link, .breadcrumbs__link, .footer__link-item, .table-of-contents__link, .avatar__name a, [class*='sidebarItemLink'] { min-inline-size: 2.75rem; }
+  .hash-link { display: inline-flex; align-items: center; justify-content: center; min-block-size: 2.75rem; min-inline-size: 2.75rem; margin-block: -0.75rem; }
+  /* A line of a list that is nothing but its link, and the "Read more" beside a post. */
+  main li > a:only-child:not([class]), main li > a:has(+ span), main td > a:only-child, main .col > a { display: inline-block; padding-block: 0.6rem; }
+  main td > a:only-child { min-inline-size: 2.75rem; }
+}
+/* The bar's own links show only from 997 px; below that they are in the menu, and a display rule would bring them back. */
+@media (pointer: coarse) and (min-width: 997px) {
+  .navbar .navbar__link { display: inline-flex; align-items: center; }
+}
+/* Notes under a card and in the page's own small print read at 16 px on a phone. */
+@media (max-width: 767px) {
+  main [class*='links_'], [role='status'] [class*='text_'] { font-size: 1rem; }
+}

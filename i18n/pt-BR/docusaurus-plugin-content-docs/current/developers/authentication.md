@@ -19,7 +19,7 @@ image: /img/labflow-social-card.png
 1. Pacientes: **Acesso e aplicativos**, no portal. Equipe: **Configurações → Aplicativos e assistentes**.
 2. Escolha **Criar uma chave** e dê a ela o nome do lugar onde vai ficar.
 3. Marque o que ela pode ler. A equipe só vê as áreas que a própria função abre no LabFlow.
-4. Escolha 30, 90 ou 365 dias, ou sem vencimento.
+4. Escolha 30, 90 ou 365 dias, ou sem vencimento. O LabFlow envia um e-mail sete dias antes de a chave vencer.
 5. Copie-a. O LabFlow a mostra inteira só desta vez.
 
 ## Dá para ver uma chave de novo? {/* #can-you-see-a-key-again */}

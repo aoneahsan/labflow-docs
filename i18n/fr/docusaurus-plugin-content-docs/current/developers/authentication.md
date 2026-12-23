@@ -19,7 +19,7 @@ image: /img/labflow-social-card.png
 1. Patients : **Connexion et applications** dans le portail. Personnel : **Paramètres → Applications et assistants**.
 2. Choisissez **Créer une clé** et donnez-lui le nom de l’endroit où elle servira.
 3. Cochez ce qu’elle peut lire. Le personnel ne voit que les domaines que son rôle ouvre dans LabFlow.
-4. Choisissez 30, 90 ou 365 jours, ou aucune date de fin.
+4. Choisissez 30, 90 ou 365 jours, ou aucune date de fin. LabFlow vous écrit sept jours avant l’expiration d’une clé.
 5. Copiez-la. LabFlow ne l’affiche en entier que cette fois.
 
 ## Peut-on revoir une clé ? {/* #can-you-see-a-key-again */}

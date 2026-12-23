@@ -20,7 +20,7 @@ and can only read.
 1. Patients: **Sign-in and apps** in the portal. Staff: **Settings → Apps and assistants**.
 2. Choose **Make a key** and name it after where it will live.
 3. Tick what it may read. Staff only see the areas their role opens in LabFlow.
-4. Choose 30, 90 or 365 days, or no expiry.
+4. Choose 30, 90 or 365 days, or no expiry. LabFlow emails you seven days before a key runs out.
 5. Copy it. LabFlow shows it in full this once.
 
 ## Can you see a key again? {/* #can-you-see-a-key-again */}

@@ -1,168 +1,168 @@
 {
   "rentparty": {
     "title": "Rent Party: your first game",
-    "description": "How to start a first game of Rent Party: choose who plays, decide on one phone or an online room, and stop whenever you have to.",
+    "description": "How to start a first game of Rent Party: choose who plays, decide on one phone or an online room, fill an empty chair, and stop whenever you have to.",
     "lead": "You can be playing before you have made an account. The first choice is where everybody is sitting.",
     "steps": ["Open the site and start a new game.", "If everyone is in the room, hand one phone around. If somebody is away, open an online room and send them its code.", "Fill an empty chair with a CPU character.", "Stop when you need to. The table is set the same way when you come back."],
     "note": "Nobody has to know the arithmetic. Rent, auctions and mortgages are settled by the game, so a new player can learn by playing."
   },
   "lifewell": {
     "title": "LifeWell: the first person you add",
-    "description": "Start LifeWell with one person: write what you know, add a photo, connect the family, and leave the rest of the app closed.",
+    "description": "Start LifeWell with one person: write what you know, add a photo, connect the family, and leave the health and life-stage parts closed until you need them.",
     "lead": "LifeWell has many rooms, and you only need one of them on the first day. Begin with a single person.",
     "steps": ["Add somebody you know well.", "Write down one thing they told you lately, and attach a picture from that day.", "Add a relative of theirs and let the family tree connect the two.", "Leave the health and life-stage parts shut until you have a reason to open them."],
     "note": "What you write is private until you decide to share it, and an export is there from the start. It is a personal record and gives no medical advice."
   },
   "native-update": {
     "title": "Native Update: your first release",
-    "description": "The order of work for a first over-the-air release with Native Update: add the package, sign a bundle, release to a few, then to all.",
+    "description": "The order of work for a first over-the-air release with Native Update: add the package, sign a bundle, release it to a few, then to all, and try a rollback.",
     "lead": "Plan the first release as a rehearsal. Send something harmless, watch it land, and learn how to take it back.",
     "steps": ["Add the package for your stack: Capacitor, React Native, Flutter or native Android.", "Sign a bundle that changes one small, visible thing.", "Publish it to a small share of devices and open one of them.", "Raise the share once it looks right, then practise a rollback."],
     "note": "The Free plan has all the features, so a rehearsal costs nothing. Larger plans raise the limits. They don't unlock anything."
   },
   "aoneahsan-portfolio": {
     "title": "Working with Ahsan Mahmood",
-    "description": "What happens when you ask Ahsan Mahmood to build something: a call, a quote, the build, the handover and the month after launch.",
+    "description": "What happens when you ask Ahsan Mahmood to build something: a call, a quote, the build, the handover, and thirty days of free repairs after launch.",
     "lead": "Ahsan wrote LabFlow, and he takes on projects for other people too. His site explains how one runs, and this is the short version.",
     "steps": ["Look through the products on his site and try one that is live.", "Book a call and describe the problem you have.", "Read the quote he sends after it.", "At the end you receive the code repository, its whole history, and a README written for whoever comes next."],
     "note": "For thirty days after launch he repairs bugs without charging. He is in Lahore and works with people in other countries."
   },
   "video-controls-plus": {
     "title": "Video Controls Plus: a first study session",
-    "description": "Set up Video Controls Plus for learning from a video: slow it, loop the difficult part, and write a note at the right second.",
+    "description": "Set up Video Controls Plus for learning from a video: install it, slow the video down, loop the difficult part, and write a note at the right second.",
     "lead": "Pick a training video you have already watched and never quite followed. That is the best test of this extension.",
     "steps": ["Install it in Chrome, Firefox or Edge and open the video.", "Lower the speed until you can follow the hands.", "Put a loop around the step you keep missing.", "Write a note there. Later, the note takes you back to that second."],
     "note": "It works on pages with an ordinary HTML5 player, which not every site has. If a lecture was recorded too quietly, raise the volume past the player's own limit."
   },
   "ztools": {
     "title": "ZTools: finding the tool you need",
-    "description": "How to get one job done in ZTools: search for the job, read where the file is processed, then run it on the web, Android or Chrome.",
+    "description": "How to get one job done in ZTools: search for the job, read where the file is processed, then run it on the web, on Android or in Chrome and save the result.",
     "lead": "With more than five hundred tools in it, ZTools is easier to search than to browse.",
     "steps": ["Type the job in plain words, such as \"split pdf\".", "Read the line that says where the work happens.", "Paste the text or choose the file.", "Copy or download what comes out."],
     "note": "Make a habit of the second step. Some tools need a server, and a patient's file should never go to one of those."
   },
   "windowsweep": {
     "title": "windowsweep: a first run that deletes nothing",
-    "description": "Try windowsweep safely on Windows 10 or 11: scan, read the list, do a dry run, and only then let it clear anything.",
+    "description": "Try windowsweep safely on Windows 10 or 11: scan, read the list of paths, do a dry run, and only then let it clear the caches you are happy to lose.",
     "lead": "Run it twice. The first time is only for reading.",
     "steps": ["Type npx windowsweep in a terminal, or install the desktop app.", "Choose the scan and read the paths it prints.", "Do a dry run and compare it with what you expected.", "Clear the caches you are happy to lose."],
     "note": "It won't delete from places such as browser profiles, credentials and synced folders. Your own big files are listed and left for you to pick, one row at a time."
   },
   "achat": {
     "title": "AchatAI: your first conversation",
-    "description": "Begin a conversation in AchatAI: pick a username, send an invite link or a QR code, or open a room that needs no account.",
+    "description": "Begin a conversation in AchatAI: pick a username, send an invite link or a QR code, make a group, or open an anonymous room that needs no account.",
     "lead": "There are two ways in. One needs an account, and the other needs only a link.",
     "steps": ["Choose a username. It is what other people will look for.", "Send your invite link, or hold up the QR code if they are next to you.", "Start a chat, or make a group if there are several of you.", "For a one-off talk, open an anonymous room and pass its link around."],
     "note": "If the signal drops, keep typing. What you wrote goes out when the connection returns. Don't use a chat app for patient results; the clinician portal in LabFlow is made for that."
   },
   "clearhire": {
-    "title": "ClearHire: from a blank profile to a sent resume",
-    "description": "The order to do things in ClearHire: fill in one profile, cut a resume from it, ask an employer to answer, and keep track of replies.",
+    "title": "ClearHire: blank profile to sent resume",
+    "description": "The order to do things in ClearHire: fill in one profile, make a resume from it, ask a former employer to answer for a job, and keep track of replies.",
     "lead": "Fill in the profile once and carefully. Every resume you make later is cut from it.",
     "steps": ["Enter your jobs with their dates.", "Make a resume for the post you want and download it as PDF or DOCX.", "Ask a former employer to answer for one of the jobs.", "Log where you sent it, so that you know who has replied."],
     "note": "An employer may take a few days, or not answer at all, and an unanswered line stays marked that way. You decide when a profile or a link goes public."
   },
   "netcage": {
     "title": "NetCage: blocking your first app",
-    "description": "Set a first rule in NetCage: choose an app, choose which connection to refuse, test it, and add a timetable if you want one.",
+    "description": "Set a first rule in NetCage: allow the VPN request, choose an app and the connection to refuse, test it, and add a timetable if you want one.",
     "lead": "Start with an app you can check easily, such as a game that shows adverts when it is online.",
     "steps": ["Allow the VPN request Android shows. NetCage uses that slot on the phone, and there is no VPN server behind it.", "Pick the app, then refuse it Wi-Fi, mobile data or the two together.", "Open the app and see that it is offline.", "Put the rule in a profile if it should only hold at certain hours."],
     "note": "Android gives out one VPN slot at a time, so NetCage can't run beside another VPN app. Nothing you read or send is looked at."
   },
   "habitforge": {
     "title": "HabitForge: the first week",
-    "description": "A first week in HabitForge: one habit, a check-in a day, and what to do on the day you forget.",
+    "description": "A first week in HabitForge: choose one habit, check in once a day on the phone or the computer, and see what the rope looks like after a day you forget.",
     "lead": "Choose one habit. You can add others when this one has held for a week.",
     "steps": ["Name the habit and check in today.", "Come back tomorrow, on the phone or the computer. It is the same account.", "When you miss a day, look at the rope. Most of it is still there.", "Ask a friend into a challenge if company helps."],
     "note": "There is a leaderboard. If being ranked spoils it for you, take yourself off and carry on."
   },
   "empora": {
     "title": "Empora: setting up the plugin",
-    "description": "Set up Empora on a WooCommerce shop: install one plugin, open the module list, and turn on a single module to begin with.",
+    "description": "Set up Empora on a WooCommerce shop: back the shop up, install one plugin, open the module list, and turn on a single free module to begin with.",
     "lead": "Back the shop up first, as you would before any new plugin. Then go slowly, one module at a time.",
     "steps": ["Install the plugin in WordPress.", "Open its list of modules. Leave them off for now.", "Turn on product filters, which are free, and look at the shop as a customer would.", "Add the next module once you trust the first."],
     "note": "You need a licence for the paid modules only. The shop's data stays in its own WordPress database; the Empora dashboard looks after licences and connected shops."
   },
   "trizlink": {
     "title": "Trizlink: a printed code you can redirect",
-    "description": "Make a short link in Trizlink for something printed: name it, download the code, test it on paper, and move it later.",
+    "description": "Make a short link in Trizlink for something printed: name it, download the QR code, test it on paper with two phones, and change where it leads later.",
     "lead": "Anything printed is hard to take back. Test the code on paper before you order five hundred copies.",
     "steps": ["Paste the long address and choose a short ending people can type.", "Save the QR code and print a single page.", "Scan it with two different phones.", "When the address changes, edit the link. The paper needs nothing."],
     "note": "Click counts are a good guess and no more. For patient leaflets, link to a public page and never to a person's report."
   },
   "callvault": {
     "title": "CallVault: installing it and finding a call",
-    "description": "Install CallVault from its own site, check the download, record a call and find it again with a note.",
+    "description": "Install CallVault from its own site: check the download against its checksum, record a short test call, add a note to it and find it again by a word.",
     "lead": "CallVault isn't on Google Play, so the installation has one step you may not be used to.",
     "steps": ["Download the APK from the CallVault site and compare its checksum with the published one.", "Install it and make a short test call.", "Open the recording and write a word you would search for.", "Search for that word."],
     "note": "Many countries need the other person's agreement before you record. Check the rule where you live. Cloud backup stays off unless you switch it on."
   },
   "pregnancypal": {
     "title": "PregnancyPal: before the next appointment",
-    "description": "Use PregnancyPal between appointments: log readings when you take them, collect questions, and share only what you choose.",
+    "description": "Use PregnancyPal between appointments: log readings and symptoms on the day, collect questions for the doctor, and share only the parts you choose.",
     "lead": "The app is most useful in the weeks between two visits, when small things are easy to forget.",
     "steps": ["Set the dates of your pregnancy.", "Enter a reading or a symptom on the day it happens.", "Add each question for the doctor as you think of it.", "Invite your partner if you want to, and pick the parts they may read."],
     "note": "Call your doctor or midwife about anything that worries you. Don't wait for an app to say so, because this one doesn't diagnose."
   },
   "tilawah": {
     "title": "Tilawah: lessons first, then a teacher",
-    "description": "A way to begin with Tilawah: watch a recorded Tajweed lesson, keep your place, then recite to a teacher over video.",
+    "description": "A way to begin with Tilawah: watch a recorded Tajweed lesson, keep your place in the course, then recite a passage to a teacher over Google Meet.",
     "lead": "You can study alone for as long as you like. A live session is worth more once you have something to recite.",
     "steps": ["Start a recorded Tajweed course.", "Stop when you want. The course opens at the same lesson next time.", "Practise one passage aloud.", "Book a one-to-one session and recite it to a teacher on Google Meet."],
     "note": "The times you are offered are already in your timezone. For a child, a parent holds the profile."
   },
   "macleanup": {
-    "title": "macleanup: reading a section before running it",
-    "description": "Learn macleanup one section at a time: read it, preview it, run it alone, and see where the files went.",
+    "title": "macleanup: read a section, then run it",
+    "description": "Learn macleanup one section at a time: read what it covers, preview it with a dry run, run it alone, and see whether the files went to the Trash.",
     "lead": "Don't run everything on the first day. Choose the section you understand best.",
     "steps": ["Open the list and read what the section covers.", "Preview it with a dry run.", "Run that section by itself and answer its question.", "Check the free space, then choose another."],
     "note": "Some sections use the Trash, so you can change your mind. Others remove files for good. The description says which, and it is worth the minute."
   },
   "linux-cleanup": {
     "title": "linux-cleanup: scan, rehearse, remove",
-    "description": "Three passes with linux-cleanup on a Linux desktop: a scan, a rehearsal, and a real run with a record of it.",
+    "description": "Three passes with linux-cleanup on a Linux desktop: a scan, a rehearsal, and a real run, with a receipt to keep. You can stop after any one of them.",
     "lead": "There are three passes, and you can stop after any of them.",
     "steps": ["Scan, with npx in a terminal or in the desktop app.", "Read the caches it found and rehearse the removal.", "Do the real run.", "In the desktop app, keep the receipt with your maintenance notes."],
     "note": "The desktop build is for x86_64 machines. On anything shared, ask first: a cache that is rubbish to you may save a colleague an hour."
   },
   "waylock": {
     "title": "Waylock: what you can do today",
-    "description": "Waylock is still being tested. What the Android app does now, what is planned, and what you can read in the meantime.",
+    "description": "Waylock is still being tested and can't be installed yet. What the Android app does now, what is planned, and what you can read in the meantime.",
     "lead": "You can't install Waylock yet. Only its testers have it, so this page is about reading and not about setting up.",
     "steps": ["Read the guides to see how a day of stops is put in order.", "Look at how the finished route is passed to Google Maps.", "Note which controls are described as planned."],
     "note": "Two of the planned controls would suit specimen collection: keeping one stop at its promised time, and keeping the route you chose. Neither is finished."
   },
   "capacitor-auth-manager": {
     "title": "capacitor-auth-manager: adding Google sign-in",
-    "description": "Add Google sign-in to a Capacitor app with capacitor-auth-manager: install, configure the client ids, call it, test each platform.",
+    "description": "Add Google sign-in to a Capacitor app with capacitor-auth-manager: create the client ids, install the package, call it from a button, test each platform.",
     "lead": "Most of the work is in the Google Cloud console. The code is the short part.",
     "steps": ["Create the OAuth client ids your platforms need.", "Install the package from npm and give it those ids.", "Call sign-in from your button.", "Test in a browser and on a real device, because each has its own way to fail."],
     "note": "Version 4 enables Google and nothing else. LabFlow's Android app signs people in through this package."
   },
   "eatthis": {
     "title": "Eat This: three places to start",
-    "description": "Three ways to begin in Eat This: from a nutrient, from how you feel, or from the time of day, and how to check a figure.",
+    "description": "Three ways to begin in Eat This: from a nutrient, from how you feel, or from the time of day. Then read what one serving holds and check the source.",
     "lead": "The app asks one question first, and you can answer it in any of three ways.",
     "steps": ["Name a nutrient, say how you feel, or let it use the hour.", "Read the foods it offers and what one serving holds.", "Pick one you can afford and will really eat.", "Open the source behind a number if it surprises you."],
     "note": "A laboratory report can show that a value is low. What to do about it is a talk with your doctor, and food is one part of that."
   },
   "slackvault": {
     "title": "SlackVault: making the first archive",
-    "description": "Make a first Slack archive with SlackVault: prepare Firebase, approve read access, load the extension and export a channel.",
+    "description": "Make a first Slack archive with SlackVault: prepare a Firebase project, approve read access, load the browser extension, and export one channel to check.",
     "lead": "Set aside half an hour and have a workspace admin nearby. There are two accounts to connect.",
     "steps": ["Create a Firebase project for the team and paste its web configuration in.", "Approve the read permissions in Slack.", "Load the browser extension, which does the copying, and leave the browser open while it works.", "Export one channel and open the file, so you know the archive is good."],
     "note": "It can copy only what Slack still returns. Messages your plan has already hidden are out of reach, so start before you need it."
   },
   "smsapp": {
     "title": "SMS App: sending a first batch",
-    "description": "Send a first batch with SMS App: load a short list, check it, release it from your phone and watch the gaps between messages.",
+    "description": "Send a first batch with SMS App: load a short list, read the message as the receiver would, release it from your phone, and pause it if anything is wrong.",
     "lead": "Make the first batch three numbers long, and let one of them be yours.",
     "steps": ["Sign in on the phone and in the dashboard with one Google account.", "Load the numbers from contacts or a CSV file, or type them.", "Read the message as the person receiving it would.", "Release the batch. Pause it if something looks wrong."],
     "note": "The texts leave from your SIM, at your network's price and under its limits. Write only to people who agreed to hear from you, and keep results out of the message."
   },
   "strata-storage": {
     "title": "strata-storage: replacing one storage call",
-    "description": "Bring strata-storage into a project a step at a time: install it, move one setting, choose where it lives, then move the rest.",
+    "description": "Bring strata-storage into a project a step at a time: install it from npm, move one saved setting, choose where the value lives, then move the rest.",
     "lead": "You don't have to move everything at once. One saved setting is enough to see how it behaves.",
     "steps": ["Install it from npm. No other package comes with it.", "Find one place that writes to localStorage and use set and get there.", "Decide where that value belongs: the browser, a cookie or the phone's protected store.", "Move the other places when you next touch them."],
     "note": "Keep secrets in the Keychain or in encrypted preferences on a phone. A browser has no equally safe place for one. LabFlow and these docs save your settings through this package."
