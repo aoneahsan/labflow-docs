@@ -4,7 +4,7 @@
 
 **Last Updated:** 2026-12-02 — manual Pages publishing guidance and live Android listing corrected
 
-| Context Budget Last Verified | 2026-10-14 — guides mirrored; no PENDING-TASKS.md; routine re-check due 2026-11-13 |
+| Context Budget Last Verified | 2026-12-23 — guides mirrored; no PENDING-TASKS.md; routine re-check due 2027-01-22 |
 |---|---|
 
 
