@@ -101,7 +101,7 @@
 <li class=""><a href="https://www.hl7.org/implement/standards/product_brief.cfm?product_id=185" target="_blank" rel="noopener noreferrer nofollow">Официальная страница HL7 v2</a> — справочник самой организации по стандартам.</li>
 <li class=""><a href="https://hl7.org/fhir/R4/" target="_blank" rel="noopener noreferrer nofollow">Спецификация HL7 FHIR R4</a> — основной справочник по FHIR.</li>
 <li class=""><a href="https://inferno.healthit.gov/" target="_blank" rel="noopener noreferrer nofollow">Набор тестов Inferno</a> — официальные тесты на соответствие FHIR, полезны для проверки точки доступа.</li>
-<li class=""><a href="https://www.mirthcorp.com/" target="_blank" rel="noopener noreferrer nofollow">Mirth Connect (NextGen Connect)</a> — распространённая интеграционная платформа для v2. Её исходный код был открыт до версии 4.6, вышедшей в 2025 году; теперь она продаётся только по коммерческой лицензии.</li>
+<li class=""><a href="https://www.nextgen.com/solutions/interoperability/mirth-integration-engine" target="_blank" rel="noopener noreferrer nofollow">Mirth Connect (NextGen Connect)</a> — распространённая интеграционная платформа для v2. Её исходный код был открыт до версии 4.6, вышедшей в 2025 году; теперь она продаётся только по коммерческой лицензии.</li>
 </ul>
 <hr>
 <p><strong>О LabFlow</strong>: текст написан командой LabFlow. Связаться с ней можно по адресу <code>aoneahsan@gmail.com</code>, см. <a class="" href="https://labflow-docs.aoneahsan.com/ru/docs/author/">«О LabFlow»</a>.</p>

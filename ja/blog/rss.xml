@@ -102,7 +102,7 @@
 <li class=""><a href="https://www.hl7.org/implement/standards/product_brief.cfm?product_id=185" target="_blank" rel="noopener noreferrer nofollow">HL7 v2の公式サイト</a> — 標準化団体の参考資料です。</li>
 <li class=""><a href="https://hl7.org/fhir/R4/" target="_blank" rel="noopener noreferrer nofollow">HL7 FHIR R4の仕様</a> — FHIRの正式な参考資料です。</li>
 <li class=""><a href="https://inferno.healthit.gov/" target="_blank" rel="noopener noreferrer nofollow">Infernoのテスト一式</a> — FHIRへの適合を調べる公式のテストで、FHIRのエンドポイントの検証に役立ちます。</li>
-<li class=""><a href="https://www.mirthcorp.com/" target="_blank" rel="noopener noreferrer nofollow">Mirth Connect（NextGen Connect）</a> — 広く使われているv2の連携エンジンです。オープンソースだったのは、2025年に公開され商用ライセンスだけで販売されているバージョン4.6より前までです。</li>
+<li class=""><a href="https://www.nextgen.com/solutions/interoperability/mirth-integration-engine" target="_blank" rel="noopener noreferrer nofollow">Mirth Connect（NextGen Connect）</a> — 広く使われているv2の連携エンジンです。オープンソースだったのは、2025年に公開され商用ライセンスだけで販売されているバージョン4.6より前までです。</li>
 </ul>
 <hr>
 <p><strong>LabFlowについて</strong>：この記事はLabFlowチームが書きました。連絡先は<code>aoneahsan@gmail.com</code>です。<a class="" href="https://labflow-docs.aoneahsan.com/ja/docs/author/">LabFlowについて</a>をご覧ください。</p>

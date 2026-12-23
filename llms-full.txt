@@ -3007,7 +3007,7 @@ headers say where you stand; past a limit the API answers 429 with Retry-After .
 Program against code . Quote correlation_id if you write to us about a request.
 
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 23, 2026
 
 ---
 
@@ -5232,7 +5232,7 @@ Integrations lists the partner systems this workspace exchanges files with and t
 Changes made here affect what people see elsewhere: the public listing , the email notices that go out, and the departments a person can be given in users and access .
 
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 23, 2026
 
 ---
 

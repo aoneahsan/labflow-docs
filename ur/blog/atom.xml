@@ -101,7 +101,7 @@
 <li class=""><a href="https://www.hl7.org/implement/standards/product_brief.cfm?product_id=185" target="_blank" rel="noopener noreferrer nofollow">HL7 v2 کی سرکاری سائٹ</a>: معیار بنانے والے ادارے کا اپنا حوالہ۔</li>
 <li class=""><a href="https://hl7.org/fhir/R4/" target="_blank" rel="noopener noreferrer nofollow">HL7 FHIR R4 کی تفصیلات</a>: FHIR کا اصل حوالہ۔</li>
 <li class=""><a href="https://inferno.healthit.gov/" target="_blank" rel="noopener noreferrer nofollow">Inferno ٹیسٹ سوٹ</a>: FHIR سے مطابقت جانچنے کا سرکاری ٹیسٹ سوٹ، FHIR راستے کی جانچ کے لیے کارآمد۔</li>
-<li class=""><a href="https://www.mirthcorp.com/" target="_blank" rel="noopener noreferrer nofollow">Mirth Connect (NextGen Connect)</a>: v2 جوڑنے کا بہت استعمال ہونے والا انجن۔ یہ 2025 میں آنے والے ورژن 4.6 تک اوپن سورس تھا، اور وہ ورژن صرف تجارتی لائسنس پر بکتا ہے۔</li>
+<li class=""><a href="https://www.nextgen.com/solutions/interoperability/mirth-integration-engine" target="_blank" rel="noopener noreferrer nofollow">Mirth Connect (NextGen Connect)</a>: v2 جوڑنے کا بہت استعمال ہونے والا انجن۔ یہ 2025 میں آنے والے ورژن 4.6 تک اوپن سورس تھا، اور وہ ورژن صرف تجارتی لائسنس پر بکتا ہے۔</li>
 </ul>
 <hr>
 <p><strong>LabFlow کے بارے میں:</strong> یہ تحریر LabFlow کی ٹیم نے لکھی ہے۔ ٹیم سے رابطہ <code>aoneahsan@gmail.com</code> پر کریں، اور دیکھیں <a class="" href="https://labflow-docs.aoneahsan.com/ur/docs/author/">LabFlow کے بارے میں</a>۔</p>

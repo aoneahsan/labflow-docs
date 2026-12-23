@@ -102,7 +102,7 @@
 <li class=""><a href="https://www.hl7.org/implement/standards/product_brief.cfm?product_id=185" target="_blank" rel="noopener noreferrer nofollow">HL7 v2 官方网站</a>——标准组织的参考资料。</li>
 <li class=""><a href="https://hl7.org/fhir/R4/" target="_blank" rel="noopener noreferrer nofollow">HL7 FHIR R4 规范</a>——FHIR 的权威参考。</li>
 <li class=""><a href="https://inferno.healthit.gov/" target="_blank" rel="noopener noreferrer nofollow">Inferno 测试套件</a>——官方的 FHIR 一致性测试套件，可用来验证 FHIR 端点。</li>
-<li class=""><a href="https://www.mirthcorp.com/" target="_blank" rel="noopener noreferrer nofollow">Mirth Connect（NextGen Connect）</a>——使用广泛的 v2 集成引擎。它在 2025 年发布的 4.6 版之前是开源的，从 4.6 版起只以商业许可出售。</li>
+<li class=""><a href="https://www.nextgen.com/solutions/interoperability/mirth-integration-engine" target="_blank" rel="noopener noreferrer nofollow">Mirth Connect（NextGen Connect）</a>——使用广泛的 v2 集成引擎。它在 2025 年发布的 4.6 版之前是开源的，从 4.6 版起只以商业许可出售。</li>
 </ul>
 <hr>
 <p><strong>关于 LabFlow</strong>：由 LabFlow 团队撰写。团队联系邮箱：<code>aoneahsan@gmail.com</code>——请看<a class="" href="https://labflow-docs.aoneahsan.com/zh-Hans/docs/author/">关于 LabFlow</a>。</p>

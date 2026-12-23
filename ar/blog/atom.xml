@@ -101,7 +101,7 @@
 <li class=""><a href="https://www.hl7.org/implement/standards/product_brief.cfm?product_id=185" target="_blank" rel="noopener noreferrer nofollow">الموقع الرسمي لـ HL7 v2</a> — مرجع جهة المعيار.</li>
 <li class=""><a href="https://hl7.org/fhir/R4/" target="_blank" rel="noopener noreferrer nofollow">مواصفة HL7 FHIR R4</a> — المرجع المعتمد لـ FHIR.</li>
 <li class=""><a href="https://inferno.healthit.gov/" target="_blank" rel="noopener noreferrer nofollow">مجموعة اختبارات Inferno</a> — مجموعة الاختبارات الرسمية للمطابقة مع FHIR، وتفيد في التحقق من نقطة وصول FHIR.</li>
-<li class=""><a href="https://www.mirthcorp.com/" target="_blank" rel="noopener noreferrer nofollow">Mirth Connect (NextGen Connect)</a> — محرك تكامل v2 واسع الاستخدام. وكان مفتوح المصدر حتى الإصدار 4.6، الصادر في 2025، الذي يُباع برخصة تجارية فقط.</li>
+<li class=""><a href="https://www.nextgen.com/solutions/interoperability/mirth-integration-engine" target="_blank" rel="noopener noreferrer nofollow">Mirth Connect (NextGen Connect)</a> — محرك تكامل v2 واسع الاستخدام. وكان مفتوح المصدر حتى الإصدار 4.6، الصادر في 2025، الذي يُباع برخصة تجارية فقط.</li>
 </ul>
 <hr>
 <p><strong>عن LabFlow</strong>: كتب هذا المقال فريق LabFlow. ويمكن التواصل مع الفريق على <code>aoneahsan@gmail.com</code>، والتفاصيل في <a class="" href="https://labflow-docs.aoneahsan.com/ar/docs/author/">عن LabFlow</a>.</p>

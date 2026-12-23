@@ -101,7 +101,7 @@
 <li class=""><a href="https://www.hl7.org/implement/standards/product_brief.cfm?product_id=185" target="_blank" rel="noopener noreferrer nofollow">Sitio oficial de HL7 v2</a>: la referencia del organismo de normalización.</li>
 <li class=""><a href="https://hl7.org/fhir/R4/" target="_blank" rel="noopener noreferrer nofollow">Especificación de HL7 FHIR R4</a>: la referencia principal de FHIR.</li>
 <li class=""><a href="https://inferno.healthit.gov/" target="_blank" rel="noopener noreferrer nofollow">Conjunto de pruebas Inferno</a>: las pruebas oficiales de conformidad con FHIR, útiles para validar un punto de acceso.</li>
-<li class=""><a href="https://www.mirthcorp.com/" target="_blank" rel="noopener noreferrer nofollow">Mirth Connect (NextGen Connect)</a>: un motor de integración v2 muy usado. Fue de código abierto hasta la versión 4.6, publicada en 2025, que solo se vende con licencia comercial.</li>
+<li class=""><a href="https://www.nextgen.com/solutions/interoperability/mirth-integration-engine" target="_blank" rel="noopener noreferrer nofollow">Mirth Connect (NextGen Connect)</a>: un motor de integración v2 muy usado. Fue de código abierto hasta la versión 4.6, publicada en 2025, que solo se vende con licencia comercial.</li>
 </ul>
 <hr>
 <p><strong>Acerca de LabFlow</strong>: escrito por el equipo de LabFlow. Puede contactar al equipo en <code>aoneahsan@gmail.com</code>: vea <a class="" href="https://labflow-docs.aoneahsan.com/es/docs/author/">Acerca de LabFlow</a>.</p>
