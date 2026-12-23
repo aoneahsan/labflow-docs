@@ -105,3 +105,10 @@ curl -s https://labflow-docs.aoneahsan.com/ecosystem/ | grep -o 'Visit [A-Z]' | 
 - Google sitemap: sc-domain:aoneahsan.com, 204
 - Bing API: not sent, no key (IndexNow covers Bing)
 - Yandex API: not sent, no token (IndexNow covers Yandex)
+
+### 2026-12-23 · seo-submit · docs
+
+- IndexNow: 10 new or changed addresses in groups of 100, 200
+- Google sitemap: sc-domain:labflow-docs.aoneahsan.com, 204
+- Bing API: not sent, no key (IndexNow covers Bing)
+- Yandex API: not sent, no token (IndexNow covers Yandex)
