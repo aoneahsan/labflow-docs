@@ -28,8 +28,8 @@
       "id": "native-update",
       "name": "Native Update",
       "kind": "updates",
-      "liveUrl": "https://nativeupdate.aoneahsan.com",
-      "docsUrl": "https://nativeupdate-docs.aoneahsan.com",
+      "liveUrl": "https://nativeupdate.com",
+      "docsUrl": "https://docs.nativeupdate.com",
       "stores": {
         "npm": "https://www.npmjs.com/package/native-update",
         "pubDev": "https://pub.dev/packages/native_update"
@@ -123,8 +123,8 @@
       "id": "empora",
       "name": "Empora",
       "kind": "wordpress",
-      "liveUrl": "https://empora.aoneahsan.com",
-      "docsUrl": "https://empora-docs.aoneahsan.com",
+      "liveUrl": "https://emporacommerce.com",
+      "docsUrl": "https://docs.emporacommerce.com",
       "main": true
     },
     {
