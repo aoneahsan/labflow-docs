@@ -3,13 +3,13 @@ sidebar_position: 14
 slug: /user-guide/settings
 sidebar_label: "Settings"
 title: "Settings: workspace, security and MRNs"
-description: "LabFlow settings for the workspace, yourself and the organisation: record numbers, email notices, inactivity sign-out, validation rules and two-factor sign-in."
+description: "LabFlow settings for the workspace, yourself and the organisation: record numbers, email notices, automatic sign-out, validation rules and two-factor sign-in."
 keywords:
   - LabFlow settings
   - laboratory settings
   - two-factor authentication
   - MRN issuance
-  - inactivity sign-out
+  - automatic sign-out
 image: /img/labflow-social-card.png
 ---
 
@@ -36,11 +36,11 @@ Settings are **one model and one form**, parameterised per section, rather than 
 
 **Notifications** decides which events reach you by email. Each person sets their own, and every event is off until you turn it on. An email about a critical result is always sent.
 
-**Administration** decides who may invite a colleague, the default role for an invited user, and how long an unattended screen stays signed in: 15 minutes, 30 minutes or 2 hours. It starts at 30 minutes and applies to everyone who works in the laboratory. A warning comes one minute before. A device with no connection, or with work still waiting to be sent, stays signed in.
+**Administration** decides who may invite a colleague, the default role for an invited user, and whether people are signed out automatically. That is off until the laboratory turns it on: after 15 minutes, 30 minutes or 2 hours without activity, every day, or every so many days, from 1 to 365. It applies to everyone who works in the laboratory and counts in the browser; the phone app stays signed in until the person signs out. A warning comes one minute before. A device with no connection, or with work still waiting to be sent, stays signed in.
 
 Only the laboratory's owner and managers can change Laboratory and Administration.
 
-**Two-factor authentication is real.** Enrolling an authenticator app produces a TOTP factor on your account, verified before it is active. LabFlow then shows ten single-use recovery codes once. The sign-in screen can remember one browser for seven days if you choose it; a remembered browser never counts for signing a report or opening an admin page. [The two-factor guide](../developers/two-factor.md) explains the code and recovery steps.
+**Two-factor authentication is real.** Enrolling an authenticator app produces a TOTP factor on your account, verified before it is active. LabFlow then shows ten single-use recovery codes once. The sign-in screen can remember one browser for 30 days if you choose it; a remembered browser never counts for signing a report or opening an admin page. [The two-factor guide](../developers/two-factor.md) explains the code and recovery steps.
 
 **Forced password rotation is off, deliberately.** Rotation makes people pick a weaker password with a number on the end and write it down; length and a second factor do more than a calendar does.
 

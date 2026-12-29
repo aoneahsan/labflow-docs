@@ -3,7 +3,7 @@ sidebar_position: 7
 slug: /developers/two-factor/
 sidebar_label: "Dois fatores"
 title: "Login em dois fatores e códigos de recuperação"
-description: "Dois fatores no LabFlow: um código do autenticador depois do login, dez códigos de recuperação, lembrar o navegador por sete dias, e quem sempre digita o código."
+description: "Dois fatores no LabFlow: um código do autenticador depois do login, dez códigos de recuperação, lembrar o navegador por 30 dias, e quem sempre digita o código."
 keywords:
   - api do labflow
   - api de laboratório
@@ -20,7 +20,7 @@ Depois de um código novo, o LabFlow cria dez códigos de recuperação e os mos
 
 ## Lembrar este navegador {/* #remember-this-browser */}
 
-Na tela do código você pode marcar **Lembrar este navegador por 7 dias**; fica desligado se você não marcar. Um navegador lembrado nunca vale para assinar um laudo, para mostrar uma chave de novo nem para as páginas de administração.
+Na tela do código você pode marcar **Lembrar este navegador por 30 dias**; fica desligado se você não marcar. Um navegador lembrado nunca vale para assinar um laudo, para mostrar uma chave de novo nem para as páginas de administração.
 
 ## Quem precisa digitar um código {/* #who-must-enter-a-code */}
 

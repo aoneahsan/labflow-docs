@@ -14,6 +14,11 @@ image: /img/labflow-social-card.png
 
 **La version refaite de LabFlow est l’application en ligne sur [labflow.aoneahsan.com](https://labflow.aoneahsan.com) depuis le 24 août 2026.** Chaque entrée ci-dessous est une version de l’application web, la plus récente d’abord. L’application Android suit les mêmes versions ; son état se trouve dans [L’application Android](./getting-started/android-app.md).
 
+## 29 décembre 2026 : la session reste ouverte {/* #29-december-2026--staying-signed-in */}
+
+- Plus personne n’est déconnecté par une minuterie, sauf si son laboratoire le demande. Le propriétaire et les responsables le choisissent dans Paramètres → Administration : après 15 minutes, 30 minutes ou 2 heures sans activité, tous les jours, ou après un certain nombre de jours. Pour un laboratoire resté aux 30 minutes de départ, c’est maintenant désactivé. Voyez [Paramètres](./user-guide/settings.md).
+- Un navigateur mémorisé évite le code à deux facteurs pendant 30 jours au lieu de sept, et l’application mobile demande un seul code par connexion. Se déconnecter ne ferme la session que sur cet appareil. Voyez [Deux facteurs](./developers/two-factor.md).
+
 ## 2 décembre 2026 : vérification des résultats et affirmations publiques {/* #2-december-2026--result-review-and-public-claims */}
 
 - La personne qui a saisi un résultat ne peut pas le diffuser ; une rectification faite par une personne repasse par la vérification avant diffusion.

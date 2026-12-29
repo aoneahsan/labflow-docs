@@ -3,13 +3,13 @@ sidebar_position: 14
 slug: /user-guide/settings
 sidebar_label: "Configuración"
 title: "Configuración: espacio de trabajo, seguridad y números de historia clínica"
-description: "La configuración de LabFlow para el espacio de trabajo, usted, la seguridad y la organización: números de ficha, avisos por correo, cierre por inactividad y dos factores."
+description: "La configuración de LabFlow para el espacio de trabajo, usted, la seguridad y la organización: números de ficha, avisos por correo, cierre automático y dos factores."
 keywords:
   - configuración de LabFlow
   - configuración del laboratorio
   - autenticación de dos factores
   - asignación del N.º HC
-  - cierre de sesión por inactividad
+  - cierre de sesión automático
 image: /img/labflow-social-card.png
 ---
 
@@ -36,11 +36,11 @@ La configuración es **un solo modelo y un solo formulario**, adaptado a cada se
 
 **Notificaciones** decide qué eventos le llegan por correo. Cada persona ajusta los suyos, y todos están apagados hasta que los activa. El correo sobre un resultado crítico se envía siempre.
 
-**Administración** decide quién puede invitar a un colega, el rol predeterminado de un usuario invitado y cuánto tiempo sigue abierta la sesión en una pantalla desatendida: 15 minutos, 30 minutos o 2 horas. Empieza en 30 minutos y vale para todos los que trabajan en el laboratorio. Un minuto antes aparece un aviso. Un dispositivo sin conexión, o con trabajo que todavía espera a enviarse, mantiene la sesión abierta.
+**Administración** decide quién puede invitar a un colega, el rol predeterminado de un usuario invitado y si la sesión se cierra automáticamente. Está desactivado hasta que el laboratorio lo activa: tras 15 minutos, 30 minutos o 2 horas sin actividad, cada día, o cada cierto número de días, de 1 a 365. Vale para todos los que trabajan en el laboratorio y se aplica en el navegador; en la aplicación móvil, la sesión sigue abierta hasta que la persona la cierra. Un minuto antes aparece un aviso. Un dispositivo sin conexión, o con trabajo que todavía espera a enviarse, mantiene la sesión abierta.
 
 Solo el propietario y los gerentes del laboratorio pueden cambiar Laboratorio y Administración.
 
-**La autenticación de dos factores es real.** Al dar de alta una aplicación de autenticación se crea un factor TOTP en su cuenta, que se verifica antes de quedar activo. Después, LabFlow muestra una sola vez diez códigos de recuperación de un solo uso. La pantalla de inicio de sesión puede recordar un navegador durante siete días si usted lo elige; un navegador recordado nunca sirve para firmar un informe ni para abrir una página de administración. [La guía de dos factores](../developers/two-factor.md) explica los códigos y los pasos de recuperación.
+**La autenticación de dos factores es real.** Al dar de alta una aplicación de autenticación se crea un factor TOTP en su cuenta, que se verifica antes de quedar activo. Después, LabFlow muestra una sola vez diez códigos de recuperación de un solo uso. La pantalla de inicio de sesión puede recordar un navegador durante 30 días si usted lo elige; un navegador recordado nunca sirve para firmar un informe ni para abrir una página de administración. [La guía de dos factores](../developers/two-factor.md) explica los códigos y los pasos de recuperación.
 
 **El cambio obligatorio de contraseña está apagado, a propósito.** Obligar a cambiarla hace que la gente elija una más débil con un número al final y la anote; la longitud y un segundo factor hacen más que un calendario.
 

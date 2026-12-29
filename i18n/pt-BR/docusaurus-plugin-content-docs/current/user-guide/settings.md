@@ -3,13 +3,13 @@ sidebar_position: 14
 slug: /user-guide/settings
 sidebar_label: "Configurações"
 title: "Configurações: espaço, segurança e prontuários"
-description: "As configurações do LabFlow para o espaço de trabalho, você, a segurança e a organização: prontuários, e-mails, saída por inatividade, regras e dois fatores."
+description: "As configurações do LabFlow para o espaço de trabalho, você, a segurança e a organização: prontuários, e-mails, saída automática, regras e dois fatores."
 keywords:
   - configurações do LabFlow
   - configurações do laboratório
   - autenticação de dois fatores
   - emissão de prontuários
-  - saída por inatividade
+  - saída automática
 image: /img/labflow-social-card.png
 ---
 
@@ -36,11 +36,11 @@ As configurações são **um só modelo e um só formulário**, ajustados para c
 
 **Notificações** decide quais eventos chegam a você por e-mail. Cada pessoa define os seus, e cada evento fica desligado até você ligá-lo. Um e-mail sobre um resultado crítico é sempre enviado.
 
-**Administração** decide quem pode convidar um colega, a função padrão de um usuário convidado e por quanto tempo uma tela sem ninguém continua conectada: 15 minutos, 30 minutos ou 2 horas. Começa em 30 minutos e vale para todos os que trabalham no laboratório. Um aviso aparece um minuto antes. Um aparelho sem conexão, ou com trabalho ainda por enviar, continua conectado.
+**Administração** decide quem pode convidar um colega, a função padrão de um usuário convidado e se as sessões são encerradas automaticamente. Isso fica desligado até o laboratório ligar: após 15 minutos, 30 minutos ou 2 horas sem atividade, todos os dias, ou a cada certo número de dias, de 1 a 365. Vale no navegador para todos os que trabalham no laboratório; no aplicativo móvel, a sessão continua aberta até a pessoa sair. Um aviso aparece um minuto antes. Um aparelho sem conexão, ou com trabalho ainda por enviar, continua conectado.
 
 Só o proprietário e os gerentes do laboratório podem alterar Laboratório e Administração.
 
-**A autenticação de dois fatores é de verdade.** Cadastrar um aplicativo autenticador cria um fator TOTP na sua conta, verificado antes de ficar ativo. Depois o LabFlow mostra, uma única vez, dez códigos de recuperação de uso único. A tela de login pode lembrar um navegador por sete dias, se você escolher isso; um navegador lembrado nunca vale para assinar um laudo nem para abrir uma página de administração. [O guia de dois fatores](../developers/two-factor.md) explica os passos do código e da recuperação.
+**A autenticação de dois fatores é de verdade.** Cadastrar um aplicativo autenticador cria um fator TOTP na sua conta, verificado antes de ficar ativo. Depois o LabFlow mostra, uma única vez, dez códigos de recuperação de uso único. A tela de login pode lembrar um navegador por 30 dias, se você escolher isso; um navegador lembrado nunca vale para assinar um laudo nem para abrir uma página de administração. [O guia de dois fatores](../developers/two-factor.md) explica os passos do código e da recuperação.
 
 **A troca forçada de senha está desligada, de propósito.** A troca faz as pessoas escolherem uma senha mais fraca com um número no fim e anotá-la; o comprimento e um segundo fator fazem mais do que um calendário.
 

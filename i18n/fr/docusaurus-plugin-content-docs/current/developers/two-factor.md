@@ -3,7 +3,7 @@ sidebar_position: 7
 slug: /developers/two-factor/
 sidebar_label: "Deux facteurs"
 title: "Connexion à deux facteurs et codes de récupération"
-description: "Les deux facteurs dans LabFlow : un code après la connexion, dix codes de récupération, un navigateur mémorisé pendant sept jours, et qui doit toujours saisir un code."
+description: "Les deux facteurs dans LabFlow : un code après la connexion, dix codes de récupération, un navigateur mémorisé pendant 30 jours, et qui doit toujours saisir un code."
 keywords:
   - api labflow
   - api de laboratoire
@@ -20,7 +20,7 @@ Après un code récent, LabFlow crée dix codes de récupération et les affiche
 
 ## Mémoriser ce navigateur {/* #remember-this-browser */}
 
-Sur l’écran du code, vous pouvez cocher **Mémoriser ce navigateur pendant 7 jours** ; la case est vide tant que vous ne la cochez pas. Un navigateur mémorisé ne suffit jamais pour signer un compte rendu, revoir une clé ou ouvrir une page d’administration.
+Sur l’écran du code, vous pouvez cocher **Mémoriser ce navigateur pendant 30 jours** ; la case est vide tant que vous ne la cochez pas. Un navigateur mémorisé ne suffit jamais pour signer un compte rendu, revoir une clé ou ouvrir une page d’administration.
 
 ## Qui doit saisir un code {/* #who-must-enter-a-code */}
 

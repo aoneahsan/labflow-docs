@@ -3,7 +3,7 @@ sidebar_position: 7
 slug: /developers/two-factor/
 sidebar_label: "双重身份验证"
 title: "双重身份验证登录与恢复代码"
-description: "LabFlow 的双重身份验证：登录后输入身份验证器的验证码，十个恢复代码，七天内记住浏览器，以及谁必须每次都输入验证码。"
+description: "LabFlow 的双重身份验证：登录后输入身份验证器的验证码，十个恢复代码，30 天内记住浏览器，以及谁必须每次都输入验证码。"
 keywords:
   - labflow api
   - 实验室 API
@@ -20,7 +20,7 @@ image: /img/labflow-social-card.png
 
 ## 记住此浏览器 {/* #remember-this-browser */}
 
-在验证码界面，您可以勾选**在此浏览器上记住我 7 天**；除非您勾选，否则它是关闭的。签署报告、再次显示密钥或打开管理页面时，被记住的浏览器从不作数。
+在验证码界面，您可以勾选**在此浏览器上记住我 30 天**；除非您勾选，否则它是关闭的。签署报告、再次显示密钥或打开管理页面时，被记住的浏览器从不作数。
 
 ## 谁必须输入验证码 {/* #who-must-enter-a-code */}
 

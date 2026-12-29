@@ -14,6 +14,11 @@ image: /img/labflow-social-card.png
 
 **The rebuilt LabFlow has been the live application at [labflow.aoneahsan.com](https://labflow.aoneahsan.com) since 24 August 2026.** Each entry below is one release of the web application, newest first. The Android app follows the same releases; its own status is on [The Android app](./getting-started/android-app.md).
 
+## 29 December 2026 — staying signed in {/* #29-december-2026--staying-signed-in */}
+
+- Nobody is signed out by a timer unless their laboratory asks for it. The owner and managers choose it in Settings → Administration: after 15 minutes, 30 minutes or 2 hours without activity, every day, or every so many days. A laboratory still on 30 minutes, the old start value, is now off. See [Settings](./user-guide/settings.md).
+- A remembered browser skips the two-factor code for 30 days instead of seven, and the phone app asks for one code per sign-in. Signing out ends the sign-in on that device only. See [Two-factor](./developers/two-factor.md).
+
 ## 2 December 2026 — result review and public claims {/* #2-december-2026--result-review-and-public-claims */}
 
 - The person who entered a result cannot release it; a human amendment returns to review before release.

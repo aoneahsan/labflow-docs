@@ -14,6 +14,11 @@ image: /img/labflow-social-card.png
 
 **自 2026年8月24日起，[labflow.aoneahsan.com](https://labflow.aoneahsan.com) 上运行的就是重新开发的 LabFlow。** 下面每一条是网页应用的一次发布，最新的在前。Android 应用跟随同样的发布；它自己的现状在 [Android 应用](./getting-started/android-app.md)中。
 
+## 2026年12月29日——保持登录 {/* #29-december-2026--staying-signed-in */}
+
+- 除非实验室自己选择，否则不会再有人被定时退出登录。所有者和经理可以在“设置 → 管理”中选择：15 分钟、30 分钟或 2 小时无操作后，每天，或每隔指定天数。仍为原初始值 30 分钟的实验室，现已改为关闭。请看[设置](./user-guide/settings.md)。
+- 记住的浏览器可以在 30 天内跳过双重身份验证的验证码，原来是七天；移动应用每次登录只要求一次验证码。退出登录只结束该设备上的登录。请看[双重身份验证](./developers/two-factor.md)。
+
 ## 2026年12月2日——结果复核与公开声明 {/* #2-december-2026--result-review-and-public-claims */}
 
 - 录入结果的人不能签发它；由人作出的更正在签发之前要重新复核。

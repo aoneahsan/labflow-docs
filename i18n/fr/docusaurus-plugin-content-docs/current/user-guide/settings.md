@@ -3,13 +3,13 @@ sidebar_position: 14
 slug: /user-guide/settings
 sidebar_label: "Paramètres"
 title: "Paramètres : espace de travail, sécurité et numéros"
-description: "Les paramètres de LabFlow pour l’espace de travail, vous-même, la sécurité et l’organisation : e-mails, déconnexion après inactivité, règles, deux facteurs."
+description: "Les paramètres de LabFlow pour l’espace de travail, vous-même, la sécurité et l’organisation : e-mails, déconnexion automatique, règles, deux facteurs."
 keywords:
   - paramètres de LabFlow
   - paramètres du laboratoire
   - double authentification
   - attribution des numéros de dossier
-  - déconnexion après inactivité
+  - déconnexion automatique
 image: /img/labflow-social-card.png
 ---
 
@@ -36,11 +36,11 @@ Les paramètres sont **un seul modèle et un seul formulaire**, réglé pour cha
 
 **Notifications** décide quels événements vous parviennent par e-mail. Chacun règle les siens, et tous sont désactivés tant que vous ne les activez pas. L’e-mail qui signale un résultat critique est toujours envoyé.
 
-**Administration** décide qui peut inviter un collègue, le rôle par défaut d’une personne invitée, et combien de temps un écran laissé sans surveillance reste connecté : 15 minutes, 30 minutes ou 2 heures. Le réglage de départ est de 30 minutes et vaut pour toutes les personnes qui travaillent au laboratoire. Un avertissement apparaît une minute avant. Un appareil sans connexion, ou qui a encore du travail à envoyer, reste connecté.
+**Administration** décide qui peut inviter un collègue, le rôle par défaut d’une personne invitée, et si la déconnexion est automatique. Elle est désactivée tant que le laboratoire ne la choisit pas : après 15 minutes, 30 minutes ou 2 heures sans activité, tous les jours, ou après un certain nombre de jours, de 1 à 365. Elle vaut pour toutes les personnes qui travaillent au laboratoire et s’applique dans le navigateur ; dans l’application mobile, la session reste ouverte jusqu’à ce que la personne se déconnecte. Un avertissement apparaît une minute avant. Un appareil sans connexion, ou qui a encore du travail à envoyer, reste connecté.
 
 Seuls le propriétaire et les responsables du laboratoire peuvent modifier Laboratoire et Administration.
 
-**La double authentification est réelle.** Enregistrer une application d’authentification crée un facteur TOTP sur votre compte, vérifié avant d’être actif. LabFlow affiche ensuite, une seule fois, dix codes de récupération à usage unique. L’écran de connexion peut mémoriser un navigateur pendant sept jours si vous le choisissez ; un navigateur mémorisé ne suffit jamais pour signer un compte rendu ou ouvrir une page d’administration. [Le guide des deux facteurs](../developers/two-factor.md) explique les étapes du code et de la récupération.
+**La double authentification est réelle.** Enregistrer une application d’authentification crée un facteur TOTP sur votre compte, vérifié avant d’être actif. LabFlow affiche ensuite, une seule fois, dix codes de récupération à usage unique. L’écran de connexion peut mémoriser un navigateur pendant 30 jours si vous le choisissez ; un navigateur mémorisé ne suffit jamais pour signer un compte rendu ou ouvrir une page d’administration. [Le guide des deux facteurs](../developers/two-factor.md) explique les étapes du code et de la récupération.
 
 **Le renouvellement forcé du mot de passe est désactivé, volontairement.** Il pousse les gens à choisir un mot de passe plus faible avec un chiffre à la fin et à le noter ; la longueur et un second facteur font plus qu’un calendrier.
 
