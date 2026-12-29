@@ -1117,7 +1117,7 @@ The rebuilt LabFlow has been the live application at labflow.aoneahsan.com since
 What is still missing is kept on status and limits . Changes to the API and webhooks have their own changelog . New posts also reach the site feed , and older ones are on the blog .
 
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 29, 2026
 
 ---
 
@@ -3141,7 +3141,7 @@ Contact your laboratory's support or LabFlow support. After two independent chec
 quotes a support reference, and LabFlow emails you.
 
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 29, 2026
 
 ---
 
@@ -5239,7 +5239,7 @@ Integrations lists the partner systems this workspace exchanges files with and t
 Changes made here affect what people see elsewhere: the public listing , the email notices that go out, and the departments a person can be given in users and access .
 
 Edit this page
-Last updated on Dec 23, 2026
+Last updated on Dec 29, 2026
 
 ---
 

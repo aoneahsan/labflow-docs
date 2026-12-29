@@ -6,7 +6,7 @@
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://labflow-docs.aoneahsan.com/ru/blog/"/>
     <subtitle>Updates, release notes, and engineering deep-dives from LabFlow.</subtitle>
-    <icon>https://labflow-docs.aoneahsan.com/ru/img/favicon.ico</icon>
+    <icon>https://labflow-docs.aoneahsan.com/ru/img/labflow.ico</icon>
     <rights>LabFlow — developed with love by the Zaions team · © 2026 LabFlow</rights>
     <entry>
         <title type="html"><![CDATA[HL7 v2 или FHIR R4 для обмена данными лаборатории в 2026 году]]></title>

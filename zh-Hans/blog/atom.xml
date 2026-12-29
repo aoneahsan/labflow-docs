@@ -6,7 +6,7 @@
     <generator>https://github.com/jpmonette/feed</generator>
     <link rel="alternate" href="https://labflow-docs.aoneahsan.com/zh-Hans/blog/"/>
     <subtitle>Updates, release notes, and engineering deep-dives from LabFlow.</subtitle>
-    <icon>https://labflow-docs.aoneahsan.com/zh-Hans/img/favicon.ico</icon>
+    <icon>https://labflow-docs.aoneahsan.com/zh-Hans/img/labflow.ico</icon>
     <rights>LabFlow — developed with love by the Zaions team · © 2026 LabFlow</rights>
     <entry>
         <title type="html"><![CDATA[2026 年实验室集成：HL7 v2 与 FHIR R4 对比]]></title>
