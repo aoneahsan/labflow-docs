@@ -65,8 +65,10 @@ html[data-theme='dark'] {
   --docusaurus-highlighted-code-line-bg: rgba(187, 182, 238, 0.18);
 }
 
-/* Hero gradient on the homepage */
+/* Hero gradient on the homepage. The violet is the same in both themes, so its letters stay white in both; Infima turns them black in the dark one. */
 .hero--primary {
+  --ifm-hero-text-color: #fff;
+  --ifm-button-color: #fff;
   background: linear-gradient(135deg, #6e2bf6 0%, #431c98 100%);
 }
 
