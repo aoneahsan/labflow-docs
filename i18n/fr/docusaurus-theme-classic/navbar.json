@@ -1,9 +1,6 @@
 {
-  "title": {
-    "message": "LabFlow"
-  },
   "logo.alt": {
-    "message": "Logo LabFlow"
+    "message": "LabFlow"
   },
   "item.label.Documentation": {
     "message": "Documentation"

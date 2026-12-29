@@ -39,7 +39,7 @@ const config: Config = {
   title: 'LabFlow Docs',
   tagline:
     'Multi-tenant LIMS for clinical laboratories — from order to released result, with patient and clinician portals. What is built, and what is not.',
-  favicon: 'img/favicon.ico',
+  favicon: 'img/labflow.ico',
 
   future: {
     // Adopt v4 future flags, but keep the standard webpack bundler. The `v4: true`
@@ -240,14 +240,14 @@ const config: Config = {
     // teal that stood here belonged to the retired application.
     metadata: [{name: 'theme-color', content: '#6e2bf6'}],
     navbar: {
-      title: 'LabFlow',
+      // No title: the logo holds the name, and its alt text is what a screen reader says for the link.
       logo: {
-        alt: 'LabFlow logo',
+        alt: 'LabFlow',
         src: 'img/logo.svg',
         srcDark: 'img/logo-dark.svg',
-        // The navbar draws it 32 px high; a size on the tag keeps the bar from moving while it loads.
-        width: 32,
-        height: 32,
+        // The size the navbar draws it at (custom.css); on the tag it keeps the bar from moving while it loads.
+        width: 102,
+        height: 34,
       },
       items: [
         {
@@ -287,10 +287,10 @@ const config: Config = {
     footer: {
       style: 'dark',
       logo: {
-        alt: 'LabFlow logo',
+        alt: 'LabFlow',
         src: 'img/logo-dark.svg',
-        width: 48,
-        height: 48,
+        width: 120,
+        height: 40,
       },
       links: [
         {

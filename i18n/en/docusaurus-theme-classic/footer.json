@@ -100,7 +100,7 @@
     "description": "The footer copyright"
   },
   "logo.alt": {
-    "message": "LabFlow logo",
+    "message": "LabFlow",
     "description": "The alt text of footer logo"
   }
 }

@@ -155,6 +155,8 @@ html[data-theme='dark'] {
    short, Status and Blog first, then About and GitHub, then Architecture, the language's name and the search keys. Each
    language folds at the widths its own words need, measured on 2026-12-22. Under 997 px the menu button carries all. */
 .navbar__brand { flex-shrink: 0; }
+/* The logo holds the name and is as wide as the old mark and the typed name were together. */
+.navbar__logo { height: 34px; margin-inline-end: 0; }
 .navbar__link { white-space: nowrap; }
 @media (min-width: 997px) and (max-width: 1199px) {
   :root:is(:lang(zh), :lang(hi), :lang(ar), :lang(ur)) .navbar > .navbar__inner .nav-fold-1 { display: none; }

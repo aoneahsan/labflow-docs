@@ -1,9 +1,6 @@
 {
-  "title": {
-    "message": "LabFlow"
-  },
   "logo.alt": {
-    "message": "LabFlow کا لوگو"
+    "message": "LabFlow"
   },
   "item.label.Documentation": {
     "message": "دستاویزات"
