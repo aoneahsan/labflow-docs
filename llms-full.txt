@@ -1062,6 +1062,16 @@ Source: https://labflow-docs.aoneahsan.com/docs/changelog/
 
 The rebuilt LabFlow has been the live application at labflow.aoneahsan.com since 24 August 2026. Each entry below is one release of the web application, newest first. The Android app follows the same releases; its own status is on The Android app .
 
+## 31 December 2026 — the report on paper, and a test over time
+
+- Patients can download a report as a PDF, and staff can print the same file. See The patient portal .
+
+- Every PDF carries a code. Anyone holding the paper can check at labflow.aoneahsan.com/check which laboratory issued it and whether a newer version exists, without seeing a name or a result.
+
+- Picking a test's name on a report shows how that test has moved over time. See One test over time .
+
+- Beside Send a text , a patient record now has Send on WhatsApp . See Patients .
+
 ## 29 December 2026 — staying signed in
 
 - Nobody is signed out by a timer unless their laboratory asks for it. The owner and managers choose it in Settings → Administration: after 15 minutes, 30 minutes or 2 hours without activity, every day, or every so many days. A laboratory still on 30 minutes, the old start value, is now off. See Settings .
@@ -4526,6 +4536,8 @@ Source: https://labflow-docs.aoneahsan.com/docs/user-guide/orders/
 
 /tests/orders and /tests/orders/:orderId are older addresses for the same thing. They still work: both redirect here, and the second one carries the order with it rather than dropping you on the bare list.
 
+When a report has been released, a senior technician, pathologist, laboratory manager or quality officer can take each version as a PDF from the drawer. It is the same file the patient downloads, with a code anyone can check .
+
 ## The shape of an order
 
 One order can need three tubes, and one tube can serve six tests. That many-to-many relationship is the domain, not an inconvenience, so LabFlow keeps three separate records: the order, the specimen, and the ordered test .
@@ -4696,6 +4708,7 @@ Address | What it shows |
 /portal/history | "Everything, oldest at the bottom." Every result and every message, from every laboratory, in one list that nothing is removed from. Filters: Everything, Results, Messages |
 /portal/notifications | Messages about your results and visits |
 /portal/reports/:reportId | One report, with its versions and notes |
+/portal/results/:resultId | One test over time, from every laboratory that measured it |
 /portal/invoices/:invoiceId | One invoice and how it is settled |
 /portal/orders/:orderId · /portal/home-collections/:collectionId | An order, or a booked home visit |
 /portal/shares | Who can read your results, and the one-report link |
@@ -4715,7 +4728,21 @@ A report is a fixed snapshot of released results that the laboratory puts togeth
 
 - Questions and notes under a report are append-only. Nothing written there is edited or deleted.
 
+- PDF to read or print is the report as a real document: the laboratory, your name, every value with its unit, range and flag, and the version. The laboratory's staff print the same file, so the two cannot differ.
+
 - Download gives the report as an HL7 v2 message or a FHIR R4 bundle — "files for another system to read. There is no live feed, so nothing is sent anywhere unless you send the file yourself." See HL7 v2 and FHIR as files .
+
+## One test over time
+
+On a report, pick a test's name. /portal/results/:resultId draws every released result of that test on a line, with the usual range behind it, says how far the newest one moved since the time before, and lists them all in a table.
+
+Results in another unit, or written in words, appear in the table only. The line never joins two units. Like the rest of the portal, the page says what moved and not what it means.
+
+## The code on a printed report
+
+The PDF carries a QR code and a short code of twelve characters. Whoever holds the paper can scan it, or type the code at labflow.aoneahsan.com/check , without signing in. The page answers with the laboratory, the report's number, version and date, and whether a newer version has replaced it.
+
+It never shows whose report it is, what was tested or what was found . A mistyped code is told apart from one that was never issued, so you know when to read it again.
 
 ## Invoices, without a checkout
 
@@ -4787,6 +4814,8 @@ Ordering clinician | Name and practice. This is who a released report reaches an
 Ward and bed are free text, because the list differs per site and a fixed one goes stale the first time a ward is renamed. Blank for an outpatient — and blank is the honest value, not a dash .
 
 The patient's own contact details are for the patient. They are never used to send a result : a result goes to a clinician.
+
+Send a text and Send on WhatsApp open your own messaging app with a short message already written. You read it and you send it; LabFlow sends nothing. The message holds no result, no test name and no laboratory name . WhatsApp also works from a computer. The link is not shown when the number's country cannot be told.
 
 ## Patient alerts
 
