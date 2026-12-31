@@ -20,6 +20,12 @@ Upgraded with `npx -y npm-check-updates -u`, latest stable. This file is exclude
 | `@types/react` / `@types/react-dom` | ^19.3.0 | dev | React types |
 | `typescript` | ~7.0.2 | dev | `yarn typecheck`. The site runs no `typescript-eslint` and no Capacitor CLI, the two tools that hold the rest of the fleet on 6.0 |
 
+## 2027-01-01: every package at its latest
+
+- **`package.json`:** 2 updated; no majors.
+- Node 26.15.1; indirect packages refreshed inside their ranges.
+- This section replaces older notes below that say otherwise.
+
 ## Workarounds
 
 - `build` runs with `NODE_OPTIONS=--no-experimental-webstorage`: Docusaurus' SSG touches Node 26's disabled

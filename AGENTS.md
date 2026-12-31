@@ -1,6 +1,6 @@
 # LabFlow documentation instructions
 
-<!-- fleet:node-26-13-1 v1 --> Node 26.13.1 LTS (.nvmrc), packages latest — 2026-11-16
+<!-- fleet:node-26-15-1 v1 --> Node 26.15.1 LTS (.nvmrc), packages latest — 2027-01-01
 
 **Last Updated:** 2026-12-02 — manual Pages publishing guidance and live Android listing corrected
 
