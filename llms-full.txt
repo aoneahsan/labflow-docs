@@ -1062,6 +1062,12 @@ Source: https://labflow-docs.aoneahsan.com/docs/changelog/
 
 The rebuilt LabFlow has been the live application at labflow.aoneahsan.com since 24 August 2026. Each entry below is one release of the web application, newest first. The Android app follows the same releases; its own status is on The Android app .
 
+## 1 January 2027 — the LabFlow ID, and sharing by section
+
+- A patient has a LabFlow ID to show at the desk. A laboratory uses it to ask for earlier results, and the patient answers section by section. See Your LabFlow ID .
+
+- A laboratory asks from the patient’s record and reads the released reports the patient picked. See Patients .
+
 ## 31 December 2026 — family access, and results from a file
 
 - A patient can let a relative or a carer read their results, and stop it at any time. See Somebody you trust .
@@ -1216,10 +1222,6 @@ The side-by-side comparison, with LabFlow's own limits, is on the LabFlow site .
 
 - Choose LabFlow if your laboratories are not in that network, and you want the result to come from the laboratory's own release rather than a retrieval after the fact.
 
-What you would give up, going by Andaman7's own pages:
-
-- Share one section only (one test, one report). In LabFlow: a share opens one whole report. There is no grant for the ECG only or the X-ray only.
-
 ## The move, step by step
 
 There is no way to bring a record across. LabFlow imports nothing from Andaman7 or from any other system.
@@ -1230,11 +1232,11 @@ There is no way to bring a record across. LabFlow imports nothing from Andaman7 
 
 - Open the patient portal once a laboratory has linked your account to your record and released something.
 
-- Share a report, and stop sharing it when you choose. A share opens one whole report. There is no LabFlow ID to give a laboratory, no access request to accept and no sharing section by section.
+- Share a report, and stop sharing it when you choose. A link opens one whole report. Another laboratory asks with your LabFlow ID , and you answer section by section.
 
 ## Your circle does not come with you
 
-In Andaman7 you may have given relatives or doctors standing access and fine-tuned what each of them sees. LabFlow has no such circle. Its sharing page lists the clinicians who can read your results, whom you can stop, and anyone else gets a link to one report that ends after seven days. Someone who looks after a parent's results will find that harder work.
+In Andaman7 you may have given relatives or doctors standing access and fine-tuned what each of them sees. None of that comes across, so you invite people again. In LabFlow a relative or a carer reads your results from their own account , another laboratory reads the sections you pick , and anyone else gets a link to one report that ends after seven days. You cannot give a relative one section only.
 
 Nor will LabFlow go and collect. Andaman7 gathers from US hospitals and laboratories; LabFlow holds only what a LabFlow laboratory has released. Most people should therefore leave Andaman7 in charge of the whole history and treat LabFlow as the source for one laboratory. If a report there matters to the larger picture, ask the laboratory for a copy you can add to Andaman7 by hand, where that app allows it.
 
@@ -1252,9 +1254,9 @@ Andaman7 for patients | Free | Collecting your data is free, as the page states;
 What we looked for | Andaman7 | LabFlow |
 A price on the public page | In part ( source ) | Yes |
 A free plan, or free for the person | Yes ( source ) | Yes |
-The person decides who sees a record | Yes ( source ) | Yes. One frozen report at a time, by a link the person can withdraw. |
-Share one section only (one test, one report) | In part ( source ) | No. A share opens one whole report. There is no grant for the ECG only or the X-ray only. |
-A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | No. Not in the product today. There is no ID to give and no request to accept. |
+The person decides who sees a record | Yes ( source ) | Yes. One frozen report by a link, the whole record to a relative or carer, or picked sections to a laboratory. The person can stop each of them. |
+Share one section only (one test, one report) | In part ( source ) | Yes. The person picks test sections for another laboratory, such as haematology only, and can change them later. It reads released reports and changes nothing. |
+A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | Yes. The person shows a LabFlow ID, the laboratory asks with it, and nothing opens before the person says yes. |
 Access can be withdrawn later | Yes ( source ) | Yes |
 Records from more than one laboratory or clinic in one place | Yes ( source ) | In part. Every LabFlow laboratory the person used. Nothing is imported from outside LabFlow. |
 Records kept for years, stated on the page | Not stated on the pages we checked | In part. Free keeps 12 months, then read-only. The paid plans set no cap. No number of years is promised. |
@@ -1263,7 +1265,7 @@ Works in a browser | Not stated on the pages we checked | Yes |
 
 ## What LabFlow does not have
 
-LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
+LabFlow has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
 
 Edit this page
 Last updated on Dec 20, 2026
@@ -1294,7 +1296,7 @@ There is no way to bring a record across. LabFlow imports nothing from Chughtai 
 
 - Open the patient portal once a laboratory has linked your account to your record and released something.
 
-- Share a report, and stop sharing it when you choose. A share opens one whole report. There is no LabFlow ID to give a laboratory, no access request to accept and no sharing section by section.
+- Share a report, and stop sharing it when you choose. A link opens one whole report. Another laboratory asks with your LabFlow ID , and you answer section by section.
 
 ## Your old reports stay with Chughtai
 
@@ -1316,9 +1318,9 @@ Chughtai Lab App | No price stated | No price stated for the app on the page | S
 What we looked for | Chughtai Lab App | LabFlow |
 A price on the public page | No ( source ) | Yes |
 A free plan, or free for the person | Not stated on the pages we checked | Yes |
-The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report at a time, by a link the person can withdraw. |
-Share one section only (one test, one report) | Not stated on the pages we checked | No. A share opens one whole report. There is no grant for the ECG only or the X-ray only. |
-A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | No. Not in the product today. There is no ID to give and no request to accept. |
+The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report by a link, the whole record to a relative or carer, or picked sections to a laboratory. The person can stop each of them. |
+Share one section only (one test, one report) | Not stated on the pages we checked | Yes. The person picks test sections for another laboratory, such as haematology only, and can change them later. It reads released reports and changes nothing. |
+A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | Yes. The person shows a LabFlow ID, the laboratory asks with it, and nothing opens before the person says yes. |
 Access can be withdrawn later | Not stated on the pages we checked | Yes |
 Records from more than one laboratory or clinic in one place | Not stated on the pages we checked | In part. Every LabFlow laboratory the person used. Nothing is imported from outside LabFlow. |
 Records kept for years, stated on the page | Not stated on the pages we checked | In part. Free keeps 12 months, then read-only. The paid plans set no cap. No number of years is promised. |
@@ -1327,7 +1329,7 @@ Works in a browser | In part ( source ) | Yes |
 
 ## What LabFlow does not have
 
-LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
+LabFlow has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
 
 Edit this page
 Last updated on Dec 20, 2026
@@ -1387,9 +1389,9 @@ What we looked for | Clinisys Orchard Pathology | LabFlow |
 A price on the public page | No ( source ) | Yes |
 A free plan, or free for the person | Not stated on the pages we checked | Yes |
 Patients read their own results online | Not stated on the pages we checked | Yes. For results from laboratories that run LabFlow. |
-The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report at a time, by a link the person can withdraw. |
-Share one section only (one test, one report) | Not stated on the pages we checked | No. A share opens one whole report. There is no grant for the ECG only or the X-ray only. |
-A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | No. Not in the product today. There is no ID to give and no request to accept. |
+The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report by a link, the whole record to a relative or carer, or picked sections to a laboratory. The person can stop each of them. |
+Share one section only (one test, one report) | Not stated on the pages we checked | Yes. The person picks test sections for another laboratory, such as haematology only, and can change them later. It reads released reports and changes nothing. |
+A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | Yes. The person shows a LabFlow ID, the laboratory asks with it, and nothing opens before the person says yes. |
 Access can be withdrawn later | Not stated on the pages we checked | Yes |
 Records kept for years, stated on the page | Not stated on the pages we checked | In part. Free keeps 12 months, then read-only. The paid plans set no cap. No number of years is promised. |
 Quality control (QC) built in | Not stated on the pages we checked | Yes |
@@ -1407,7 +1409,7 @@ Open source | Not stated on the pages we checked | No |
 
 ## What LabFlow does not have
 
-LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
+LabFlow has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
 
 Edit this page
 Last updated on Dec 20, 2026
@@ -1473,9 +1475,9 @@ What we looked for | CloudPOS Medical Laboratory Software | LabFlow |
 A price on the public page | No ( source ) | Yes |
 A free plan, or free for the person | Not stated on the pages we checked | Yes |
 Patients read their own results online | Not stated on the pages we checked | Yes. For results from laboratories that run LabFlow. |
-The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report at a time, by a link the person can withdraw. |
-Share one section only (one test, one report) | Not stated on the pages we checked | No. A share opens one whole report. There is no grant for the ECG only or the X-ray only. |
-A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | No. Not in the product today. There is no ID to give and no request to accept. |
+The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report by a link, the whole record to a relative or carer, or picked sections to a laboratory. The person can stop each of them. |
+Share one section only (one test, one report) | Not stated on the pages we checked | Yes. The person picks test sections for another laboratory, such as haematology only, and can change them later. It reads released reports and changes nothing. |
+A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | Yes. The person shows a LabFlow ID, the laboratory asks with it, and nothing opens before the person says yes. |
 Access can be withdrawn later | Not stated on the pages we checked | Yes |
 Records kept for years, stated on the page | Not stated on the pages we checked | In part. Free keeps 12 months, then read-only. The paid plans set no cap. No number of years is promised. |
 Quality control (QC) built in | Not stated on the pages we checked | Yes |
@@ -1493,7 +1495,7 @@ Open source | Not stated on the pages we checked | No |
 
 ## What LabFlow does not have
 
-LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
+LabFlow has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
 
 Edit this page
 Last updated on Dec 20, 2026
@@ -1524,7 +1526,7 @@ There is no way to bring a record across. LabFlow imports nothing from CommonHea
 
 - Open the patient portal once a laboratory has linked your account to your record and released something.
 
-- Share a report, and stop sharing it when you choose. A share opens one whole report. There is no LabFlow ID to give a laboratory, no access request to accept and no sharing section by section.
+- Share a report, and stop sharing it when you choose. A link opens one whole report. Another laboratory asks with your LabFlow ID , and you answer section by section.
 
 ## Your data stays on that phone
 
@@ -1546,9 +1548,9 @@ CommonHealth | No price stated | No price stated on the page | Source |
 What we looked for | CommonHealth | LabFlow |
 A price on the public page | No ( source ) | Yes |
 A free plan, or free for the person | Not stated on the pages we checked | Yes |
-The person decides who sees a record | Yes ( source ) | Yes. One frozen report at a time, by a link the person can withdraw. |
-Share one section only (one test, one report) | Not stated on the pages we checked | No. A share opens one whole report. There is no grant for the ECG only or the X-ray only. |
-A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | No. Not in the product today. There is no ID to give and no request to accept. |
+The person decides who sees a record | Yes ( source ) | Yes. One frozen report by a link, the whole record to a relative or carer, or picked sections to a laboratory. The person can stop each of them. |
+Share one section only (one test, one report) | Not stated on the pages we checked | Yes. The person picks test sections for another laboratory, such as haematology only, and can change them later. It reads released reports and changes nothing. |
+A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | Yes. The person shows a LabFlow ID, the laboratory asks with it, and nothing opens before the person says yes. |
 Access can be withdrawn later | Not stated on the pages we checked | Yes |
 Records from more than one laboratory or clinic in one place | Yes ( source ) | In part. Every LabFlow laboratory the person used. Nothing is imported from outside LabFlow. |
 Records kept for years, stated on the page | Not stated on the pages we checked | In part. Free keeps 12 months, then read-only. The paid plans set no cap. No number of years is promised. |
@@ -1557,7 +1559,7 @@ Works in a browser | Not stated on the pages we checked | Yes |
 
 ## What LabFlow does not have
 
-LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
+LabFlow has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
 
 Edit this page
 Last updated on Dec 20, 2026
@@ -1631,9 +1633,9 @@ What we looked for | CrelioHealth | LabFlow |
 A price on the public page | Yes ( source ) | Yes |
 A free plan, or free for the person | Not stated on the pages we checked | Yes |
 Patients read their own results online | In part ( source ) | Yes. For results from laboratories that run LabFlow. |
-The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report at a time, by a link the person can withdraw. |
-Share one section only (one test, one report) | Not stated on the pages we checked | No. A share opens one whole report. There is no grant for the ECG only or the X-ray only. |
-A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | No. Not in the product today. There is no ID to give and no request to accept. |
+The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report by a link, the whole record to a relative or carer, or picked sections to a laboratory. The person can stop each of them. |
+Share one section only (one test, one report) | Not stated on the pages we checked | Yes. The person picks test sections for another laboratory, such as haematology only, and can change them later. It reads released reports and changes nothing. |
+A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | Yes. The person shows a LabFlow ID, the laboratory asks with it, and nothing opens before the person says yes. |
 Access can be withdrawn later | Not stated on the pages we checked | Yes |
 Records kept for years, stated on the page | Not stated on the pages we checked | In part. Free keeps 12 months, then read-only. The paid plans set no cap. No number of years is promised. |
 Quality control (QC) built in | In part ( source ) | Yes |
@@ -1651,7 +1653,7 @@ Open source | Not stated on the pages we checked | No |
 
 ## What LabFlow does not have
 
-LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
+LabFlow has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
 
 Edit this page
 Last updated on Dec 20, 2026
@@ -1719,9 +1721,9 @@ What we looked for | Labsoftware.pk | LabFlow |
 A price on the public page | Yes ( source ) | Yes |
 A free plan, or free for the person | Not stated on the pages we checked | Yes |
 Patients read their own results online | Yes ( source ) | Yes. For results from laboratories that run LabFlow. |
-The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report at a time, by a link the person can withdraw. |
-Share one section only (one test, one report) | Not stated on the pages we checked | No. A share opens one whole report. There is no grant for the ECG only or the X-ray only. |
-A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | No. Not in the product today. There is no ID to give and no request to accept. |
+The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report by a link, the whole record to a relative or carer, or picked sections to a laboratory. The person can stop each of them. |
+Share one section only (one test, one report) | Not stated on the pages we checked | Yes. The person picks test sections for another laboratory, such as haematology only, and can change them later. It reads released reports and changes nothing. |
+A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | Yes. The person shows a LabFlow ID, the laboratory asks with it, and nothing opens before the person says yes. |
 Access can be withdrawn later | Not stated on the pages we checked | Yes |
 Records kept for years, stated on the page | Not stated on the pages we checked | In part. Free keeps 12 months, then read-only. The paid plans set no cap. No number of years is promised. |
 Quality control (QC) built in | Not stated on the pages we checked | Yes |
@@ -1739,7 +1741,7 @@ Open source | Not stated on the pages we checked | No |
 
 ## What LabFlow does not have
 
-LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
+LabFlow has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
 
 Edit this page
 Last updated on Dec 20, 2026
@@ -1799,9 +1801,9 @@ What we looked for | LabVantage LIMS | LabFlow |
 A price on the public page | No ( source ) | Yes |
 A free plan, or free for the person | Not stated on the pages we checked | Yes |
 Patients read their own results online | Not stated on the pages we checked | Yes. For results from laboratories that run LabFlow. |
-The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report at a time, by a link the person can withdraw. |
-Share one section only (one test, one report) | Not stated on the pages we checked | No. A share opens one whole report. There is no grant for the ECG only or the X-ray only. |
-A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | No. Not in the product today. There is no ID to give and no request to accept. |
+The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report by a link, the whole record to a relative or carer, or picked sections to a laboratory. The person can stop each of them. |
+Share one section only (one test, one report) | Not stated on the pages we checked | Yes. The person picks test sections for another laboratory, such as haematology only, and can change them later. It reads released reports and changes nothing. |
+A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | Yes. The person shows a LabFlow ID, the laboratory asks with it, and nothing opens before the person says yes. |
 Access can be withdrawn later | Not stated on the pages we checked | Yes |
 Records kept for years, stated on the page | Not stated on the pages we checked | In part. Free keeps 12 months, then read-only. The paid plans set no cap. No number of years is promised. |
 Quality control (QC) built in | Not stated on the pages we checked | Yes |
@@ -1819,7 +1821,7 @@ Open source | Not stated on the pages we checked | No |
 
 ## What LabFlow does not have
 
-LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
+LabFlow has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
 
 Edit this page
 Last updated on Dec 20, 2026
@@ -1879,9 +1881,9 @@ What we looked for | LabWare LIMS | LabFlow |
 A price on the public page | No ( source ) | Yes |
 A free plan, or free for the person | Not stated on the pages we checked | Yes |
 Patients read their own results online | In part ( source ) | Yes. For results from laboratories that run LabFlow. |
-The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report at a time, by a link the person can withdraw. |
-Share one section only (one test, one report) | Not stated on the pages we checked | No. A share opens one whole report. There is no grant for the ECG only or the X-ray only. |
-A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | No. Not in the product today. There is no ID to give and no request to accept. |
+The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report by a link, the whole record to a relative or carer, or picked sections to a laboratory. The person can stop each of them. |
+Share one section only (one test, one report) | Not stated on the pages we checked | Yes. The person picks test sections for another laboratory, such as haematology only, and can change them later. It reads released reports and changes nothing. |
+A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | Yes. The person shows a LabFlow ID, the laboratory asks with it, and nothing opens before the person says yes. |
 Access can be withdrawn later | Not stated on the pages we checked | Yes |
 Records kept for years, stated on the page | Not stated on the pages we checked | In part. Free keeps 12 months, then read-only. The paid plans set no cap. No number of years is promised. |
 Quality control (QC) built in | Yes ( source ) | Yes |
@@ -1899,7 +1901,7 @@ Open source | Not stated on the pages we checked | No |
 
 ## What LabFlow does not have
 
-LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
+LabFlow has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
 
 Edit this page
 Last updated on Dec 20, 2026
@@ -1959,9 +1961,9 @@ What we looked for | LigoLab | LabFlow |
 A price on the public page | No ( source ) | Yes |
 A free plan, or free for the person | Not stated on the pages we checked | Yes |
 Patients read their own results online | Yes ( source ) | Yes. For results from laboratories that run LabFlow. |
-The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report at a time, by a link the person can withdraw. |
-Share one section only (one test, one report) | Not stated on the pages we checked | No. A share opens one whole report. There is no grant for the ECG only or the X-ray only. |
-A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | No. Not in the product today. There is no ID to give and no request to accept. |
+The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report by a link, the whole record to a relative or carer, or picked sections to a laboratory. The person can stop each of them. |
+Share one section only (one test, one report) | Not stated on the pages we checked | Yes. The person picks test sections for another laboratory, such as haematology only, and can change them later. It reads released reports and changes nothing. |
+A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | Yes. The person shows a LabFlow ID, the laboratory asks with it, and nothing opens before the person says yes. |
 Access can be withdrawn later | Not stated on the pages we checked | Yes |
 Records kept for years, stated on the page | Not stated on the pages we checked | In part. Free keeps 12 months, then read-only. The paid plans set no cap. No number of years is promised. |
 Quality control (QC) built in | Yes ( source ) | Yes |
@@ -1979,7 +1981,7 @@ Open source | Not stated on the pages we checked | No |
 
 ## What LabFlow does not have
 
-LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
+LabFlow has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
 
 Edit this page
 Last updated on Dec 20, 2026
@@ -2000,10 +2002,6 @@ The side-by-side comparison, with LabFlow's own limits, is on the LabFlow site .
 
 - Choose LabFlow if there is no national record where you are, and you want the laboratory's system and your own account to be the same record from the start.
 
-What you would give up, going by My Health Record's own pages:
-
-- Share one section only (one test, one report). In LabFlow: a share opens one whole report. There is no grant for the ECG only or the X-ray only.
-
 ## The move, step by step
 
 There is no way to bring a record across. LabFlow imports nothing from My Health Record or from any other system.
@@ -2014,7 +2012,7 @@ There is no way to bring a record across. LabFlow imports nothing from My Health
 
 - Open the patient portal once a laboratory has linked your account to your record and released something.
 
-- Share a report, and stop sharing it when you choose. A share opens one whole report. There is no LabFlow ID to give a laboratory, no access request to accept and no sharing section by section.
+- Share a report, and stop sharing it when you choose. A link opens one whole report. Another laboratory asks with your LabFlow ID , and you answer section by section.
 
 ## Uploads stop at the laboratory door
 
@@ -2036,9 +2034,9 @@ My Health Record | No price stated | No price stated on the page | Source |
 What we looked for | My Health Record | LabFlow |
 A price on the public page | No ( source ) | Yes |
 A free plan, or free for the person | Not stated on the pages we checked | Yes |
-The person decides who sees a record | Yes ( source ) | Yes. One frozen report at a time, by a link the person can withdraw. |
-Share one section only (one test, one report) | In part ( source ) | No. A share opens one whole report. There is no grant for the ECG only or the X-ray only. |
-A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | No. Not in the product today. There is no ID to give and no request to accept. |
+The person decides who sees a record | Yes ( source ) | Yes. One frozen report by a link, the whole record to a relative or carer, or picked sections to a laboratory. The person can stop each of them. |
+Share one section only (one test, one report) | In part ( source ) | Yes. The person picks test sections for another laboratory, such as haematology only, and can change them later. It reads released reports and changes nothing. |
+A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | Yes. The person shows a LabFlow ID, the laboratory asks with it, and nothing opens before the person says yes. |
 Access can be withdrawn later | Not stated on the pages we checked | Yes |
 Records from more than one laboratory or clinic in one place | Yes ( source ) | In part. Every LabFlow laboratory the person used. Nothing is imported from outside LabFlow. |
 Records kept for years, stated on the page | Not stated on the pages we checked | In part. Free keeps 12 months, then read-only. The paid plans set no cap. No number of years is promised. |
@@ -2047,7 +2045,7 @@ Works in a browser | Yes ( source ) | Yes |
 
 ## What LabFlow does not have
 
-LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
+LabFlow has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
 
 Edit this page
 Last updated on Dec 20, 2026
@@ -2078,7 +2076,7 @@ There is no way to bring a record across. LabFlow imports nothing from MY IDC AP
 
 - Open the patient portal once a laboratory has linked your account to your record and released something.
 
-- Share a report, and stop sharing it when you choose. A share opens one whole report. There is no LabFlow ID to give a laboratory, no access request to accept and no sharing section by section.
+- Share a report, and stop sharing it when you choose. A link opens one whole report. Another laboratory asks with your LabFlow ID , and you answer section by section.
 
 ## Scans and blood tests part ways
 
@@ -2100,9 +2098,9 @@ MY IDC APP | No price stated | No price stated for the app on the page | Source 
 What we looked for | MY IDC APP | LabFlow |
 A price on the public page | No ( source ) | Yes |
 A free plan, or free for the person | Not stated on the pages we checked | Yes |
-The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report at a time, by a link the person can withdraw. |
-Share one section only (one test, one report) | Not stated on the pages we checked | No. A share opens one whole report. There is no grant for the ECG only or the X-ray only. |
-A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | No. Not in the product today. There is no ID to give and no request to accept. |
+The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report by a link, the whole record to a relative or carer, or picked sections to a laboratory. The person can stop each of them. |
+Share one section only (one test, one report) | Not stated on the pages we checked | Yes. The person picks test sections for another laboratory, such as haematology only, and can change them later. It reads released reports and changes nothing. |
+A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | Yes. The person shows a LabFlow ID, the laboratory asks with it, and nothing opens before the person says yes. |
 Access can be withdrawn later | Not stated on the pages we checked | Yes |
 Records from more than one laboratory or clinic in one place | Not stated on the pages we checked | In part. Every LabFlow laboratory the person used. Nothing is imported from outside LabFlow. |
 Records kept for years, stated on the page | Not stated on the pages we checked | In part. Free keeps 12 months, then read-only. The paid plans set no cap. No number of years is promised. |
@@ -2111,7 +2109,7 @@ Works in a browser | Yes ( source ) | Yes |
 
 ## What LabFlow does not have
 
-LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
+LabFlow has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
 
 Edit this page
 Last updated on Dec 20, 2026
@@ -2132,10 +2130,6 @@ The side-by-side comparison, with LabFlow's own limits, is on the LabFlow site .
 
 - Choose LabFlow if your laboratories are independent ones that will never run a hospital EHR, and you want each result frozen, shareable by a link you can revoke, and kept in an account that is yours rather than the hospital's.
 
-What you would give up, going by MyChart's own pages:
-
-- Share one section only (one test, one report). In LabFlow: a share opens one whole report. There is no grant for the ECG only or the X-ray only.
-
 ## The move, step by step
 
 There is no way to bring a record across. LabFlow imports nothing from MyChart or from any other system.
@@ -2146,7 +2140,7 @@ There is no way to bring a record across. LabFlow imports nothing from MyChart o
 
 - Open the patient portal once a laboratory has linked your account to your record and released something.
 
-- Share a report, and stop sharing it when you choose. A share opens one whole report. There is no LabFlow ID to give a laboratory, no access request to accept and no sharing section by section.
+- Share a report, and stop sharing it when you choose. A link opens one whole report. Another laboratory asks with your LabFlow ID , and you answer section by section.
 
 ## You will probably end up with both
 
@@ -2168,9 +2162,9 @@ MyChart | No price stated | No price stated on the page | Source |
 What we looked for | MyChart | LabFlow |
 A price on the public page | No ( source ) | Yes |
 A free plan, or free for the person | Not stated on the pages we checked | Yes |
-The person decides who sees a record | Yes ( source ) | Yes. One frozen report at a time, by a link the person can withdraw. |
-Share one section only (one test, one report) | In part ( source ) | No. A share opens one whole report. There is no grant for the ECG only or the X-ray only. |
-A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | No. Not in the product today. There is no ID to give and no request to accept. |
+The person decides who sees a record | Yes ( source ) | Yes. One frozen report by a link, the whole record to a relative or carer, or picked sections to a laboratory. The person can stop each of them. |
+Share one section only (one test, one report) | In part ( source ) | Yes. The person picks test sections for another laboratory, such as haematology only, and can change them later. It reads released reports and changes nothing. |
+A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | Yes. The person shows a LabFlow ID, the laboratory asks with it, and nothing opens before the person says yes. |
 Access can be withdrawn later | Not stated on the pages we checked | Yes |
 Records from more than one laboratory or clinic in one place | Yes ( source ) | In part. Every LabFlow laboratory the person used. Nothing is imported from outside LabFlow. |
 Records kept for years, stated on the page | Not stated on the pages we checked | In part. Free keeps 12 months, then read-only. The paid plans set no cap. No number of years is promised. |
@@ -2179,7 +2173,7 @@ Works in a browser | Not stated on the pages we checked | Yes |
 
 ## What LabFlow does not have
 
-LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
+LabFlow has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
 
 Edit this page
 Last updated on Dec 20, 2026
@@ -2248,9 +2242,9 @@ What we looked for | Nexus Pro LIMS | LabFlow |
 A price on the public page | Yes ( source ) | Yes |
 A free plan, or free for the person | Yes ( source ) | Yes |
 Patients read their own results online | Yes ( source ) | Yes. For results from laboratories that run LabFlow. |
-The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report at a time, by a link the person can withdraw. |
-Share one section only (one test, one report) | Not stated on the pages we checked | No. A share opens one whole report. There is no grant for the ECG only or the X-ray only. |
-A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | No. Not in the product today. There is no ID to give and no request to accept. |
+The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report by a link, the whole record to a relative or carer, or picked sections to a laboratory. The person can stop each of them. |
+Share one section only (one test, one report) | Not stated on the pages we checked | Yes. The person picks test sections for another laboratory, such as haematology only, and can change them later. It reads released reports and changes nothing. |
+A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | Yes. The person shows a LabFlow ID, the laboratory asks with it, and nothing opens before the person says yes. |
 Access can be withdrawn later | Not stated on the pages we checked | Yes |
 Records kept for years, stated on the page | Not stated on the pages we checked | In part. Free keeps 12 months, then read-only. The paid plans set no cap. No number of years is promised. |
 Quality control (QC) built in | Not stated on the pages we checked | Yes |
@@ -2268,7 +2262,7 @@ Open source | Not stated on the pages we checked | No |
 
 ## What LabFlow does not have
 
-LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
+LabFlow has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
 
 Edit this page
 Last updated on Dec 20, 2026
@@ -2299,7 +2293,7 @@ There is no way to bring a record across. LabFlow imports nothing from NHS App o
 
 - Open the patient portal once a laboratory has linked your account to your record and released something.
 
-- Share a report, and stop sharing it when you choose. A share opens one whole report. There is no LabFlow ID to give a laboratory, no access request to accept and no sharing section by section.
+- Share a report, and stop sharing it when you choose. A link opens one whole report. Another laboratory asks with your LabFlow ID , and you answer section by section.
 
 ## Nothing to move for NHS care
 
@@ -2321,9 +2315,9 @@ NHS App | No price stated | No price stated on the page | Source |
 What we looked for | NHS App | LabFlow |
 A price on the public page | No ( source ) | Yes |
 A free plan, or free for the person | Not stated on the pages we checked | Yes |
-The person decides who sees a record | In part ( source ) | Yes. One frozen report at a time, by a link the person can withdraw. |
-Share one section only (one test, one report) | Not stated on the pages we checked | No. A share opens one whole report. There is no grant for the ECG only or the X-ray only. |
-A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | No. Not in the product today. There is no ID to give and no request to accept. |
+The person decides who sees a record | In part ( source ) | Yes. One frozen report by a link, the whole record to a relative or carer, or picked sections to a laboratory. The person can stop each of them. |
+Share one section only (one test, one report) | Not stated on the pages we checked | Yes. The person picks test sections for another laboratory, such as haematology only, and can change them later. It reads released reports and changes nothing. |
+A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | Yes. The person shows a LabFlow ID, the laboratory asks with it, and nothing opens before the person says yes. |
 Access can be withdrawn later | Not stated on the pages we checked | Yes |
 Records from more than one laboratory or clinic in one place | Not stated on the pages we checked | In part. Every LabFlow laboratory the person used. Nothing is imported from outside LabFlow. |
 Records kept for years, stated on the page | Not stated on the pages we checked | In part. Free keeps 12 months, then read-only. The paid plans set no cap. No number of years is promised. |
@@ -2332,7 +2326,7 @@ Works in a browser | Yes ( source ) | Yes |
 
 ## What LabFlow does not have
 
-LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
+LabFlow has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
 
 Edit this page
 Last updated on Dec 20, 2026
@@ -2353,10 +2347,6 @@ The side-by-side comparison, with LabFlow's own limits, is on the LabFlow site .
 
 - Choose LabFlow if your laboratories are independent and have no portal to connect to, and you want the result written to your account by the laboratory that released it.
 
-What you would give up, going by OneRecord's own pages:
-
-- Share one section only (one test, one report). In LabFlow: a share opens one whole report. There is no grant for the ECG only or the X-ray only.
-
 ## The move, step by step
 
 There is no way to bring a record across. LabFlow imports nothing from OneRecord or from any other system.
@@ -2367,7 +2357,7 @@ There is no way to bring a record across. LabFlow imports nothing from OneRecord
 
 - Open the patient portal once a laboratory has linked your account to your record and released something.
 
-- Share a report, and stop sharing it when you choose. A share opens one whole report. There is no LabFlow ID to give a laboratory, no access request to accept and no sharing section by section.
+- Share a report, and stop sharing it when you choose. A link opens one whole report. Another laboratory asks with your LabFlow ID , and you answer section by section.
 
 ## The connections you made stay where they are
 
@@ -2389,9 +2379,9 @@ OneRecord | Free | The page says Start for FREE; no paid price is stated | Sourc
 What we looked for | OneRecord | LabFlow |
 A price on the public page | In part ( source ) | Yes |
 A free plan, or free for the person | Yes ( source ) | Yes |
-The person decides who sees a record | Yes ( source ) | Yes. One frozen report at a time, by a link the person can withdraw. |
-Share one section only (one test, one report) | In part ( source ) | No. A share opens one whole report. There is no grant for the ECG only or the X-ray only. |
-A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | No. Not in the product today. There is no ID to give and no request to accept. |
+The person decides who sees a record | Yes ( source ) | Yes. One frozen report by a link, the whole record to a relative or carer, or picked sections to a laboratory. The person can stop each of them. |
+Share one section only (one test, one report) | In part ( source ) | Yes. The person picks test sections for another laboratory, such as haematology only, and can change them later. It reads released reports and changes nothing. |
+A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | Yes. The person shows a LabFlow ID, the laboratory asks with it, and nothing opens before the person says yes. |
 Access can be withdrawn later | Not stated on the pages we checked | Yes |
 Records from more than one laboratory or clinic in one place | Yes ( source ) | In part. Every LabFlow laboratory the person used. Nothing is imported from outside LabFlow. |
 Records kept for years, stated on the page | Not stated on the pages we checked | In part. Free keeps 12 months, then read-only. The paid plans set no cap. No number of years is promised. |
@@ -2400,7 +2390,7 @@ Works in a browser | Not stated on the pages we checked | Yes |
 
 ## What LabFlow does not have
 
-LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
+LabFlow has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
 
 Edit this page
 Last updated on Dec 20, 2026
@@ -2464,9 +2454,9 @@ What we looked for | OpenELIS Global | LabFlow |
 A price on the public page | Yes ( source ) | Yes |
 A free plan, or free for the person | Yes ( source ) | Yes |
 Patients read their own results online | Not stated on the pages we checked | Yes. For results from laboratories that run LabFlow. |
-The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report at a time, by a link the person can withdraw. |
-Share one section only (one test, one report) | Not stated on the pages we checked | No. A share opens one whole report. There is no grant for the ECG only or the X-ray only. |
-A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | No. Not in the product today. There is no ID to give and no request to accept. |
+The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report by a link, the whole record to a relative or carer, or picked sections to a laboratory. The person can stop each of them. |
+Share one section only (one test, one report) | Not stated on the pages we checked | Yes. The person picks test sections for another laboratory, such as haematology only, and can change them later. It reads released reports and changes nothing. |
+A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | Yes. The person shows a LabFlow ID, the laboratory asks with it, and nothing opens before the person says yes. |
 Access can be withdrawn later | Not stated on the pages we checked | Yes |
 Records kept for years, stated on the page | Not stated on the pages we checked | In part. Free keeps 12 months, then read-only. The paid plans set no cap. No number of years is promised. |
 Quality control (QC) built in | Not stated on the pages we checked | Yes |
@@ -2484,7 +2474,7 @@ Open source | Yes ( source ) | No |
 
 ## What LabFlow does not have
 
-LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
+LabFlow has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
 
 Edit this page
 Last updated on Dec 20, 2026
@@ -2515,7 +2505,7 @@ There is no way to bring a record across. LabFlow imports nothing from Patients 
 
 - Open the patient portal once a laboratory has linked your account to your record and released something.
 
-- Share a report, and stop sharing it when you choose. A share opens one whole report. There is no LabFlow ID to give a laboratory, no access request to accept and no sharing section by section.
+- Share a report, and stop sharing it when you choose. A link opens one whole report. Another laboratory asks with your LabFlow ID , and you answer section by section.
 
 ## Who is sending results today?
 
@@ -2537,9 +2527,9 @@ Patients Know Best | Free | Free to the person; paid for by organisations | Sour
 What we looked for | Patients Know Best | LabFlow |
 A price on the public page | Yes ( source ) | Yes |
 A free plan, or free for the person | Yes ( source ) | Yes |
-The person decides who sees a record | Yes ( source ) | Yes. One frozen report at a time, by a link the person can withdraw. |
-Share one section only (one test, one report) | Not stated on the pages we checked | No. A share opens one whole report. There is no grant for the ECG only or the X-ray only. |
-A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | No. Not in the product today. There is no ID to give and no request to accept. |
+The person decides who sees a record | Yes ( source ) | Yes. One frozen report by a link, the whole record to a relative or carer, or picked sections to a laboratory. The person can stop each of them. |
+Share one section only (one test, one report) | Not stated on the pages we checked | Yes. The person picks test sections for another laboratory, such as haematology only, and can change them later. It reads released reports and changes nothing. |
+A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | Yes. The person shows a LabFlow ID, the laboratory asks with it, and nothing opens before the person says yes. |
 Access can be withdrawn later | Not stated on the pages we checked | Yes |
 Records from more than one laboratory or clinic in one place | Yes ( source ) | In part. Every LabFlow laboratory the person used. Nothing is imported from outside LabFlow. |
 Records kept for years, stated on the page | Not stated on the pages we checked | In part. Free keeps 12 months, then read-only. The paid plans set no cap. No number of years is promised. |
@@ -2548,7 +2538,7 @@ Works in a browser | Yes ( source ) | Yes |
 
 ## What LabFlow does not have
 
-LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
+LabFlow has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
 
 Edit this page
 Last updated on Dec 20, 2026
@@ -2579,7 +2569,7 @@ There is no way to bring a record across. LabFlow imports nothing from Sehat Kah
 
 - Open the patient portal once a laboratory has linked your account to your record and released something.
 
-- Share a report, and stop sharing it when you choose. A share opens one whole report. There is no LabFlow ID to give a laboratory, no access request to accept and no sharing section by section.
+- Share a report, and stop sharing it when you choose. A link opens one whole report. Another laboratory asks with your LabFlow ID , and you answer section by section.
 
 ## Keep your doctor's app
 
@@ -2601,9 +2591,9 @@ Sehat Kahani | No price stated | No price stated on the page | Source |
 What we looked for | Sehat Kahani | LabFlow |
 A price on the public page | No ( source ) | Yes |
 A free plan, or free for the person | Not stated on the pages we checked | Yes |
-The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report at a time, by a link the person can withdraw. |
-Share one section only (one test, one report) | Not stated on the pages we checked | No. A share opens one whole report. There is no grant for the ECG only or the X-ray only. |
-A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | No. Not in the product today. There is no ID to give and no request to accept. |
+The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report by a link, the whole record to a relative or carer, or picked sections to a laboratory. The person can stop each of them. |
+Share one section only (one test, one report) | Not stated on the pages we checked | Yes. The person picks test sections for another laboratory, such as haematology only, and can change them later. It reads released reports and changes nothing. |
+A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | Yes. The person shows a LabFlow ID, the laboratory asks with it, and nothing opens before the person says yes. |
 Access can be withdrawn later | Not stated on the pages we checked | Yes |
 Records from more than one laboratory or clinic in one place | Not stated on the pages we checked | In part. Every LabFlow laboratory the person used. Nothing is imported from outside LabFlow. |
 Records kept for years, stated on the page | Not stated on the pages we checked | In part. Free keeps 12 months, then read-only. The paid plans set no cap. No number of years is promised. |
@@ -2612,7 +2602,7 @@ Works in a browser | Yes ( source ) | Yes |
 
 ## What LabFlow does not have
 
-LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
+LabFlow has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
 
 Edit this page
 Last updated on Dec 20, 2026
@@ -2676,9 +2666,9 @@ What we looked for | SENAITE LIMS | LabFlow |
 A price on the public page | Yes ( source ) | Yes |
 A free plan, or free for the person | Yes ( source ) | Yes |
 Patients read their own results online | Not stated on the pages we checked | Yes. For results from laboratories that run LabFlow. |
-The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report at a time, by a link the person can withdraw. |
-Share one section only (one test, one report) | Not stated on the pages we checked | No. A share opens one whole report. There is no grant for the ECG only or the X-ray only. |
-A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | No. Not in the product today. There is no ID to give and no request to accept. |
+The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report by a link, the whole record to a relative or carer, or picked sections to a laboratory. The person can stop each of them. |
+Share one section only (one test, one report) | Not stated on the pages we checked | Yes. The person picks test sections for another laboratory, such as haematology only, and can change them later. It reads released reports and changes nothing. |
+A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | Yes. The person shows a LabFlow ID, the laboratory asks with it, and nothing opens before the person says yes. |
 Access can be withdrawn later | Not stated on the pages we checked | Yes |
 Records kept for years, stated on the page | Not stated on the pages we checked | In part. Free keeps 12 months, then read-only. The paid plans set no cap. No number of years is promised. |
 Quality control (QC) built in | In part ( source ) | Yes |
@@ -2696,7 +2686,7 @@ Open source | Yes ( source ) | No |
 
 ## What LabFlow does not have
 
-LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
+LabFlow has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
 
 Edit this page
 Last updated on Dec 20, 2026
@@ -2756,9 +2746,9 @@ What we looked for | STARLIMS | LabFlow |
 A price on the public page | No ( source ) | Yes |
 A free plan, or free for the person | Not stated on the pages we checked | Yes |
 Patients read their own results online | Not stated on the pages we checked | Yes. For results from laboratories that run LabFlow. |
-The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report at a time, by a link the person can withdraw. |
-Share one section only (one test, one report) | Not stated on the pages we checked | No. A share opens one whole report. There is no grant for the ECG only or the X-ray only. |
-A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | No. Not in the product today. There is no ID to give and no request to accept. |
+The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report by a link, the whole record to a relative or carer, or picked sections to a laboratory. The person can stop each of them. |
+Share one section only (one test, one report) | Not stated on the pages we checked | Yes. The person picks test sections for another laboratory, such as haematology only, and can change them later. It reads released reports and changes nothing. |
+A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | Yes. The person shows a LabFlow ID, the laboratory asks with it, and nothing opens before the person says yes. |
 Access can be withdrawn later | Not stated on the pages we checked | Yes |
 Records kept for years, stated on the page | Not stated on the pages we checked | In part. Free keeps 12 months, then read-only. The paid plans set no cap. No number of years is promised. |
 Quality control (QC) built in | Not stated on the pages we checked | Yes |
@@ -2776,7 +2766,7 @@ Open source | Not stated on the pages we checked | No |
 
 ## What LabFlow does not have
 
-LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
+LabFlow has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
 
 Edit this page
 Last updated on Dec 20, 2026
@@ -2836,9 +2826,9 @@ What we looked for | XiFin Empower LIS | LabFlow |
 A price on the public page | No ( source ) | Yes |
 A free plan, or free for the person | Not stated on the pages we checked | Yes |
 Patients read their own results online | Not stated on the pages we checked | Yes. For results from laboratories that run LabFlow. |
-The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report at a time, by a link the person can withdraw. |
-Share one section only (one test, one report) | Not stated on the pages we checked | No. A share opens one whole report. There is no grant for the ECG only or the X-ray only. |
-A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | No. Not in the product today. There is no ID to give and no request to accept. |
+The person decides who sees a record | Not stated on the pages we checked | Yes. One frozen report by a link, the whole record to a relative or carer, or picked sections to a laboratory. The person can stop each of them. |
+Share one section only (one test, one report) | Not stated on the pages we checked | Yes. The person picks test sections for another laboratory, such as haematology only, and can change them later. It reads released reports and changes nothing. |
+A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | Yes. The person shows a LabFlow ID, the laboratory asks with it, and nothing opens before the person says yes. |
 Access can be withdrawn later | Not stated on the pages we checked | Yes |
 Records kept for years, stated on the page | Not stated on the pages we checked | In part. Free keeps 12 months, then read-only. The paid plans set no cap. No number of years is promised. |
 Quality control (QC) built in | Yes ( source ) | Yes |
@@ -2856,7 +2846,7 @@ Open source | Not stated on the pages we checked | No |
 
 ## What LabFlow does not have
 
-LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
+LabFlow has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. Status and limits has the full list.
 
 Edit this page
 Last updated on Dec 20, 2026
@@ -3586,7 +3576,7 @@ See result review and release for the statuses that are in use.
 What has been finished is dated in the changelog . If you are weighing LabFlow against a system you already have, the moving guides name what would be left behind.
 
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -4721,6 +4711,7 @@ Address | What it shows |
 /portal/orders/:orderId · /portal/home-collections/:collectionId | An order, or a booked home visit |
 /portal/shares | Who can read your results, and the one-report link |
 /portal/people · /portal/people/:accessId | The people who let you read their results, and one person’s record |
+/portal/id · /portal/requests/:requestId · /portal/shares/:shareId | Your LabFlow ID, a laboratory that asks, and what one laboratory may read |
 /portal/profile | "What we hold about you, and who put it there." |
 
 ## Results in plain words
@@ -4774,6 +4765,14 @@ On /portal/shares , Add somebody lets a relative or a carer read your record fro
 They read your released reports, the PDF and each test over time, and they can change nothing . You see when they last opened your record. Stopping it takes effect at once, and they are not told why; Give access back undoes it. Five people can read a record at the same time.
 
 Whoever reads for somebody finds them under People you look after ( /portal/people ). Every page there says whose record is open.
+
+## Your LabFlow ID
+
+Your LabFlow ID ( /portal/id ) is twelve letters and numbers, also shown as a square to scan. Show it at the desk of a laboratory you have not used before. On its own it opens nothing: the laboratory can only ask. You then get an email that carries no health information, and the request waits on your overview. If somebody has your ID who should not, Take a new ID replaces it at once.
+
+The request shows which laboratory asks and why. Pick the sections it may read, for example only haematology, and press Share these , or press Refuse . The laboratory is not told about a refusal, and a request nobody answers ends after seven days. After a yes, the people there who work on results see your name, your date of birth and the reports other laboratories have released to you in those sections. They can change nothing.
+
+Under Who can see this ( /portal/shares ) you open that laboratory to change its sections or stop it, and it takes effect at once. Who opened what lists the openings: the date, the tests and the person’s role, not their name.
 
 ## Your details
 
@@ -4837,6 +4836,12 @@ Send a text and Send on WhatsApp open your own messaging app with a short messag
 ## A parent or guardian
 
 When a patient is under 18, the front desk, a laboratory manager or the owner can press Add a parent or guardian on the patient’s overview. Check the person’s document first: the page asks you to confirm that you did, and keeps your name with it. The guardian reads the reports your laboratory has released, from their own account. The access ends by itself on the child’s 18th birthday , and you can stop it sooner.
+
+## From other laboratories
+
+When a patient has results at another laboratory on LabFlow, you can ask to read them. Ask with a LabFlow ID in the patient’s record takes the ID the patient shows you, typed or read with a handheld scanner, and a reason. The front desk, a laboratory manager or the owner can send it, up to fifty a day. You are not told whether an ID belongs to anybody or whether the patient refused. A request without an answer ends after seven days.
+
+After a yes, technicians, senior technicians, pathologists, laboratory managers and the owner can open the released reports of the sections the patient picked. Each one names the laboratory that made it and keeps that laboratory’s reference ranges. These values do not enter your own results, and no delta is counted against them. Every opening is written down, and the patient sees it. If LabFlow says that the name or the date of birth is different, make sure it is the same person before you rely on a report. Remove from this record ends the access from your side.
 
 ## Patient alerts
 
@@ -5177,7 +5182,7 @@ Before typing a value, check the test's unit and precision and the range it will
 Next: Result review and release →
 
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 31, 2026
 
 ---
 
