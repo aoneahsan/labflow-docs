@@ -1062,6 +1062,14 @@ Source: https://labflow-docs.aoneahsan.com/docs/changelog/
 
 The rebuilt LabFlow has been the live application at labflow.aoneahsan.com since 24 August 2026. Each entry below is one release of the web application, newest first. The Android app follows the same releases; its own status is on The Android app .
 
+## 31 December 2026 — family access, and results from a file
+
+- A patient can let a relative or a carer read their results, and stop it at any time. See Somebody you trust .
+
+- A laboratory can let the parent or guardian of a child read that child’s released reports. See Patients .
+
+- Results can come in from a CSV or text file an analyser exports. See Result entry .
+
 ## 31 December 2026 — the report on paper, and a test over time
 
 - Patients can download a report as a PDF, and staff can print the same file. See The patient portal .
@@ -1127,7 +1135,7 @@ The rebuilt LabFlow has been the live application at labflow.aoneahsan.com since
 What is still missing is kept on status and limits . Changes to the API and webhooks have their own changelog . New posts also reach the site feed , and older ones are on the blog .
 
 Edit this page
-Last updated on Dec 29, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -3555,7 +3563,7 @@ Some of these are named because an earlier version of this site claimed them. No
 
 Claim | Status |
 AI that reads patient records | Not built. The AI help works on procedures and on questions about LabFlow, and is never given a patient, order, specimen or result |
-A live HL7, ASTM or FHIR interface to analysers, an EMR or a hospital system | Not built. HL7 v2 and FHIR R4 are exported and imported as files ; nothing is sent or received automatically |
+A live HL7, ASTM or FHIR interface to analysers, an EMR or a hospital system | Not built. HL7 v2 and FHIR R4 are exported and imported as files ; nothing is sent or received automatically; results can also come in from a file an analyser exports |
 Validated EMR vendor mappings (Epic, Cerner, and others) | Not built, and never validated against any EMR vendor |
 An iOS application | Not built, and not planned |
 A browser extension or an EMR add-on | Not built |
@@ -4573,7 +4581,7 @@ The order list filters by status, priority and free text, and every filter is he
 After an order is placed, the tube gets its own record: how a specimen is collected, moved and rejected . If somebody goes to the patient instead, start from booking a home visit . What the order costs is under invoices and payments .
 
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -4712,6 +4720,7 @@ Address | What it shows |
 /portal/invoices/:invoiceId | One invoice and how it is settled |
 /portal/orders/:orderId · /portal/home-collections/:collectionId | An order, or a booked home visit |
 /portal/shares | Who can read your results, and the one-report link |
+/portal/people · /portal/people/:accessId | The people who let you read their results, and one person’s record |
 /portal/profile | "What we hold about you, and who put it there." |
 
 ## Results in plain words
@@ -4758,6 +4767,14 @@ Giving access back. A clinician you stopped stays on the page, marked with the d
 
 One-report link. To show a report to somebody who is not on the list, create a link for it. It opens at /portal/shared/:token , needs no sign-in, shows that report with every test in it and nothing else, and stops working on its own after seven days . You can stop it sooner. A link is not a login: anybody holding it can open that one report, so send it the way you would send anything private.
 
+## Somebody you trust
+
+On /portal/shares , Add somebody lets a relative or a carer read your record from their own account. You choose Your results or Your results and appointments . They get a link by email that works for 14 days, and they sign in with the Google account of that address. The email carries no health information.
+
+They read your released reports, the PDF and each test over time, and they can change nothing . You see when they last opened your record. Stopping it takes effect at once, and they are not told why; Give access back undoes it. Five people can read a record at the same time.
+
+Whoever reads for somebody finds them under People you look after ( /portal/people ). Every page there says whose record is open.
+
 ## Your details
 
 /portal/profile separates what you can change yourself (the name used when contacting you, a phone number, the language for messages, whether you are told when a result is ready) from what only a laboratory can correct, because it is part of a clinical record. Offers from laboratories near you are off unless you turn them on .
@@ -4769,7 +4786,7 @@ A laboratory may ask for feedback through a link to /feedback/:token . That page
 Related: Email notifications · Clinician portal
 
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -4817,6 +4834,10 @@ The patient's own contact details are for the patient. They are never used to se
 
 Send a text and Send on WhatsApp open your own messaging app with a short message already written. You read it and you send it; LabFlow sends nothing. The message holds no result, no test name and no laboratory name . WhatsApp also works from a computer. The link is not shown when the number's country cannot be told.
 
+## A parent or guardian
+
+When a patient is under 18, the front desk, a laboratory manager or the owner can press Add a parent or guardian on the patient’s overview. Check the person’s document first: the page asks you to confirm that you did, and keeps your name with it. The guardian reads the reports your laboratory has released, from their own account. The access ends by itself on the child’s 18th birthday , and you can stop it sooner.
+
 ## Patient alerts
 
 An alert is one line, read at a glance, with a tone — a warning or an error. It records who added it and what it changes , because that is what stops the next reader deleting it when they cannot tell whether it still applies.
@@ -4830,7 +4851,7 @@ The merge note is kept on both records permanently , and the guidance in the for
 With the record in place, the next page is ordering a test for that patient . Intake questions are set up under forms your laboratory designs , and the patient's own view is the patient portal .
 
 Edit this page
-Last updated on Dec 22, 2026
+Last updated on Dec 31, 2026
 
 ---
 
@@ -5128,6 +5149,12 @@ An accession is assigned at receipt and does not move when a tube is aliquoted t
 The point of the screen is that the context arrives with the field. The reference interval is already resolved for this patient — by age, sex and method — so the flag is part of the result rather than something the reader has to work out from a printed range.
 
 See panels and reference ranges for how the interval is chosen.
+
+## Results from an analyser’s file
+
+From a file on this page opens /results/import . Choose the CSV or text file your analyser exported, say once which column is the sample number, the test and the result, and LabFlow remembers it for the next file. The file is read in your browser and is not kept. The limit is 1 MB and 1,000 results.
+
+You then see every line, with the reason beside each one that stays out: an unknown sample, a test that was not ordered, another unit, a result that already has a value. Nothing is converted and nothing is replaced. What goes in is entered , exactly as if you had typed it, and still waits for review .
 
 ## One write path, online or offline
 
