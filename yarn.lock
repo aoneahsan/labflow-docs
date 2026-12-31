@@ -3211,7 +3211,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@mdx-js/react@npm:^3.0.0, @mdx-js/react@npm:^3.1.1":
+"@mdx-js/react@npm:^3.0.0":
   version: 3.1.1
   resolution: "@mdx-js/react@npm:3.1.1"
   dependencies:
@@ -3220,6 +3220,18 @@ __metadata:
     "@types/react": ">=16"
     react: ">=16"
   checksum: 10c0/34ca98bc2a0f969894ea144dc5c8a5294690505458cd24965cd9be854d779c193ad9192bf9143c4c18438fafd1902e100d99067e045c69319288562d497558c6
+  languageName: node
+  linkType: hard
+
+"@mdx-js/react@npm:^3.2.0":
+  version: 3.2.0
+  resolution: "@mdx-js/react@npm:3.2.0"
+  dependencies:
+    "@types/mdx": "npm:^2.0.0"
+  peerDependencies:
+    "@types/react": ">=16"
+    react: ">=16"
+  checksum: 10c0/96b257444a58e8709be176a79d9bddd7a2057c52956ea17a7373ff9ef01ecc85f9b2489b3d6a3d2caef290417d8c66da6c89102f0590ffd9d038f1ed67ca46ff
   languageName: node
   linkType: hard
 
@@ -6024,7 +6036,7 @@ __metadata:
     "@docusaurus/plugin-content-docs": "npm:3.10.2"
     "@docusaurus/preset-classic": "npm:3.10.2"
     "@docusaurus/types": "npm:3.10.2"
-    "@mdx-js/react": "npm:^3.1.1"
+    "@mdx-js/react": "npm:^3.2.0"
     "@types/prismjs": "npm:^1"
     "@types/react": "npm:^19.3.4"
     "@types/react-dom": "npm:^19.3.0"
@@ -6035,7 +6047,7 @@ __metadata:
     prismjs: "npm:^1.30.0"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
-    strata-storage: "npm:4.0.1"
+    strata-storage: "npm:5.0.1"
     typescript: "npm:~7.1.2"
   languageName: unknown
   linkType: soft
@@ -11762,15 +11774,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"strata-storage@npm:4.0.1":
-  version: 4.0.1
-  resolution: "strata-storage@npm:4.0.1"
+"strata-storage@npm:5.0.1":
+  version: 5.0.1
+  resolution: "strata-storage@npm:5.0.1"
   peerDependencies:
     "@angular/core": ">=21.0.6"
     "@angular/forms": ">=21.0.6"
     "@capacitor/core": ^9.0.0
     firebase: ">=10.0.0"
     react: ">=19.2.3"
+    rxjs: ">=7.4.0"
     vue: ">=3.5.26"
   peerDependenciesMeta:
     "@angular/core":
@@ -11783,11 +11796,13 @@ __metadata:
       optional: true
     react:
       optional: true
+    rxjs:
+      optional: true
     vue:
       optional: true
   bin:
     strata-storage: bin/cli.js
-  checksum: 10c0/933bd91dad0d6ff76cce05e75080c810f1182148a7e015aa80327950368dc66d511e9826614366f3ff6e89cf95054281d7cd216782e1e7ca30557975194444fb
+  checksum: 10c0/7f1ad79d9d276491459bc7bf9bdcfcc7dec43bd6a6af602c9229f9451a6899290d0d69e17c2ec7e4a83d4e1e0f0fafb348a516383127848154ab343a685808e0
   languageName: node
   linkType: hard
 
