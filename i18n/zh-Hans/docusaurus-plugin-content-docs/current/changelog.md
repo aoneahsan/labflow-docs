@@ -14,6 +14,13 @@ image: /img/labflow-social-card.png
 
 **自 2026年8月24日起，[labflow.aoneahsan.com](https://labflow.aoneahsan.com) 上运行的就是重新开发的 LabFlow。** 下面每一条是网页应用的一次发布，最新的在前。Android 应用跟随同样的发布；它自己的现状在 [Android 应用](./getting-started/android-app.md)中。
 
+## 2026年12月31日——纸质报告，以及一项检验随时间的变化 {/* #31-december-2026--the-report-on-paper-and-a-test-over-time */}
+
+- 患者可以把报告下载为 PDF，工作人员可以打印同一个文件。请参阅[患者门户](./user-guide/patient-portal.md#reports-and-their-versions)。
+- 每份 PDF 都带有代码。拿着报告的人可以在 [labflow.aoneahsan.com/check](https://labflow.aoneahsan.com/check/) 核对由哪家实验室签发、是否有更新的版本，页面不显示姓名或结果。
+- 在报告中点选检验项目的名称，即可查看该检验随时间的变化。请参阅[一项检验随时间的变化](./user-guide/patient-portal.md#one-test-over-time)。
+- 患者记录中，**发送短信**旁边现在有**用 WhatsApp 发送**。请参阅[患者](./user-guide/patients.md)。
+
 ## 2026年12月29日——保持登录 {/* #29-december-2026--staying-signed-in */}
 
 - 除非实验室自己选择，否则不会再有人被定时退出登录。所有者和经理可以在“设置 → 管理”中选择：15 分钟、30 分钟或 2 小时无操作后，每天，或每隔指定天数。仍为原初始值 30 分钟的实验室，现已改为关闭。请看[设置](./user-guide/settings.md)。

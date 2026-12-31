@@ -14,6 +14,13 @@ image: /img/labflow-social-card.png
 
 **La versión rehecha de LabFlow es la aplicación en funcionamiento en [labflow.aoneahsan.com](https://labflow.aoneahsan.com) desde el 24 de agosto de 2026.** Cada entrada es una versión de la aplicación web, con la más nueva primero. La aplicación para Android sigue las mismas versiones; su propio estado está en [La aplicación para Android](./getting-started/android-app.md).
 
+## 31 de diciembre de 2026: el informe en papel y una prueba a lo largo del tiempo {/* #31-december-2026--the-report-on-paper-and-a-test-over-time */}
+
+- Los pacientes pueden descargar un informe en PDF, y el personal puede imprimir el mismo archivo. Vea [El portal del paciente](./user-guide/patient-portal.md#reports-and-their-versions).
+- Cada PDF lleva un código. Quien tenga el papel puede comprobar en [labflow.aoneahsan.com/check](https://labflow.aoneahsan.com/check/) qué laboratorio lo emitió y si existe una versión más reciente, sin ver ningún nombre ni resultado.
+- Al elegir el nombre de una prueba en un informe se ve cómo ha cambiado con el tiempo. Vea [Una prueba a lo largo del tiempo](./user-guide/patient-portal.md#one-test-over-time).
+- Junto a **Enviar un SMS**, la ficha del paciente tiene ahora **Enviar por WhatsApp**. Vea [Pacientes](./user-guide/patients.md).
+
 ## 29 de diciembre de 2026: la sesión sigue abierta {/* #29-december-2026--staying-signed-in */}
 
 - Ya no se cierra la sesión de nadie por tiempo, salvo que su laboratorio lo pida. El propietario y los gerentes lo eligen en Configuración → Administración: tras 15 minutos, 30 minutos o 2 horas sin actividad, cada día, o cada cierto número de días. En los laboratorios que seguían con los 30 minutos iniciales, ahora está desactivado. Vea [Configuración](./user-guide/settings.md).

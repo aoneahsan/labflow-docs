@@ -53,6 +53,8 @@ Le service et le lit sont des textes libres, car la liste diffère d’un site �
 
 Les coordonnées du patient sont pour le patient. Elles ne servent **jamais à envoyer un résultat** : un résultat va à un clinicien.
 
+**Envoyer un SMS** et **Envoyer sur WhatsApp** ouvrent votre propre application de messagerie avec un court message déjà écrit. Vous le lisez et vous l’envoyez ; LabFlow n’envoie rien. Le message ne contient **ni résultat, ni nom d’analyse, ni nom de laboratoire**. WhatsApp fonctionne aussi depuis un ordinateur. Le lien n’apparaît pas quand le pays du numéro ne peut pas être déterminé.
+
 ## Alertes du patient {/* #patient-alerts */}
 
 Une alerte est une seule ligne, lue d’un coup d’œil, avec un ton : avertissement ou erreur. Elle enregistre **qui l’a ajoutée et ce qu’elle change**, car c’est ce qui évite que le lecteur suivant la supprime faute de savoir si elle vaut encore.

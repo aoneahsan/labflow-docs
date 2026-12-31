@@ -14,6 +14,13 @@ image: /img/labflow-social-card.png
 
 **O LabFlow reconstruído é o aplicativo no ar em [labflow.aoneahsan.com](https://labflow.aoneahsan.com) desde 24 de agosto de 2026.** Cada item abaixo é uma versão do aplicativo web, da mais recente à mais antiga. O aplicativo Android segue as mesmas versões; a situação dele está em [O aplicativo Android](./getting-started/android-app.md).
 
+## 31 de dezembro de 2026: o laudo no papel e um exame ao longo do tempo {/* #31-december-2026--the-report-on-paper-and-a-test-over-time */}
+
+- Pacientes podem baixar um laudo em PDF, e a equipe pode imprimir o mesmo arquivo. Veja [O portal do paciente](./user-guide/patient-portal.md#reports-and-their-versions).
+- Todo PDF traz um código. Quem está com o papel pode conferir em [labflow.aoneahsan.com/check](https://labflow.aoneahsan.com/check/) qual laboratório o emitiu e se existe uma versão mais nova, sem ver nome nem resultado.
+- Escolher o nome de um exame em um laudo mostra como ele mudou com o tempo. Veja [Um exame ao longo do tempo](./user-guide/patient-portal.md#one-test-over-time).
+- Ao lado de **Enviar SMS**, o cadastro do paciente agora tem **Enviar pelo WhatsApp**. Veja [Pacientes](./user-guide/patients.md).
+
 ## 29 de dezembro de 2026: a sessão continua aberta {/* #29-december-2026--staying-signed-in */}
 
 - Ninguém mais sai da conta por tempo, a não ser que o laboratório peça. O proprietário e os gerentes escolhem em Configurações → Administração: após 15 minutos, 30 minutos ou 2 horas sem atividade, todos os dias, ou a cada certo número de dias. Nos laboratórios que ainda estavam nos 30 minutos iniciais, isso agora está desligado. Veja [Configurações](./user-guide/settings.md).

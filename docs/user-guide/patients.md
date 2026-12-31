@@ -53,6 +53,8 @@ Ward and bed are free text, because the list differs per site and a fixed one go
 
 The patient's own contact details are for the patient. They are **never used to send a result**: a result goes to a clinician.
 
+**Send a text** and **Send on WhatsApp** open your own messaging app with a short message already written. You read it and you send it; LabFlow sends nothing. The message holds **no result, no test name and no laboratory name**. WhatsApp also works from a computer. The link is not shown when the number's country cannot be told.
+
 ## Patient alerts {/* #patient-alerts */}
 
 An alert is one line, read at a glance, with a tone — a warning or an error. It records **who added it and what it changes**, because that is what stops the next reader deleting it when they cannot tell whether it still applies.

@@ -26,6 +26,7 @@ Quem liga a sua conta ao seu registro de paciente é o laboratório. Até que um
 | `/portal/history` | *"Tudo, com o mais antigo no fim."* Todos os resultados e todas as mensagens, de todos os laboratórios, em uma lista de que nada é removido. Filtros: Tudo, Resultados, Mensagens |
 | `/portal/notifications` | Mensagens sobre os seus resultados e as suas visitas |
 | `/portal/reports/:reportId` | Um laudo, com as versões e as observações |
+| `/portal/results/:resultId` | Um exame ao longo do tempo, de todos os laboratórios que o mediram |
 | `/portal/invoices/:invoiceId` | Uma fatura e como ela é quitada |
 | `/portal/orders/:orderId` · `/portal/home-collections/:collectionId` | Um pedido, ou uma visita domiciliar agendada |
 | `/portal/shares` | Quem pode ler os seus resultados, e o link de um só laudo |
@@ -43,7 +44,20 @@ Um laudo é um retrato fixo de resultados liberados, montado pelo laboratório. 
 
 - Um laudo corrigido é uma **nova versão**. A anterior é mantida exatamente como era, e a página diz qual versão você está lendo e se existe uma mais nova.
 - **Perguntas e observações** abaixo de um laudo só recebem acréscimos. Nada escrito ali é editado ou excluído.
+- **PDF para ler ou imprimir** é o laudo como documento de verdade: o laboratório, o seu nome, cada valor com unidade, faixa e sinalização, e a versão. A equipe do laboratório imprime o mesmo arquivo, então os dois não podem ser diferentes.
 - **Baixar** entrega o laudo como uma **mensagem HL7 v2** ou um **pacote FHIR R4**: *"Arquivos para outro sistema ler. Não há fluxo em tempo real, então nada é enviado a lugar nenhum, a menos que você mesmo envie o arquivo."* Veja [HL7 v2 e FHIR em arquivos](./interoperability.md#hl7-v2-and-fhir-r4-as-files).
+
+## Um exame ao longo do tempo {/* #one-test-over-time */}
+
+Em um laudo, escolha o nome de um exame. **`/portal/results/:resultId`** desenha em uma linha todos os resultados liberados desse exame, com a faixa habitual atrás, diz quanto o mais recente mudou desde a vez anterior e lista todos em uma tabela.
+
+Resultados em outra unidade, ou escritos em palavras, aparecem só na tabela. **A linha nunca junta duas unidades.** Como o resto do portal, a página diz o que mudou, e não o que isso significa.
+
+## O código de um laudo impresso {/* #the-code-on-a-printed-report */}
+
+O PDF traz um código QR e um código curto de doze caracteres. Quem está com o papel pode escanear, ou digitar o código em [labflow.aoneahsan.com/check](https://labflow.aoneahsan.com/check/), sem entrar em conta nenhuma. A página responde com o laboratório, o número, a versão e a data do laudo, e se uma versão mais nova o substituiu.
+
+Ela **nunca mostra de quem é o laudo, o que foi examinado ou o que foi encontrado**. Um código digitado errado é diferenciado de um que nunca foi emitido, para você saber quando ler de novo.
 
 ## Faturas, sem tela de pagamento {/* #invoices-without-a-checkout */}
 

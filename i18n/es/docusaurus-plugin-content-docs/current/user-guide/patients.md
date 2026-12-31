@@ -53,6 +53,8 @@ El servicio y la cama son texto libre, porque la lista cambia según la sede y u
 
 Los datos de contacto del paciente son para el paciente. **Nunca se usan para enviar un resultado**: un resultado va a un profesional clínico.
 
+**Enviar un SMS** y **Enviar por WhatsApp** abren su propia aplicación de mensajes con un mensaje breve ya escrito. Usted lo lee y usted lo envía; LabFlow no envía nada. El mensaje **no lleva ningún resultado, ni el nombre de una prueba, ni el del laboratorio**. WhatsApp funciona también desde un ordenador. El enlace no aparece cuando no se puede saber de qué país es el número.
+
 ## Alertas del paciente {/* #patient-alerts */}
 
 Una alerta es una línea que se lee de un vistazo, con un tono: advertencia o error. Registra **quién la agregó y qué cambia**, porque eso evita que el siguiente lector la borre cuando no puede saber si todavía vale.

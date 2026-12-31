@@ -14,6 +14,13 @@ image: /img/labflow-social-card.png
 
 **La version refaite de LabFlow est l’application en ligne sur [labflow.aoneahsan.com](https://labflow.aoneahsan.com) depuis le 24 août 2026.** Chaque entrée ci-dessous est une version de l’application web, la plus récente d’abord. L’application Android suit les mêmes versions ; son état se trouve dans [L’application Android](./getting-started/android-app.md).
 
+## 31 décembre 2026 : le compte rendu sur papier, et une analyse dans le temps {/* #31-december-2026--the-report-on-paper-and-a-test-over-time */}
+
+- Les patients peuvent télécharger un compte rendu en PDF, et le personnel peut imprimer le même fichier. Voir [Le portail patient](./user-guide/patient-portal.md#reports-and-their-versions).
+- Chaque PDF porte un code. La personne qui tient le papier peut vérifier sur [labflow.aoneahsan.com/check](https://labflow.aoneahsan.com/check/) quel laboratoire l’a émis et s’il existe une version plus récente, sans voir de nom ni de résultat.
+- Choisir le nom d’une analyse sur un compte rendu montre comment elle a évolué. Voir [Une analyse dans le temps](./user-guide/patient-portal.md#one-test-over-time).
+- À côté de **Envoyer un SMS**, le dossier d’un patient propose maintenant **Envoyer sur WhatsApp**. Voir [Patients](./user-guide/patients.md).
+
 ## 29 décembre 2026 : la session reste ouverte {/* #29-december-2026--staying-signed-in */}
 
 - Plus personne n’est déconnecté par une minuterie, sauf si son laboratoire le demande. Le propriétaire et les responsables le choisissent dans Paramètres → Administration : après 15 minutes, 30 minutes ou 2 heures sans activité, tous les jours, ou après un certain nombre de jours. Pour un laboratoire resté aux 30 minutes de départ, c’est maintenant désactivé. Voyez [Paramètres](./user-guide/settings.md).

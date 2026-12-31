@@ -53,6 +53,8 @@ Enfermaria e leito são texto livre, porque a lista muda de um lugar para outro 
 
 Os contatos do próprio paciente são para falar com o paciente. Eles **nunca são usados para enviar um resultado**: um resultado vai para um profissional de saúde.
 
+**Enviar SMS** e **Enviar pelo WhatsApp** abrem o seu próprio aplicativo de mensagens com uma mensagem curta já escrita. Você lê e você envia; o LabFlow não envia nada. A mensagem **não traz resultado, nome de exame nem nome do laboratório**. O WhatsApp também funciona no computador. O link não aparece quando não dá para saber de que país é o número.
+
 ## Alertas do paciente {/* #patient-alerts */}
 
 Um alerta é uma linha, lida de relance, com um tom: aviso ou erro. Ele registra **quem o adicionou e o que ele muda**, porque é isso que impede o próximo leitor de apagá-lo por não saber se ainda vale.

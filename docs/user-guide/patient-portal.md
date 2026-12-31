@@ -26,6 +26,7 @@ Your account is linked to your patient record by the laboratory. Until a laborat
 | `/portal/history` | *"Everything, oldest at the bottom."* Every result and every message, from every laboratory, in one list that nothing is removed from. Filters: Everything, Results, Messages |
 | `/portal/notifications` | Messages about your results and visits |
 | `/portal/reports/:reportId` | One report, with its versions and notes |
+| `/portal/results/:resultId` | One test over time, from every laboratory that measured it |
 | `/portal/invoices/:invoiceId` | One invoice and how it is settled |
 | `/portal/orders/:orderId` · `/portal/home-collections/:collectionId` | An order, or a booked home visit |
 | `/portal/shares` | Who can read your results, and the one-report link |
@@ -43,7 +44,20 @@ A report is a fixed snapshot of released results that the laboratory puts togeth
 
 - A corrected report is a **new version**. The earlier one is kept exactly as it was, and the page tells you which version you are reading and whether a newer one exists.
 - **Questions and notes** under a report are append-only. Nothing written there is edited or deleted.
+- **PDF to read or print** is the report as a real document: the laboratory, your name, every value with its unit, range and flag, and the version. The laboratory's staff print the same file, so the two cannot differ.
 - **Download** gives the report as an **HL7 v2 message** or a **FHIR R4 bundle** — *"files for another system to read. There is no live feed, so nothing is sent anywhere unless you send the file yourself."* See [HL7 v2 and FHIR as files](./interoperability.md#hl7-v2-and-fhir-r4-as-files).
+
+## One test over time {/* #one-test-over-time */}
+
+On a report, pick a test's name. **`/portal/results/:resultId`** draws every released result of that test on a line, with the usual range behind it, says how far the newest one moved since the time before, and lists them all in a table.
+
+Results in another unit, or written in words, appear in the table only. **The line never joins two units.** Like the rest of the portal, the page says what moved and not what it means.
+
+## The code on a printed report {/* #the-code-on-a-printed-report */}
+
+The PDF carries a QR code and a short code of twelve characters. Whoever holds the paper can scan it, or type the code at [labflow.aoneahsan.com/check](https://labflow.aoneahsan.com/check/), without signing in. The page answers with the laboratory, the report's number, version and date, and whether a newer version has replaced it.
+
+It **never shows whose report it is, what was tested or what was found**. A mistyped code is told apart from one that was never issued, so you know when to read it again.
 
 ## Invoices, without a checkout {/* #invoices-without-a-checkout */}
 

@@ -26,6 +26,7 @@ image: /img/labflow-social-card.png
 | `/portal/history` | “全部内容，最早的在最下面。”来自每家实验室的每项结果和每条消息，都在一份从不移除任何内容的列表中。筛选条件：全部内容、结果、消息 |
 | `/portal/notifications` | 关于您的结果和上门采样的消息 |
 | `/portal/reports/:reportId` | 一份报告，附其版本和留言 |
+| `/portal/results/:resultId` | 一项检验随时间的变化，包含测过它的每家实验室 |
 | `/portal/invoices/:invoiceId` | 一张账单，以及如何结清 |
 | `/portal/orders/:orderId` · `/portal/home-collections/:collectionId` | 一份检验申请，或一次已预约的上门采样 |
 | `/portal/shares` | 谁可以阅读您的结果，以及单份报告链接 |
@@ -43,7 +44,20 @@ image: /img/labflow-social-card.png
 
 - 更正后的报告是一个**新版本**。较早的版本完全保持原样，页面会告诉您正在阅读哪个版本，以及是否有更新的版本。
 - 报告下方的**问题与留言**只能追加。写在那里的内容不会被编辑或删除。
+- **PDF，可阅读或打印**是一份真正的报告文件：实验室、您的姓名、每个数值及其单位、范围和标记，以及版本。实验室工作人员打印的是同一个文件，因此两者不会不同。
 - **下载**会以 **HL7 v2 消息**或 **FHIR R4 包**的形式提供报告——“供其他系统读取的文件。没有实时接口，所以除非您自己发送文件，否则不会发送到任何地方。”请看[以文件形式使用 HL7 v2 和 FHIR](./interoperability.md#hl7-v2-and-fhir-r4-as-files)。
+
+## 一项检验随时间的变化 {/* #one-test-over-time */}
+
+在报告中点选检验项目的名称。**`/portal/results/:resultId`** 把该检验所有已签发的结果画成一条线，背后是通常范围，说明最新结果与上一次相比变化了多少，并在表格中列出全部结果。
+
+使用其他单位或以文字书写的结果只出现在表格中。**线条绝不连接两种单位。** 与门户的其他页面一样，这里只说明变化了什么，不说明它意味着什么。
+
+## 纸质报告上的代码 {/* #the-code-on-a-printed-report */}
+
+PDF 上有一个二维码和一个十二位的短代码。拿着报告的人可以扫描，也可以在 [labflow.aoneahsan.com/check](https://labflow.aoneahsan.com/check/) 输入代码，无需登录。页面会回答是哪家实验室、报告编号、版本和日期，以及是否已有更新的版本取代它。
+
+页面**绝不显示报告属于谁、检验了什么、结果如何**。输错的代码与从未签发的代码会分开说明，这样您就知道何时该重新读一遍。
 
 ## 有账单，没有结账页 {/* #invoices-without-a-checkout */}
 

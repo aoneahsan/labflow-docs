@@ -14,6 +14,13 @@ image: /img/labflow-social-card.png
 
 **The rebuilt LabFlow has been the live application at [labflow.aoneahsan.com](https://labflow.aoneahsan.com) since 24 August 2026.** Each entry below is one release of the web application, newest first. The Android app follows the same releases; its own status is on [The Android app](./getting-started/android-app.md).
 
+## 31 December 2026 — the report on paper, and a test over time {/* #31-december-2026--the-report-on-paper-and-a-test-over-time */}
+
+- Patients can download a report as a PDF, and staff can print the same file. See [The patient portal](./user-guide/patient-portal.md#reports-and-their-versions).
+- Every PDF carries a code. Anyone holding the paper can check at [labflow.aoneahsan.com/check](https://labflow.aoneahsan.com/check/) which laboratory issued it and whether a newer version exists, without seeing a name or a result.
+- Picking a test's name on a report shows how that test has moved over time. See [One test over time](./user-guide/patient-portal.md#one-test-over-time).
+- Beside **Send a text**, a patient record now has **Send on WhatsApp**. See [Patients](./user-guide/patients.md).
+
 ## 29 December 2026 — staying signed in {/* #29-december-2026--staying-signed-in */}
 
 - Nobody is signed out by a timer unless their laboratory asks for it. The owner and managers choose it in Settings → Administration: after 15 minutes, 30 minutes or 2 hours without activity, every day, or every so many days. A laboratory still on 30 minutes, the old start value, is now off. See [Settings](./user-guide/settings.md).

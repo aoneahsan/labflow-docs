@@ -26,6 +26,7 @@ C’est le laboratoire qui relie votre compte à votre fiche de patient. Tant qu
 | `/portal/history` | *« Tout, du plus récent au plus ancien. »* Chaque résultat et chaque message, de tous les laboratoires, dans une seule liste dont rien n’est retiré. Filtres : Tout, Résultats, Messages |
 | `/portal/notifications` | Les messages sur vos résultats et vos visites |
 | `/portal/reports/:reportId` | Un compte rendu, avec ses versions et ses notes |
+| `/portal/results/:resultId` | Une analyse dans le temps, de tous les laboratoires qui l’ont mesurée |
 | `/portal/invoices/:invoiceId` | Une facture et la façon dont elle se règle |
 | `/portal/orders/:orderId` · `/portal/home-collections/:collectionId` | Une demande, ou une visite à domicile réservée |
 | `/portal/shares` | Qui peut lire vos résultats, et le lien vers un seul compte rendu |
@@ -43,7 +44,20 @@ Un compte rendu est une copie figée de résultats diffusés, assemblée par le 
 
 - Un compte rendu corrigé est une **nouvelle version**. La précédente est conservée telle quelle, et la page vous dit quelle version vous lisez et s’il en existe une plus récente.
 - Les **questions et notes** sous un compte rendu sont en ajout seul. Rien de ce qui y est écrit n’est modifié ni supprimé.
+- **PDF à lire ou à imprimer** est le compte rendu sous forme de vrai document : le laboratoire, votre nom, chaque valeur avec son unité, son intervalle et son signalement, et la version. Le personnel du laboratoire imprime le même fichier, les deux ne peuvent donc pas différer.
 - **Télécharger** donne le compte rendu en **message HL7 v2** ou en **paquet FHIR R4** : *« des fichiers destinés à un autre système. Il n’y a pas de flux en direct ; rien n’est donc envoyé nulle part, sauf si vous envoyez vous-même le fichier. »* Voyez [HL7 v2 et FHIR sous forme de fichiers](./interoperability.md#hl7-v2-and-fhir-r4-as-files).
+
+## Une analyse dans le temps {/* #one-test-over-time */}
+
+Sur un compte rendu, choisissez le nom d’une analyse. **`/portal/results/:resultId`** trace sur une ligne tous les résultats diffusés de cette analyse, avec l’intervalle habituel derrière, dit de combien le plus récent a changé depuis la fois précédente, et les énumère tous dans un tableau.
+
+Les résultats dans une autre unité, ou écrits en mots, figurent seulement dans le tableau. **La ligne ne relie jamais deux unités.** Comme le reste du portail, la page dit ce qui a changé, pas ce que cela signifie.
+
+## Le code d’un compte rendu imprimé {/* #the-code-on-a-printed-report */}
+
+Le PDF porte un code QR et un code court de douze caractères. La personne qui tient le papier peut le scanner, ou saisir le code sur [labflow.aoneahsan.com/check](https://labflow.aoneahsan.com/check/), sans se connecter. La page répond par le laboratoire, le numéro, la version et la date du compte rendu, et dit si une version plus récente l’a remplacé.
+
+Elle **ne montre jamais à qui est le compte rendu, ce qui a été analysé ni ce qui a été trouvé**. Un code mal saisi est distingué d’un code jamais émis, pour que vous sachiez quand le relire.
 
 ## Les factures, sans paiement en ligne {/* #invoices-without-a-checkout */}
 

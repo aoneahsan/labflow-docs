@@ -19,6 +19,8 @@ image: /img/labflow-social-card.png
 
 `/tests/orders` e `/tests/orders/:orderId` são endereços mais antigos da mesma coisa. Ainda funcionam: os dois trazem para cá, e o segundo **traz o pedido junto** em vez de deixar você na lista vazia.
 
+Quando um laudo foi liberado, um técnico sênior, um patologista, o gerente do laboratório ou o responsável pela qualidade pode baixar cada versão em **PDF** pelo painel. É o mesmo arquivo que o paciente baixa, com [um código que qualquer pessoa pode conferir](./patient-portal.md#the-code-on-a-printed-report).
+
 ## A forma de um pedido {/* #the-shape-of-an-order */}
 
 **Um pedido pode precisar de três tubos, e um tubo pode servir a seis exames.** Essa relação de muitos para muitos é a realidade do laboratório, não um incômodo, e por isso o LabFlow mantém três registros separados: o pedido, a amostra e o **exame pedido**.

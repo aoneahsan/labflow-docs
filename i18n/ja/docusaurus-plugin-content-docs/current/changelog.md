@@ -14,6 +14,13 @@ image: /img/labflow-social-card.png
 
 **作り直したLabFlowは、2026年8月24日から[labflow.aoneahsan.com](https://labflow.aoneahsan.com)で動いています。** 下の項目はウェブアプリケーションのリリース1回分で、新しい順に並んでいます。Androidアプリも同じリリースに続きます。アプリの現状は[Androidアプリ](./getting-started/android-app.md)にあります。
 
+## 2026年12月31日 — 紙の報告書と、一つの検査の推移 {/* #31-december-2026--the-report-on-paper-and-a-test-over-time */}
+
+- 患者は報告書をPDFでダウンロードでき、スタッフは同じファイルを印刷できます。[患者ポータル](./user-guide/patient-portal.md#reports-and-their-versions)をご覧ください。
+- すべてのPDFにコードが付きます。紙を手にしている人は [labflow.aoneahsan.com/check](https://labflow.aoneahsan.com/check/) で、どの検査室が発行したか、新しいバージョンがあるかを確認できます。名前も検査結果も表示されません。
+- 報告書で検査の名前を選ぶと、その検査の推移が見られます。[一つの検査の推移](./user-guide/patient-portal.md#one-test-over-time)をご覧ください。
+- 患者の記録では、**SMSを送る**の横に**WhatsAppで送る**が加わりました。[患者](./user-guide/patients.md)をご覧ください。
+
 ## 2026年12月29日 — ログインしたまま使えます {/* #29-december-2026--staying-signed-in */}
 
 - 検査室が選ばない限り、時間の経過でログアウトされることはなくなりました。オーナーと管理者は、「設定」→「管理」で選べます。操作がないまま15分、30分、2時間が経過したとき、毎日、または指定した日数ごとです。以前の初期値の30分のままだった検査室では、オフになりました。[設定](./user-guide/settings.md)をご覧ください。

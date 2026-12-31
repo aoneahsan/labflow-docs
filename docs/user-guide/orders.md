@@ -19,6 +19,8 @@ image: /img/labflow-social-card.png
 
 `/tests/orders` and `/tests/orders/:orderId` are older addresses for the same thing. They still work: both redirect here, and the second one **carries the order with it** rather than dropping you on the bare list.
 
+When a report has been released, a senior technician, pathologist, laboratory manager or quality officer can take each version as a **PDF** from the drawer. It is the same file the patient downloads, with [a code anyone can check](./patient-portal.md#the-code-on-a-printed-report).
+
 ## The shape of an order {/* #the-shape-of-an-order */}
 
 **One order can need three tubes, and one tube can serve six tests.** That many-to-many relationship is the domain, not an inconvenience, so LabFlow keeps three separate records: the order, the specimen, and the **ordered test**.

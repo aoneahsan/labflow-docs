@@ -19,6 +19,8 @@ image: /img/labflow-social-card.png
 
 `/tests/orders` y `/tests/orders/:orderId` son direcciones antiguas de lo mismo. Siguen funcionando: las dos llevan aquí, y la segunda **trae consigo la solicitud** en lugar de dejarlo en la lista sin más.
 
+Cuando un informe se ha emitido, un técnico sénior, un patólogo, el gerente del laboratorio o el responsable de calidad pueden descargar cada versión en **PDF** desde el panel. Es el mismo archivo que descarga el paciente, con [un código que cualquiera puede comprobar](./patient-portal.md#the-code-on-a-printed-report).
+
 ## La forma de una solicitud {/* #the-shape-of-an-order */}
 
 **Una solicitud puede necesitar tres tubos, y un tubo puede servir para seis pruebas.** Esa relación de muchos a muchos es el trabajo mismo, no un estorbo, así que LabFlow lleva tres registros separados: la solicitud, la muestra y la **prueba solicitada**.

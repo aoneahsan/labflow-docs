@@ -26,6 +26,7 @@ El laboratorio conecta su cuenta con su ficha de paciente. Hasta que un laborato
 | `/portal/history` | *“Todo, con lo más antiguo al final.”* Cada resultado y cada mensaje, de todos los laboratorios, en una lista de la que no se quita nada. Filtros: Todo, Resultados, Mensajes |
 | `/portal/notifications` | Mensajes sobre sus resultados y visitas |
 | `/portal/reports/:reportId` | Un informe, con sus versiones y sus notas |
+| `/portal/results/:resultId` | Una prueba a lo largo del tiempo, de todos los laboratorios que la midieron |
 | `/portal/invoices/:invoiceId` | Una factura y cómo se salda |
 | `/portal/orders/:orderId` · `/portal/home-collections/:collectionId` | Una solicitud, o una visita a domicilio reservada |
 | `/portal/shares` | Quién puede leer sus resultados, y el enlace a un solo informe |
@@ -43,7 +44,20 @@ Un informe es una copia fija de resultados emitidos que reúne el laboratorio. N
 
 - Un informe corregido es una **versión nueva**. La anterior se conserva exactamente como estaba, y la página le dice qué versión está leyendo y si hay una más reciente.
 - A las **preguntas y notas** que hay bajo un informe solo se agrega. Nada de lo que se escribe ahí se edita ni se elimina.
+- **PDF para leer o imprimir** es el informe como documento de verdad: el laboratorio, su nombre, cada valor con su unidad, su rango y su marca, y la versión. El personal del laboratorio imprime el mismo archivo, así que no pueden diferir.
 - **Descargar** entrega el informe como **mensaje HL7 v2** o como **paquete FHIR R4**: *“archivos para que los lea otro sistema. No hay conexión en tiempo real, así que no se envía nada a ningún lugar a menos que usted mismo envíe el archivo.”* Vea [HL7 v2 y FHIR como archivos](./interoperability.md#hl7-v2-and-fhir-r4-as-files).
+
+## Una prueba a lo largo del tiempo {/* #one-test-over-time */}
+
+En un informe, elija el nombre de una prueba. **`/portal/results/:resultId`** dibuja en una línea todos los resultados emitidos de esa prueba, con el rango habitual detrás, dice cuánto ha cambiado el más reciente desde la vez anterior y los enumera todos en una tabla.
+
+Los resultados en otra unidad, o escritos con palabras, aparecen solo en la tabla. **La línea nunca une dos unidades.** Como el resto del portal, la página dice qué ha cambiado y no qué significa.
+
+## El código de un informe impreso {/* #the-code-on-a-printed-report */}
+
+El PDF lleva un código QR y un código corto de doce caracteres. Quien tenga el papel puede escanearlo, o escribir el código en [labflow.aoneahsan.com/check](https://labflow.aoneahsan.com/check/), sin iniciar sesión. La página responde con el laboratorio, el número, la versión y la fecha del informe, y si una versión más reciente lo ha sustituido.
+
+**Nunca muestra de quién es el informe, qué se analizó ni qué se encontró.** Un código mal escrito se distingue de uno que nunca se emitió, para que sepa cuándo volver a leerlo.
 
 ## Facturas, sin proceso de pago {/* #invoices-without-a-checkout */}
 

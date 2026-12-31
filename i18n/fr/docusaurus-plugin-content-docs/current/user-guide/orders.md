@@ -19,6 +19,8 @@ image: /img/labflow-social-card.png
 
 `/tests/orders` et `/tests/orders/:orderId` sont d’anciennes adresses pour la même chose. Elles fonctionnent toujours : les deux redirigent ici, et la seconde **emporte la demande avec elle** au lieu de vous laisser devant la liste.
 
+Une fois un compte rendu diffusé, un technicien principal, un pathologiste, le responsable du laboratoire ou le responsable qualité peut récupérer chaque version en **PDF** depuis le panneau. C’est le même fichier que celui que télécharge le patient, avec [un code que tout le monde peut vérifier](./patient-portal.md#the-code-on-a-printed-report).
+
 ## La forme d’une demande {/* #the-shape-of-an-order */}
 
 **Une demande peut exiger trois tubes, et un tube peut servir à six analyses.** Cette relation de plusieurs à plusieurs est la réalité du métier, pas une gêne, et LabFlow tient donc trois enregistrements distincts : la demande, le prélèvement et **l’analyse demandée**.
