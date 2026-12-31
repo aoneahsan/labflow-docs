@@ -31,7 +31,7 @@ image: /img/labflow-social-card.png
 | 说法 | 现状 |
 |---|---|
 | 读取患者记录的 AI | **尚未开发。** [AI 帮助](./user-guide/ai-help.md)处理的是操作规程和关于 LabFlow 的问题，从不会得到患者、检验申请、标本或结果 |
-| 与分析仪、电子病历或医院系统的 HL7、ASTM 或 FHIR 实时接口 | **尚未开发。** HL7 v2 和 FHIR R4 [以文件形式导出和导入](./user-guide/interoperability.md)；没有任何内容会自动发送或接收 |
+| 与分析仪、电子病历或医院系统的 HL7、ASTM 或 FHIR 实时接口 | **尚未开发。** HL7 v2 和 FHIR R4 [以文件形式导出和导入](./user-guide/interoperability.md)；没有任何内容会自动发送或接收；结果也可以[从分析仪导出的文件](./user-guide/result-entry.md#results-from-an-analysers-file)录入 |
 | 经过验证的电子病历厂商映射（Epic、Cerner 等） | **尚未开发，也从未**针对任何电子病历厂商**做过验证** |
 | iOS 应用 | **尚未开发，也没有计划** |
 | 浏览器扩展或电子病历插件 | **尚未开发** |

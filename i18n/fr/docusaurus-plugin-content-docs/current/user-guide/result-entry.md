@@ -31,6 +31,12 @@ Tout l’intérêt de l’écran est que le contexte arrive avec le champ. L’i
 
 Voyez [bilans et intervalles de référence](./panels-and-reference-ranges.md) pour savoir comment l’intervalle est choisi.
 
+## Résultats du fichier d’un automate {/* #results-from-an-analysers-file */}
+
+**Depuis un fichier**, sur cette page, ouvre `/results/import`. Choisissez le fichier CSV ou texte exporté par votre automate, dites une seule fois quelle colonne porte le numéro d’échantillon, l’analyse et le résultat, et LabFlow s’en souvient pour le fichier suivant. Le fichier est lu dans votre navigateur et n’est pas conservé. La limite est de 1 Mo et 1 000 résultats.
+
+Vous voyez ensuite chaque ligne, avec la raison à côté de celles qui restent dehors : un échantillon inconnu, une analyse non demandée, une autre unité, un résultat qui a déjà une valeur. **Rien n’est converti et rien n’est remplacé.** Ce qui entre est *saisi*, exactement comme si vous l’aviez tapé, et attend toujours sa [vérification](./result-review-and-release.md).
+
 ## Un seul chemin d’écriture, en ligne ou hors ligne {/* #one-write-path-online-or-offline */}
 
 Une saisie est écrite par **une seule fonction**, et cette fonction est **idempotente sur une clé de saisie** créée avant l’écriture.

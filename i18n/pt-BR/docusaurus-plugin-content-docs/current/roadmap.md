@@ -31,7 +31,7 @@ Algumas aparecem aqui porque uma versão antiga deste site as afirmava. Nenhuma 
 | Afirmação | Situação |
 |---|---|
 | IA que lê registros de pacientes | **Não existe.** A [ajuda por IA](./user-guide/ai-help.md) trabalha com procedimentos e com perguntas sobre o LabFlow, e nunca recebe um paciente, um pedido, uma amostra ou um resultado |
-| Uma interface HL7, ASTM ou FHIR ao vivo com analisadores, um prontuário eletrônico ou um sistema hospitalar | **Não existe.** HL7 v2 e FHIR R4 são [exportados e importados como arquivos](./user-guide/interoperability.md); nada é enviado ou recebido automaticamente |
+| Uma interface HL7, ASTM ou FHIR ao vivo com analisadores, um prontuário eletrônico ou um sistema hospitalar | **Não existe.** HL7 v2 e FHIR R4 são [exportados e importados como arquivos](./user-guide/interoperability.md); nada é enviado ou recebido automaticamente; resultados também podem vir [de um arquivo que um analisador exporta](./user-guide/result-entry.md#results-from-an-analysers-file) |
 | Mapeamentos validados com fornecedores de prontuário eletrônico (Epic, Cerner e outros) | **Não existem, e nunca foram validados** com nenhum fornecedor |
 | Um aplicativo para iOS | **Não existe, e não está planejado** |
 | Uma extensão de navegador ou um complemento de prontuário eletrônico | **Não existe** |

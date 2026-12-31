@@ -14,6 +14,12 @@ image: /img/labflow-social-card.png
 
 **La versión rehecha de LabFlow es la aplicación en funcionamiento en [labflow.aoneahsan.com](https://labflow.aoneahsan.com) desde el 24 de agosto de 2026.** Cada entrada es una versión de la aplicación web, con la más nueva primero. La aplicación para Android sigue las mismas versiones; su propio estado está en [La aplicación para Android](./getting-started/android-app.md).
 
+## 31 de diciembre de 2026: acceso para la familia y resultados desde un archivo {/* #31-december-2026--family-access-and-results-from-a-file */}
+
+- Un paciente puede dejar que un familiar o un cuidador lea sus resultados, y detenerlo cuando quiera. Vea [Alguien de su confianza](./user-guide/patient-portal.md#somebody-you-trust).
+- Un laboratorio puede dejar que la madre, el padre o el tutor de un menor lea los informes emitidos de ese menor. Vea [Pacientes](./user-guide/patients.md#a-parent-or-guardian).
+- Los resultados pueden entrar desde un archivo CSV o de texto que exporte un analizador. Vea [Registro de resultados](./user-guide/result-entry.md#results-from-an-analysers-file).
+
 ## 31 de diciembre de 2026: el informe en papel y una prueba a lo largo del tiempo {/* #31-december-2026--the-report-on-paper-and-a-test-over-time */}
 
 - Los pacientes pueden descargar un informe en PDF, y el personal puede imprimir el mismo archivo. Vea [El portal del paciente](./user-guide/patient-portal.md#reports-and-their-versions).

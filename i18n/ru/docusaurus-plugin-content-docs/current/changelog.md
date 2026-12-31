@@ -14,6 +14,12 @@ image: /img/labflow-social-card.png
 
 **Новая версия LabFlow работает по адресу [labflow.aoneahsan.com](https://labflow.aoneahsan.com) с 24 августа 2026 года.** Каждая запись ниже — один выпуск веб-приложения, последний стоит первым. Приложение для Android идёт за теми же выпусками; о нём рассказано на странице [«Приложение для Android»](./getting-started/android-app.md).
 
+## 31 декабря 2026 года — доступ для близких и результаты из файла {/* #31-december-2026--family-access-and-results-from-a-file */}
+
+- Пациент может разрешить родственнику или помощнику читать свои результаты и закрыть доступ в любой момент. См. [Тот, кому вы доверяете](./user-guide/patient-portal.md#somebody-you-trust).
+- Лаборатория может разрешить родителю или опекуну ребёнка читать выданные отчёты этого ребёнка. См. [Пациенты](./user-guide/patients.md#a-parent-or-guardian).
+- Результаты можно внести из файла CSV или текстового файла, выгруженного анализатором. См. [Ввод результатов](./user-guide/result-entry.md#results-from-an-analysers-file).
+
 ## 31 декабря 2026 года — отчёт на бумаге и один анализ во времени {/* #31-december-2026--the-report-on-paper-and-a-test-over-time */}
 
 - Пациенты могут скачать отчёт в PDF, а сотрудники — напечатать тот же файл. Смотрите [Портал пациента](./user-guide/patient-portal.md#reports-and-their-versions).

@@ -55,6 +55,10 @@ The patient's own contact details are for the patient. They are **never used to 
 
 **Send a text** and **Send on WhatsApp** open your own messaging app with a short message already written. You read it and you send it; LabFlow sends nothing. The message holds **no result, no test name and no laboratory name**. WhatsApp also works from a computer. The link is not shown when the number's country cannot be told.
 
+## A parent or guardian {/* #a-parent-or-guardian */}
+
+When a patient is under 18, the front desk, a laboratory manager or the owner can press **Add a parent or guardian** on the patient’s overview. Check the person’s document first: the page asks you to confirm that you did, and keeps your name with it. The guardian reads the reports your laboratory has released, from their own account. The access **ends by itself on the child’s 18th birthday**, and you can stop it sooner.
+
 ## Patient alerts {/* #patient-alerts */}
 
 An alert is one line, read at a glance, with a tone — a warning or an error. It records **who added it and what it changes**, because that is what stops the next reader deleting it when they cannot tell whether it still applies.

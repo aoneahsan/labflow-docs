@@ -31,6 +31,12 @@ image: /img/labflow-social-card.png
 
 区间如何选出，请看[检验组合与参考范围](./panels-and-reference-ranges.md)。
 
+## 从分析仪文件录入结果 {/* #results-from-an-analysers-file */}
+
+本页的**从文件录入**会打开 `/results/import`。选择分析仪导出的 CSV 或文本文件，只需指明一次哪一列是样本编号、检验项目和结果，LabFlow 就会为下一个文件记住。文件在您的浏览器中读取，不会保存。上限为 1 MB 和 1,000 个结果。
+
+随后您会看到每一行，未录入的行旁边写有原因：样本未知、检验未申请、单位不同、结果已有数值。**不做任何换算，也不替换任何内容。** 录入的结果状态为*已录入*，与您手工输入完全一样，仍需等待[审核](./result-review-and-release.md)。
+
 ## 在线或离线，只有一条写入路径 {/* #one-write-path-online-or-offline */}
 
 录入由**一个函数**写入，这个函数**以写入前生成的录入键保证幂等**。

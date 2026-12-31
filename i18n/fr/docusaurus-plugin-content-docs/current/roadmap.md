@@ -31,7 +31,7 @@ Certains de ces points sont nommés parce qu’une ancienne version de ce site l
 | Affirmation | État |
 |---|---|
 | Une IA qui lit les dossiers des patients | **Pas construite.** L’[aide par IA](./user-guide/ai-help.md) travaille sur les procédures et sur les questions à propos de LabFlow, et ne reçoit jamais un patient, une demande, un prélèvement ou un résultat |
-| Une interface HL7, ASTM ou FHIR en direct avec des automates, un dossier médical ou un système hospitalier | **Pas construite.** HL7 v2 et FHIR R4 s’[exportent et s’importent sous forme de fichiers](./user-guide/interoperability.md) ; rien n’est envoyé ni reçu automatiquement |
+| Une interface HL7, ASTM ou FHIR en direct avec des automates, un dossier médical ou un système hospitalier | **Pas construite.** HL7 v2 et FHIR R4 s’[exportent et s’importent sous forme de fichiers](./user-guide/interoperability.md) ; rien n’est envoyé ni reçu automatiquement; des résultats peuvent aussi venir [d’un fichier exporté par un automate](./user-guide/result-entry.md#results-from-an-analysers-file) |
 | Des correspondances validées avec des éditeurs de dossiers médicaux (Epic, Cerner et d’autres) | **Pas construites, et jamais validées** avec un éditeur |
 | Une application iOS | **Pas construite, et pas prévue** |
 | Une extension de navigateur ou un module pour dossier médical | **Pas construit** |

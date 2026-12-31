@@ -14,6 +14,12 @@ image: /img/labflow-social-card.png
 
 **作り直したLabFlowは、2026年8月24日から[labflow.aoneahsan.com](https://labflow.aoneahsan.com)で動いています。** 下の項目はウェブアプリケーションのリリース1回分で、新しい順に並んでいます。Androidアプリも同じリリースに続きます。アプリの現状は[Androidアプリ](./getting-started/android-app.md)にあります。
 
+## 2026年12月31日 — 家族のアクセスと、ファイルからの検査結果 {/* #31-december-2026--family-access-and-results-from-a-file */}
+
+- 患者は、家族や介護者に検査結果を読んでもらい、いつでも止められます。[信頼する人](./user-guide/patient-portal.md#somebody-you-trust)をご覧ください。
+- 検査室は、お子さんの保護者が、そのお子さんの発行済みの報告書を読めるようにできます。[患者](./user-guide/patients.md#a-parent-or-guardian)をご覧ください。
+- 分析装置が書き出したCSVまたはテキストファイルから検査結果を取り込めます。[検査結果の入力](./user-guide/result-entry.md#results-from-an-analysers-file)をご覧ください。
+
 ## 2026年12月31日 — 紙の報告書と、一つの検査の推移 {/* #31-december-2026--the-report-on-paper-and-a-test-over-time */}
 
 - 患者は報告書をPDFでダウンロードでき、スタッフは同じファイルを印刷できます。[患者ポータル](./user-guide/patient-portal.md#reports-and-their-versions)をご覧ください。

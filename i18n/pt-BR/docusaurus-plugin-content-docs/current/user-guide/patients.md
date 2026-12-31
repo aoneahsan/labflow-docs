@@ -55,6 +55,10 @@ Os contatos do próprio paciente são para falar com o paciente. Eles **nunca s�
 
 **Enviar SMS** e **Enviar pelo WhatsApp** abrem o seu próprio aplicativo de mensagens com uma mensagem curta já escrita. Você lê e você envia; o LabFlow não envia nada. A mensagem **não traz resultado, nome de exame nem nome do laboratório**. O WhatsApp também funciona no computador. O link não aparece quando não dá para saber de que país é o número.
 
+## Mãe, pai ou responsável {/* #a-parent-or-guardian */}
+
+Quando um paciente tem menos de 18 anos, a recepção, o gerente do laboratório ou o proprietário pode usar **Adicionar mãe, pai ou responsável** na visão geral do paciente. Confira antes o documento da pessoa: a página pede que você confirme que fez isso e guarda o seu nome. O responsável lê pela própria conta os laudos que o seu laboratório liberou. O acesso **termina sozinho no dia em que o paciente faz 18 anos**, e você pode interromper antes.
+
 ## Alertas do paciente {/* #patient-alerts */}
 
 Um alerta é uma linha, lida de relance, com um tom: aviso ou erro. Ele registra **quem o adicionou e o que ele muda**, porque é isso que impede o próximo leitor de apagá-lo por não saber se ainda vale.

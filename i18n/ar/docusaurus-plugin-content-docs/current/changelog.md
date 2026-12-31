@@ -14,6 +14,12 @@ image: /img/labflow-social-card.png
 
 **النسخة المعاد بناؤها من LabFlow هي التطبيق العامل على [labflow.aoneahsan.com](https://labflow.aoneahsan.com) منذ 24 أغسطس 2026.** وكل بند أدناه إصدار واحد من تطبيق الويب، الأحدث أولًا. ويتبع تطبيق Android الإصدارات نفسها؛ وحالته في [تطبيق Android](./getting-started/android-app.md).
 
+## 31 ديسمبر 2026 — وصول العائلة، والنتائج من ملف {/* #31-december-2026--family-access-and-results-from-a-file */}
+
+- يستطيع المريض أن يسمح لقريب أو مرافق بقراءة نتائجه، وأن يوقف ذلك في أي وقت. انظر [شخص تثق به](./user-guide/patient-portal.md#somebody-you-trust).
+- يستطيع المختبر أن يسمح لأحد والدي الطفل أو الوصي عليه بقراءة تقارير ذلك الطفل الصادرة. انظر [المرضى](./user-guide/patients.md#a-parent-or-guardian).
+- يمكن أن تأتي النتائج من ملف CSV أو ملف نصي يصدّره جهاز التحليل. انظر [إدخال النتائج](./user-guide/result-entry.md#results-from-an-analysers-file).
+
 ## 31 ديسمبر 2026 — التقرير على الورق، وفحص واحد عبر الزمن {/* #31-december-2026--the-report-on-paper-and-a-test-over-time */}
 
 - يستطيع المرضى تنزيل التقرير كملف PDF، ويستطيع الموظفون طباعة الملف نفسه. راجع [بوابة المريض](./user-guide/patient-portal.md#reports-and-their-versions).

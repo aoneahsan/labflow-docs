@@ -55,6 +55,10 @@ Los datos de contacto del paciente son para el paciente. **Nunca se usan para en
 
 **Enviar un SMS** y **Enviar por WhatsApp** abren su propia aplicación de mensajes con un mensaje breve ya escrito. Usted lo lee y usted lo envía; LabFlow no envía nada. El mensaje **no lleva ningún resultado, ni el nombre de una prueba, ni el del laboratorio**. WhatsApp funciona también desde un ordenador. El enlace no aparece cuando no se puede saber de qué país es el número.
 
+## Madre, padre o tutor {/* #a-parent-or-guardian */}
+
+Cuando un paciente es menor de 18 años, la recepción, el gerente del laboratorio o el propietario pueden pulsar **Añadir madre, padre o tutor** en el resumen del paciente. Compruebe antes el documento de esa persona: la página le pide que confirme que lo hizo y guarda su nombre. El tutor lee desde su propia cuenta los informes que su laboratorio ha emitido. El acceso **termina por sí solo el día en que el menor cumple 18 años**, y usted puede detenerlo antes.
+
 ## Alertas del paciente {/* #patient-alerts */}
 
 Una alerta es una línea que se lee de un vistazo, con un tono: advertencia o error. Registra **quién la agregó y qué cambia**, porque eso evita que el siguiente lector la borre cuando no puede saber si todavía vale.

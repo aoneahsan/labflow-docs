@@ -30,6 +30,7 @@ Quem liga a sua conta ao seu registro de paciente é o laboratório. Até que um
 | `/portal/invoices/:invoiceId` | Uma fatura e como ela é quitada |
 | `/portal/orders/:orderId` · `/portal/home-collections/:collectionId` | Um pedido, ou uma visita domiciliar agendada |
 | `/portal/shares` | Quem pode ler os seus resultados, e o link de um só laudo |
+| `/portal/people` · `/portal/people/:accessId` | As pessoas que deixam você ler os resultados delas, e o registro de uma delas |
 | `/portal/profile` | *"O que guardamos sobre você, e quem colocou ali."* |
 
 ## Resultados em palavras simples {/* #results-in-plain-words */}
@@ -72,6 +73,14 @@ A página de uma fatura mostra o que ela cobre e de quem é. **Nada pode ser com
 **Devolver o acesso.** Um profissional cujo acesso você retirou continua na página, com o dia em que você o retirou e o botão **Devolver o acesso**. Isso vale na hora, e a confirmação oferece **Desfazer**. Se o profissional não trabalha mais com o laboratório que fez os seus exames, a página diz isso em vez de oferecer o botão. Um link de um só laudo não pode ser devolvido; crie um novo.
 
 **Link de um só laudo.** Para mostrar um laudo a alguém que não está na lista, crie um link para ele. Ele abre em `/portal/shared/:token`, não pede login, mostra aquele laudo com todos os seus exames e mais nada, e **deixa de funcionar sozinho depois de sete dias**. Você pode encerrá-lo antes. Um link não é um login: qualquer pessoa que o tenha pode abrir aquele laudo, então envie-o como enviaria qualquer coisa particular.
+
+## Alguém de confiança {/* #somebody-you-trust */}
+
+Em `/portal/shares`, **Adicionar alguém** permite que um parente ou um cuidador leia o seu registro pela própria conta. Você escolhe **Seus resultados** ou **Seus resultados e agendamentos**. A pessoa recebe por e-mail um link que funciona por 14 dias e entra com a conta Google desse endereço. O e-mail não traz nenhuma informação de saúde.
+
+Ela lê os seus laudos liberados, o PDF e cada exame ao longo do tempo, e **não pode mudar nada**. Você vê quando ela abriu o seu registro pela última vez. A interrupção vale na hora e o motivo não é informado; **Devolver o acesso** desfaz. Cinco pessoas podem ler um registro ao mesmo tempo.
+
+Quem lê por alguém encontra essa pessoa em **Pessoas de quem você cuida** (`/portal/people`). Cada página diz de quem é o registro aberto.
 
 ## Os seus dados {/* #your-details */}
 

@@ -31,7 +31,7 @@ image: /img/labflow-social-card.png
 | 内容 | 現状 |
 |---|---|
 | 患者の記録を読むAI | **ありません。** [AIヘルプ](./user-guide/ai-help.md)が扱うのは手順書とLabFlowについての質問で、患者、検査依頼、検体、検査結果が渡されることは決してありません |
-| 分析装置、EMR、病院システムとのHL7、ASTM、FHIRの直接のインターフェース | **ありません。** HL7 v2とFHIR R4は[ファイルとして書き出し、取り込みます](./user-guide/interoperability.md)。自動で送受信するものはありません |
+| 分析装置、EMR、病院システムとのHL7、ASTM、FHIRの直接のインターフェース | **ありません。** HL7 v2とFHIR R4は[ファイルとして書き出し、取り込みます](./user-guide/interoperability.md)。自動で送受信するものはありません。検査結果は[分析装置が書き出したファイル](./user-guide/result-entry.md#results-from-an-analysers-file)からも取り込めます |
 | 検証済みのEMRベンダー対応（Epic、Cernerなど） | **ありません。** どのEMRベンダーに対しても、**検証したことはありません** |
 | iOSアプリケーション | **なく、予定もありません** |
 | ブラウザー拡張機能、またはEMR用のアドオン | **ありません** |

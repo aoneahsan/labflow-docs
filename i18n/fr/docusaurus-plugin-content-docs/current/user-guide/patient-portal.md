@@ -30,6 +30,7 @@ C’est le laboratoire qui relie votre compte à votre fiche de patient. Tant qu
 | `/portal/invoices/:invoiceId` | Une facture et la façon dont elle se règle |
 | `/portal/orders/:orderId` · `/portal/home-collections/:collectionId` | Une demande, ou une visite à domicile réservée |
 | `/portal/shares` | Qui peut lire vos résultats, et le lien vers un seul compte rendu |
+| `/portal/people` · `/portal/people/:accessId` | Les personnes qui vous laissent lire leurs résultats, et le dossier de l’une d’elles |
 | `/portal/profile` | *« Ce que nous détenons sur vous, et qui l’y a inscrit. »* |
 
 ## Des résultats en mots simples {/* #results-in-plain-words */}
@@ -72,6 +73,14 @@ La page d’une facture montre ce qu’elle couvre et de qui elle vient. **Rien 
 **Rendre l’accès.** Un clinicien dont vous avez retiré l’accès reste sur la page, avec la date du retrait et le bouton **Rendre l’accès**. L’effet est immédiat, et la confirmation propose **Annuler**. Si le clinicien ne travaille plus avec le laboratoire qui a fait vos analyses, la page le dit au lieu de proposer le bouton. Un lien vers un seul compte rendu ne peut pas être rendu ; créez-en un nouveau.
 
 **Le lien vers un seul compte rendu.** Pour montrer un compte rendu à quelqu’un qui n’est pas dans la liste, créez un lien pour celui-ci. Il s’ouvre sous `/portal/shared/:token`, sans connexion, montre ce compte rendu avec toutes ses analyses et rien d’autre, et **cesse tout seul de fonctionner au bout de sept jours**. Vous pouvez l’arrêter avant. Un lien n’est pas une connexion : toute personne qui le détient peut ouvrir ce compte rendu. Envoyez-le donc comme vous enverriez n’importe quoi de confidentiel.
+
+## Une personne de confiance {/* #somebody-you-trust */}
+
+Sur `/portal/shares`, **Ajouter quelqu’un** permet à un proche ou à un aidant de lire votre dossier depuis son propre compte. Vous choisissez **Vos résultats** ou **Vos résultats et rendez-vous**. Cette personne reçoit par e-mail un lien valable 14 jours et se connecte avec le compte Google de cette adresse. L’e-mail ne contient aucune information de santé.
+
+Elle lit vos comptes rendus remis, le PDF et chaque analyse dans le temps, et **ne peut rien changer**. Vous voyez quand elle a ouvert votre dossier pour la dernière fois. L’arrêt est immédiat et la raison ne lui est pas donnée ; **Rendre l’accès** l’annule. Cinq personnes peuvent lire un dossier en même temps.
+
+Qui lit pour quelqu’un le retrouve sous **Vos proches** (`/portal/people`). Chaque page y dit de qui est le dossier ouvert.
 
 ## Vos coordonnées {/* #your-details */}
 

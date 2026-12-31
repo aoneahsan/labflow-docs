@@ -31,7 +31,7 @@ Some of these are named because an earlier version of this site claimed them. No
 | Claim | Status |
 |---|---|
 | AI that reads patient records | **Not built.** The [AI help](./user-guide/ai-help.md) works on procedures and on questions about LabFlow, and is never given a patient, order, specimen or result |
-| A live HL7, ASTM or FHIR interface to analysers, an EMR or a hospital system | **Not built.** HL7 v2 and FHIR R4 are [exported and imported as files](./user-guide/interoperability.md); nothing is sent or received automatically |
+| A live HL7, ASTM or FHIR interface to analysers, an EMR or a hospital system | **Not built.** HL7 v2 and FHIR R4 are [exported and imported as files](./user-guide/interoperability.md); nothing is sent or received automatically; results can also come in [from a file an analyser exports](./user-guide/result-entry.md#results-from-an-analysers-file) |
 | Validated EMR vendor mappings (Epic, Cerner, and others) | **Not built, and never validated** against any EMR vendor |
 | An iOS application | **Not built, and not planned** |
 | A browser extension or an EMR add-on | **Not built** |

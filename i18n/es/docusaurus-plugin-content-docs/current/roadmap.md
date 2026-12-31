@@ -31,7 +31,7 @@ Algunas de estas cosas se nombran porque una versión anterior de este sitio las
 | Afirmación | Estado |
 |---|---|
 | IA que lee fichas de pacientes | **No está hecho.** La [ayuda de IA](./user-guide/ai-help.md) trabaja con procedimientos y con preguntas sobre LabFlow, y nunca recibe un paciente, una solicitud, una muestra ni un resultado |
-| Una interfaz HL7, ASTM o FHIR en tiempo real con analizadores, historias clínicas o un sistema hospitalario | **No está hecho.** HL7 v2 y FHIR R4 se [exportan e importan como archivos](./user-guide/interoperability.md); nada se envía ni se recibe automáticamente |
+| Una interfaz HL7, ASTM o FHIR en tiempo real con analizadores, historias clínicas o un sistema hospitalario | **No está hecho.** HL7 v2 y FHIR R4 se [exportan e importan como archivos](./user-guide/interoperability.md); nada se envía ni se recibe automáticamente; los resultados también pueden entrar [desde un archivo que exporta un analizador](./user-guide/result-entry.md#results-from-an-analysers-file) |
 | Correspondencias validadas con proveedores de historias clínicas (Epic, Cerner y otros) | **No está hecho, y nunca se ha validado** con ningún proveedor de historias clínicas |
 | Una aplicación para iOS | **No está hecha ni está prevista** |
 | Una extensión de navegador o un complemento para historias clínicas | **No está hecho** |

@@ -31,6 +31,12 @@ A razão de ser da tela é que o contexto chega junto com o campo. O intervalo d
 
 Veja em [painéis e intervalos de referência](./panels-and-reference-ranges.md) como o intervalo é escolhido.
 
+## Resultados do arquivo de um analisador {/* #results-from-an-analysers-file */}
+
+**De um arquivo**, nesta página, abre `/results/import`. Escolha o arquivo CSV ou de texto que o seu analisador exportou, diga uma única vez qual coluna é o número da amostra, o exame e o resultado, e o LabFlow se lembra disso no próximo arquivo. O arquivo é lido no seu navegador e não é guardado. O limite é de 1 MB e 1.000 resultados.
+
+Em seguida você vê cada linha, com o motivo ao lado das que ficam de fora: uma amostra desconhecida, um exame que não foi pedido, outra unidade, um resultado que já tem valor. **Nada é convertido e nada é substituído.** O que entra fica *registrado*, como se você tivesse digitado, e continua aguardando [revisão](./result-review-and-release.md).
+
 ## Um só caminho de gravação, com ou sem conexão {/* #one-write-path-online-or-offline */}
 
 Um registro é gravado por **uma única função**, e essa função é **idempotente para uma chave** criada antes da gravação.

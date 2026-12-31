@@ -30,6 +30,7 @@ El laboratorio conecta su cuenta con su ficha de paciente. Hasta que un laborato
 | `/portal/invoices/:invoiceId` | Una factura y cómo se salda |
 | `/portal/orders/:orderId` · `/portal/home-collections/:collectionId` | Una solicitud, o una visita a domicilio reservada |
 | `/portal/shares` | Quién puede leer sus resultados, y el enlace a un solo informe |
+| `/portal/people` · `/portal/people/:accessId` | Las personas que le dejan leer sus resultados, y el registro de una de ellas |
 | `/portal/profile` | *“Qué tenemos sobre usted y quién lo puso ahí.”* |
 
 ## Resultados con palabras sencillas {/* #results-in-plain-words */}
@@ -72,6 +73,14 @@ La página de una factura muestra qué incluye y de quién es. **En el portal no
 **Devolver el acceso.** Un profesional clínico al que detuvo sigue en la página, marcado con el día en que lo hizo y con **Devolver el acceso**. Vale de inmediato, y la confirmación ofrece **Deshacer**. Si ya no trabaja con el laboratorio que hizo sus pruebas, la página lo dice en lugar de ofrecer el botón. Un enlace a un informe no se puede devolver; cree uno nuevo.
 
 **Enlace a un solo informe.** Para mostrarle un informe a alguien que no está en la lista, cree un enlace para ese informe. Se abre en `/portal/shared/:token`, no pide iniciar sesión, muestra ese informe con todas sus pruebas y nada más, y **deja de funcionar solo a los siete días**. Puede detenerlo antes. Un enlace no es un inicio de sesión: cualquiera que lo tenga puede abrir ese único informe, así que envíelo como enviaría algo privado.
+
+## Alguien de su confianza {/* #somebody-you-trust */}
+
+En `/portal/shares`, **Añadir a alguien** permite que un familiar o un cuidador lea su registro desde su propia cuenta. Usted elige **Sus resultados** o **Sus resultados y citas**. Recibe por correo un enlace que funciona 14 días, e inicia sesión con la cuenta de Google de esa dirección. El correo no lleva información de salud.
+
+Lee sus informes emitidos, el PDF y cada prueba a lo largo del tiempo, y **no puede cambiar nada**. Usted ve cuándo abrió su registro por última vez. Al detenerlo, el efecto es inmediato y no se le dice el motivo; **Devolver el acceso** lo deshace. Cinco personas pueden leer un registro al mismo tiempo.
+
+Quien lee por otra persona la encuentra en **Personas a su cargo** (`/portal/people`). Cada página dice de quién es el registro abierto.
 
 ## Sus datos {/* #your-details */}
 

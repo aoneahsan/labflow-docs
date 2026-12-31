@@ -14,6 +14,12 @@ image: /img/labflow-social-card.png
 
 **दोबारा बना LabFlow 24 अगस्त 2026 से [labflow.aoneahsan.com](https://labflow.aoneahsan.com) पर लाइव एप्लिकेशन है।** नीचे की हर प्रविष्टि वेब एप्लिकेशन की एक रिलीज़ है, सबसे नई पहले। Android ऐप भी इन्हीं रिलीज़ के पीछे चलता है; उसकी अपनी स्थिति [Android ऐप](./getting-started/android-app.md) वाले पेज पर है।
 
+## 31 दिसंबर 2026 — परिवार की पहुँच, और फ़ाइल से परिणाम {/* #31-december-2026--family-access-and-results-from-a-file */}
+
+- मरीज़ किसी रिश्तेदार या देखभाल करने वाले को अपने परिणाम पढ़ने दे सकता है, और इसे कभी भी रोक सकता है। देखें [जिस पर आपको भरोसा है](./user-guide/patient-portal.md#somebody-you-trust)।
+- प्रयोगशाला बच्चे के माता-पिता या अभिभावक को उस बच्चे की जारी रिपोर्टें पढ़ने दे सकती है। देखें [मरीज़](./user-guide/patients.md#a-parent-or-guardian)।
+- परिणाम विश्लेषक से निकाली गई CSV या टेक्स्ट फ़ाइल से आ सकते हैं। देखें [परिणाम दर्ज करना](./user-guide/result-entry.md#results-from-an-analysers-file)।
+
 ## 31 दिसंबर 2026 — काग़ज़ पर रिपोर्ट, और समय के साथ एक जाँच {/* #31-december-2026--the-report-on-paper-and-a-test-over-time */}
 
 - मरीज़ रिपोर्ट को PDF में डाउनलोड कर सकते हैं, और कर्मचारी वही फ़ाइल छाप सकते हैं। देखें [मरीज़ पोर्टल](./user-guide/patient-portal.md#reports-and-their-versions)।

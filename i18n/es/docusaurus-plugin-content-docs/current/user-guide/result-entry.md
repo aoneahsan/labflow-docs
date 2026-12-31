@@ -31,6 +31,12 @@ Lo importante de la pantalla es que el contexto llega con el campo. El intervalo
 
 En [perfiles e intervalos de referencia](./panels-and-reference-ranges.md) se explica cómo se elige el intervalo.
 
+## Resultados desde el archivo de un analizador {/* #results-from-an-analysers-file */}
+
+**Desde un archivo**, en esta página, abre `/results/import`. Elija el archivo CSV o de texto que exportó su analizador, indique una sola vez qué columna es el número de muestra, la prueba y el resultado, y LabFlow lo recuerda para el archivo siguiente. El archivo se lee en su navegador y no se guarda. El límite es 1 MB y 1000 resultados.
+
+Después ve cada línea, con el motivo al lado de las que quedan fuera: una muestra desconocida, una prueba que no se solicitó, otra unidad, un resultado que ya tiene valor. **Nada se convierte y nada se reemplaza.** Lo que entra queda *registrado*, igual que si lo hubiera escrito, y sigue esperando [revisión](./result-review-and-release.md).
+
 ## Una sola vía de escritura, con o sin conexión {/* #one-write-path-online-or-offline */}
 
 Un resultado lo escribe **una sola función**, y esa función es **idempotente respecto a una clave de registro** que se genera antes de escribir.

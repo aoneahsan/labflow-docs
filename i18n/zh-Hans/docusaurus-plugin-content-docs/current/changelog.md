@@ -14,6 +14,12 @@ image: /img/labflow-social-card.png
 
 **自 2026年8月24日起，[labflow.aoneahsan.com](https://labflow.aoneahsan.com) 上运行的就是重新开发的 LabFlow。** 下面每一条是网页应用的一次发布，最新的在前。Android 应用跟随同样的发布；它自己的现状在 [Android 应用](./getting-started/android-app.md)中。
 
+## 2026年12月31日——家人访问，以及从文件录入结果 {/* #31-december-2026--family-access-and-results-from-a-file */}
+
+- 患者可以让亲属或照护者阅读自己的结果，并随时停止。请参阅[您信任的人](./user-guide/patient-portal.md#somebody-you-trust)。
+- 实验室可以让孩子的家长或监护人阅读这个孩子已发出的报告。请参阅[患者](./user-guide/patients.md#a-parent-or-guardian)。
+- 结果可以从分析仪导出的 CSV 或文本文件录入。请参阅[结果录入](./user-guide/result-entry.md#results-from-an-analysers-file)。
+
 ## 2026年12月31日——纸质报告，以及一项检验随时间的变化 {/* #31-december-2026--the-report-on-paper-and-a-test-over-time */}
 
 - 患者可以把报告下载为 PDF，工作人员可以打印同一个文件。请参阅[患者门户](./user-guide/patient-portal.md#reports-and-their-versions)。

@@ -31,6 +31,12 @@ The point of the screen is that the context arrives with the field. The referenc
 
 See [panels and reference ranges](./panels-and-reference-ranges.md) for how the interval is chosen.
 
+## Results from an analyser’s file {/* #results-from-an-analysers-file */}
+
+**From a file** on this page opens `/results/import`. Choose the CSV or text file your analyser exported, say once which column is the sample number, the test and the result, and LabFlow remembers it for the next file. The file is read in your browser and is not kept. The limit is 1 MB and 1,000 results.
+
+You then see every line, with the reason beside each one that stays out: an unknown sample, a test that was not ordered, another unit, a result that already has a value. **Nothing is converted and nothing is replaced.** What goes in is *entered*, exactly as if you had typed it, and still waits for [review](./result-review-and-release.md).
+
 ## One write path, online or offline {/* #one-write-path-online-or-offline */}
 
 An entry is written by **one function**, and that function is **idempotent on an entry key** minted before the write.

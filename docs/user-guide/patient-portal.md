@@ -30,6 +30,7 @@ Your account is linked to your patient record by the laboratory. Until a laborat
 | `/portal/invoices/:invoiceId` | One invoice and how it is settled |
 | `/portal/orders/:orderId` · `/portal/home-collections/:collectionId` | An order, or a booked home visit |
 | `/portal/shares` | Who can read your results, and the one-report link |
+| `/portal/people` · `/portal/people/:accessId` | The people who let you read their results, and one person’s record |
 | `/portal/profile` | *"What we hold about you, and who put it there."* |
 
 ## Results in plain words {/* #results-in-plain-words */}
@@ -72,6 +73,14 @@ An invoice page shows what it covers and who it is from. **Nothing is purchasabl
 **Giving access back.** A clinician you stopped stays on the page, marked with the day you stopped them, with **Give access back**. It takes effect at once, and the confirmation offers **Undo**. If the clinician no longer works with the laboratory that ran your tests, the page says so instead of offering the button. A one-report link cannot be given back; create a new one.
 
 **One-report link.** To show a report to somebody who is not on the list, create a link for it. It opens at `/portal/shared/:token`, needs no sign-in, shows that report with every test in it and nothing else, and **stops working on its own after seven days**. You can stop it sooner. A link is not a login: anybody holding it can open that one report, so send it the way you would send anything private.
+
+## Somebody you trust {/* #somebody-you-trust */}
+
+On `/portal/shares`, **Add somebody** lets a relative or a carer read your record from their own account. You choose **Your results** or **Your results and appointments**. They get a link by email that works for 14 days, and they sign in with the Google account of that address. The email carries no health information.
+
+They read your released reports, the PDF and each test over time, and **they can change nothing**. You see when they last opened your record. Stopping it takes effect at once, and they are not told why; **Give access back** undoes it. Five people can read a record at the same time.
+
+Whoever reads for somebody finds them under **People you look after** (`/portal/people`). Every page there says whose record is open.
 
 ## Your details {/* #your-details */}
 
