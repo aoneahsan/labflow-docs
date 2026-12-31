@@ -17,7 +17,8 @@ workflow asserts it did not reach `build/`, because the failure is silent and pu
 | 1 | **GitHub → Settings → Pages → Source: “GitHub Actions”** | Repository settings need an owner | Without this the workflow uploads an artifact that is never published | ☐ Not started |
 | 2 | **GitHub → Settings → Pages → Custom domain: `labflow-docs.aoneahsan.com`, then tick Enforce HTTPS** | Repository settings need an owner | `static/CNAME` puts the domain in the build output, which is necessary but **not sufficient** — Pages must also be told, or the site serves at `aoneahsan.github.io/labflow-docs` and the custom domain 404s. This is the most likely launch-day failure | ☐ Not started |
 | 3 | **Protect `main` with a ruleset** — PR + ≥1 approval + the CI check, block force-push and deletion, bypass = Repository admin only | Requires repo admin | `~/.claude/rules/public-repo-governance.md` | ☐ Not started |
-| 4 | **Search-engine verification + sitemap submission** (Google Search Console, Bing Webmaster, Yandex) | Needs your accounts | `docs/deployment/search-engines.md` | ☐ Blocked on #1–2 |
+
+Row 4 (search engines and sitemap) moved to the product's own console task list on 2026-12-31.
 
 **DNS is already done.** `labflow-docs.aoneahsan.com` resolves to GitHub Pages and returns 404, which is
 the expected state before a first publish (probed 2026-07-28). The old `docs.labflow.aoneahsan.com` never
