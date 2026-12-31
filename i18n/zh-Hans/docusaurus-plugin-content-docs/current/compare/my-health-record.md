@@ -22,10 +22,6 @@ last_update:
 - 如果您住在澳大利亚，请选择 My Health Record，因为病理和影像报告由医疗机构自己上传，而您在一个全国统一的地方管理访问权限。
 - 如果您所在的地方没有国家健康记录，并且您希望实验室的系统与您自己的账户从一开始就是同一份记录，请选择 LabFlow。
 
-按 My Health Record 自己的页面所述，您将失去：
-
-- 只共享其中一部分（一项检验、一份报告）。在 LabFlow 中：一次共享会打开整份报告。无法只授权查看心电图或只授权查看 X 光片。
-
 ## 迁移步骤 {/* #the-move-step-by-step */}
 
 没有办法把记录带过来。LabFlow 不从 My Health Record 导入任何内容，也不从任何其他系统导入。
@@ -33,7 +29,7 @@ last_update:
 1. **保存好 My Health Record 中的内容。** 凡是它允许下载的，都下载下来，存放在您自己的地方。我们查看的页面没有说明您离开之后这些内容还能保留多久。
 2. **找一家使用 LabFlow 的实验室。** [实验室目录](https://labflow.aoneahsan.com/laboratories/)列出了已发布展示页的实验室。LabFlow 的门户只有使用 LabFlow 的实验室出具的结果。
 3. **[打开患者门户](../user-guide/patient-portal.md)**，前提是实验室已把您的账户与您的记录关联，并签发了内容。
-4. **[共享报告，以及停止共享](../user-guide/patient-portal.md#sharing-and-stopping-it)**，由您决定何时进行。一项共享会打开一份完整的报告。没有可以交给实验室的 LabFlow ID，没有需要接受的访问请求，也不能按部分共享。
+4. **[共享报告，以及停止共享](../user-guide/patient-portal.md#sharing-and-stopping-it)**，由您决定何时进行。一个链接会打开一份完整的报告。另一家实验室凭[您的 LabFlow ID](../user-guide/patient-portal.md#your-labflow-id) 提出申请，由您按类别答复。
 
 ## 上传到实验室门口为止 {/* #uploads-stop-at-the-laboratory-door */}
 
@@ -58,9 +54,9 @@ My Health Record 的内容由向它上传的病理和影像机构提供。LabFlo
 |---|---|---|
 | 公开页面上标明价格 | 否（<a href="https://www.digitalhealth.gov.au/initiatives-and-programs/my-health-record" target="_blank" rel="noopener noreferrer nofollow">来源</a>） | 是 |
 | 有免费套餐，或对个人免费 | 我们查看的页面中没有说明 | 是 |
-| 由本人决定谁可以查看记录 | 是（<a href="https://www.digitalhealth.gov.au/initiatives-and-programs/my-health-record" target="_blank" rel="noopener noreferrer nofollow">来源</a>） | 是。每次共享一份内容固定的报告，通过本人可以撤回的链接。 |
-| 只共享其中一部分（一项检验、一份报告） | 部分（<a href="https://www.digitalhealth.gov.au/initiatives-and-programs/my-health-record" target="_blank" rel="noopener noreferrer nofollow">来源</a>） | 否。一次共享会打开整份报告。无法只授权查看心电图或只授权查看 X 光片。 |
-| 实验室凭个人 ID 申请访问，由本人同意 | 我们查看的页面中没有说明 | 否。目前产品没有这项功能。没有可以提供的 ID，也没有可以同意的申请。 |
+| 由本人决定谁可以查看记录 | 是（<a href="https://www.digitalhealth.gov.au/initiatives-and-programs/my-health-record" target="_blank" rel="noopener noreferrer nofollow">来源</a>） | 是。通过链接共享一份内容固定的报告，向亲属或照护者开放整份记录，或向实验室开放选定的类别。每一项都可以由本人停止。 |
+| 只共享其中一部分（一项检验、一份报告） | 部分（<a href="https://www.digitalhealth.gov.au/initiatives-and-programs/my-health-record" target="_blank" rel="noopener noreferrer nofollow">来源</a>） | 是。本人为另一家实验室选择检验类别，例如只选血液学，以后可以更改。该实验室只能阅读已发出的报告，不能更改任何内容。 |
+| 实验室凭个人 ID 申请访问，由本人同意 | 我们查看的页面中没有说明 | 是。本人出示 LabFlow ID，实验室凭它提出申请，本人同意之前不会开放任何内容。 |
 | 之后可以撤回访问权限 | 我们查看的页面中没有说明 | 是 |
 | 多家实验室或诊所的记录集中在一处 | 是（<a href="https://www.digitalhealth.gov.au/initiatives-and-programs/my-health-record" target="_blank" rel="noopener noreferrer nofollow">来源</a>） | 部分支持。包含本人去过的每一家 LabFlow 实验室。不会从 LabFlow 以外导入任何记录。 |
 | 页面写明记录保存多年 | 我们查看的页面中没有说明 | 部分。免费套餐保留 12 个月，之后变为只读。付费套餐不设上限。不承诺具体年数。 |
@@ -70,4 +66,4 @@ My Health Record 的内容由向它上传的病理和影像机构提供。LabFlo
 
 ## LabFlow 没有什么 {/* #what-labflow-does-not-have */}
 
-LabFlow 没有可供个人交给实验室的 ID，没有实验室访问请求，也不能按部分共享。它没有桌面应用，不承诺保存期限，也不作备份承诺。目前没有实验室在生产环境中运行它。完整清单在[状态与限制](../roadmap.md)中。
+LabFlow 没有桌面应用，不承诺保存期限，也不作备份承诺。目前没有实验室在生产环境中运行它。完整清单在[状态与限制](../roadmap.md)中。

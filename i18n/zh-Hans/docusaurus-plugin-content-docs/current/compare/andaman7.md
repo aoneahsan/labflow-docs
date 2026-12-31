@@ -22,10 +22,6 @@ last_update:
 - 如果您在美国就医，请选择 Andaman7，因为它从当地数千家医院获取数据，并让您决定与谁共享什么，之后还可以更改。
 - 如果您的实验室不在那个网络中，并且您希望结果来自实验室自己的签发，而不是事后调取，请选择 LabFlow。
 
-按 Andaman7 自己的页面所述，您将失去：
-
-- 只共享其中一部分（一项检验、一份报告）。在 LabFlow 中：一次共享会打开整份报告。无法只授权查看心电图或只授权查看 X 光片。
-
 ## 迁移步骤 {/* #the-move-step-by-step */}
 
 没有办法把记录带过来。LabFlow 不从 Andaman7 导入任何内容，也不从任何其他系统导入。
@@ -33,11 +29,11 @@ last_update:
 1. **保存好 Andaman7 中的内容。** 凡是它允许下载的，都下载下来，存放在您自己的地方。我们查看的页面没有说明您离开之后这些内容还能保留多久。
 2. **找一家使用 LabFlow 的实验室。** [实验室目录](https://labflow.aoneahsan.com/laboratories/)列出了已发布展示页的实验室。LabFlow 的门户只有使用 LabFlow 的实验室出具的结果。
 3. **[打开患者门户](../user-guide/patient-portal.md)**，前提是实验室已把您的账户与您的记录关联，并签发了内容。
-4. **[共享报告，以及停止共享](../user-guide/patient-portal.md#sharing-and-stopping-it)**，由您决定何时进行。一项共享会打开一份完整的报告。没有可以交给实验室的 LabFlow ID，没有需要接受的访问请求，也不能按部分共享。
+4. **[共享报告，以及停止共享](../user-guide/patient-portal.md#sharing-and-stopping-it)**，由您决定何时进行。一个链接会打开一份完整的报告。另一家实验室凭[您的 LabFlow ID](../user-guide/patient-portal.md#your-labflow-id) 提出申请，由您按类别答复。
 
 ## 您的圈子不会随您一起过来 {/* #your-circle-does-not-come-with-you */}
 
-在 Andaman7 中，您可能给了亲属或医生长期访问权限，并细致调整了每个人能看到什么。LabFlow 没有这样的圈子。它的[共享页面](../user-guide/patient-portal.md#sharing-and-stopping-it)列出可以阅读您结果的临床医生，您可以停止其中任何一位的访问；其他人得到的是指向一份报告的链接，七天后失效。替父母管理检验结果的人，会觉得这样更费事。
+在 Andaman7 中，您可能已经给亲属或医生长期访问权限，并细调了每个人能看到的内容。这些设置不会带过来，您需要重新邀请他们。在 LabFlow 中，亲属或照护者[用自己的账户阅读您的结果](../user-guide/patient-portal.md#somebody-you-trust)，另一家实验室阅读[您选定的类别](../user-guide/patient-portal.md#your-labflow-id)，其他人则得到[一份报告的链接](../user-guide/patient-portal.md#sharing-and-stopping-it)，七天后失效。您不能只向亲属开放一个类别。
 
 LabFlow 也不会主动去收集。Andaman7 从美国的医院和实验室汇集资料；LabFlow 只有使用 LabFlow 的实验室已签发的内容。因此，大多数人应当继续让 Andaman7 管理完整的历史，把 LabFlow 当作某一家实验室的来源。如果那里的某份报告对整体情况很重要，请向实验室索取一份副本，在 Andaman7 允许的地方手动添加进去。
 
@@ -58,9 +54,9 @@ LabFlow 也不会主动去收集。Andaman7 从美国的医院和实验室汇集
 |---|---|---|
 | 公开页面上标明价格 | 部分（<a href="https://www.andaman7.com/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） | 是 |
 | 有免费套餐，或对个人免费 | 是（<a href="https://www.andaman7.com/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） | 是 |
-| 由本人决定谁可以查看记录 | 是（<a href="https://www.andaman7.com/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） | 是。每次共享一份内容固定的报告，通过本人可以撤回的链接。 |
-| 只共享其中一部分（一项检验、一份报告） | 部分（<a href="https://www.andaman7.com/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） | 否。一次共享会打开整份报告。无法只授权查看心电图或只授权查看 X 光片。 |
-| 实验室凭个人 ID 申请访问，由本人同意 | 我们查看的页面中没有说明 | 否。目前产品没有这项功能。没有可以提供的 ID，也没有可以同意的申请。 |
+| 由本人决定谁可以查看记录 | 是（<a href="https://www.andaman7.com/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） | 是。通过链接共享一份内容固定的报告，向亲属或照护者开放整份记录，或向实验室开放选定的类别。每一项都可以由本人停止。 |
+| 只共享其中一部分（一项检验、一份报告） | 部分（<a href="https://www.andaman7.com/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） | 是。本人为另一家实验室选择检验类别，例如只选血液学，以后可以更改。该实验室只能阅读已发出的报告，不能更改任何内容。 |
+| 实验室凭个人 ID 申请访问，由本人同意 | 我们查看的页面中没有说明 | 是。本人出示 LabFlow ID，实验室凭它提出申请，本人同意之前不会开放任何内容。 |
 | 之后可以撤回访问权限 | 是（<a href="https://www.andaman7.com/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） | 是 |
 | 多家实验室或诊所的记录集中在一处 | 是（<a href="https://www.andaman7.com/" target="_blank" rel="noopener noreferrer nofollow">来源</a>） | 部分支持。包含本人去过的每一家 LabFlow 实验室。不会从 LabFlow 以外导入任何记录。 |
 | 页面写明记录保存多年 | 我们查看的页面中没有说明 | 部分。免费套餐保留 12 个月，之后变为只读。付费套餐不设上限。不承诺具体年数。 |
@@ -70,4 +66,4 @@ LabFlow 也不会主动去收集。Andaman7 从美国的医院和实验室汇集
 
 ## LabFlow 没有什么 {/* #what-labflow-does-not-have */}
 
-LabFlow 没有可供个人交给实验室的 ID，没有实验室访问请求，也不能按部分共享。它没有桌面应用，不承诺保存期限，也不作备份承诺。目前没有实验室在生产环境中运行它。完整清单在[状态与限制](../roadmap.md)中。
+LabFlow 没有桌面应用，不承诺保存期限，也不作备份承诺。目前没有实验室在生产环境中运行它。完整清单在[状态与限制](../roadmap.md)中。

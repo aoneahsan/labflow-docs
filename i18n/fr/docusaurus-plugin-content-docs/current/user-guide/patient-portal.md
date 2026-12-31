@@ -31,6 +31,7 @@ C’est le laboratoire qui relie votre compte à votre fiche de patient. Tant qu
 | `/portal/orders/:orderId` · `/portal/home-collections/:collectionId` | Une demande, ou une visite à domicile réservée |
 | `/portal/shares` | Qui peut lire vos résultats, et le lien vers un seul compte rendu |
 | `/portal/people` · `/portal/people/:accessId` | Les personnes qui vous laissent lire leurs résultats, et le dossier de l’une d’elles |
+| `/portal/id` · `/portal/requests/:requestId` · `/portal/shares/:shareId` | Votre identifiant LabFlow, un laboratoire qui fait une demande, et ce qu’un laboratoire peut lire |
 | `/portal/profile` | *« Ce que nous détenons sur vous, et qui l’y a inscrit. »* |
 
 ## Des résultats en mots simples {/* #results-in-plain-words */}
@@ -81,6 +82,14 @@ Sur `/portal/shares`, **Ajouter quelqu’un** permet à un proche ou à un aidan
 Elle lit vos comptes rendus remis, le PDF et chaque analyse dans le temps, et **ne peut rien changer**. Vous voyez quand elle a ouvert votre dossier pour la dernière fois. L’arrêt est immédiat et la raison ne lui est pas donnée ; **Rendre l’accès** l’annule. Cinq personnes peuvent lire un dossier en même temps.
 
 Qui lit pour quelqu’un le retrouve sous **Vos proches** (`/portal/people`). Chaque page y dit de qui est le dossier ouvert.
+
+## Votre identifiant LabFlow {/* #your-labflow-id */}
+
+**Votre identifiant LabFlow** (`/portal/id`) compte douze lettres et chiffres, et s’affiche aussi sous forme de carré à scanner. Montrez-le à l’accueil d’un laboratoire où vous n’êtes jamais allé. Seul, il n’ouvre rien : le laboratoire peut seulement demander. Vous recevez alors un e-mail sans aucune information de santé, et la demande vous attend sur votre vue d’ensemble. Si quelqu’un a votre identifiant sans raison, **Prendre un nouvel identifiant** le remplace aussitôt.
+
+La demande indique quel laboratoire la fait et pourquoi. Choisissez les sections qu’il peut lire, par exemple l’hématologie seulement, puis **Partager ces sections**, ou bien **Refuser**. Le laboratoire n’est pas informé d’un refus, et une demande sans réponse prend fin au bout de sept jours. Si vous acceptez, les personnes qui y travaillent sur les résultats voient votre nom, votre date de naissance et les comptes rendus que d’autres laboratoires vous ont remis dans ces sections. **Elles ne peuvent rien changer.**
+
+Sous **Qui peut voir ceci** (`/portal/shares`), ouvrez ce laboratoire pour changer ses sections ou y mettre fin, avec effet immédiat. **Qui a ouvert quoi** liste les ouvertures : la date, les analyses et la fonction de la personne, pas son nom.
 
 ## Vos coordonnées {/* #your-details */}
 

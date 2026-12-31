@@ -22,10 +22,6 @@ A comparação lado a lado, com os limites do próprio LabFlow, está [no site d
 - Escolha o OneRecord se o seu atendimento está espalhado por instituições dos EUA que usam Epic, Cerner, Meditech e semelhantes, porque ele se conecta a elas pelos acessos que você já tem aos portais.
 - Escolha o LabFlow se os seus laboratórios são independentes e não têm portal a que se conectar, e você quer o resultado gravado na sua conta pelo laboratório que o liberou.
 
-O que você deixaria de ter, segundo as próprias páginas do OneRecord:
-
-- Compartilhar apenas uma parte (um exame, um laudo). No LabFlow: o compartilhamento abre o laudo inteiro. Não existe permissão apenas para o ECG ou apenas para o raio X.
-
 ## A mudança, passo a passo {/* #the-move-step-by-step */}
 
 Não há como trazer um registro. O LabFlow não importa nada do OneRecord nem de nenhum outro sistema.
@@ -33,7 +29,7 @@ Não há como trazer um registro. O LabFlow não importa nada do OneRecord nem d
 1. **Guarde o que o OneRecord tem.** Baixe o que ele permitir baixar e guarde em um lugar seu. As páginas que consultamos não dizem por quanto tempo isso continua disponível depois que você sai.
 2. **Encontre um laboratório que use o LabFlow.** O [diretório](https://labflow.aoneahsan.com/laboratories/) lista os que publicaram uma listagem. O portal do LabFlow só tem resultados de laboratórios que estão no LabFlow.
 3. **[Abra o portal do paciente](../user-guide/patient-portal.md)** depois que um laboratório ligar a sua conta ao seu registro e liberar alguma coisa.
-4. **[Compartilhe um laudo, e pare de compartilhá-lo](../user-guide/patient-portal.md#sharing-and-stopping-it)** quando quiser. Um compartilhamento abre um laudo inteiro. Não há um ID do LabFlow para dar a um laboratório, nem pedido de acesso para aceitar, nem compartilhamento seção por seção.
+4. **[Compartilhe um laudo, e pare de compartilhá-lo](../user-guide/patient-portal.md#sharing-and-stopping-it)** quando quiser. Um link abre um laudo inteiro. Outro laboratório pede acesso com [o seu ID do LabFlow](../user-guide/patient-portal.md#your-labflow-id), e você responde seção por seção.
 
 ## As conexões que você fez ficam onde estão {/* #the-connections-you-made-stay-where-they-are */}
 
@@ -58,9 +54,9 @@ Como as próprias páginas os informavam em 20 de dezembro de 2026, sem convers�
 |---|---|---|
 | Preço na página pública | Em parte (<a href="https://onerecord.com/" target="_blank" rel="noopener noreferrer nofollow">fonte</a>) | Sim |
 | Plano gratuito ou sem custo para a pessoa | Sim (<a href="https://onerecord.com/" target="_blank" rel="noopener noreferrer nofollow">fonte</a>) | Sim |
-| A pessoa decide quem pode ver um registro | Sim (<a href="https://onerecord.com/patients" target="_blank" rel="noopener noreferrer nofollow">fonte</a>) | Sim. Um laudo fechado por vez, por um link que a pessoa pode revogar. |
-| Compartilhar apenas uma parte (um exame, um laudo) | Em parte (<a href="https://onerecord.com/patients" target="_blank" rel="noopener noreferrer nofollow">fonte</a>) | Não. O compartilhamento abre o laudo inteiro. Não existe permissão apenas para o ECG ou apenas para o raio X. |
-| Um laboratório pede acesso pelo identificador da pessoa, que aceita o pedido | Não informado nas páginas que consultamos | Não. Não existe no produto hoje. Não há identificador para fornecer nem pedido para aceitar. |
+| A pessoa decide quem pode ver um registro | Sim (<a href="https://onerecord.com/patients" target="_blank" rel="noopener noreferrer nofollow">fonte</a>) | Sim. Um laudo fechado por um link, o registro inteiro para um parente ou cuidador, ou as seções escolhidas para um laboratório. A pessoa pode interromper cada acesso. |
+| Compartilhar apenas uma parte (um exame, um laudo) | Em parte (<a href="https://onerecord.com/patients" target="_blank" rel="noopener noreferrer nofollow">fonte</a>) | Sim. A pessoa escolhe para outro laboratório as seções de exames, por exemplo só hematologia, e pode mudá-las depois. Ele lê laudos liberados e não muda nada. |
+| Um laboratório pede acesso pelo identificador da pessoa, que aceita o pedido | Não informado nas páginas que consultamos | Sim. A pessoa mostra o ID do LabFlow, o laboratório pede acesso com ele e nada se abre antes de a pessoa aceitar. |
 | O acesso pode ser revogado depois | Não informado nas páginas que consultamos | Sim |
 | Registros de mais de um laboratório ou clínica no mesmo lugar | Sim (<a href="https://onerecord.com/" target="_blank" rel="noopener noreferrer nofollow">fonte</a>) | Em parte. Todos os laboratórios que usam o LabFlow pelos quais a pessoa passou. Nada é importado de fora do LabFlow. |
 | Guarda dos registros por anos, declarada na página | Não informado nas páginas que consultamos | Em parte. O Grátis guarda 12 meses e depois deixa só para leitura. Os planos pagos não têm limite. Não se promete um número de anos. |
@@ -70,4 +66,4 @@ Como as próprias páginas os informavam em 20 de dezembro de 2026, sem convers�
 
 ## O que o LabFlow não tem {/* #what-labflow-does-not-have */}
 
-O LabFlow não tem um ID que uma pessoa possa dar a um laboratório, nem pedidos de acesso feitos por laboratórios, nem compartilhamento seção por seção. Não tem aplicativo para computador, não promete um prazo de guarda e não assume compromisso de backup. Nenhum laboratório o usa em produção. A lista completa está em [Situação e limites](../roadmap.md).
+O LabFlow não tem aplicativo para computador, não promete um prazo de guarda e não assume compromisso de backup. Nenhum laboratório o usa em produção. A lista completa está em [Situação e limites](../roadmap.md).

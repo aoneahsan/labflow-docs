@@ -57,9 +57,9 @@ Tels que ses propres pages les indiquaient le 20 décembre 2026, sans conversion
 | Un prix sur la page publique | Non (<a href="https://www.labware.com/lims" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Oui |
 | Une formule gratuite, ou gratuit pour la personne | Non indiqué sur les pages consultées | Oui |
 | Les patients lisent leurs propres résultats en ligne | En partie (<a href="https://www.labware.com/lims" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Oui. Pour les résultats des laboratoires qui utilisent LabFlow. |
-| La personne décide qui peut voir un dossier | Non indiqué sur les pages consultées | Oui. Un compte rendu figé à la fois, par un lien que la personne peut retirer. |
-| Partager une seule partie (une analyse, un compte rendu) | Non indiqué sur les pages consultées | Non. Le partage ouvre un compte rendu entier. Aucun accès limité à l’ECG ou à la radiographie seulement. |
-| Un laboratoire demande l’accès avec l’identifiant de la personne, qui accepte | Non indiqué sur les pages consultées | Non. Pas dans le produit aujourd’hui. Il n’y a ni identifiant à donner ni demande à accepter. |
+| La personne décide qui peut voir un dossier | Non indiqué sur les pages consultées | Oui. Un compte rendu figé par un lien, le dossier entier à un proche ou un aidant, ou les sections choisies à un laboratoire. La personne peut mettre fin à chaque accès. |
+| Partager une seule partie (une analyse, un compte rendu) | Non indiqué sur les pages consultées | Oui. La personne choisit pour un autre laboratoire les sections d’analyses, par exemple l’hématologie seulement, et peut les changer ensuite. Il lit des comptes rendus remis et ne change rien. |
+| Un laboratoire demande l’accès avec l’identifiant de la personne, qui accepte | Non indiqué sur les pages consultées | Oui. La personne montre son identifiant LabFlow, le laboratoire s’en sert pour demander, et rien ne s’ouvre avant qu’elle ait dit oui. |
 | L’accès peut être retiré par la suite | Non indiqué sur les pages consultées | Oui |
 | Conservation pendant des années, annoncée sur la page | Non indiqué sur les pages consultées | En partie. La formule Gratuite conserve 12 mois, puis passe en lecture seule. Les formules payantes ne fixent pas de plafond. Aucun nombre d’années n’est promis. |
 | Contrôle qualité intégré | Oui (<a href="https://www.labware.com/lims" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Oui |
@@ -78,4 +78,4 @@ Tels que ses propres pages les indiquaient le 20 décembre 2026, sans conversion
 
 ## Ce que LabFlow n’a pas {/* #what-labflow-does-not-have */}
 
-LabFlow n’a ni identifiant qu’une personne pourrait donner à un laboratoire, ni demandes d’accès des laboratoires, ni partage section par section. Il n’a pas d’application de bureau, ne promet aucune durée de conservation et ne prend aucun engagement de sauvegarde. Aucun laboratoire ne l’utilise en production. [État et limites](../roadmap.md) en donne la liste complète.
+LabFlow n’a pas d’application de bureau, ne promet aucune durée de conservation et ne prend aucun engagement de sauvegarde. Aucun laboratoire ne l’utilise en production. [État et limites](../roadmap.md) en donne la liste complète.

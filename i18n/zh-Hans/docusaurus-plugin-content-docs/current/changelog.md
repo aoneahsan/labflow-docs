@@ -14,6 +14,11 @@ image: /img/labflow-social-card.png
 
 **自 2026年8月24日起，[labflow.aoneahsan.com](https://labflow.aoneahsan.com) 上运行的就是重新开发的 LabFlow。** 下面每一条是网页应用的一次发布，最新的在前。Android 应用跟随同样的发布；它自己的现状在 [Android 应用](./getting-started/android-app.md)中。
 
+## 2027年1月1日——LabFlow ID，以及按类别共享 {/* #1-january-2027--the-labflow-id-and-sharing-by-section */}
+
+- 患者有一个 LabFlow ID，可以在前台出示。实验室凭它申请阅读以前的结果，患者按类别答复。请参阅[您的 LabFlow ID](./user-guide/patient-portal.md#your-labflow-id)。
+- 实验室在患者记录中提出申请，并阅读患者选定的已发出报告。请参阅[患者](./user-guide/patients.md#from-other-laboratories)。
+
 ## 2026年12月31日——家人访问，以及从文件录入结果 {/* #31-december-2026--family-access-and-results-from-a-file */}
 
 - 患者可以让亲属或照护者阅读自己的结果，并随时停止。请参阅[您信任的人](./user-guide/patient-portal.md#somebody-you-trust)。

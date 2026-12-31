@@ -59,6 +59,12 @@ Os contatos do próprio paciente são para falar com o paciente. Eles **nunca s�
 
 Quando um paciente tem menos de 18 anos, a recepção, o gerente do laboratório ou o proprietário pode usar **Adicionar mãe, pai ou responsável** na visão geral do paciente. Confira antes o documento da pessoa: a página pede que você confirme que fez isso e guarda o seu nome. O responsável lê pela própria conta os laudos que o seu laboratório liberou. O acesso **termina sozinho no dia em que o paciente faz 18 anos**, e você pode interromper antes.
 
+## De outros laboratórios {/* #from-other-laboratories */}
+
+Quando um paciente tem resultados em outro laboratório no LabFlow, você pode pedir para ler. **Pedir com um ID do LabFlow**, no registro do paciente, recebe o ID que o paciente mostra, digitado ou lido com um leitor de mão, e um motivo. A recepção, o gerente do laboratório ou o proprietário pode enviar, até cinquenta por dia. Você não fica sabendo se um ID pertence a alguém nem se o paciente recusou. Um pedido sem resposta termina em sete dias.
+
+Se o paciente aceitar, técnicos, técnicos seniores, patologistas, gerentes do laboratório e o proprietário podem abrir os laudos liberados das seções escolhidas. Cada um traz o nome do laboratório que o fez e mantém os intervalos de referência dele. **Esses valores não entram nos seus próprios resultados, e nenhuma variação é calculada com eles.** Cada abertura fica anotada, e o paciente a vê. Se o LabFlow avisar que o nome ou a data de nascimento é diferente, confirme que é a mesma pessoa antes de confiar em um laudo. **Remover deste registro** encerra o acesso do seu lado.
+
 ## Alertas do paciente {/* #patient-alerts */}
 
 Um alerta é uma linha, lida de relance, com um tom: aviso ou erro. Ele registra **quem o adicionou e o que ele muda**, porque é isso que impede o próximo leitor de apagá-lo por não saber se ainda vale.

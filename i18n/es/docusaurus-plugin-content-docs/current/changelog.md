@@ -14,6 +14,11 @@ image: /img/labflow-social-card.png
 
 **La versión rehecha de LabFlow es la aplicación en funcionamiento en [labflow.aoneahsan.com](https://labflow.aoneahsan.com) desde el 24 de agosto de 2026.** Cada entrada es una versión de la aplicación web, con la más nueva primero. La aplicación para Android sigue las mismas versiones; su propio estado está en [La aplicación para Android](./getting-started/android-app.md).
 
+## 1 de enero de 2027: el ID de LabFlow y compartir por secciones {/* #1-january-2027--the-labflow-id-and-sharing-by-section */}
+
+- El paciente tiene un ID de LabFlow para mostrar en recepción. Un laboratorio lo usa para pedir resultados anteriores, y el paciente responde sección por sección. Vea [Su ID de LabFlow](./user-guide/patient-portal.md#your-labflow-id).
+- Un laboratorio lo pide desde el registro del paciente y lee los informes emitidos que el paciente eligió. Vea [Pacientes](./user-guide/patients.md#from-other-laboratories).
+
 ## 31 de diciembre de 2026: acceso para la familia y resultados desde un archivo {/* #31-december-2026--family-access-and-results-from-a-file */}
 
 - Un paciente puede dejar que un familiar o un cuidador lea sus resultados, y detenerlo cuando quiera. Vea [Alguien de su confianza](./user-guide/patient-portal.md#somebody-you-trust).

@@ -59,6 +59,12 @@ Les coordonnées du patient sont pour le patient. Elles ne servent **jamais à e
 
 Quand un patient a moins de 18 ans, l’accueil, un responsable du laboratoire ou le propriétaire peut choisir **Ajouter un parent ou tuteur** dans la vue d’ensemble du patient. Vérifiez d’abord le document de cette personne : la page vous demande de confirmer que vous l’avez fait, et garde votre nom. Le tuteur lit depuis son propre compte les comptes rendus que votre laboratoire a remis. L’accès **prend fin de lui-même le jour des 18 ans de l’enfant**, et vous pouvez y mettre fin plus tôt.
 
+## Venant d’autres laboratoires {/* #from-other-laboratories */}
+
+Quand un patient a des résultats dans un autre laboratoire sur LabFlow, vous pouvez demander à les lire. **Demander avec un identifiant LabFlow**, dans le dossier du patient, prend l’identifiant que le patient vous montre, tapé ou lu avec un lecteur à main, et un motif. L’accueil, un responsable du laboratoire ou le propriétaire peut l’envoyer, jusqu’à cinquante fois par jour. Vous n’apprenez ni si un identifiant appartient à quelqu’un, ni si le patient a refusé. Une demande sans réponse prend fin au bout de sept jours.
+
+Si le patient accepte, les techniciens, techniciens principaux, pathologistes, responsables du laboratoire et le propriétaire peuvent ouvrir les comptes rendus remis des sections choisies. Chacun nomme le laboratoire qui l’a fait et garde ses intervalles de référence. **Ces valeurs n’entrent pas dans vos propres résultats, et aucun écart n’est calculé avec elles.** Chaque ouverture est notée, et le patient la voit. Si LabFlow signale que le nom ou la date de naissance diffère, vérifiez qu’il s’agit de la même personne avant de vous fier à un compte rendu. **Retirer de ce dossier** met fin à l’accès de votre côté.
+
 ## Alertes du patient {/* #patient-alerts */}
 
 Une alerte est une seule ligne, lue d’un coup d’œil, avec un ton : avertissement ou erreur. Elle enregistre **qui l’a ajoutée et ce qu’elle change**, car c’est ce qui évite que le lecteur suivant la supprime faute de savoir si elle vaut encore.

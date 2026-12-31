@@ -14,6 +14,11 @@ image: /img/labflow-social-card.png
 
 **نئے سرے سے بنا LabFlow، 24 اگست 2026 سے [labflow.aoneahsan.com](https://labflow.aoneahsan.com) پر چل رہا ہے۔** نیچے کا ہر اندراج ویب ایپلیکیشن کی ایک ریلیز ہے، سب سے نئی پہلے۔ Android ایپ میں بھی یہی ریلیزیں آتی ہیں، اور اس کی اپنی حالت [Android ایپ](./getting-started/android-app.md) والے صفحے پر ہے۔
 
+## 1 جنوری 2027 — LabFlow ID، اور شعبے کے حساب سے شیئر کرنا {/* #1-january-2027--the-labflow-id-and-sharing-by-section */}
+
+- مریض کے پاس استقبالیہ پر دکھانے کے لیے LabFlow ID ہے۔ لیبارٹری اس سے پرانے نتائج کی درخواست کرتی ہے، اور مریض ہر شعبے کے لیے الگ جواب دیتا ہے۔ دیکھیں [آپ کی LabFlow ID](./user-guide/patient-portal.md#your-labflow-id)۔
+- لیبارٹری مریض کے ریکارڈ سے درخواست کرتی ہے اور مریض کی چنی ہوئی جاری شدہ رپورٹیں پڑھتی ہے۔ دیکھیں [مریض](./user-guide/patients.md#from-other-laboratories)۔
+
 ## 31 دسمبر 2026: خاندان کی رسائی، اور فائل سے نتائج {/* #31-december-2026--family-access-and-results-from-a-file */}
 
 - مریض کسی رشتہ دار یا دیکھ بھال کرنے والے کو اپنے نتائج پڑھنے دے سکتا ہے، اور اسے کسی بھی وقت روک سکتا ہے۔ دیکھیں [جس پر آپ کو بھروسہ ہے](./user-guide/patient-portal.md#somebody-you-trust)۔

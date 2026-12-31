@@ -14,6 +14,11 @@ image: /img/labflow-social-card.png
 
 **النسخة المعاد بناؤها من LabFlow هي التطبيق العامل على [labflow.aoneahsan.com](https://labflow.aoneahsan.com) منذ 24 أغسطس 2026.** وكل بند أدناه إصدار واحد من تطبيق الويب، الأحدث أولًا. ويتبع تطبيق Android الإصدارات نفسها؛ وحالته في [تطبيق Android](./getting-started/android-app.md).
 
+## 1 يناير 2027: معرّف LabFlow، والمشاركة حسب القسم {/* #1-january-2027--the-labflow-id-and-sharing-by-section */}
+
+- لدى المريض معرّف LabFlow يُظهره في الاستقبال. ويستخدمه المختبر ليطلب النتائج السابقة، ويجيب المريض عن كل قسم على حدة. راجع [معرّف LabFlow الخاص بك](./user-guide/patient-portal.md#your-labflow-id).
+- يرسل المختبر الطلب من سجل المريض ويقرأ التقارير الصادرة التي اختارها المريض. راجع [المرضى](./user-guide/patients.md#from-other-laboratories).
+
 ## 31 ديسمبر 2026 — وصول العائلة، والنتائج من ملف {/* #31-december-2026--family-access-and-results-from-a-file */}
 
 - يستطيع المريض أن يسمح لقريب أو مرافق بقراءة نتائجه، وأن يوقف ذلك في أي وقت. انظر [شخص تثق به](./user-guide/patient-portal.md#somebody-you-trust).

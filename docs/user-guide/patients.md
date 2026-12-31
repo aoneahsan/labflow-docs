@@ -59,6 +59,12 @@ The patient's own contact details are for the patient. They are **never used to 
 
 When a patient is under 18, the front desk, a laboratory manager or the owner can press **Add a parent or guardian** on the patient’s overview. Check the person’s document first: the page asks you to confirm that you did, and keeps your name with it. The guardian reads the reports your laboratory has released, from their own account. The access **ends by itself on the child’s 18th birthday**, and you can stop it sooner.
 
+## From other laboratories {/* #from-other-laboratories */}
+
+When a patient has results at another laboratory on LabFlow, you can ask to read them. **Ask with a LabFlow ID** in the patient’s record takes the ID the patient shows you, typed or read with a handheld scanner, and a reason. The front desk, a laboratory manager or the owner can send it, up to fifty a day. You are not told whether an ID belongs to anybody or whether the patient refused. A request without an answer ends after seven days.
+
+After a yes, technicians, senior technicians, pathologists, laboratory managers and the owner can open the released reports of the sections the patient picked. Each one names the laboratory that made it and keeps that laboratory’s reference ranges. **These values do not enter your own results, and no delta is counted against them.** Every opening is written down, and the patient sees it. If LabFlow says that the name or the date of birth is different, make sure it is the same person before you rely on a report. **Remove from this record** ends the access from your side.
+
 ## Patient alerts {/* #patient-alerts */}
 
 An alert is one line, read at a glance, with a tone — a warning or an error. It records **who added it and what it changes**, because that is what stops the next reader deleting it when they cannot tell whether it still applies.

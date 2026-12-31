@@ -29,7 +29,7 @@ Não há como trazer um registro. O LabFlow não importa nada do Chughtai Lab Ap
 1. **Guarde o que o Chughtai Lab App tem.** Baixe o que ele permitir baixar e guarde em um lugar seu. As páginas que consultamos não dizem por quanto tempo isso continua disponível depois que você sai.
 2. **Encontre um laboratório que use o LabFlow.** O [diretório](https://labflow.aoneahsan.com/laboratories/) lista os que publicaram uma listagem. O portal do LabFlow só tem resultados de laboratórios que estão no LabFlow.
 3. **[Abra o portal do paciente](../user-guide/patient-portal.md)** depois que um laboratório ligar a sua conta ao seu registro e liberar alguma coisa.
-4. **[Compartilhe um laudo, e pare de compartilhá-lo](../user-guide/patient-portal.md#sharing-and-stopping-it)** quando quiser. Um compartilhamento abre um laudo inteiro. Não há um ID do LabFlow para dar a um laboratório, nem pedido de acesso para aceitar, nem compartilhamento seção por seção.
+4. **[Compartilhe um laudo, e pare de compartilhá-lo](../user-guide/patient-portal.md#sharing-and-stopping-it)** quando quiser. Um link abre um laudo inteiro. Outro laboratório pede acesso com [o seu ID do LabFlow](../user-guide/patient-portal.md#your-labflow-id), e você responde seção por seção.
 
 ## Os seus laudos antigos ficam com o Chughtai {/* #your-old-reports-stay-with-chughtai */}
 
@@ -54,9 +54,9 @@ Como as próprias páginas os informavam em 20 de dezembro de 2026, sem convers�
 |---|---|---|
 | Preço na página pública | Não (<a href="https://chughtailab.com/" target="_blank" rel="noopener noreferrer nofollow">fonte</a>) | Sim |
 | Plano gratuito ou sem custo para a pessoa | Não informado nas páginas que consultamos | Sim |
-| A pessoa decide quem pode ver um registro | Não informado nas páginas que consultamos | Sim. Um laudo fechado por vez, por um link que a pessoa pode revogar. |
-| Compartilhar apenas uma parte (um exame, um laudo) | Não informado nas páginas que consultamos | Não. O compartilhamento abre o laudo inteiro. Não existe permissão apenas para o ECG ou apenas para o raio X. |
-| Um laboratório pede acesso pelo identificador da pessoa, que aceita o pedido | Não informado nas páginas que consultamos | Não. Não existe no produto hoje. Não há identificador para fornecer nem pedido para aceitar. |
+| A pessoa decide quem pode ver um registro | Não informado nas páginas que consultamos | Sim. Um laudo fechado por um link, o registro inteiro para um parente ou cuidador, ou as seções escolhidas para um laboratório. A pessoa pode interromper cada acesso. |
+| Compartilhar apenas uma parte (um exame, um laudo) | Não informado nas páginas que consultamos | Sim. A pessoa escolhe para outro laboratório as seções de exames, por exemplo só hematologia, e pode mudá-las depois. Ele lê laudos liberados e não muda nada. |
+| Um laboratório pede acesso pelo identificador da pessoa, que aceita o pedido | Não informado nas páginas que consultamos | Sim. A pessoa mostra o ID do LabFlow, o laboratório pede acesso com ele e nada se abre antes de a pessoa aceitar. |
 | O acesso pode ser revogado depois | Não informado nas páginas que consultamos | Sim |
 | Registros de mais de um laboratório ou clínica no mesmo lugar | Não informado nas páginas que consultamos | Em parte. Todos os laboratórios que usam o LabFlow pelos quais a pessoa passou. Nada é importado de fora do LabFlow. |
 | Guarda dos registros por anos, declarada na página | Não informado nas páginas que consultamos | Em parte. O Grátis guarda 12 meses e depois deixa só para leitura. Os planos pagos não têm limite. Não se promete um número de anos. |
@@ -66,4 +66,4 @@ Como as próprias páginas os informavam em 20 de dezembro de 2026, sem convers�
 
 ## O que o LabFlow não tem {/* #what-labflow-does-not-have */}
 
-O LabFlow não tem um ID que uma pessoa possa dar a um laboratório, nem pedidos de acesso feitos por laboratórios, nem compartilhamento seção por seção. Não tem aplicativo para computador, não promete um prazo de guarda e não assume compromisso de backup. Nenhum laboratório o usa em produção. A lista completa está em [Situação e limites](../roadmap.md).
+O LabFlow não tem aplicativo para computador, não promete um prazo de guarda e não assume compromisso de backup. Nenhum laboratório o usa em produção. A lista completa está em [Situação e limites](../roadmap.md).

@@ -31,6 +31,7 @@ El laboratorio conecta su cuenta con su ficha de paciente. Hasta que un laborato
 | `/portal/orders/:orderId` · `/portal/home-collections/:collectionId` | Una solicitud, o una visita a domicilio reservada |
 | `/portal/shares` | Quién puede leer sus resultados, y el enlace a un solo informe |
 | `/portal/people` · `/portal/people/:accessId` | Las personas que le dejan leer sus resultados, y el registro de una de ellas |
+| `/portal/id` · `/portal/requests/:requestId` · `/portal/shares/:shareId` | Su ID de LabFlow, un laboratorio que pide acceso y lo que puede leer un laboratorio |
 | `/portal/profile` | *“Qué tenemos sobre usted y quién lo puso ahí.”* |
 
 ## Resultados con palabras sencillas {/* #results-in-plain-words */}
@@ -81,6 +82,14 @@ En `/portal/shares`, **Añadir a alguien** permite que un familiar o un cuidador
 Lee sus informes emitidos, el PDF y cada prueba a lo largo del tiempo, y **no puede cambiar nada**. Usted ve cuándo abrió su registro por última vez. Al detenerlo, el efecto es inmediato y no se le dice el motivo; **Devolver el acceso** lo deshace. Cinco personas pueden leer un registro al mismo tiempo.
 
 Quien lee por otra persona la encuentra en **Personas a su cargo** (`/portal/people`). Cada página dice de quién es el registro abierto.
+
+## Su ID de LabFlow {/* #your-labflow-id */}
+
+**Su ID de LabFlow** (`/portal/id`) tiene doce letras y números, y también aparece como un cuadrado para escanear. Muéstrelo en la recepción de un laboratorio al que no haya ido antes. Por sí solo no abre nada: el laboratorio solo puede pedir acceso. Usted recibe entonces un correo sin información de salud, y la solicitud espera en su resumen. Si alguien tiene su ID y no debería, **Pedir un ID nuevo** lo sustituye de inmediato.
+
+La solicitud muestra qué laboratorio pide acceso y por qué. Elija las secciones que puede leer, por ejemplo solo hematología, y pulse **Compartir estas**, o pulse **Rechazar**. Al laboratorio no se le comunica el rechazo, y una solicitud sin respuesta termina a los siete días. Si acepta, las personas que trabajan allí con resultados ven su nombre, su fecha de nacimiento y los informes que otros laboratorios le han emitido en esas secciones. **No pueden cambiar nada.**
+
+En **Quién puede ver esto** (`/portal/shares`) puede abrir ese laboratorio para cambiar las secciones o detener el acceso, con efecto inmediato. **Quién abrió qué** muestra las aperturas: la fecha, las pruebas y la función de la persona, no su nombre.
 
 ## Sus datos {/* #your-details */}
 

@@ -31,6 +31,7 @@ Quem liga a sua conta ao seu registro de paciente é o laboratório. Até que um
 | `/portal/orders/:orderId` · `/portal/home-collections/:collectionId` | Um pedido, ou uma visita domiciliar agendada |
 | `/portal/shares` | Quem pode ler os seus resultados, e o link de um só laudo |
 | `/portal/people` · `/portal/people/:accessId` | As pessoas que deixam você ler os resultados delas, e o registro de uma delas |
+| `/portal/id` · `/portal/requests/:requestId` · `/portal/shares/:shareId` | O seu ID do LabFlow, um laboratório que pede acesso e o que um laboratório pode ler |
 | `/portal/profile` | *"O que guardamos sobre você, e quem colocou ali."* |
 
 ## Resultados em palavras simples {/* #results-in-plain-words */}
@@ -81,6 +82,14 @@ Em `/portal/shares`, **Adicionar alguém** permite que um parente ou um cuidador
 Ela lê os seus laudos liberados, o PDF e cada exame ao longo do tempo, e **não pode mudar nada**. Você vê quando ela abriu o seu registro pela última vez. A interrupção vale na hora e o motivo não é informado; **Devolver o acesso** desfaz. Cinco pessoas podem ler um registro ao mesmo tempo.
 
 Quem lê por alguém encontra essa pessoa em **Pessoas de quem você cuida** (`/portal/people`). Cada página diz de quem é o registro aberto.
+
+## Seu ID do LabFlow {/* #your-labflow-id */}
+
+**Seu ID do LabFlow** (`/portal/id`) tem doze letras e números, e também aparece como um quadrado para escanear. Mostre na recepção de um laboratório que você ainda não usou. Sozinho, ele não abre nada: o laboratório só pode pedir. Você recebe então um e-mail sem nenhuma informação de saúde, e o pedido fica esperando na sua visão geral. Se alguém tem o seu ID e não deveria, **Gerar um novo ID** o substitui na hora.
+
+O pedido mostra qual laboratório está pedindo e por quê. Escolha as seções que ele pode ler, por exemplo só hematologia, e use **Compartilhar estas**, ou use **Recusar**. O laboratório não é avisado da recusa, e um pedido sem resposta termina em sete dias. Se você aceitar, as pessoas que trabalham com resultados lá veem o seu nome, a sua data de nascimento e os laudos que outros laboratórios liberaram para você nessas seções. **Elas não podem mudar nada.**
+
+Em **Quem pode ver isto** (`/portal/shares`) você abre esse laboratório para mudar as seções ou interromper, e isso vale na hora. **Quem abriu o quê** lista as aberturas: a data, os exames e a função da pessoa, não o nome.
 
 ## Os seus dados {/* #your-details */}
 

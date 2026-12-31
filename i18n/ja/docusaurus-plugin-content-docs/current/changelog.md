@@ -14,6 +14,11 @@ image: /img/labflow-social-card.png
 
 **作り直したLabFlowは、2026年8月24日から[labflow.aoneahsan.com](https://labflow.aoneahsan.com)で動いています。** 下の項目はウェブアプリケーションのリリース1回分で、新しい順に並んでいます。Androidアプリも同じリリースに続きます。アプリの現状は[Androidアプリ](./getting-started/android-app.md)にあります。
 
+## 2027年1月1日 — LabFlow IDと、分野ごとの共有 {/* #1-january-2027--the-labflow-id-and-sharing-by-section */}
+
+- 患者は、受付で見せるLabFlow IDを持ちます。検査室はそのIDで以前の検査結果を申請し、患者は分野ごとに答えます。[あなたのLabFlow ID](./user-guide/patient-portal.md#your-labflow-id)をご覧ください。
+- 検査室は患者の記録から申請し、患者が選んだ発行済みの報告書を読みます。[患者](./user-guide/patients.md#from-other-laboratories)をご覧ください。
+
 ## 2026年12月31日 — 家族のアクセスと、ファイルからの検査結果 {/* #31-december-2026--family-access-and-results-from-a-file */}
 
 - 患者は、家族や介護者に検査結果を読んでもらい、いつでも止められます。[信頼する人](./user-guide/patient-portal.md#somebody-you-trust)をご覧ください。

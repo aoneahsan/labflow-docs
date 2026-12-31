@@ -22,10 +22,6 @@ La comparaison côte à côte, avec les limites de LabFlow lui-même, se trouve 
 - Prenez Andaman7 si vous êtes soigné aux États-Unis, parce qu’elle y récupère les données de milliers d’hôpitaux et vous laisse décider quoi partager, avec qui, et le changer plus tard.
 - Prenez LabFlow si vos laboratoires ne font pas partie de ce réseau, et si vous voulez que le résultat vienne de la diffusion par le laboratoire lui-même et non d’une récupération après coup.
 
-Ce que vous n’auriez plus, d’après les propres pages de Andaman7 :
-
-- Partager une seule partie (une analyse, un compte rendu). Dans LabFlow : le partage ouvre un compte rendu entier. Aucun accès limité à l’ECG ou à la radiographie seulement.
-
 ## Le changement, étape par étape {/* #the-move-step-by-step */}
 
 Il n’y a aucun moyen d’apporter un dossier. LabFlow n’importe rien de Andaman7 ni d’aucun autre système.
@@ -33,11 +29,11 @@ Il n’y a aucun moyen d’apporter un dossier. LabFlow n’importe rien de Anda
 1. **Gardez ce que détient Andaman7.** Téléchargez ce qui peut l’être et conservez-le dans un endroit à vous. Les pages que nous avons consultées ne disent pas combien de temps cela reste disponible après votre départ.
 2. **Trouvez un laboratoire qui utilise LabFlow.** L’[annuaire](https://labflow.aoneahsan.com/laboratories/) énumère ceux qui ont publié une fiche. Le portail de LabFlow ne contient que les résultats de laboratoires présents sur LabFlow.
 3. **[Ouvrez le portail patient](../user-guide/patient-portal.md)** une fois qu’un laboratoire a relié votre compte à votre fiche et diffusé quelque chose.
-4. **[Partagez un compte rendu, et arrêtez de le partager](../user-guide/patient-portal.md#sharing-and-stopping-it)** quand vous voulez. Un partage ouvre un compte rendu entier. Il n’y a ni identifiant LabFlow à donner à un laboratoire, ni demande d’accès à accepter, ni partage section par section.
+4. **[Partagez un compte rendu, et arrêtez de le partager](../user-guide/patient-portal.md#sharing-and-stopping-it)** quand vous voulez. Un lien ouvre un compte rendu entier. Un autre laboratoire fait sa demande avec [votre identifiant LabFlow](../user-guide/patient-portal.md#your-labflow-id), et vous répondez section par section.
 
 ## Votre cercle ne vous suit pas {/* #your-circle-does-not-come-with-you */}
 
-Dans Andaman7, vous avez peut-être donné un accès permanent à des proches ou à des médecins, et réglé finement ce que chacun voit. LabFlow n’a pas de cercle de ce genre. Sa [page de partage](../user-guide/patient-portal.md#sharing-and-stopping-it) énumère les cliniciens qui peuvent lire vos résultats, à qui vous pouvez retirer l’accès, et toute autre personne reçoit un lien vers un seul compte rendu, qui expire au bout de sept jours. Une personne qui suit les résultats d’un parent y trouvera plus de travail.
+Dans Andaman7, vous avez peut-être donné un accès permanent à des proches ou à des médecins et réglé ce que chacun voit. Rien de cela n’est repris : il faut inviter ces personnes à nouveau. Dans LabFlow, un proche ou un aidant [lit vos résultats depuis son propre compte](../user-guide/patient-portal.md#somebody-you-trust), un autre laboratoire lit [les sections que vous choisissez](../user-guide/patient-portal.md#your-labflow-id), et toute autre personne reçoit [un lien vers un compte rendu](../user-guide/patient-portal.md#sharing-and-stopping-it) qui prend fin au bout de sept jours. Vous ne pouvez pas donner une seule section à un proche.
 
 LabFlow n’ira pas non plus chercher vos données. Andaman7 les réunit auprès d’hôpitaux et de laboratoires des États-Unis ; LabFlow ne contient que ce qu’un laboratoire LabFlow a diffusé. La plupart des gens ont donc intérêt à laisser Andaman7 tenir toute l’histoire et à voir LabFlow comme la source d’un seul laboratoire. Si un compte rendu compte pour l’ensemble, demandez au laboratoire une copie que vous pourrez ajouter à Andaman7 à la main, là où cette application le permet.
 
@@ -58,9 +54,9 @@ Tels que ses propres pages les indiquaient le 20 décembre 2026, sans conversion
 |---|---|---|
 | Un prix sur la page publique | En partie (<a href="https://www.andaman7.com/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Oui |
 | Une formule gratuite, ou gratuit pour la personne | Oui (<a href="https://www.andaman7.com/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Oui |
-| La personne décide qui peut voir un dossier | Oui (<a href="https://www.andaman7.com/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Oui. Un compte rendu figé à la fois, par un lien que la personne peut retirer. |
-| Partager une seule partie (une analyse, un compte rendu) | En partie (<a href="https://www.andaman7.com/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Non. Le partage ouvre un compte rendu entier. Aucun accès limité à l’ECG ou à la radiographie seulement. |
-| Un laboratoire demande l’accès avec l’identifiant de la personne, qui accepte | Non indiqué sur les pages consultées | Non. Pas dans le produit aujourd’hui. Il n’y a ni identifiant à donner ni demande à accepter. |
+| La personne décide qui peut voir un dossier | Oui (<a href="https://www.andaman7.com/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Oui. Un compte rendu figé par un lien, le dossier entier à un proche ou un aidant, ou les sections choisies à un laboratoire. La personne peut mettre fin à chaque accès. |
+| Partager une seule partie (une analyse, un compte rendu) | En partie (<a href="https://www.andaman7.com/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Oui. La personne choisit pour un autre laboratoire les sections d’analyses, par exemple l’hématologie seulement, et peut les changer ensuite. Il lit des comptes rendus remis et ne change rien. |
+| Un laboratoire demande l’accès avec l’identifiant de la personne, qui accepte | Non indiqué sur les pages consultées | Oui. La personne montre son identifiant LabFlow, le laboratoire s’en sert pour demander, et rien ne s’ouvre avant qu’elle ait dit oui. |
 | L’accès peut être retiré par la suite | Oui (<a href="https://www.andaman7.com/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Oui |
 | Dossiers de plusieurs laboratoires ou cliniques au même endroit | Oui (<a href="https://www.andaman7.com/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | En partie. Tous les laboratoires LabFlow utilisés par la personne. Rien n’est importé d’ailleurs. |
 | Conservation pendant des années, annoncée sur la page | Non indiqué sur les pages consultées | En partie. La formule Gratuite conserve 12 mois, puis passe en lecture seule. Les formules payantes ne fixent pas de plafond. Aucun nombre d’années n’est promis. |
@@ -70,4 +66,4 @@ Tels que ses propres pages les indiquaient le 20 décembre 2026, sans conversion
 
 ## Ce que LabFlow n’a pas {/* #what-labflow-does-not-have */}
 
-LabFlow n’a ni identifiant qu’une personne pourrait donner à un laboratoire, ni demandes d’accès des laboratoires, ni partage section par section. Il n’a pas d’application de bureau, ne promet aucune durée de conservation et ne prend aucun engagement de sauvegarde. Aucun laboratoire ne l’utilise en production. [État et limites](../roadmap.md) en donne la liste complète.
+LabFlow n’a pas d’application de bureau, ne promet aucune durée de conservation et ne prend aucun engagement de sauvegarde. Aucun laboratoire ne l’utilise en production. [État et limites](../roadmap.md) en donne la liste complète.

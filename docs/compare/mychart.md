@@ -22,10 +22,6 @@ The side-by-side comparison, with LabFlow's own limits, is [on the LabFlow site]
 - Choose MyChart if the places you get care run Epic, because the record then arrives on its own, across organisations, with one Epic ID.
 - Choose LabFlow if your laboratories are independent ones that will never run a hospital EHR, and you want each result frozen, shareable by a link you can revoke, and kept in an account that is yours rather than the hospital's.
 
-What you would give up, going by MyChart's own pages:
-
-- Share one section only (one test, one report). In LabFlow: a share opens one whole report. There is no grant for the ECG only or the X-ray only.
-
 ## The move, step by step {/* #the-move-step-by-step */}
 
 There is no way to bring a record across. LabFlow imports nothing from MyChart or from any other system.
@@ -33,7 +29,7 @@ There is no way to bring a record across. LabFlow imports nothing from MyChart o
 1. **Keep what MyChart holds.** Download what it lets you download and keep it somewhere of your own. The pages we checked do not say how long it stays available after you leave.
 2. **Find a laboratory that runs LabFlow.** The [directory](https://labflow.aoneahsan.com/laboratories/) lists those that have published a listing. LabFlow's portal only holds results from laboratories on LabFlow.
 3. **[Open the patient portal](../user-guide/patient-portal.md)** once a laboratory has linked your account to your record and released something.
-4. **[Share a report, and stop sharing it](../user-guide/patient-portal.md#sharing-and-stopping-it)** when you choose. A share opens one whole report. There is no LabFlow ID to give a laboratory, no access request to accept and no sharing section by section.
+4. **[Share a report, and stop sharing it](../user-guide/patient-portal.md#sharing-and-stopping-it)** when you choose. A link opens one whole report. Another laboratory asks with [your LabFlow ID](../user-guide/patient-portal.md#your-labflow-id), and you answer section by section.
 
 ## You will probably end up with both {/* #you-will-probably-end-up-with-both */}
 
@@ -58,9 +54,9 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 |---|---|---|
 | A price on the public page | No (<a href="https://www.mychart.org/l/en-us/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes |
 | A free plan, or free for the person | Not stated on the pages we checked | Yes |
-| The person decides who sees a record | Yes (<a href="https://www.mychart.org/l/en-us/explore/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes. One frozen report at a time, by a link the person can withdraw. |
-| Share one section only (one test, one report) | In part (<a href="https://www.mychart.org/l/en-us/explore/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | No. A share opens one whole report. There is no grant for the ECG only or the X-ray only. |
-| A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | No. Not in the product today. There is no ID to give and no request to accept. |
+| The person decides who sees a record | Yes (<a href="https://www.mychart.org/l/en-us/explore/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes. One frozen report by a link, the whole record to a relative or carer, or picked sections to a laboratory. The person can stop each of them. |
+| Share one section only (one test, one report) | In part (<a href="https://www.mychart.org/l/en-us/explore/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | Yes. The person picks test sections for another laboratory, such as haematology only, and can change them later. It reads released reports and changes nothing. |
+| A laboratory asks for access by the person's ID and the person accepts | Not stated on the pages we checked | Yes. The person shows a LabFlow ID, the laboratory asks with it, and nothing opens before the person says yes. |
 | Access can be withdrawn later | Not stated on the pages we checked | Yes |
 | Records from more than one laboratory or clinic in one place | Yes (<a href="https://www.mychart.org/l/en-us/explore/" target="_blank" rel="noopener noreferrer nofollow">source</a>) | In part. Every LabFlow laboratory the person used. Nothing is imported from outside LabFlow. |
 | Records kept for years, stated on the page | Not stated on the pages we checked | In part. Free keeps 12 months, then read-only. The paid plans set no cap. No number of years is promised. |
@@ -70,4 +66,4 @@ As its own pages stated them on 20 December 2026, not converted between currenci
 
 ## What LabFlow does not have {/* #what-labflow-does-not-have */}
 
-LabFlow has no ID a person can give a laboratory, no laboratory access requests and no sharing section by section. It has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. [Status and limits](../roadmap.md) has the full list.
+LabFlow has no desktop app, promises no retention period and makes no backup commitment. No laboratories run it in production. [Status and limits](../roadmap.md) has the full list.

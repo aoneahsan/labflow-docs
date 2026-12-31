@@ -31,6 +31,7 @@ Your account is linked to your patient record by the laboratory. Until a laborat
 | `/portal/orders/:orderId` · `/portal/home-collections/:collectionId` | An order, or a booked home visit |
 | `/portal/shares` | Who can read your results, and the one-report link |
 | `/portal/people` · `/portal/people/:accessId` | The people who let you read their results, and one person’s record |
+| `/portal/id` · `/portal/requests/:requestId` · `/portal/shares/:shareId` | Your LabFlow ID, a laboratory that asks, and what one laboratory may read |
 | `/portal/profile` | *"What we hold about you, and who put it there."* |
 
 ## Results in plain words {/* #results-in-plain-words */}
@@ -81,6 +82,14 @@ On `/portal/shares`, **Add somebody** lets a relative or a carer read your recor
 They read your released reports, the PDF and each test over time, and **they can change nothing**. You see when they last opened your record. Stopping it takes effect at once, and they are not told why; **Give access back** undoes it. Five people can read a record at the same time.
 
 Whoever reads for somebody finds them under **People you look after** (`/portal/people`). Every page there says whose record is open.
+
+## Your LabFlow ID {/* #your-labflow-id */}
+
+**Your LabFlow ID** (`/portal/id`) is twelve letters and numbers, also shown as a square to scan. Show it at the desk of a laboratory you have not used before. On its own it opens nothing: the laboratory can only ask. You then get an email that carries no health information, and the request waits on your overview. If somebody has your ID who should not, **Take a new ID** replaces it at once.
+
+The request shows which laboratory asks and why. Pick the sections it may read, for example only haematology, and press **Share these**, or press **Refuse**. The laboratory is not told about a refusal, and a request nobody answers ends after seven days. After a yes, the people there who work on results see your name, your date of birth and the reports other laboratories have released to you in those sections. **They can change nothing.**
+
+Under **Who can see this** (`/portal/shares`) you open that laboratory to change its sections or stop it, and it takes effect at once. **Who opened what** lists the openings: the date, the tests and the person’s role, not their name.
 
 ## Your details {/* #your-details */}
 

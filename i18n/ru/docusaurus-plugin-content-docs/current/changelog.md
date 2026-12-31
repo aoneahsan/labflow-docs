@@ -14,6 +14,11 @@ image: /img/labflow-social-card.png
 
 **Новая версия LabFlow работает по адресу [labflow.aoneahsan.com](https://labflow.aoneahsan.com) с 24 августа 2026 года.** Каждая запись ниже — один выпуск веб-приложения, последний стоит первым. Приложение для Android идёт за теми же выпусками; о нём рассказано на странице [«Приложение для Android»](./getting-started/android-app.md).
 
+## 1 января 2027 года — LabFlow ID и доступ по разделам {/* #1-january-2027--the-labflow-id-and-sharing-by-section */}
+
+- У пациента есть LabFlow ID, который можно показать в регистратуре. Лаборатория запрашивает по нему прежние результаты, а пациент отвечает по каждому разделу. См. [Ваш LabFlow ID](./user-guide/patient-portal.md#your-labflow-id).
+- Лаборатория отправляет запрос из карточки пациента и читает выданные отчёты, которые выбрал пациент. См. [Пациенты](./user-guide/patients.md#from-other-laboratories).
+
 ## 31 декабря 2026 года — доступ для близких и результаты из файла {/* #31-december-2026--family-access-and-results-from-a-file */}
 
 - Пациент может разрешить родственнику или помощнику читать свои результаты и закрыть доступ в любой момент. См. [Тот, кому вы доверяете](./user-guide/patient-portal.md#somebody-you-trust).

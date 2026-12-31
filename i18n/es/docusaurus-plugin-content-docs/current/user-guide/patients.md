@@ -59,6 +59,12 @@ Los datos de contacto del paciente son para el paciente. **Nunca se usan para en
 
 Cuando un paciente es menor de 18 años, la recepción, el gerente del laboratorio o el propietario pueden pulsar **Añadir madre, padre o tutor** en el resumen del paciente. Compruebe antes el documento de esa persona: la página le pide que confirme que lo hizo y guarda su nombre. El tutor lee desde su propia cuenta los informes que su laboratorio ha emitido. El acceso **termina por sí solo el día en que el menor cumple 18 años**, y usted puede detenerlo antes.
 
+## De otros laboratorios {/* #from-other-laboratories */}
+
+Cuando un paciente tiene resultados en otro laboratorio que usa LabFlow, usted puede pedir leerlos. **Pedir con un ID de LabFlow**, en el registro del paciente, recibe el ID que le muestra el paciente, escrito o leído con un lector de mano, y un motivo. Pueden enviarlo la recepción, el gerente del laboratorio o el propietario, hasta cincuenta al día. No se le dice si un ID pertenece a alguien ni si el paciente se negó. Una solicitud sin respuesta termina a los siete días.
+
+Si el paciente acepta, los técnicos, técnicos sénior, patólogos, gerentes del laboratorio y el propietario pueden abrir los informes emitidos de las secciones que eligió. Cada uno nombra el laboratorio que lo hizo y conserva sus intervalos de referencia. **Estos valores no entran en sus propios resultados, y no se calcula ninguna diferencia con ellos.** Cada apertura queda anotada y el paciente la ve. Si LabFlow avisa de que el nombre o la fecha de nacimiento no coinciden, compruebe que es la misma persona antes de basarse en un informe. **Quitar de esta ficha** termina el acceso desde su lado.
+
 ## Alertas del paciente {/* #patient-alerts */}
 
 Una alerta es una línea que se lee de un vistazo, con un tono: advertencia o error. Registra **quién la agregó y qué cambia**, porque eso evita que el siguiente lector la borre cuando no puede saber si todavía vale.
