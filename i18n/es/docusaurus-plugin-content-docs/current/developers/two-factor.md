@@ -23,11 +23,11 @@ entrar una vez sin el teléfono. Al usar uno, se le envía un correo.
 ## Recordar este navegador {/* #remember-this-browser */}
 
 En la pantalla del código puede marcar **Recordar este navegador durante 30 días**; está apagado a menos que lo marque.
-Un navegador recordado nunca cuenta para firmar un informe, para volver a mostrar una clave ni para las páginas de administración.
+Un navegador recordado nunca cuenta para firmar un informe, para volver a mostrar una clave ni para las páginas de administración del laboratorio.
 
 ## Quién tiene que escribir un código {/* #who-must-enter-a-code */}
 
-- **Administradores de la plataforma:** en cada sesión, antes de cualquier página de administración.
+- **Administradores de la plataforma:** antes de cualquier página de administración.
 - **Propietarios y gerentes de laboratorio:** de nuevo en las páginas de administración del laboratorio.
 - **Quien firma un informe:** un código nuevo por cada firma (21 CFR Parte 11).
 

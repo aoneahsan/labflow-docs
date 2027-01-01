@@ -20,11 +20,11 @@ Après un code récent, LabFlow crée dix codes de récupération et les affiche
 
 ## Mémoriser ce navigateur {/* #remember-this-browser */}
 
-Sur l’écran du code, vous pouvez cocher **Mémoriser ce navigateur pendant 30 jours** ; la case est vide tant que vous ne la cochez pas. Un navigateur mémorisé ne suffit jamais pour signer un compte rendu, revoir une clé ou ouvrir une page d’administration.
+Sur l’écran du code, vous pouvez cocher **Mémoriser ce navigateur pendant 30 jours** ; la case est vide tant que vous ne la cochez pas. Un navigateur mémorisé ne suffit jamais pour signer un compte rendu, revoir une clé ou ouvrir une page d’administration du laboratoire.
 
 ## Qui doit saisir un code {/* #who-must-enter-a-code */}
 
-- **Les administrateurs de la plateforme** : à chaque session, avant toute page d’administration.
+- **Les administrateurs de la plateforme** : avant toute page d’administration.
 - **Les propriétaires et les responsables de laboratoire** : de nouveau sur les pages d’administration du laboratoire.
 - **Toute personne qui signe un compte rendu** : un code récent pour chaque signature (21 CFR Part 11).
 

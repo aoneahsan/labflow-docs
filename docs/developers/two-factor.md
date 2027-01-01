@@ -23,11 +23,12 @@ Using one sends you an email.
 ## Remember this browser {/* #remember-this-browser */}
 
 On the code screen you can tick **Remember this browser for 30 days**; it is off unless you tick it. A remembered
-browser never counts for signing a report, for showing a key again, or for admin pages.
+browser never counts for signing a report, for showing a key again, or for the laboratory's admin
+pages.
 
 ## Who must enter a code {/* #who-must-enter-a-code */}
 
-- **Platform admins:** in every session, before any admin page.
+- **Platform admins:** before any admin page.
 - **Laboratory owners and managers:** again on the laboratory's admin pages.
 - **Anyone signing a report:** a fresh code for every signature (21 CFR Part 11).
 

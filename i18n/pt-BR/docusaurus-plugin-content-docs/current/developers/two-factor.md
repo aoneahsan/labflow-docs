@@ -20,11 +20,11 @@ Depois de um código novo, o LabFlow cria dez códigos de recuperação e os mos
 
 ## Lembrar este navegador {/* #remember-this-browser */}
 
-Na tela do código você pode marcar **Lembrar este navegador por 30 dias**; fica desligado se você não marcar. Um navegador lembrado nunca vale para assinar um laudo, para mostrar uma chave de novo nem para as páginas de administração.
+Na tela do código você pode marcar **Lembrar este navegador por 30 dias**; fica desligado se você não marcar. Um navegador lembrado nunca vale para assinar um laudo, para mostrar uma chave de novo nem para as páginas de administração do laboratório.
 
 ## Quem precisa digitar um código {/* #who-must-enter-a-code */}
 
-- **Administradores da plataforma:** em cada sessão, antes de qualquer página de administração.
+- **Administradores da plataforma:** antes de qualquer página de administração.
 - **Proprietários e gerentes de laboratório:** de novo, nas páginas de administração do laboratório.
 - **Quem assina um laudo:** um código novo para cada assinatura (21 CFR Part 11).
 
